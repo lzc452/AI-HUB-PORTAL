@@ -367,7 +367,6 @@ export const copy = {
     recentlyUpdated: "最近更新",
     overviewEyebrow: "Overview",
     capabilityTags: "能力标签",
-    capabilityVerified: "已在企业环境完成能力验证",
     versionsTitle: "版本与文件",
     versionAssetsNote: "完整版本资产已通过安全扫描，可在“代码”中只读查看已授权文件。",
     installTitle: "安装配置",

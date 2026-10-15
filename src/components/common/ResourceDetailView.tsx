@@ -82,7 +82,7 @@ export function ResourceDetailView({ detail }: { detail: ResourceDetail }) {
 }
 
 function Overview({ detail }: { detail: ResourceDetail }) {
-  return <article className="space-y-8 text-[15px] leading-relaxed text-muted-foreground"><span className="text-xs font-semibold uppercase tracking-[0.08em] text-muted-foreground">{copy.detail.overviewEyebrow}</span><MarkdownContent markdown={detail.overview} /><div><h3 className="mb-4 text-2xl font-semibold tracking-tight text-foreground">{copy.detail.capabilityTags}</h3><div className="grid grid-cols-2 gap-3 max-md:grid-cols-1">{detail.tags.map((tag) => <div className="flex flex-col gap-2 rounded-xl border border-border p-4" key={tag}><ShieldCheck className="size-[18px] text-emerald-600" /><strong className="text-sm text-foreground">{tag}</strong><span className="text-xs text-muted-foreground">{copy.detail.capabilityVerified}</span></div>)}</div></div></article>;
+  return <article className="space-y-8 text-[15px] leading-relaxed text-muted-foreground"><span className="text-xs font-semibold uppercase tracking-[0.08em] text-muted-foreground">{copy.detail.overviewEyebrow}</span><MarkdownContent markdown={detail.overview} /><div><h3 className="mb-4 text-2xl font-semibold tracking-tight text-foreground">{copy.detail.capabilityTags}</h3><div className="grid grid-cols-2 gap-3 max-md:grid-cols-1">{detail.tags.map((tag) => <div className="flex flex-col gap-2 rounded-xl border border-border p-4" key={tag}><strong className="text-sm text-foreground">{tag}</strong></div>)}</div></div></article>;
 }
 
 function Versions({ detail }: { detail: ResourceDetail }) {
