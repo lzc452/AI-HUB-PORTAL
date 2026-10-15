@@ -136,15 +136,7 @@ function HomeScene({ data }: { data: HomePayload }) {
 function HeroSection() {
   return (
     <section className="hero relative flex min-h-[600px] flex-col justify-center overflow-hidden px-6 py-22 md:min-h-[720px] md:py-22 max-md:px-4">
-      <div className="hero-bg absolute inset-0">
-        <img
-          src="https://picsum.photos/seed/hub-portal/1920/1080"
-          alt=""
-          aria-hidden="true"
-          className="h-full w-full object-cover opacity-15 grayscale contrast-125"
-          loading="eager"
-        />
-      </div>
+      <div className="hero-bg absolute inset-0 bg-gradient-to-br from-indigo-100/60 via-sky-50/40 to-white/0" aria-hidden="true" />
       <div className="hero-wash absolute -top-48 left-1/2 size-[880px] -translate-x-1/2 rounded-full bg-indigo-200/25 blur-[150px]" />
       <div className="hero-wash absolute top-1/3 -left-44 size-[560px] rounded-full bg-sky-200/30 blur-[130px]" />
       <div className="absolute inset-0 bg-[linear-gradient(rgba(17,17,17,0.045)_1px,transparent_1px),linear-gradient(90deg,rgba(17,17,17,0.045)_1px,transparent_1px)] bg-[size:56px_56px] [mask-image:radial-gradient(ellipse_at_center,black_25%,transparent_78%)]" />
@@ -277,14 +269,20 @@ function BentoGrid({ data }: { data: HomePayload }) {
               </div>
               <ArrowUpRight size={20} className="mt-1 shrink-0 text-zinc-500 transition-colors group-hover:text-white" />
             </div>
-            <div className="fx-frame relative aspect-[16/9] overflow-hidden rounded-2xl">
+            <div className="fx-frame relative aspect-[16/9] overflow-hidden rounded-2xl bg-gradient-to-br from-zinc-800 to-zinc-950">
               <div className="fx-zoom h-full w-full">
-                <img
-                  src={`https://picsum.photos/seed/${encodeURIComponent(topApp.name)}/1200/675`}
-                  alt=""
-                  loading="lazy"
-                  className="h-full w-full object-cover grayscale-[30%] opacity-90 contrast-125 transition-transform duration-700 ease-out group-hover:scale-105"
-                />
+                {topApp.iconUrl ? (
+                  <img
+                    src={topApp.iconUrl}
+                    alt=""
+                    loading="lazy"
+                    className="h-full w-full object-cover grayscale-[30%] opacity-90 contrast-125 transition-transform duration-700 ease-out group-hover:scale-105"
+                  />
+                ) : (
+                  <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-indigo-500/20 via-sky-500/10 to-transparent">
+                    <span className="text-5xl font-bold tracking-tight text-white/20">{initials(topApp.name)}</span>
+                  </div>
+                )}
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-zinc-950/70 via-transparent to-transparent" />
             </div>
@@ -346,20 +344,15 @@ function AccordionSection({ onHover }: { onHover: () => void }) {
         hrefLabel={copy.home.browseSkills}
       />
       <div className="flex h-[440px] gap-2.5 overflow-x-auto snap-x max-md:h-[420px] [scrollbar-width:none] md:overflow-visible [&::-webkit-scrollbar]:hidden">
-        {homeAccordionSlices.map(({ icon: Icon, keyword, eyebrow, title, text, href, action }) => (
+        {homeAccordionSlices.map(({ icon: Icon, eyebrow, title, text, href, action }) => (
           <Link
             key={title}
             to={href}
             onPointerEnter={onHover}
             className="group fx-frame relative flex-1 snap-start overflow-hidden rounded-[26px] transition-[flex-grow] duration-700 ease-out hover:flex-[2.2] max-md:min-w-[82%] max-md:flex-none"
           >
-            <div className="fx-zoom absolute inset-0">
-              <img
-                src={`https://picsum.photos/seed/${keyword}/900/1400`}
-                alt=""
-                loading="lazy"
-                className="h-full w-full object-cover grayscale-[25%] contrast-125"
-              />
+            <div className="fx-zoom absolute inset-0 bg-gradient-to-br from-zinc-800 via-zinc-900 to-zinc-950" aria-hidden="true">
+              <div className="absolute inset-0 opacity-40" style={{ background: "radial-gradient(circle at 30% 20%, rgba(99,102,241,0.35), transparent 55%), radial-gradient(circle at 70% 80%, rgba(14,165,233,0.25), transparent 55%)" }} />
             </div>
             <div className="absolute inset-0 bg-gradient-to-t from-zinc-950/90 via-zinc-950/25 to-zinc-950/10 transition-opacity duration-500 group-hover:via-zinc-950/45" />
             <div className="absolute inset-x-0 bottom-0 p-7">
