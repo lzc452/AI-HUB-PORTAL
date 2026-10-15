@@ -117,10 +117,4 @@ export interface NativePublishDraft extends PublishDraftBase {
 
 export type PublishDraft = AppPublishDraft | NativePublishDraft;
 
-export interface PortalSetting {
-  emailNotification: boolean;
-  reviewNotification: boolean;
-  compactCards: boolean;
-}
-
 export type CreatedDraft = ResourceSummary;
