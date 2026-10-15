@@ -256,10 +256,10 @@ export const homeAccordionSlices: ReadonlyArray<{ icon: LucideIcon; keyword: str
 ];
 
 export const homeTypeCards: ReadonlyArray<{ icon: LucideIcon; tint: string; title: string; text: string; count: (value: number) => string; href: string }> = [
-  { icon: Wand2, tint: "bg-indigo-50 text-indigo-600", title: "技能", text: "可复用的方法与参考资产", count: (value) => `${value} 项技能`, href: "/skills" },
-  { icon: PackageOpen, tint: "bg-sky-50 text-sky-600", title: "技能包", text: "按真实任务组织的完整工作流", count: (value) => `${value} 个技能包`, href: "/skillpackage" },
-  { icon: PlugZap, tint: "bg-emerald-50 text-emerald-600", title: "插件与 MCP", text: "受控、透明、可审计的连接能力", count: (value) => `${value} 项连接`, href: "/plugins" },
-  { icon: Building2, tint: "bg-amber-50 text-amber-600", title: "部门实践", text: "来自业务团队的真实使用经验", count: (value) => `${value} 个部门`, href: "/department-zone" },
+  { icon: Wand2, tint: "bg-indigo-50 text-indigo-600", title: "技能", text: "可复用的方法与参考资产", count: (value) => `精选 ${value} 项`, href: "/skills" },
+  { icon: PackageOpen, tint: "bg-sky-50 text-sky-600", title: "技能包", text: "按真实任务组织的完整工作流", count: (value) => `精选 ${value} 项`, href: "/skillpackage" },
+  { icon: PlugZap, tint: "bg-emerald-50 text-emerald-600", title: "插件与 MCP", text: "受控、透明、可审计的连接能力", count: (value) => `精选 ${value} 项`, href: "/plugins" },
+  { icon: Building2, tint: "bg-amber-50 text-amber-600", title: "部门实践", text: "来自业务团队的真实使用经验", count: (value) => `精选 ${value} 项`, href: "/department-zone" },
 ];
 
 /** 用命名占位符渲染静态文案，如 interpolate("你好，{name}", { name: "林知行" })。 */
