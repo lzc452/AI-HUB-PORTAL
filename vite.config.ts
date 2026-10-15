@@ -5,7 +5,7 @@ import { defineConfig } from "vite";
 
 export default defineConfig({
   base: "/",
-  build: { outDir: "dist/client", sourcemap: true },
+  build: { outDir: "dist/client", sourcemap: false },
   optimizeDeps: { include: ["react", "react-dom/client", "react-router-dom"] },
   plugins: [react(), tailwindcss()],
   resolve: {
