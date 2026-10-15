@@ -384,7 +384,6 @@ export const copy = {
     reply: "回复",
     securityEyebrow: "Security report",
     securityHeadline: "企业安全报告",
-    securityChecks: ["敏感信息检测通过", "依赖风险检测通过", "资源权限边界已核验"],
   },
   publish: {
     headerTitle: "发布资源",

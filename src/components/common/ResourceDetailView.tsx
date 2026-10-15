@@ -113,5 +113,5 @@ function Comments({ detail }: { detail: ResourceDetail }) {
 function Security({ detail }: { detail: ResourceDetail }) {
   const state = securityState[detail.securityStatus];
   const report = detail.type === "app" ? (detail as AppDetail).latestSecurityReport : undefined;
-  return <Card className={`flex-row gap-4 p-6 shadow-none max-md:flex-col ${state.card}`}><ShieldCheck size={34} className={`shrink-0 ${state.icon}`} /><div><span className="text-xs font-semibold uppercase tracking-[0.08em]">{copy.detail.securityEyebrow}</span><h2 className="mt-2 text-2xl font-semibold tracking-tight">{copy.detail.securityHeadline}</h2><p className="mt-2 text-sm leading-relaxed opacity-80">{report ?? state.label}</p>{detail.securityStatus === "passed" && <ul className="mt-4 space-y-1 text-sm">{copy.detail.securityChecks.map((check) => <li key={check}>{check}</li>)}</ul>}</div></Card>;
+  return <Card className={`flex-row gap-4 p-6 shadow-none max-md:flex-col ${state.card}`}><ShieldCheck size={34} className={`shrink-0 ${state.icon}`} /><div><span className="text-xs font-semibold uppercase tracking-[0.08em]">{copy.detail.securityEyebrow}</span><h2 className="mt-2 text-2xl font-semibold tracking-tight">{copy.detail.securityHeadline}</h2><p className="mt-2 text-sm leading-relaxed opacity-80">{report ?? state.label}</p></div></Card>;
 }
