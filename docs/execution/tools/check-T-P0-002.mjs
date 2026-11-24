@@ -24,9 +24,27 @@ const ok = (cond, msg) => { if (!cond) failures.push(msg); };
 
 const sha256 = (p) => crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
 
+const git = (args, cwd) => execFileSync('git', args, { cwd, encoding: 'utf-8' }).trim();
+const commitExists = (h, cwd) => {
+  try { return git(['cat-file', '-t', h], cwd) === 'commit'; } catch { return false; }
+};
+const isAncestor = (a, b, cwd) => {
+  try { execFileSync('git', ['merge-base', '--is-ancestor', a, b], { cwd }); return true; } catch { return false; }
+};
+
 const snapshots = [
-  { key: 'frontend', zip: 'portal-current-code.zip', repo: repoRoot, baselineHead: '7447bd9e233b82641323a1535781389f5e9de77e', manifest: 'portal-current-code-manifest.json' },
-  { key: 'platform', zip: 'platform-current-code.zip', repo: platRoot, baselineHead: '46d9eef7715a80d3bdfbc36c2f709cc05c592e4c', manifest: 'platform-current-code-manifest.json' },
+  {
+    key: 'frontend', zip: 'portal-current-code.zip', repo: repoRoot,
+    baselineHead: '7447bd9e233b82641323a1535781389f5e9de77e',
+    executionHead: 'cd240f0d731221ab875a537d3242df5cc92206dc',
+    manifest: 'portal-current-code-manifest.json',
+  },
+  {
+    key: 'platform', zip: 'platform-current-code.zip', repo: platRoot,
+    baselineHead: '46d9eef7715a80d3bdfbc36c2f709cc05c592e4c',
+    executionHead: '46d9eef7715a80d3bdfbc36c2f709cc05c592e4c',
+    manifest: 'platform-current-code-manifest.json',
+  },
 ];
 
 for (const s of snapshots) {
@@ -41,14 +59,19 @@ for (const s of snapshots) {
   const manifest = JSON.parse(fs.readFileSync(path.join(workDir, s.manifest), 'utf-8'));
   const fileCount = manifest.roots.filter((r) => r.status === 'included').reduce((n, r) => n + r.files, 0);
   ok(fileCount === snap.files, `${s.zip} manifest 文件数 ${fileCount} 与台账 ${snap.files} 不一致`);
-  // 当前 HEAD 实采
-  const head = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: s.repo, encoding: 'utf-8' }).trim();
-  const branch = execFileSync('git', ['rev-parse', '--abbrev-ref', 'HEAD'], { cwd: s.repo, encoding: 'utf-8' }).trim();
-  ok(head.length === 40, `${s.key} HEAD 非完整 40 位: ${head}`);
-  // 记录须同时登记历史基线 HEAD 与执行时点当前 HEAD
+
+  // 实采当前分支与当前 HEAD；登记的基线 HEAD / 执行时点 HEAD 是固定证据值，
+  // 不要求等于当前 HEAD，只要求提交存在且为当前 HEAD 的祖先。
+  const liveHead = git(['rev-parse', 'HEAD'], s.repo);
+  const branch = git(['rev-parse', '--abbrev-ref', 'HEAD'], s.repo);
+  ok(liveHead.length === 40, `${s.key} 当前 HEAD 非完整 40 位: ${liveHead}`);
   ok(recordMd.includes(s.baselineHead), `${s.key} 记录缺少历史基线 HEAD ${s.baselineHead.slice(0, 8)}…`);
-  ok(recordMd.includes(head), `${s.key} 记录缺少执行时点当前 HEAD ${head.slice(0, 8)}…`);
+  ok(recordMd.includes(s.executionHead), `${s.key} 记录缺少执行时点登记 HEAD ${s.executionHead.slice(0, 8)}…`);
   ok(recordMd.includes(branch), `${s.key} 记录缺少当前分支 ${branch}`);
+  ok(commitExists(s.baselineHead, s.repo), `${s.key} 历史基线 HEAD 不是有效提交: ${s.baselineHead.slice(0, 8)}…`);
+  ok(isAncestor(s.baselineHead, liveHead, s.repo), `${s.key} 历史基线 HEAD 不是当前 HEAD 祖先: ${s.baselineHead.slice(0, 8)}…`);
+  ok(commitExists(s.executionHead, s.repo), `${s.key} 执行时点 HEAD 不是有效提交: ${s.executionHead.slice(0, 8)}…`);
+  ok(isAncestor(s.executionHead, liveHead, s.repo), `${s.key} 执行时点 HEAD 不是当前 HEAD 祖先: ${s.executionHead.slice(0, 8)}…`);
 }
 
 // runtime 未验证边界与排除项登记
@@ -63,12 +86,12 @@ for (const b of bannedClaims) {
   ok(!recordMd.includes(b), `记录出现运行时通过主张: ${b}`);
 }
 
-// 历史快照 hash 与当前 HEAD 分列
-ok(/历史快照基线/.test(recordMd) && /执行时点当前 HEAD/.test(recordMd), '记录未分列历史快照基线与当前 HEAD');
+// 历史快照 hash 与执行时点登记 HEAD 分列
+ok(/历史快照基线/.test(recordMd) && /执行时点/.test(recordMd), '记录未分列历史快照基线与执行时点登记 HEAD');
 
 if (failures.length) {
   console.error(`[FAIL] T-P0-002 校验未通过: ${failures.length} 项`);
   failures.forEach((f) => console.error(` - ${f}`));
   process.exit(1);
 }
-console.log('[PASS] T-P0-002: 两份快照 URL/SHA256/文件数核对一致；历史基线 HEAD 与当前 HEAD 分列；runtime 未验证边界与排除项登记完整');
+console.log('[PASS] T-P0-002: 两份快照 URL/SHA256/文件数核对一致；历史基线 HEAD 与执行时点登记 HEAD 均为当前 HEAD 祖先；runtime 未验证边界与排除项登记完整');

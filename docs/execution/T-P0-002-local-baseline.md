@@ -26,9 +26,11 @@
 - 哈希核对：本地 `Get-FileHash -Algorithm SHA256` 重算两份 zip，与 `quality-review.json` snapshots 段 expectedSha256 大小写不敏感一致；manifest 文件数与台账一致。
 - 口径提示：`work/repo-baseline.md` 中分支标签 `audit/fixes-20261014` 为旧标注；两仓实际当前分支均为 `feature-doubao-work-develop`，HEAD 值以 git 实测为准。
 
-## 3. 执行时点当前 HEAD（002 提交前实测；随后续提交推进）
+## 3. 执行时点登记 HEAD（固定证据值；不随后续提交改变）
 
-| 仓 | 当前分支 | 当前 HEAD | 说明 |
+> 下列 HEAD 为 002 提交前实测登记的固定证据。后续合法提交会使当前 HEAD 推进，登记 HEAD 成为历史提交；校验不要求其等于当前 HEAD，而以 `git merge-base --is-ancestor` 验证其为当前 HEAD 的祖先。
+
+| 仓 | 当前分支 | 执行时点登记 HEAD | 说明 |
 |---|---|---|---|
 | 前端 PORTAL | `feature-doubao-work-develop` | `cd240f0d731221ab875a537d3242df5cc92206dc` | 含 T-P0-001 独立提交；工作树既有未提交改动全部保留 |
 | 后端 PLATFORM | `feature-doubao-work-develop` | `46d9eef7715a80d3bdfbc36c2f709cc05c592e4c` | 本轮未提交；工作树 3 条未跟踪条目保留 |
@@ -79,7 +81,7 @@
 
 - 校验脚本：`docs/execution/tools/check-T-P0-002.mjs`（只读重算快照哈希、实采 git HEAD、扫描记录口径）。
 - 命令：`node docs/execution/tools/check-T-P0-002.mjs`
-- 结果：退出码 `0`；`[PASS]` 两份快照 URL/SHA256/文件数与 manifest、quality-review 一致；历史基线 HEAD 与执行时点当前 HEAD 分列；runtime 未验证边界与排除项登记完整；通过类运行时主张零命中。
+- 结果：退出码 `0`；`[PASS]` 两份快照 URL/SHA256/文件数与 manifest、quality-review 一致；历史基线 HEAD 与执行时点登记 HEAD 均经 `git merge-base --is-ancestor` 核验为当前 HEAD 祖先；runtime 未验证边界与排除项登记完整；通过类运行时主张零命中。
 
 ## 11. 风险与边界
 
