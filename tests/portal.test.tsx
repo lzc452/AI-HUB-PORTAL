@@ -127,7 +127,7 @@ describe("Portal 基础约束", () => {
   it("真实联调默认关闭 fixtures，并把 PortalResourceItem 映射为页面模型", async () => {
     server.use(http.get("/internal/portal/apps", ({ request }) => {
       const url = new URL(request.url);
-      expect(url.searchParams.get("query")).toBe("合同");
+      expect(url.searchParams.get("q")).toBe("合同");
       expect(request.credentials).toBe("same-origin");
       return HttpResponse.json({
         items: [{

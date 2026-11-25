@@ -19,6 +19,7 @@ export default function AppsPage() {
       display={display}
       onDisplayChange={setDisplay}
       categories={categories ?? []}
+      categorySupported
     />
   );
 }

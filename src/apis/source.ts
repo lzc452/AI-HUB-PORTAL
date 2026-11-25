@@ -17,7 +17,7 @@ function mapMcpSummary(item: PortalResourceItemDto): McpSummary {
 
 export async function listPlugins(query: ListQuery): Promise<PluginPage> {
   if (useFixtures) return fixturePluginPage(query);
-  const result = await apiFetch<PageResult<PortalResourceItemDto>>(`/internal/portal/plugins${queryString({ query: query.q, sortBy: query.sortBy === "updatedAt" ? "latest" : query.sortBy === "downloads" ? "score" : query.sortBy, page: query.page, pageSize: query.pageSize })}`, {}, { allowAnonymousRetry: true });
+  const result = await apiFetch<PageResult<PortalResourceItemDto>>(`/internal/portal/plugins${queryString({ q: query.q, category: query.category, sortBy: query.sortBy, page: query.page, pageSize: query.pageSize })}`, {}, { allowAnonymousRetry: true });
   return { ...result, items: result.items.map(mapPluginSummary) };
 }
 
@@ -30,7 +30,7 @@ export async function getPlugin(userId: string, slug: string): Promise<PluginDet
 
 export async function listMcps(query: ListQuery): Promise<McpPage> {
   if (useFixtures) return fixtureMcpPage(query);
-  const result = await apiFetch<PageResult<PortalResourceItemDto>>(`/internal/portal/mcps${queryString({ query: query.q, sortBy: query.sortBy === "updatedAt" ? "latest" : query.sortBy === "downloads" ? "score" : query.sortBy, page: query.page, pageSize: query.pageSize })}`, {}, { allowAnonymousRetry: true });
+  const result = await apiFetch<PageResult<PortalResourceItemDto>>(`/internal/portal/mcps${queryString({ q: query.q, category: query.category, sortBy: query.sortBy, page: query.page, pageSize: query.pageSize })}`, {}, { allowAnonymousRetry: true });
   return { ...result, items: result.items.map(mapMcpSummary) };
 }
 

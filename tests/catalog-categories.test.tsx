@@ -110,7 +110,7 @@ describe("T-P1-008 列表组件分类选择器", () => {
     { categoryId: "prod-2", name: "研发", isHot: false },
   ];
 
-  function renderList(initialEntry: string, list: typeof categories) {
+  function renderList(initialEntry: string, list: typeof categories, categorySupported = false) {
     const client = new QueryClient({ defaultOptions: { queries: { retry: false } } });
     return render(
       <QueryClientProvider client={client}>
@@ -125,19 +125,25 @@ describe("T-P1-008 列表组件分类选择器", () => {
             display="grid"
             onDisplayChange={() => undefined}
             categories={list}
+            categorySupported={categorySupported}
           />
         </MemoryRouter>
       </QueryClientProvider>,
     );
   }
 
-  it("有分类选项时渲染选择器；URL 携带未知 categoryId 不抛错", () => {
-    renderList("/apps?category=unknown-id", categories);
+  it("有分类选项且后端链路支持分类列时渲染选择器；URL 携带未知 categoryId 不抛错", () => {
+    renderList("/apps?category=unknown-id", categories, true);
     expect(screen.getByLabelText("分类")).toBeInTheDocument();
   });
 
+  it("native 资源（skill/plugin/mcp）无分类列证据，不渲染分类选择器", () => {
+    renderList("/skills", categories, false);
+    expect(screen.queryByLabelText("分类")).not.toBeInTheDocument();
+  });
+
   it("分类列表为空时不渲染选择器，保留空态与清除筛选入口判断", () => {
-    renderList("/apps", []);
+    renderList("/apps", [], true);
     expect(screen.queryByLabelText("分类")).not.toBeInTheDocument();
     expect(screen.getByText("没有找到匹配资源")).toBeInTheDocument();
   });

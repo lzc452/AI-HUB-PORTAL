@@ -9,7 +9,7 @@ function mapAppSummary(item: PortalResourceItemDto): AppSummary {
 
 export async function listApps(query: ListQuery): Promise<AppPage> {
   if (useFixtures) return fixtureAppPage(query);
-  const result = await apiFetch<PageResult<PortalResourceItemDto>>(`/internal/portal/apps${queryString({ query: query.q, sortBy: query.sortBy === "updatedAt" ? "latest" : query.sortBy === "downloads" ? "score" : query.sortBy, page: query.page, pageSize: query.pageSize })}`, {}, { allowAnonymousRetry: true });
+  const result = await apiFetch<PageResult<PortalResourceItemDto>>(`/internal/portal/apps${queryString({ q: query.q, category: query.category, sortBy: query.sortBy, page: query.page, pageSize: query.pageSize })}`, {}, { allowAnonymousRetry: true });
   return { ...result, items: result.items.map(mapAppSummary) };
 }
 

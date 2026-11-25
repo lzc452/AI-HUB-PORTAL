@@ -25,7 +25,7 @@ function mapSkillPackage(item: SkillPackageDto): SkillPackageSummary {
 
 export async function listSkills(query: ListQuery): Promise<SkillPage> {
   if (useFixtures) return fixtureSkillPage(query);
-  const result = await apiFetch<PageResult<PortalResourceItemDto>>(`/internal/portal/skills${queryString({ query: query.q, sortBy: query.sortBy === "updatedAt" ? "latest" : query.sortBy === "downloads" ? "score" : query.sortBy, page: query.page, pageSize: query.pageSize })}`, {}, { allowAnonymousRetry: true });
+  const result = await apiFetch<PageResult<PortalResourceItemDto>>(`/internal/portal/skills${queryString({ q: query.q, category: query.category, sortBy: query.sortBy, page: query.page, pageSize: query.pageSize })}`, {}, { allowAnonymousRetry: true });
   return { ...result, items: result.items.map(mapSkillSummary) };
 }
 

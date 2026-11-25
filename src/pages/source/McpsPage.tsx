@@ -1,11 +1,10 @@
 import { ResourceListView } from "@/components/common";
-import { useCategoriesQuery, useListUrlState, useMcpsQuery } from "@/hooks";
+import { useListUrlState, useMcpsQuery } from "@/hooks";
 import { useSourceStore } from "@/store";
 
 export default function McpsPage() {
   const { query } = useListUrlState();
   const result = useMcpsQuery(query);
-  const { data: categories } = useCategoriesQuery();
   const display = useSourceStore((state) => state.display.mcp);
   const setDisplay = useSourceStore((state) => state.setDisplay);
   return (
@@ -18,7 +17,6 @@ export default function McpsPage() {
       retry={() => result.refetch()}
       display={display}
       onDisplayChange={(value) => setDisplay("mcp", value)}
-      categories={categories ?? []}
     />
   );
 }

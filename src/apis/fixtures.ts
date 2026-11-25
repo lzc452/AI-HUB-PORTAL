@@ -205,9 +205,15 @@ export function fixtureList<T extends ResourceSummary>(items: T[], query: ListQu
     filtered = categoryName ? filtered.filter((item) => item.tags.includes(categoryName)) : [];
   }
   const sortBy = query.sortBy ?? "score";
-  filtered.sort((a, b) => sortBy === "updatedAt" ? b.updatedAt.localeCompare(a.updatedAt) : sortBy === "downloads" ? (b.downloads ?? 0) - (a.downloads ?? 0) : (b.score ?? 0) - (a.score ?? 0));
+  filtered.sort((a, b) =>
+    sortBy === "updated_at" || sortBy === "latest"
+      ? b.updatedAt.localeCompare(a.updatedAt)
+      : sortBy === "downloads"
+        ? (b.downloads ?? 0) - (a.downloads ?? 0)
+        : (b.score ?? 0) - (a.score ?? 0),
+  );
   const page = query.page ?? 1;
-  const pageSize = query.pageSize ?? 20;
+  const pageSize = query.pageSize ?? 24;
   return { items: filtered.slice((page - 1) * pageSize, page * pageSize), page, pageSize, total: filtered.length };
 }
 

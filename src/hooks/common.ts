@@ -1,7 +1,7 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useSearchParams } from "react-router-dom";
 import { createResourceComment, favoriteResource, getCurrentActor, getHome, listResourceComments, logout } from "@/apis";
-import { listQuerySchema } from "@/schemas";
+import { parseListQueryParams } from "@/schemas";
 import type { ListQuery, ResourceDetail, ResourceType } from "@/types";
 
 export const commonKeys = {
@@ -33,8 +33,7 @@ export function useLogout() {
 
 export function useListUrlState() {
   const [params, setParams] = useSearchParams();
-  const parsed = listQuerySchema.parse({ q: params.get("q") || undefined, sortBy: params.get("sortBy") || undefined, category: params.get("category") || undefined, page: params.get("page") || undefined, pageSize: params.get("pageSize") || undefined });
-  const query: ListQuery = parsed;
+  const query: ListQuery = parseListQueryParams(params);
   const update = (patch: Partial<Record<keyof ListQuery, string | number | undefined>>) => {
     setParams((current) => {
       Object.entries(patch).forEach(([key, value]) => value === undefined || value === "" ? current.delete(key) : current.set(key, String(value)));

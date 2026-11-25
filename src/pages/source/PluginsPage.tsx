@@ -1,11 +1,10 @@
 import { ResourceListView } from "@/components/common";
-import { useCategoriesQuery, useListUrlState, usePluginsQuery } from "@/hooks";
+import { useListUrlState, usePluginsQuery } from "@/hooks";
 import { useSourceStore } from "@/store";
 
 export default function PluginsPage() {
   const { query } = useListUrlState();
   const result = usePluginsQuery(query);
-  const { data: categories } = useCategoriesQuery();
   const display = useSourceStore((state) => state.display.plugin);
   const setDisplay = useSourceStore((state) => state.setDisplay);
   return (
@@ -18,7 +17,6 @@ export default function PluginsPage() {
       retry={() => result.refetch()}
       display={display}
       onDisplayChange={(value) => setDisplay("plugin", value)}
-      categories={categories ?? []}
     />
   );
 }

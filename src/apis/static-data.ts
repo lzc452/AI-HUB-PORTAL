@@ -172,7 +172,7 @@ export const footerLinks = {
 export const resourceSortOptions = [
   { key: "score", label: "精选" },
   { key: "downloads", label: "下载量" },
-  { key: "updatedAt", label: "最近上新" },
+  { key: "updated_at", label: "最近上新" },
 ] as const;
 
 export const commentResourceTypeOptions: ReadonlyArray<{ value: "all" | ResourceType; label: string }> = [

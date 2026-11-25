@@ -129,9 +129,23 @@ export interface PageResult<T> {
   total: number;
 }
 
+/**
+ * 列表排序取值，与本机门户后端白名单一致（b5ec8378）：
+ * score / updated_at / stars / downloads / installs，外加旧契约别名 latest（= updated_at）与 name。
+ * trending / newest 不在白名单，后端返回 400；前端 URL 归一化时回落 score，不透传非法值。
+ */
+export type ListSortBy =
+  | "score"
+  | "updated_at"
+  | "stars"
+  | "downloads"
+  | "installs"
+  | "latest"
+  | "name";
+
 export interface ListQuery {
   q?: string;
-  sortBy?: "score" | "downloads" | "updatedAt";
+  sortBy?: ListSortBy;
   category?: string;
   page?: number;
   pageSize?: number;

@@ -14,7 +14,7 @@
 | 路由 | 前端函数 | 状态 |
 | --- | --- | --- |
 | `GET /internal/portal/home` | `getHome`（common.ts） | ✅ 已适配（apps/skills/plugins/mcps/departments/skillPackages/updates 均显式映射） |
-| `GET /internal/portal/apps` | `listApps`（apps.ts） | ✅ 已适配（`sortBy: updatedAt→latest / downloads→score`） |
+| `GET /internal/portal/apps` | `listApps`（apps.ts） | ✅ 已适配（sortBy 白名单 score/updated_at/stars/downloads/installs/latest/name 透传；category 仅 app 生效） |
 | `GET /internal/portal/apps/:ownerEmployeeId/:slug` | `getApp`（apps.ts） | ✅ 已适配（详情扩展信息读 metadata，见 §3） |
 | `GET /internal/portal/skills` / `/:owner/:slug` | `listSkills` / `getSkill`（skills.ts） | ✅ 已适配 |
 | `GET /internal/portal/plugins` / `/:owner/:slug` | `listPlugins` / `getPlugin`（source.ts） | ✅ 已适配 |
@@ -73,11 +73,11 @@
 
 | 数据（static-data 键） | 原散落位置 | 保留原因 |
 | --- | --- | --- |
-| `resourceCategories`（四类资源分类筛选） | 4 个列表页 | 后端无分类目录读取接口；`applicationDraft.categoryId` 仅引用分类目录，不暴露查询 API |
+| `resourceCategories`（离线分类回退标签） | 4 个列表页 | 生产选项来自 `GET /internal/portal/categories`；分类筛选仅 app 链路有列证据接线路由，skill/plugin/mcp 不渲染分类控件 |
 | `resourceLabels` / `publishStatusLabels` / `resourceTone` / `statusTone` | ResourceBadge、utils | 纯展示映射（AGENTS.md 要求类型化静态映射） |
 | `portalNavItems` / `portalMobileNavItems` / `dashboardNavItems` / `docsNavigation` / `footerLinks` | PortalHeader / DashboardLayout / ContentPageView / Footer | 门户导航结构，无接口来源 |
 | `publishResourceOptions` / `publishStepLabels` / `mcpConnectionTypes` | PublishPage | 发布向导配置，无接口来源 |
-| `resourceSortOptions` / `commentResourceTypeOptions` / `commentSortOptions` / `favoriteResourceTypes` | 列表/评论/收藏页 | 排序与筛选选项为前端约定；后端 `sortBy` 枚举（score/latest/name）由前端映射 |
+| `resourceSortOptions` / `commentResourceTypeOptions` / `commentSortOptions` / `favoriteResourceTypes` | 列表/评论/收藏页 | 列表排序取值对齐后端白名单 score/updated_at/stars/downloads/installs/latest/name；白名单外排序值由 schema 回落 score，不透传 |
 | `homeHeroTitle` / `homeMarqueeItems` / `homeAccordionSlices` / `homeTypeCards` | HomePage | 首页营销内容，无接口来源 |
 | `copy.*`（页面文案、空状态、toast、占位符、登录页文案） | 各页面/组件 | 展示文案，非数据；集中管理便于统一修订 |
 | `fallbacks`（默认版本号、changelog、连接类型、`initials`、`greetingName`、`requestFailed` 等） | 表单/组件/API 层 | 接口字段缺失时的回退渲染值 |

@@ -1,11 +1,10 @@
 import { ResourceListView } from "@/components/common";
-import { useCategoriesQuery, useListUrlState, useSkillsQuery } from "@/hooks";
+import { useListUrlState, useSkillsQuery } from "@/hooks";
 import { useSkillsStore } from "@/store";
 
 export default function SkillsPage() {
   const { query } = useListUrlState();
   const result = useSkillsQuery(query);
-  const { data: categories } = useCategoriesQuery();
   const display = useSkillsStore((state) => state.display);
   const setDisplay = useSkillsStore((state) => state.setDisplay);
   return (
@@ -18,7 +17,6 @@ export default function SkillsPage() {
       retry={() => result.refetch()}
       display={display}
       onDisplayChange={setDisplay}
-      categories={categories ?? []}
     />
   );
 }

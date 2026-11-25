@@ -1,6 +1,6 @@
 import { copy, resourceSortOptions } from "@/apis/static-data";
 import { Grid2X2, List, SlidersHorizontal } from "lucide-react";
-import type { CategorySummary, PageResult, ResourceSummary } from "@/types";
+import type { CategorySummary, ListSortBy, PageResult, ResourceSummary } from "@/types";
 import {
   EmptyState,
   ErrorState,
@@ -30,6 +30,8 @@ interface ResourceListViewProps<T extends ResourceSummary> {
   display: "grid" | "list";
   onDisplayChange: (display: "grid" | "list") => void;
   categories?: CategorySummary[];
+  /** 分类目录是否在后端列表链路上有列证据；仅 app 支持，native 资源不渲染分类筛选。 */
+  categorySupported?: boolean;
 }
 
 export function ResourceListView<T extends ResourceSummary>({
@@ -42,6 +44,7 @@ export function ResourceListView<T extends ResourceSummary>({
   display,
   onDisplayChange,
   categories = [],
+  categorySupported = false,
 }: ResourceListViewProps<T>) {
   const { query, update } = useListUrlState();
   const hasFilter = Boolean(query.q || query.category);
@@ -77,7 +80,7 @@ export function ResourceListView<T extends ResourceSummary>({
           value={query.sortBy}
           onValueChange={(value) =>
             value &&
-            update({ sortBy: value as "score" | "downloads" | "updatedAt" })
+            update({ sortBy: value as ListSortBy })
           }
           variant="outline"
           size="sm"
@@ -101,7 +104,7 @@ export function ResourceListView<T extends ResourceSummary>({
             placeholder={`搜索${title}`}
           />
         </div>
-        {categories.length > 0 && (
+        {categorySupported && categories.length > 0 && (
           <label className="flex min-w-[150px] items-center gap-2 max-md:order-3">
             <SlidersHorizontal size={14} className="text-muted-foreground" />
             <span className="sr-only">{copy.listView.category}</span>
