@@ -123,12 +123,9 @@ export const fixturePlugins: PluginSummary[] = pluginSeeds.map(([name, slug, des
   tags: [["GitLab", "研发"], ["知识库", "检索"], ["数据", "治理"], ["工单", "协同"], ["制品", "安全"], ["日历", "项目"]][index],
   score: 94 - index * 4,
   stars: 298 - index * 31,
-  downloads: 1760 - index * 205,
   updatedAt: `2026-08-${String(21 - index).padStart(2, "0")}T10:00:00.000Z`,
   status: "published",
   isStarred: false,
-  repositoryUrl: `https://git.example.internal/ai-hub/${slug}`,
-  syncStatus: index === 4 ? "syncing" : "synced",
 }));
 
 const mcpSeeds = [
@@ -314,7 +311,7 @@ export function fixtureDetail(type: ResourceType, slug: string): AppDetail | Ski
   const base = { ...summary, overview: `## ${summary.name}\n\n${summary.description}\n\n该资源已完成企业安全扫描与发布审核，可在授权范围内放心使用。\n\n### 使用建议\n\n- 首次使用前确认数据权限范围\n- 关键输出应保留来源与审核记录`, version: "1.6.0", compatibility: ["Web", "Windows", "macOS"], screenshots: [], securityStatus: "passed" as const, publishedAt: "2026-06-18T08:00:00.000Z", files: fixtureFiles(type, slug) };
   if (type === "app") return { ...base, ...(summary as AppSummary), type, deliveryTypes: ["Web", "DingTalk"], latestSecurityReport: "依赖与上传资产扫描通过，未发现高风险项。" };
   if (type === "skill") return { ...base, ...(summary as SkillSummary), type, installCommand: `npx ai-hub skill add ${summary.slug}` };
-  if (type === "plugin") return { ...base, ...(summary as PluginSummary), type, readme: `# ${summary.name}\n\n${summary.description}\n\n插件采用最小权限连接，并记录所有调用审计。`, installCommand: `npx ai-hub plugin add ${summary.slug}` };
+  if (type === "plugin") return { ...base, ...(summary as PluginSummary), type, overview: summary.description, version: null, compatibility: [], screenshots: [], securityStatus: "unknown", publishedAt: null, files: undefined };
   return { ...base, ...(summary as McpSummary), type: "mcp", tools: [{ name: "search", description: "按权限查询可用内容。" }, { name: "get_detail", description: "获取指定对象的详细信息。" }], configTemplate: `{\n  "mcpServers": {\n    "${summary.slug}": { "url": "https://ai-hub.internal/mcp/${summary.slug}" }\n  }\n}`, authentication: "企业 SSO 委托凭证" };
 }
 

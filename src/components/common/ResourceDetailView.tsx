@@ -3,7 +3,7 @@ import { CheckCircle2, Download, ExternalLink, File, Heart, ImagePlus, MessageCi
 import { FormEvent, useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { toast } from "sonner";
-import type { AppDetail, McpDetail, PluginDetail, PortalCommentSort, ResourceDetail, ResourceVersion, SkillDetail } from "@/types";
+import type { AppDetail, McpDetail, PortalCommentSort, ResourceDetail, ResourceVersion, SkillDetail } from "@/types";
 import { useCreateComment, useFavoriteMutation, useRequireLogin, useResourceComments, useResourceVersions } from "@/hooks";
 import { formatCompactNumber, formatDate, initials, resourceLabel } from "@/utils";
 import { Button } from "@/components/ui/button";
@@ -172,7 +172,6 @@ function Versions({ detail }: { detail: ResourceDetail }) {
 function Install({ detail }: { detail: ResourceDetail }) {
   let command = `在 AI Hub 中打开 ${detail.name}`;
   if (detail.type === "skill") command = (detail as SkillDetail).installCommand;
-  if (detail.type === "plugin") command = (detail as PluginDetail).installCommand;
   if (detail.type === "mcp") command = (detail as McpDetail).configTemplate;
   const app = detail.type === "app" ? detail as AppDetail : null;
   return <div className="space-y-5 text-sm leading-relaxed text-muted-foreground"><h2 className="m-0 text-2xl font-semibold tracking-tight text-foreground">{detail.type === "app" ? copy.detail.installDeliveryTitle : copy.detail.installTitle}</h2><p className="m-0">{copy.detail.installPolicy}</p><pre className="overflow-x-auto rounded-xl border border-zinc-700 bg-zinc-900 p-4 font-mono text-xs leading-relaxed text-zinc-100"><code>{command}</code></pre>{app && <div className="flex flex-wrap gap-2">{app.deliveryTypes.map((type) => <span className="rounded-full bg-muted px-2.5 py-1 text-xs" key={type}>{type}</span>)}</div>}{detail.type === "mcp" && <p className="m-0 text-xs">{copy.detail.authMethod}{(detail as McpDetail).authentication}</p>}</div>;

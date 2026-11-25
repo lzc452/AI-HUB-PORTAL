@@ -3,9 +3,8 @@ import { fixtureDetail, fixtureMcpPage, fixturePluginPage } from "@/apis/fixture
 import type { ListQuery, McpDetail, McpPage, McpSummary, PageResult, PluginDetail, PluginPage, PluginSummary, PortalResourceItemDto } from "@/types";
 
 function mapPluginSummary(item: PortalResourceItemDto): PluginSummary {
-  const metadata = portalMetadata(item.metadata);
-  const syncStatus = metadata.syncStatus === "synced" || metadata.syncStatus === "syncing" || metadata.syncStatus === "failed" ? metadata.syncStatus : undefined;
-  return { ...mapPortalResource(item), type: "plugin", repositoryUrl: typeof metadata.repositoryUrl === "string" ? metadata.repositoryUrl : "", ...(syncStatus ? { syncStatus } : {}) };
+  // 插件无头像资产关联；行内 metadata 自由键不构造 repositoryUrl / syncStatus 等模型字段。
+  return { ...mapPortalResource(item), type: "plugin", iconUrl: null };
 }
 
 function mapMcpSummary(item: PortalResourceItemDto): McpSummary {
@@ -24,8 +23,20 @@ export async function listPlugins(query: ListQuery): Promise<PluginPage> {
 export async function getPlugin(userId: string, slug: string): Promise<PluginDetail> {
   if (useFixtures) return fixtureDetail("plugin", slug) as PluginDetail;
   const item = await apiFetch<PortalResourceItemDto>(`/internal/portal/plugins/${encodeURIComponent(userId)}/${encodeURIComponent(slug)}`, {}, { allowAnonymousRetry: true });
-  const metadata = portalMetadata(item.metadata);
-  return { ...mapPortalResourceDetail(item), ...mapPluginSummary(item), type: "plugin", readme: typeof metadata.readme === "string" ? metadata.readme : item.summary, installCommand: typeof metadata.installCommand === "string" ? metadata.installCommand : "" };
+  // native 插件不装配 app 专属的 readme / installCommand / 兼容 / 截图 / 安全状态 / 版本；
+  // 行内 metadata 自由键不升格为模型字段，缺失口径回落空值与未知态。
+  return {
+    ...mapPortalResourceDetail(item),
+    ...mapPluginSummary(item),
+    type: "plugin",
+    overview: item.summary,
+    version: null,
+    compatibility: [],
+    screenshots: [],
+    securityStatus: "unknown",
+    publishedAt: null,
+    files: undefined,
+  };
 }
 
 export async function listMcps(query: ListQuery): Promise<McpPage> {
