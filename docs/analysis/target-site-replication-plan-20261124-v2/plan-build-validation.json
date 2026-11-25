@@ -1,0 +1,1518 @@
+{
+  "schemaVersion": "1.0",
+  "generatedBy": "T-P8-055 证据闭环复核（只读审计）",
+  "generatedAt": "2026-11-25 Asia/Shanghai",
+  "baseToken": "AHx2bSKCvawwlos0X5IcKLVBn4b",
+  "repos": {
+    "PORTAL": {
+      "path": "D:\\workspace\\AI-HUB-PORTAL",
+      "branch": "feature-doubao-work-develop",
+      "head": "a64c5513a3b9c474084e17b1c8a6d077521b6e11"
+    },
+    "PLATFORM": {
+      "path": "D:\\workspace\\AI-HUB-PLATFORM",
+      "branch": "feature-doubao-work-develop",
+      "head": "8f96736d5f363a165e00075c0dfc9d0a5b4e12b4"
+    }
+  },
+  "sourceHashes": {
+    "md": {
+      "file": "目标站点复刻总体计划与八类台账.md",
+      "sha256": "8c7aff33b2ba82b78c7f84785351ad98e33aaab3417df72d614f3b82f590a469"
+    },
+    "csv": {
+      "file": "目标站点复刻总任务表.csv",
+      "sha256": "cc7131b19caf14bc4b26c95b1c91c0c565efd3f44ce60838d828d7c1e908af02"
+    },
+    "xlsx": {
+      "file": "目标站点复刻计划与台账.xlsx",
+      "sha256": "904937b919815ab19fc9c4fb9ff3a5c7bd848f5650e6ad172e30e608b500a725"
+    },
+    "json": {
+      "file": "plan-data.json",
+      "sha256": "42006b7cb7fd2f17c819d25ac5c64da40028ec1c7d0df850244871c6c424690a"
+    },
+    "baseIds": {
+      "file": "base-ids.json",
+      "sha256": "c9b160a61eedcd1bd5688ae82f1d451ab86a796db34444cc8e4447e9df811ba0"
+    }
+  },
+  "taskSetComparison": {
+    "json": [
+      "T-P0-001",
+      "T-P0-002",
+      "T-P0-003",
+      "T-P0-004",
+      "T-P1-005",
+      "T-P1-006",
+      "T-P1-007",
+      "T-P1-008",
+      "T-P2-009",
+      "T-P2-010",
+      "T-P2-011",
+      "T-P2-012",
+      "T-P2-013",
+      "T-P2-014",
+      "T-P3-015",
+      "T-P3-016",
+      "T-P3-017",
+      "T-P3-018",
+      "T-P3-019",
+      "T-P3-020",
+      "T-P3-021",
+      "T-P3-022",
+      "T-P3-023",
+      "T-P3-024",
+      "T-P3-025",
+      "T-P3-026",
+      "T-P3-027",
+      "T-P3-028",
+      "T-P3-029",
+      "T-P4-030",
+      "T-P4-031",
+      "T-P4-032",
+      "T-P4-033",
+      "T-P5-034",
+      "T-P5-035",
+      "T-P5-036",
+      "T-P5-037",
+      "T-P5-038",
+      "T-P5-039",
+      "T-P5-040",
+      "T-P6-041",
+      "T-P6-042",
+      "T-P6-043",
+      "T-P6-044",
+      "T-P6-045",
+      "T-P7-046",
+      "T-P7-047",
+      "T-P7-048",
+      "T-P7-049",
+      "T-P7-050",
+      "T-P7-051",
+      "T-P8-052",
+      "T-P8-053",
+      "T-P8-054",
+      "T-P8-055"
+    ],
+    "csv": [
+      "T-P0-001",
+      "T-P0-002",
+      "T-P0-003",
+      "T-P0-004",
+      "T-P1-005",
+      "T-P1-006",
+      "T-P1-007",
+      "T-P1-008",
+      "T-P2-009",
+      "T-P2-010",
+      "T-P2-011",
+      "T-P2-012",
+      "T-P2-013",
+      "T-P2-014",
+      "T-P3-015",
+      "T-P3-016",
+      "T-P3-017",
+      "T-P3-018",
+      "T-P3-019",
+      "T-P3-020",
+      "T-P3-021",
+      "T-P3-022",
+      "T-P3-023",
+      "T-P3-024",
+      "T-P3-025",
+      "T-P3-026",
+      "T-P3-027",
+      "T-P3-028",
+      "T-P3-029",
+      "T-P4-030",
+      "T-P4-031",
+      "T-P4-032",
+      "T-P4-033",
+      "T-P5-034",
+      "T-P5-035",
+      "T-P5-036",
+      "T-P5-037",
+      "T-P5-038",
+      "T-P5-039",
+      "T-P5-040",
+      "T-P6-041",
+      "T-P6-042",
+      "T-P6-043",
+      "T-P6-044",
+      "T-P6-045",
+      "T-P7-046",
+      "T-P7-047",
+      "T-P7-048",
+      "T-P7-049",
+      "T-P7-050",
+      "T-P7-051",
+      "T-P8-052",
+      "T-P8-053",
+      "T-P8-054",
+      "T-P8-055"
+    ],
+    "md": [
+      "T-P0-001",
+      "T-P0-002",
+      "T-P0-003",
+      "T-P0-004",
+      "T-P1-005",
+      "T-P1-006",
+      "T-P1-007",
+      "T-P1-008",
+      "T-P2-009",
+      "T-P2-010",
+      "T-P2-011",
+      "T-P2-012",
+      "T-P2-013",
+      "T-P2-014",
+      "T-P3-015",
+      "T-P3-016",
+      "T-P3-017",
+      "T-P3-018",
+      "T-P3-019",
+      "T-P3-020",
+      "T-P3-021",
+      "T-P3-022",
+      "T-P3-023",
+      "T-P3-024",
+      "T-P3-025",
+      "T-P3-026",
+      "T-P3-027",
+      "T-P3-028",
+      "T-P3-029",
+      "T-P4-030",
+      "T-P4-031",
+      "T-P4-032",
+      "T-P4-033",
+      "T-P5-034",
+      "T-P5-035",
+      "T-P5-036",
+      "T-P5-037",
+      "T-P5-038",
+      "T-P5-039",
+      "T-P5-040",
+      "T-P6-041",
+      "T-P6-042",
+      "T-P6-043",
+      "T-P6-044",
+      "T-P6-045",
+      "T-P7-046",
+      "T-P7-047",
+      "T-P7-048",
+      "T-P7-049",
+      "T-P7-050",
+      "T-P7-051",
+      "T-P8-052",
+      "T-P8-053",
+      "T-P8-054",
+      "T-P8-055"
+    ],
+    "xlsx": [
+      "T-P0-001",
+      "T-P0-002",
+      "T-P0-003",
+      "T-P0-004",
+      "T-P1-005",
+      "T-P1-006",
+      "T-P1-007",
+      "T-P1-008",
+      "T-P2-009",
+      "T-P2-010",
+      "T-P2-011",
+      "T-P2-012",
+      "T-P2-013",
+      "T-P2-014",
+      "T-P3-015",
+      "T-P3-016",
+      "T-P3-017",
+      "T-P3-018",
+      "T-P3-019",
+      "T-P3-020",
+      "T-P3-021",
+      "T-P3-022",
+      "T-P3-023",
+      "T-P3-024",
+      "T-P3-025",
+      "T-P3-026",
+      "T-P3-027",
+      "T-P3-028",
+      "T-P3-029",
+      "T-P4-030",
+      "T-P4-031",
+      "T-P4-032",
+      "T-P4-033",
+      "T-P5-034",
+      "T-P5-035",
+      "T-P5-036",
+      "T-P5-037",
+      "T-P5-038",
+      "T-P5-039",
+      "T-P5-040",
+      "T-P6-041",
+      "T-P6-042",
+      "T-P6-043",
+      "T-P6-044",
+      "T-P6-045",
+      "T-P7-046",
+      "T-P7-047",
+      "T-P7-048",
+      "T-P7-049",
+      "T-P7-050",
+      "T-P7-051",
+      "T-P8-052",
+      "T-P8-053",
+      "T-P8-054",
+      "T-P8-055"
+    ],
+    "diff_json_vs_csv": [],
+    "diff_json_vs_md": [],
+    "diff_json_vs_xlsx": [],
+    "duplicate_in_json": []
+  },
+  "sectionCounts": {
+    "routes": {
+      "records": 9,
+      "unique_ids": 9,
+      "id_range": [
+        "R-P0",
+        "R-P8"
+      ]
+    },
+    "phasePlan": {
+      "records": 9,
+      "unique_ids": 9,
+      "id_range": [
+        "P0",
+        "P8"
+      ]
+    },
+    "mapping": {
+      "records": 23,
+      "unique_ids": 23,
+      "id_range": [
+        "MAP-M01",
+        "MAP-M23"
+      ]
+    },
+    "diffs": {
+      "records": 28,
+      "unique_ids": 28,
+      "id_range": [
+        "D-001",
+        "D-028"
+      ]
+    },
+    "troubles": {
+      "records": 18,
+      "unique_ids": 18,
+      "id_range": [
+        "T-01",
+        "T-18"
+      ]
+    },
+    "acceptance": {
+      "records": 35,
+      "unique_ids": 35,
+      "id_range": [
+        "A-001",
+        "A-035"
+      ]
+    },
+    "pending": {
+      "records": 28,
+      "unique_ids": 28,
+      "id_range": [
+        "G-01",
+        "G-28"
+      ]
+    },
+    "tasks": {
+      "records": 55,
+      "unique_ids": 55,
+      "id_range": [
+        "T-P0-001",
+        "T-P8-055"
+      ]
+    }
+  },
+  "crossTableReferenceClosure": {
+    "routes": {
+      "ref_count": 55,
+      "broken_refs": []
+    },
+    "phasePlan": {
+      "ref_count": 55,
+      "broken_refs": []
+    },
+    "mapping": {
+      "ref_count": 48,
+      "broken_refs": []
+    },
+    "diffs": {
+      "ref_count": 41,
+      "broken_refs": []
+    },
+    "troubles": {
+      "ref_count": 20,
+      "broken_refs": []
+    },
+    "acceptance": {
+      "ref_count": 40,
+      "broken_refs": []
+    },
+    "pending": {
+      "ref_count": 40,
+      "broken_refs": []
+    }
+  },
+  "baseSnapshot": {
+    "tables": {
+      "tblQdf8fIgzCU4pi": {
+        "name": "详细任务台账",
+        "records": 55
+      },
+      "tblPLXa5e7bMLKda": {
+        "name": "总体复刻路线",
+        "records": 9
+      },
+      "tblCyVUKWV1vo4I3": {
+        "name": "阶段计划",
+        "records": 9
+      },
+      "tbl9dLx0L6AyNxyj": {
+        "name": "模块文件映射",
+        "records": 23
+      },
+      "tblvB3NXWon4xgGY": {
+        "name": "差异改造",
+        "records": 28
+      },
+      "tbly2uCEKANMbW3h": {
+        "name": "问题排障",
+        "records": 18
+      },
+      "tblhSYaXRkSg0tWx": {
+        "name": "验收回归",
+        "records": 35
+      },
+      "tblV6n1FroQUGXYX": {
+        "name": "待补充资料",
+        "records": 28
+      }
+    },
+    "statusDistribution": {
+      "已完成": 45,
+      "待确认": 8,
+      "阻塞": 1,
+      "进行中": 1
+    },
+    "completed": [
+      "T-P0-001",
+      "T-P0-002",
+      "T-P0-003",
+      "T-P0-004",
+      "T-P1-005",
+      "T-P1-006",
+      "T-P1-007",
+      "T-P1-008",
+      "T-P2-009",
+      "T-P2-010",
+      "T-P3-015",
+      "T-P3-016",
+      "T-P3-017",
+      "T-P3-018",
+      "T-P3-019",
+      "T-P3-020",
+      "T-P3-021",
+      "T-P3-022",
+      "T-P3-023",
+      "T-P3-024",
+      "T-P3-025",
+      "T-P3-026",
+      "T-P3-027",
+      "T-P3-028",
+      "T-P3-029",
+      "T-P4-030",
+      "T-P4-031",
+      "T-P4-032",
+      "T-P4-033",
+      "T-P5-034",
+      "T-P5-035",
+      "T-P5-036",
+      "T-P5-037",
+      "T-P5-038",
+      "T-P6-041",
+      "T-P6-042",
+      "T-P6-043",
+      "T-P6-044",
+      "T-P6-045",
+      "T-P7-046",
+      "T-P7-048",
+      "T-P7-049",
+      "T-P7-050",
+      "T-P8-052",
+      "T-P8-054"
+    ],
+    "inProgress": [
+      "T-P8-055"
+    ],
+    "blocked": [
+      {
+        "编号": "T-P8-053",
+        "任务": "真实后端 E2E 冒烟与可重置环境准备（阻塞）",
+        "备注": "阻塞原因：真实后端/凭据/可重置库环境未就绪；不输出运行时通过结论"
+      }
+    ],
+    "pending": [
+      {
+        "编号": "T-P2-011",
+        "任务": "微信扫码登录通道轮廓登记（待确认，不实现）",
+        "备注": "无法确认（缺登录回调与会话内正文证据）"
+      },
+      {
+        "编号": "T-P2-012",
+        "任务": "GitHub 绑定状态轮廓登记（待确认，不实现）",
+        "备注": "无法确认（缺绑定状态正文与回写证据）"
+      },
+      {
+        "编号": "T-P2-013",
+        "任务": "实名认证状态轮廓登记（待确认，不实现）",
+        "备注": "无法确认（缺实名状态正文与审核链路证据）"
+      },
+      {
+        "编号": "T-P2-014",
+        "任务": "团队技能整页登录拦截轮廓登记",
+        "备注": "无法确认（单账号不可见，缺登录后团队视角证据）"
+      },
+      {
+        "编号": "T-P5-039",
+        "任务": "API 密钥空表与创建弹窗轮廓登记（待确认）",
+        "备注": "无法确认：创建响应、一次性可见密钥、删除/吊销生命周期均未验证"
+      },
+      {
+        "编号": "T-P5-040",
+        "任务": "账号设置只读轮廓登记",
+        "备注": "保存/换绑/命名空间变更/注销/退出登录解绑均未在目标轮次执行"
+      },
+      {
+        "编号": "T-P7-047",
+        "任务": "人设详情轮廓登记（待确认）",
+        "备注": "无法确认：详情抽屉字段、文案来源接口"
+      },
+      {
+        "编号": "T-P7-051",
+        "任务": "盲盒入口与次数提示轮廓登记（待确认）",
+        "备注": "无法确认：抽取归属、抽后卡片状态、每日次数回写、draw-state 正文"
+      }
+    ],
+    "gTableLinkage": {
+      "G-01": {
+        "缺失资料": "登录态会话内业务与权限链路证据",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P2-009",
+          "T-P4-032",
+          "T-P5-034",
+          "T-P5-035",
+          "T-P6-045"
+        ]
+      },
+      "G-02": {
+        "缺失资料": "目标站点后端部署与技术栈事实",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P8-054"
+        ]
+      },
+      "G-03": {
+        "缺失资料": "搜索索引与统计口径",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P3-018"
+        ]
+      },
+      "G-04": {
+        "缺失资料": "上传/审核/扫描闭环流程",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P4-031",
+          "T-P4-032"
+        ]
+      },
+      "G-05": {
+        "缺失资料": "配置与秘密管理方式",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P8-054"
+        ]
+      },
+      "G-06": {
+        "缺失资料": "邮件通知渠道与模板",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P5-036"
+        ]
+      },
+      "G-07": {
+        "缺失资料": "缓存/搜索/签名实现",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P3-024",
+          "T-P3-025",
+          "T-P3-029"
+        ]
+      },
+      "G-08": {
+        "缺失资料": "评论写链路证据",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P3-021"
+        ]
+      },
+      "G-09": {
+        "缺失资料": "SOUL 答题持久化证据",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P7-049"
+        ]
+      },
+      "G-10": {
+        "缺失资料": "盲盒抽取归属与次数回写",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P7-051"
+        ]
+      },
+      "G-11": {
+        "缺失资料": "组合保存与已存组合视图",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P7-050"
+        ]
+      },
+      "G-12": {
+        "缺失资料": "API 密钥创建/查看/复制/删除/吊销生命周期",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P5-039"
+        ]
+      },
+      "G-13": {
+        "缺失资料": "SOUL 广场响应正文与人设详情字段",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P7-046",
+          "T-P7-047"
+        ]
+      },
+      "G-14": {
+        "缺失资料": "大赛我的参赛正文与历史赛季",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P6-045",
+          "T-P6-044"
+        ]
+      },
+      "G-15": {
+        "缺失资料": "618/高考/小程序专区正文",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P3-028"
+        ]
+      },
+      "G-16": {
+        "缺失资料": "团队技能模型与权限",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P2-014"
+        ]
+      },
+      "G-17": {
+        "缺失资料": "微信扫码/GitHub OAuth/手机验证码登录通道",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P2-011",
+          "T-P2-012"
+        ]
+      },
+      "G-18": {
+        "缺失资料": "实名认证提交与审核链路",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P2-013"
+        ]
+      },
+      "G-19": {
+        "缺失资料": "企业 latest 响应与筛选分页",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P6-041"
+        ]
+      },
+      "G-20": {
+        "缺失资料": "遗留 packages 端点归属",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P3-027"
+        ]
+      },
+      "G-21": {
+        "缺失资料": "TRACE 评分模型与生成机制",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P3-023"
+        ]
+      },
+      "G-22": {
+        "缺失资料": "技能文件下载与 sha256 校验展示",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P3-020"
+        ]
+      },
+      "G-23": {
+        "缺失资料": "验签公钥获取入口与命令可执行性",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P3-029"
+        ]
+      },
+      "G-24": {
+        "缺失资料": "前端快照排除项核对",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P0-002",
+          "T-P8-052"
+        ]
+      },
+      "G-25": {
+        "缺失资料": "后端 .env/secrets 与平台配置",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P1-006",
+          "T-P8-054"
+        ]
+      },
+      "G-26": {
+        "缺失资料": "生产部署前置条件与观测连通",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P8-054"
+        ]
+      },
+      "G-27": {
+        "缺失资料": "真实后端 E2E 凭据与可重置测试库",
+        "状态": "阻塞",
+        "解除阻塞任务": [
+          "T-P8-053"
+        ]
+      },
+      "G-28": {
+        "缺失资料": "收藏/关注列表分页与批量操作字段",
+        "状态": "待确认",
+        "解除阻塞任务": [
+          "T-P5-038"
+        ]
+      }
+    },
+    "pendingOrBlockedNotLinkedToG": [
+      "T-P5-040"
+    ]
+  },
+  "commitEvidence": {
+    "totalEntries": 82,
+    "allExistsAndBranchAncestor": true,
+    "entries": [
+      {
+        "repo": "PORTAL",
+        "hash": "cd240f0d731221ab875a537d3242df5cc92206dc",
+        "kind": "own",
+        "chunk": "commit: cd240f0d731221ab875a537d3242df5cc92206dc",
+        "task": "T-P0-001",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "16a6e70f7caaa2e2de02f6e562cdcb64469de278",
+        "kind": "own",
+        "chunk": "commit(original): 16a6e70f7caaa2e2de02f6e562cdcb64469de278",
+        "task": "T-P0-002",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "4287b8f15e82852b22d2e3897c71d11d663b7488",
+        "kind": "own",
+        "chunk": "commit(validation-fix): 4287b8f15e82852b22d2e3897c71d11d663b7488",
+        "task": "T-P0-002",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "7c08d4529232407402a97d18e4b31cd257bf74ff",
+        "kind": "own",
+        "chunk": "commit: 7c08d4529232407402a97d18e4b31cd257bf74ff",
+        "task": "T-P0-003",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "cfdd1403fb04a7da69cf7b71d421c8711ffbdd01",
+        "kind": "own",
+        "chunk": "commit: cfdd1403fb04a7da69cf7b71d421c8711ffbdd01",
+        "task": "T-P0-004",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "108b4b3fea9a546d1509417f1f96ab49e290293a",
+        "kind": "own",
+        "chunk": "PORTAL commit: 108b4b3fea9a546d1509417f1f96ab49e290293a",
+        "task": "T-P1-005",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "037b079b4de9fc400485127af3e3b8996bfa1b54",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 037b079b4de9fc400485127af3e3b8996bfa1b54",
+        "task": "T-P1-005",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "aa2a25d8637184cc5eb520a34b72537f84bfe406",
+        "kind": "own",
+        "chunk": "PLATFORM commit: aa2a25d8637184cc5eb520a34b72537f84bfe406",
+        "task": "T-P1-006",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "af3b09dd2e70c667de7d870e517c3fb117f6155d",
+        "kind": "own",
+        "chunk": "PORTAL commit: af3b09dd2e70c667de7d870e517c3fb117f6155d",
+        "task": "T-P1-007",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "d3839e33b8f6e4c74c64696bc82573118e7a400f",
+        "kind": "own",
+        "chunk": "PLATFORM commit: d3839e33b8f6e4c74c64696bc82573118e7a400f",
+        "task": "T-P1-007",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "8d353b3a7e6d986ae21cdfe5e6c75c3fd4e3253a",
+        "kind": "own",
+        "chunk": "PORTAL commits: 8d353b3a7e6d986ae21cdfe5e6c75c3fd4e3253a (draft), de6af83c0d5f974cc64a4d3a7d757d8cb6",
+        "task": "T-P1-008",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "de6af83c0d5f974cc64a4d3a7d757d8cb6ea2b49",
+        "kind": "own",
+        "chunk": "PORTAL commits: 8d353b3a7e6d986ae21cdfe5e6c75c3fd4e3253a (draft), de6af83c0d5f974cc64a4d3a7d757d8cb6",
+        "task": "T-P1-008",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "5258f804354c853da72db3e68dce68b6da1de5ef",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 5258f804354c853da72db3e68dce68b6da1de5ef",
+        "task": "T-P1-008",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "7d475a31929885889e8d40d2ac6511efd71f63ef",
+        "kind": "own",
+        "chunk": "PORTAL 7d475a31929885889e8d40d2ac6511efd71f63ef",
+        "task": "T-P2-009",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "31d6f8a9b6e3ca15f6fb58b25f1d6519f7b5e2dc",
+        "kind": "own",
+        "chunk": "PLATFORM 31d6f8a9b6e3ca15f6fb58b25f1d6519f7b5e2dc",
+        "task": "T-P2-010",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "52e9c71a8882fc4f82a1cc84fa1779244b2327f1",
+        "kind": "own",
+        "chunk": "PORTAL commit: 52e9c71a8882fc4f82a1cc84fa1779244b2327f1",
+        "task": "T-P3-015",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "17c66696895bf2427c56734ccd33e0bd3004d4bc",
+        "kind": "own",
+        "chunk": "PORTAL commit: 17c66696895bf2427c56734ccd33e0bd3004d4bc",
+        "task": "T-P3-016",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "188ccdb6883e1d17d16c0baec3f87a68d5fcc096",
+        "kind": "own",
+        "chunk": "PORTAL commit: 188ccdb6883e1d17d16c0baec3f87a68d5fcc096",
+        "task": "T-P3-017",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "5f488534894f2715ee0421a66071bc463726ab36",
+        "kind": "own",
+        "chunk": "PORTAL commit: 5f488534894f2715ee0421a66071bc463726ab36",
+        "task": "T-P3-018",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "b5ec83785de0a28a6166e0f4eb50f7321e35f45c",
+        "kind": "own",
+        "chunk": "PLATFORM commit: b5ec83785de0a28a6166e0f4eb50f7321e35f45c",
+        "task": "T-P3-018",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "80ec297510f673e8a45872d7e68d8f7cec10169d",
+        "kind": "own",
+        "chunk": "PORTAL commit: 80ec297510f673e8a45872d7e68d8f7cec10169d",
+        "task": "T-P3-019",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "ebca2718a70cd496cd674b57b59b4ef879060f85",
+        "kind": "own",
+        "chunk": "PLATFORM commit: ebca2718a70cd496cd674b57b59b4ef879060f85",
+        "task": "T-P3-019",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "3165dcfa644015bd88a60bf4aa90b0467bd936f2",
+        "kind": "own",
+        "chunk": "PORTAL commit: 3165dcfa644015bd88a60bf4aa90b0467bd936f2",
+        "task": "T-P3-020",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "702a6eab719aec123755e91725087b5cc8c39dcb",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 702a6eab719aec123755e91725087b5cc8c39dcb",
+        "task": "T-P3-020",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "d42ab34cb869002f6af710dd2228656a9314ad25",
+        "kind": "own",
+        "chunk": "PORTAL commit: d42ab34cb869002f6af710dd2228656a9314ad25",
+        "task": "T-P3-021",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "4fc5319fae512a841e3a9ccd5901e0c974c37bf6",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 4fc5319fae512a841e3a9ccd5901e0c974c37bf6",
+        "task": "T-P3-021",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "5df34d644c565e9f5ae6dd6c590f2d040b1fcbff",
+        "kind": "own",
+        "chunk": "PORTAL commit: 5df34d644c565e9f5ae6dd6c590f2d040b1fcbff",
+        "task": "T-P3-022",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "9800685d7691cbc1e493e226b67084533d84eb96",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 9800685d7691cbc1e493e226b67084533d84eb96",
+        "task": "T-P3-022",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "d11131dd27b40c6580cb8c5b1775a54e104d59af",
+        "kind": "own",
+        "chunk": "PORTAL commit: d11131dd27b40c6580cb8c5b1775a54e104d59af",
+        "task": "T-P3-023",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "685ddce79b240a8c30694d57736f86b9a959a877",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 685ddce79b240a8c30694d57736f86b9a959a877",
+        "task": "T-P3-023",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "a1c35f004736320a19203f351c70c6724ce82891",
+        "kind": "own",
+        "chunk": "PORTAL commit: a1c35f004736320a19203f351c70c6724ce82891",
+        "task": "T-P3-024",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "36dbf6937a8b947f24d4d526acc79d0c3c38cd14",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 36dbf6937a8b947f24d4d526acc79d0c3c38cd14",
+        "task": "T-P3-024",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "c7d0fad3253c6bc059b23d86af7af391548a8dd3",
+        "kind": "own",
+        "chunk": "PORTAL commit: c7d0fad3253c6bc059b23d86af7af391548a8dd3",
+        "task": "T-P3-025",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "d58830604a7aaadd3919d2b56ab3ea39d0a9bffe",
+        "kind": "own",
+        "chunk": "PLATFORM commit: d58830604a7aaadd3919d2b56ab3ea39d0a9bffe",
+        "task": "T-P3-025",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "f5396d0ecee5ae7e30beb06a79cd64de89146ed6",
+        "kind": "own",
+        "chunk": "PORTAL commits: f5396d0ecee5ae7e30beb06a79cd64de89146ed6 (draft), 0ee6b988456e77f0aac0482f4ef0fa6b80",
+        "task": "T-P3-026",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "0ee6b988456e77f0aac0482f4ef0fa6b80455e3b",
+        "kind": "own",
+        "chunk": "PORTAL commits: f5396d0ecee5ae7e30beb06a79cd64de89146ed6 (draft), 0ee6b988456e77f0aac0482f4ef0fa6b80",
+        "task": "T-P3-026",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "fec71cf0a2646b96ab3b2c641c2ae35bb60a8766",
+        "kind": "baseline-read",
+        "chunk": "PLATFORM 无026专属提交，读基线 fec71cf0a2646b96ab3b2c641c2ae35bb60a8766",
+        "task": "T-P3-026",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "8651e1baa016b515cabe50e371cacc65490602de",
+        "kind": "own",
+        "chunk": "PORTAL commit: 8651e1baa016b515cabe50e371cacc65490602de",
+        "task": "T-P3-027",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "6d1124f00af577d407163b5e475a30178d785e38",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 6d1124f00af577d407163b5e475a30178d785e38",
+        "task": "T-P3-027",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "a9930eed1f09be25915381a1af08c344a617633c",
+        "kind": "own",
+        "chunk": "PORTAL commit: a9930eed1f09be25915381a1af08c344a617633c",
+        "task": "T-P3-028",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "643e91e9eabce23cf79ed4bbf09e2d2f2491ca75",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 643e91e9eabce23cf79ed4bbf09e2d2f2491ca75",
+        "task": "T-P3-028",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "46dca60465c3b6e41cd0014b24d21b647adff70b",
+        "kind": "own",
+        "chunk": "PORTAL commit: 46dca60465c3b6e41cd0014b24d21b647adff70b",
+        "task": "T-P3-029",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "fec71cf0a2646b96ab3b2c641c2ae35bb60a8766",
+        "kind": "own",
+        "chunk": "PLATFORM commit: fec71cf0a2646b96ab3b2c641c2ae35bb60a8766",
+        "task": "T-P3-029",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "4b9710cdbe9bba54ddca00e73b702250d3dae8e0",
+        "kind": "own",
+        "chunk": "PORTAL commit: 4b9710cdbe9bba54ddca00e73b702250d3dae8e0",
+        "task": "T-P4-030",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "c52e621027429ac138df0db70caba2c71a15e6f5",
+        "kind": "own",
+        "chunk": "PLATFORM commit: c52e621027429ac138df0db70caba2c71a15e6f5",
+        "task": "T-P4-030",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "04cd78f735b55f52042b6987b1583673f852ba12",
+        "kind": "own",
+        "chunk": "PORTAL commit: 04cd78f735b55f52042b6987b1583673f852ba12",
+        "task": "T-P4-031",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "545386ce955028c07d1064b4187ad735a8124727",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 545386ce955028c07d1064b4187ad735a8124727",
+        "task": "T-P4-031",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "822f574e0a819b2367699a55e9e03edea686f0a7",
+        "kind": "own",
+        "chunk": "PORTAL commit: 822f574e0a819b2367699a55e9e03edea686f0a7",
+        "task": "T-P4-032",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "f43eea09967c0aab02585ee01c43791f17a1d0ca",
+        "kind": "own",
+        "chunk": "PLATFORM commit: f43eea09967c0aab02585ee01c43791f17a1d0ca",
+        "task": "T-P4-032",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "6b7cafc7e0db54c1687bb4c7eb19dbb28f862447",
+        "kind": "own",
+        "chunk": "PORTAL commit: 6b7cafc7e0db54c1687bb4c7eb19dbb28f862447",
+        "task": "T-P4-033",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "0afc3fc8ca29d9890735200cd365280fc7032618",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 0afc3fc8ca29d9890735200cd365280fc7032618",
+        "task": "T-P4-033",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "7fa38e01fcb8ef7dfc97dc9078725f5a15b2182b",
+        "kind": "own",
+        "chunk": "PORTAL commit: 7fa38e01fcb8ef7dfc97dc9078725f5a15b2182b",
+        "task": "T-P5-034",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "2a84de07c50b8829394b70987b38f611d34b3455",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 2a84de07c50b8829394b70987b38f611d34b3455",
+        "task": "T-P5-034",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "0cafc29c75235b11b0b98cfec321ad15d9af5d3a",
+        "kind": "own",
+        "chunk": "PORTAL commit: 0cafc29c75235b11b0b98cfec321ad15d9af5d3a",
+        "task": "T-P5-035",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "38e9bd7ebf2f46eabab6db94273a30d5cf755c51",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 38e9bd7ebf2f46eabab6db94273a30d5cf755c51",
+        "task": "T-P5-035",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "2249b40ee599e00e93b4df604c9164a49f55153d",
+        "kind": "own",
+        "chunk": "PORTAL commit: 2249b40ee599e00e93b4df604c9164a49f55153d",
+        "task": "T-P5-036",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "2eef983cc5c4bf64db485c234cc6361dcb2e8140",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 2eef983cc5c4bf64db485c234cc6361dcb2e8140",
+        "task": "T-P5-036",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "e117d30f42722aea6c733fea866ed0e800588b2e",
+        "kind": "own",
+        "chunk": "PORTAL commit: e117d30f42722aea6c733fea866ed0e800588b2e",
+        "task": "T-P5-037",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "fe54a50c79bfbf98a91d0e51196398ffeeb7d3ba",
+        "kind": "own",
+        "chunk": "PLATFORM commit: fe54a50c79bfbf98a91d0e51196398ffeeb7d3ba",
+        "task": "T-P5-037",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "4ab1edf521fa33e20d6d752ef908f962014a6f28",
+        "kind": "own",
+        "chunk": "PORTAL commit: 4ab1edf521fa33e20d6d752ef908f962014a6f28",
+        "task": "T-P5-038",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "6864f6ab0efc7767a9df5ff665cd607e85bdd4c9",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 6864f6ab0efc7767a9df5ff665cd607e85bdd4c9",
+        "task": "T-P5-038",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "6cb2e1f1db82abece14ea6bc645dd268fd4e14ce",
+        "kind": "own",
+        "chunk": "PORTAL commit: 6cb2e1f1db82abece14ea6bc645dd268fd4e14ce",
+        "task": "T-P6-041",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "93a412e4985130a841ec19c4f41d28f38f8d243d",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 93a412e4985130a841ec19c4f41d28f38f8d243d",
+        "task": "T-P6-041",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "2d99e02ad3cec318713c3175c61aea58e62dfcd0",
+        "kind": "own",
+        "chunk": "PORTAL commit: 2d99e02ad3cec318713c3175c61aea58e62dfcd0",
+        "task": "T-P6-042",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "e6090f37f0a7fd9e2de25817d97191ef4546f769",
+        "kind": "own",
+        "chunk": "PLATFORM commit: e6090f37f0a7fd9e2de25817d97191ef4546f769",
+        "task": "T-P6-042",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "a9a29651b1cf6513e9b9422edcca4dc918c19454",
+        "kind": "own",
+        "chunk": "PORTAL commit: a9a29651b1cf6513e9b9422edcca4dc918c19454",
+        "task": "T-P6-043",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "8aec2ebd737e43fca6c7c1de900618591000184e",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 8aec2ebd737e43fca6c7c1de900618591000184e",
+        "task": "T-P6-043",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "31807643e19ac6f47434d117318133a99550bfe2",
+        "kind": "own",
+        "chunk": "PORTAL commit: 31807643e19ac6f47434d117318133a99550bfe2",
+        "task": "T-P6-044",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "252e35e072d5b99ac0776c7f9e34043fa972e753",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 252e35e072d5b99ac0776c7f9e34043fa972e753",
+        "task": "T-P6-044",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "7b5b8d0cb4e74b09c7bef1b215bd06f6d98500ee",
+        "kind": "own",
+        "chunk": "PORTAL commit: 7b5b8d0cb4e74b09c7bef1b215bd06f6d98500ee",
+        "task": "T-P6-045",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "c4e517c8b7b920839c88bd62f67fa6337061a349",
+        "kind": "own",
+        "chunk": "PLATFORM commit: c4e517c8b7b920839c88bd62f67fa6337061a349",
+        "task": "T-P6-045",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "37dd211890a68ebeabdb7c5007da42045bb3e956",
+        "kind": "own",
+        "chunk": "PORTAL commit: 37dd211890a68ebeabdb7c5007da42045bb3e956",
+        "task": "T-P7-046",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "c4e517c8b7b920839c88bd62f67fa6337061a349",
+        "kind": "baseline-read",
+        "chunk": "PLATFORM 无046专属BE commit，证据基线 c4e517c8b7b920839c88bd62f67fa6337061a349",
+        "task": "T-P7-046",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "6e623b32c38e84e9333ddec583fab1947cba04de",
+        "kind": "own",
+        "chunk": "PORTAL commit: 6e623b32c38e84e9333ddec583fab1947cba04de",
+        "task": "T-P7-048",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "d24eb2b798c8a8823a5994dd47cff6f277440642",
+        "kind": "own",
+        "chunk": "PLATFORM commit: d24eb2b798c8a8823a5994dd47cff6f277440642",
+        "task": "T-P7-048",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "661c2fc94e1f9b3847c295a3a475cbb55823e009",
+        "kind": "own",
+        "chunk": "PORTAL commit: 661c2fc94e1f9b3847c295a3a475cbb55823e009",
+        "task": "T-P7-049",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "57472fd339d899678cbd3c6c6473a9aefa292d69",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 57472fd339d899678cbd3c6c6473a9aefa292d69",
+        "task": "T-P7-049",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "17c4b91d2ef623324a10ec577f48652611fadc52",
+        "kind": "own",
+        "chunk": "PORTAL commit: 17c4b91d2ef623324a10ec577f48652611fadc52",
+        "task": "T-P7-050",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "f47e4712382a9e4621bd7117154c1b6461c7b074",
+        "kind": "own",
+        "chunk": "PLATFORM commit: f47e4712382a9e4621bd7117154c1b6461c7b074",
+        "task": "T-P7-050",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PORTAL",
+        "hash": "a64c5513a3b9c474084e17b1c8a6d077521b6e11",
+        "kind": "own",
+        "chunk": "PORTAL commit: a64c5513a3b9c474084e17b1c8a6d077521b6e11",
+        "task": "T-P8-052",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "8f96736d5f363a165e00075c0dfc9d0a5b4e12b4",
+        "kind": "own",
+        "chunk": "PLATFORM commit: 8f96736d5f363a165e00075c0dfc9d0a5b4e12b4",
+        "task": "T-P8-052",
+        "exists": true,
+        "in_branch": true
+      },
+      {
+        "repo": "PLATFORM",
+        "hash": "085db9c85bfb4dd4b4868bfd5cf203d76257d334",
+        "kind": "baseline-read",
+        "chunk": "PLATFORM commit: 085db9c85bfb4dd4b4868bfd5cf203d76257d334（PORTAL无054专属提交）",
+        "task": "T-P8-054",
+        "exists": true,
+        "in_branch": true
+      }
+    ]
+  },
+  "excludedModules": [
+    "X01 SkillPay（支付/订单/商户）",
+    "X02 LoopForge（LoopForge 平台）"
+  ],
+  "exclusionContamination": "SkillPay/LoopForge 仅出现于排除登记语境（T-P0-001 与 MD §0.3），任务/映射/差异/排障/待补资料无对应实施条目",
+  "gateResults": {
+    "typecheck": {
+      "command": "npm run typecheck",
+      "exitCode": 0,
+      "note": "tsc --noEmit 无错误"
+    },
+    "vitest": {
+      "command": "npm run test",
+      "exitCode": 0,
+      "testFiles": 39,
+      "tests": 341,
+      "note": "39 文件 341/341 通过"
+    },
+    "testSites": {
+      "command": "npm run test:sites",
+      "exitCode": 0,
+      "tests": 5,
+      "note": "5/5 通过"
+    },
+    "build": {
+      "command": "npm run build",
+      "exitCode": 0,
+      "note": "dist/client/index.html、dist/server/index.js、dist/.openai/hosting.json 均产出；500kB chunk 警告为既有基线"
+    },
+    "lint": {
+      "command": "npm run lint",
+      "exitCode": 1,
+      "eslintWarnings": 5,
+      "eslintErrors": 0,
+      "stylesFailure": "src/pages/home/HomePage.tsx 使用未列入白名单的 JSX style 属性（既有基线失败）",
+      "note": "5 条 warning 均在 src/components/ui/*（shadcn 上游原语，属长行治理例外）；无本轮新增问题"
+    }
+  },
+  "structuralChecks": {
+    "fourSourceTaskSetEqual": true,
+    "sectionCountsMatchBase": true,
+    "noBrokenReference": true,
+    "completedHaveTestAndCommit": true,
+    "completedMissingTestOrCommit": [],
+    "excludedZeroContamination": true
+  },
+  "conclusion": {
+    "structureValidation": "PASS：四源 55 任务集合一致；八表计数与 JSON 各节一致；跨表引用 299 条全部闭环；排除模块零混入；已完成 45 项测试/提交字段非空，提交 hash 均存在于对应仓且为分支祖先。",
+    "functionalCompletion": "NOT CLAIMED：台账结构一致性通过不等于真实功能/E2E 全部完成。真实 PG、test:api-data、verify、migrate/seed、Docker、生产部署/回滚、真实写链路、.real.e2e 均未跑；8 项待确认与 1 项阻塞保留缺口，不得据此主张全量交付。"
+  }
+}
