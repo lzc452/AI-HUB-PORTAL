@@ -24,7 +24,8 @@
 | `GET /internal/portal/dashboard/stars` | `getDashboardStars`（dashboard.ts） | ✅ 已适配 |
 | `GET /internal/portal/dashboard/comments` | `getDashboardComments`（dashboard.ts） | ✅ 已适配（`PortalCommentItem` → `DashboardCommentItem`） |
 | `GET /internal/portal/departments` / `/:departmentId` | `listDepartments` / `getDepartment`（apps.ts） | ✅ 已适配（成员/负责人/memberCount 来自 metadata，缺省时页面隐藏） |
-| `GET /internal/portal/skill-packages` / `/:packageSlug` | `listSkillPackages` / `getSkillPackage`（skills.ts） | ✅ 已适配 |
+| `GET /internal/portal/skill-packages` / `/:packageSlug` | `listSkillPackages` / `getSkillPackage`（skills.ts） | ✅ 已适配（分页信封 `{items,total,page,pageSize}`；q/sortBy latest|updated_at|name/page/pageSize；成员 href 按作者+slug 自映射） |
+| `POST /internal/portal/skills/batch` | `batchSkills`（skills.ts） | ✅ 契约已实现（无 UI 消费；公开只读 `{count,items,missing}`，missing 键不补条目；请求键 `ids` 为本机草案） |
 | `GET /internal/portal/apps-hunt` | `getAppsHunt`（apps.ts） | ✅ 已适配（消费服务端按员工计算的 `hasVoted`） |
 | `GET /internal/portal/docs/:pageKey` | `getContentPage`（docs.ts） | ✅ 已适配（消费服务端 `summary` 并映射 `ContentPageDto`） |
 | `GET /internal/portal/dashboard/publish/app/:applicationId` | `getPublishAppDraft`（dashboard.ts） | ✅ 已适配（回读 `PortalResourceItem + ApplicationDraft`，用于续编） |

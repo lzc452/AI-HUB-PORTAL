@@ -446,7 +446,13 @@ describe("Portal 基础约束", () => {
       })),
       http.get("/internal/portal/departments", () => HttpResponse.json([{ departmentId: "dept-1", name: "数据部", description: "数据智能", memberCount: 9, applicationCount: 2 }])),
       http.get("/internal/portal/departments/dept-1", () => HttpResponse.json({ departmentId: "dept-1", name: "数据部", description: "数据智能", metadata: {}, applications: [{ ...resource("skill", "ignored"), resourceId: "app-1", resourceType: "app", slug: "app-1", name: "费用助手" }] })),
-      http.get("/internal/portal/skill-packages", () => HttpResponse.json([{ packageId: "pkg-1", packageSlug: "data-workflow", name: "数据工作流", summary: "数据分析技能组合", ownerEmployeeId: "E1001", ownerName: "林知行", skillCount: 1 }])),
+      http.get("/internal/portal/skill-packages", () =>
+        HttpResponse.json({
+          items: [{ packageId: "pkg-1", packageSlug: "data-workflow", name: "数据工作流", summary: "数据分析技能组合", ownerEmployeeId: "E1001", ownerName: "林知行", skillCount: 1 }],
+          total: 1,
+          page: 1,
+          pageSize: 20,
+        })),
       http.get("/internal/portal/skill-packages/data-workflow", () => HttpResponse.json({ packageId: "pkg-1", packageSlug: "data-workflow", name: "数据工作流", summary: "数据分析技能组合", ownerEmployeeId: "E1001", ownerName: "林知行", skills: [{ skillId: "skill-1", skillSlug: "analysis", name: "分析", summary: "完成数据分析", ownerEmployeeId: "E2001", ownerName: "周知远" }] })),
       http.get("/internal/portal/apps-hunt", () => HttpResponse.json([{ periodId: "week-1", periodName: "本周应用", periodStatus: "active", entryId: "entry-1", applicationId: "app-1", name: "费用助手", summary: "费用填报", voteCount: 8, hasVoted: true }])),
     );
@@ -458,7 +464,7 @@ describe("Portal 基础约束", () => {
     expect(await getDashboard()).toMatchObject({ counts: { app: 2, skill: 3, plugin: 4, mcp: 5 }, favoriteCount: 6, recent: [{ id: "app-1", href: "/dashboard/publish?type=app&resourceId=app-1" }] });
     expect((await listDepartments())[0]).toMatchObject({ resourceCount: 2, memberCount: 9 });
     expect(await getDepartment("dept-1")).toMatchObject({ resourceCount: 1, applications: [{ id: "app-1", type: "app" }] });
-    expect((await listSkillPackages())[0]).toMatchObject({ id: "pkg-1", slug: "data-workflow", description: "数据分析技能组合" });
+    expect((await listSkillPackages()).items[0]).toMatchObject({ id: "pkg-1", slug: "data-workflow", description: "数据分析技能组合" });
     expect((await getSkillPackage("data-workflow")).skills[0]).toMatchObject({ id: "skill-1", owner: { employeeId: "E2001", displayName: "周知远" }, href: "/skills/E2001/analysis" });
     expect(await getAppsHunt()).toMatchObject({ periodId: "week-1", periodStatus: "active", entries: [{ entryId: "entry-1", votes: 8, hasVoted: true, app: { id: "app-1", name: "费用助手" } }] });
   });

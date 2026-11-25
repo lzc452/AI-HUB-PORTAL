@@ -1,17 +1,22 @@
 import { apiFetch, mapPortalResource, mapPortalResourceDetail, portalMetadata, queryString, useFixtures } from "@/apis/common";
-import { fixtureDetail, fixturePackages, fixtureSkillFilePreview, fixtureSkillFiles, fixtureSkillPage } from "@/apis/fixtures";
+import { fixtureDetail, fixturePackages, fixtureSkillFilePreview, fixtureSkillFiles, fixtureSkillPackagePage, fixtureSkillPage } from "@/apis/fixtures";
 import type {
   ListQuery,
+  PackageQuery,
   PageResult,
   PortalResourceItemDto,
   PortalSkillFileItemDto,
   PortalSkillFilePreviewDto,
+  SkillBatchResult,
+  SkillBatchResultDto,
   SkillDetail,
   SkillFileItem,
   SkillFilePreview,
   SkillPackageDetail,
   SkillPackageDetailDto,
   SkillPackageDto,
+  SkillPackageListDto,
+  SkillPackageListPage,
   SkillPackageSummary,
   SkillPage,
   SkillSummary,
@@ -51,9 +56,31 @@ export async function getSkill(userId: string, slug: string): Promise<SkillDetai
   return { ...mapPortalResourceDetail(item), ...mapSkillSummary(item), type: "skill", installCommand: typeof metadata.installCommand === "string" ? metadata.installCommand : "" };
 }
 
-export async function listSkillPackages(): Promise<SkillPackageSummary[]> {
-  if (useFixtures) return fixturePackages;
-  return (await apiFetch<SkillPackageDto[]>("/internal/portal/skill-packages", {}, { allowAnonymousRetry: true })).map(mapSkillPackage);
+const PACKAGE_SORT_BY: ReadonlyArray<PackageQuery["sortBy"]> = ["latest", "updated_at", "name"];
+
+export async function listSkillPackages(query: PackageQuery = {}): Promise<SkillPackageListPage> {
+  if (useFixtures) return fixtureSkillPackagePage(query);
+  const sortBy = query.sortBy && PACKAGE_SORT_BY.includes(query.sortBy) ? query.sortBy : undefined;
+  const result = await apiFetch<SkillPackageListDto>(
+    `/internal/portal/skill-packages${queryString({ q: query.q, sortBy, page: query.page, pageSize: query.pageSize })}`,
+    {},
+    { allowAnonymousRetry: true },
+  );
+  return { ...result, items: result.items.map(mapSkillPackage) };
+}
+
+/**
+ * 公开批量只读：按技能 resourceId 批量读取；请求体不落盘、不写库。
+ * `ids` 为本机草案键，待目标契约复核；未命中/未发布/不可见键进 `missing`，不抛 404。
+ */
+export async function batchSkills(ids: string[]): Promise<SkillBatchResult> {
+  if (useFixtures) return { count: 0, items: [], missing: [...ids] };
+  const result = await apiFetch<SkillBatchResultDto>(
+    "/internal/portal/skills/batch",
+    { method: "POST", body: JSON.stringify({ ids }) },
+    { allowAnonymousRetry: true },
+  );
+  return { count: result.count, items: result.items.map(mapSkillSummary), missing: result.missing };
 }
 
 export async function getSkillPackage(packageSlug: string): Promise<SkillPackageDetail> {

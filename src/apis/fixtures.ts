@@ -23,9 +23,11 @@ import type {
   ResourceFileNode,
   ResourceSummary,
   ResourceType,
+  PackageQuery,
   SkillDetail,
   SkillFileItem,
   SkillFilePreview,
+  SkillPackageListPage,
   SkillPackageSummary,
   SkillPage,
   SkillSummary,
@@ -219,6 +221,20 @@ export function fixtureAppPage(query: ListQuery): AppPage { return fixtureList(f
 export function fixtureSkillPage(query: ListQuery): SkillPage { return fixtureList(fixtureSkills, query); }
 export function fixturePluginPage(query: ListQuery): PluginPage { return fixtureList(fixturePlugins, query); }
 export function fixtureMcpPage(query: ListQuery): McpPage { return fixtureList(fixtureMcps, query); }
+
+/** 专家包离线分页：关键词匹配名称/摘要；name 名称升序，其余按更新时间降序。 */
+export function fixtureSkillPackagePage(query: PackageQuery): SkillPackageListPage {
+  const keyword = query.q?.trim().toLowerCase();
+  const filtered = keyword
+    ? fixturePackages.filter((item) => `${item.name} ${item.description}`.toLowerCase().includes(keyword))
+    : [...fixturePackages];
+  filtered.sort((a, b) =>
+    query.sortBy === "name" ? a.name.localeCompare(b.name) : (b.updatedAt ?? "").localeCompare(a.updatedAt ?? ""),
+  );
+  const page = query.page ?? 1;
+  const pageSize = query.pageSize ?? 20;
+  return { items: filtered.slice((page - 1) * pageSize, page * pageSize), page, pageSize, total: filtered.length };
+}
 
 function fixtureFiles(type: ResourceType, slug: string): ResourceFileNode[] {
   const markdown = (title: string, description: string) => `# ${title}\n\n${description}\n\n## 安全约束\n\n- 仅访问当前员工有权限的数据\n- 关键操作写入审计日志\n- 禁止在输出中暴露敏感信息\n`;
