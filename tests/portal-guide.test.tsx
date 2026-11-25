@@ -124,7 +124,7 @@ describe("指南读链路", () => {
     });
   });
 
-  it("文档 404 进入错误态并保留重试入口，不弹登录", async () => {
+  it("文档 404 进入占位态并保留标题，不弹登录", async () => {
     server.use(
       http.get("/internal/portal/docs/tutorials", () =>
         HttpResponse.json(
@@ -135,9 +135,27 @@ describe("指南读链路", () => {
     );
 
     renderTutorials();
+    await waitFor(() =>
+      expect(screen.getByRole("heading", { name: "使用指南" })).toBeInTheDocument(),
+    );
+    expect(screen.getByText("内容暂未发布")).toBeInTheDocument();
+    expect(screen.queryByRole("alert")).not.toBeInTheDocument();
+    expect(useLoginDialogStore.getState().request).toBeNull();
+  });
+
+  it("非 404 错误进入错误态并保留重试入口", async () => {
+    server.use(
+      http.get("/internal/portal/docs/tutorials", () =>
+        HttpResponse.json(
+          { code: "PORTAL_REQUEST_FAILED", detail: "加载失败" },
+          { status: 500 },
+        ),
+      ),
+    );
+
+    renderTutorials();
     await waitFor(() => expect(screen.getByRole("alert")).toBeInTheDocument());
     expect(screen.getByText("重试")).toBeInTheDocument();
-    expect(useLoginDialogStore.getState().request).toBeNull();
   });
 });
 

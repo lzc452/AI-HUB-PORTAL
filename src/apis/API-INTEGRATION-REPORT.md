@@ -27,7 +27,8 @@
 | `GET /internal/portal/skill-packages` / `/:packageSlug` | `listSkillPackages` / `getSkillPackage`（skills.ts） | ✅ 已适配（分页信封 `{items,total,page,pageSize}`；q/sortBy latest|updated_at|name/page/pageSize；成员 href 按作者+slug 自映射） |
 | `POST /internal/portal/skills/batch` | `batchSkills`（skills.ts） | ✅ 契约已实现（公开只读 `{count,items,missing}`，missing 键不补条目；请求键 `ids` 为本机草案；028 专区草案区块 `FeaturedAreaSection` 经显式 ids 调用，本机无专区成员来源端点） |
 | `GET /internal/portal/apps-hunt` | `getAppsHunt`（apps.ts） | ✅ 已适配（消费服务端按员工计算的 `hasVoted`） |
-| `GET /internal/portal/docs/:pageKey` | `getContentPage`（docs.ts） | ✅ 已适配（消费服务端 `summary` 并映射 `ContentPageDto`） |
+| `GET /internal/portal/docs/:pageKey` | `getContentPage`（docs.ts） | ✅ 已适配（消费服务端 `summary` 并映射 `ContentPageDto`；404 `PORTAL_CONTENT_PAGE_NOT_FOUND` 走占位态并保留已登记标题，不断言页面已删除） |
+| 目标 `GET /api/v1/open/skills/:slug/versions/:version/signature` | （未注册，预留草案） | 本机无签名表/端点/公钥入口；仅登记七字段白名单轮廓（content_hash/hash_version/key_id/payload/signature/signed/signed_at），不发签名请求、不生成样本哈希/签名/时间戳、不宣称验签通过；待后端契约落地后再接 |
 | `GET /internal/portal/dashboard/publish/app/:applicationId` | `getPublishAppDraft`（dashboard.ts） | ✅ 已适配（回读 `PortalResourceItem + ApplicationDraft`，用于续编） |
 | `POST/PUT/complete/GET /internal/portal/dashboard/publish/app/:applicationId/uploads/*` | `createApplicationUpload` / `uploadApplicationContent` / `completeApplicationUpload` / `getApplicationUpload`（dashboard.ts） | ✅ 已适配（canonical `application/octet-stream` raw body；服务端兼容浏览器 MIME、扫描状态和 `assetId`） |
 

@@ -561,6 +561,11 @@ export const copy = {
     updated: "更新于",
     toc: "目录",
     navigation: "文档导航",
+    placeholderTitle: "内容暂未发布",
+    placeholderDescription: "页面已登记为占位，是否上线以后端文档装配为准。",
+    signatureEmpty: "签名信息暂未提供",
+    signatureTitle: "签名信息",
+    signatureNote: "字段轮廓为契约草案；本机未核验公钥入口与签名校验结果。",
   },
   footer: {
     brand: "AI Hub",
