@@ -106,7 +106,14 @@
 4. 审核/下架等生命周期接口已按契约实现，但 Portal 一期无审核队列查询和可操作资源来源，继续依赖外部控制台。
 5. `score`、`downloads`、`rating` 不属于稳定 `PortalResourceItem` 契约，当前列表仅消费服务端已明确提供的字段，不猜测替代值。
 
-### 4.1 后端支持契约门禁（已满足，前端不越界实现）
+### 4.1 详情段未接入端点（T-P3-019 登记，前端不发二次请求）
+
+- `GET /api/v1/skills/<slug>/recommendations?pageSize=3&namespace=`：本机无对应读端点契约，详情首屏不发推荐请求、不渲染「换一换」/ 推荐邻居组合区；more 同 owner 邻居待后端契约后复用列表链路。
+- `GET /api/v1/skills/<slug>/token-usage?namespace=`：`available/found/estimated/model/requestId/queryType/usage/referenceNote` 无读模型列证据，前端不建 tokens 预估字段、不渲染用量面板。
+- `GET /api/v1/skills/<slug>/starred?namespace=`：本机无独立 starred 读端点；收藏态以详情 DTO `isFavorited` 为准，不发二次收藏探测。
+- 下载量、独立评分无列证据：缺省保持 `undefined` / 不渲染，不把收藏计数冒充评分或下载量。
+
+### 4.2 后端支持契约门禁（已满足，前端不越界实现）
 
 - handoff v1.2 已提供同源 Portal 资产上传四段式接口；前端统一发送 `application/octet-stream` raw bytes，服务端在上传内容路由兼容真实文件 MIME；前端不暴露底层存储键，也不把文件名当作 `assetId`。
 - handoff v1.2 已提供应用草稿读取接口；前端以 `resourceId/applicationId` 作为稳定身份，刷新时回读完整草稿。
