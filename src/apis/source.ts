@@ -11,7 +11,8 @@ function mapMcpSummary(item: PortalResourceItemDto): McpSummary {
   const metadata = portalMetadata(item.metadata);
   const connectionType = metadata.connectionType === "stdio" || metadata.connectionType === "sse" || metadata.connectionType === "streamable_http" ? metadata.connectionType : undefined;
   const healthStatus = metadata.healthStatus === "healthy" || metadata.healthStatus === "degraded" || metadata.healthStatus === "offline" ? metadata.healthStatus : undefined;
-  return { ...mapPortalResource(item), type: "mcp", ...(connectionType ? { connectionType } : {}), ...(healthStatus ? { healthStatus } : {}) };
+  // MCP 无头像资产关联；连接类型/健康状态仅为行内 metadata 自由键，枚举非法值回落 undefined。
+  return { ...mapPortalResource(item), type: "mcp", iconUrl: null, ...(connectionType ? { connectionType } : {}), ...(healthStatus ? { healthStatus } : {}) };
 }
 
 export async function listPlugins(query: ListQuery): Promise<PluginPage> {
@@ -50,5 +51,19 @@ export async function getMcp(slug: string): Promise<McpDetail> {
   const item = await apiFetch<PortalResourceItemDto>(`/internal/portal/mcps/${encodeURIComponent(slug)}`, {}, { allowAnonymousRetry: true });
   const metadata = portalMetadata(item.metadata);
   const tools = Array.isArray(metadata.tools) ? metadata.tools.filter((value): value is { name: string; description: string } => value !== null && typeof value === "object" && typeof (value as Record<string, unknown>).name === "string" && typeof (value as Record<string, unknown>).description === "string") : [];
-  return { ...mapPortalResourceDetail(item), ...mapMcpSummary(item), type: "mcp", tools, configTemplate: typeof metadata.configTemplate === "string" ? metadata.configTemplate : "", authentication: typeof metadata.authentication === "string" ? metadata.authentication : "未声明" };
+  return {
+    ...mapPortalResourceDetail(item),
+    ...mapMcpSummary(item),
+    type: "mcp",
+    overview: item.summary,
+    version: null,
+    compatibility: [],
+    screenshots: [],
+    securityStatus: "unknown",
+    publishedAt: null,
+    files: undefined,
+    tools,
+    configTemplate: typeof metadata.configTemplate === "string" ? metadata.configTemplate : "",
+    authentication: typeof metadata.authentication === "string" ? metadata.authentication : "未声明",
+  };
 }

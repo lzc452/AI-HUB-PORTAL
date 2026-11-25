@@ -148,7 +148,6 @@ export const fixtureMcps: McpSummary[] = mcpSeeds.map(([name, slug, description,
   tags: [["PostgreSQL", "只读"], ["监控", "日志"], ["搜索", "文档"], ["浏览器", "自动化"], ["设计", "资产"]][index],
   score: 92 - index * 3,
   stars: 244 - index * 27,
-  downloads: 1320 - index * 151,
   updatedAt: `2026-08-${String(20 - index).padStart(2, "0")}T11:00:00.000Z`,
   status: "published",
   isStarred: index === 2,
@@ -312,7 +311,7 @@ export function fixtureDetail(type: ResourceType, slug: string): AppDetail | Ski
   if (type === "app") return { ...base, ...(summary as AppSummary), type, deliveryTypes: ["Web", "DingTalk"], latestSecurityReport: "依赖与上传资产扫描通过，未发现高风险项。" };
   if (type === "skill") return { ...base, ...(summary as SkillSummary), type, installCommand: `npx ai-hub skill add ${summary.slug}` };
   if (type === "plugin") return { ...base, ...(summary as PluginSummary), type, overview: summary.description, version: null, compatibility: [], screenshots: [], securityStatus: "unknown", publishedAt: null, files: undefined };
-  return { ...base, ...(summary as McpSummary), type: "mcp", tools: [{ name: "search", description: "按权限查询可用内容。" }, { name: "get_detail", description: "获取指定对象的详细信息。" }], configTemplate: `{\n  "mcpServers": {\n    "${summary.slug}": { "url": "https://ai-hub.internal/mcp/${summary.slug}" }\n  }\n}`, authentication: "企业 SSO 委托凭证" };
+  return { ...base, ...(summary as McpSummary), type: "mcp", overview: summary.description, version: null, compatibility: [], screenshots: [], securityStatus: "unknown", publishedAt: null, files: undefined, tools: [{ name: "search", description: "按权限查询可用内容。" }, { name: "get_detail", description: "获取指定对象的详细信息。" }], configTemplate: `{\n  "mcpServers": {\n    "${summary.slug}": { "url": "https://ai-hub.internal/mcp/${summary.slug}" }\n  }\n}`, authentication: "企业 SSO 委托凭证" };
 }
 
 export function fixtureHome(): HomePayload {
