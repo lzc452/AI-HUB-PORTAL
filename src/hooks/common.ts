@@ -2,12 +2,12 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useSearchParams } from "react-router-dom";
 import { createResourceComment, favoriteResource, getCurrentActor, getHome, listResourceComments, logout } from "@/apis";
 import { parseListQueryParams } from "@/schemas";
-import type { ListQuery, ResourceDetail, ResourceType } from "@/types";
+import type { ListQuery, PortalCommentSort, ResourceDetail, ResourceType } from "@/types";
 
 export const commonKeys = {
   actor: ["portal", "common", "actor"] as const,
   home: ["portal", "common", "home"] as const,
-  comments: (type: ResourceType, id: string) => ["portal", "common", "comments", type, id] as const,
+  comments: (type: ResourceType, id: string, sort?: string) => ["portal", "common", "comments", type, id, sort ?? "default"] as const,
 };
 
 export function useCurrentActor() {
@@ -44,9 +44,14 @@ export function useListUrlState() {
   return { query, update };
 }
 
-export function useResourceComments(type: ResourceType, id: string) {
+export function useResourceComments(type: ResourceType, id: string, sort?: PortalCommentSort) {
   // 公开读端点：401 匿名重试已由 apiFetch 完成，retry:false 避免重试叠加。
-  return useQuery({ queryKey: commonKeys.comments(type, id), queryFn: () => listResourceComments(type, id), enabled: Boolean(id), retry: false });
+  return useQuery({
+    queryKey: commonKeys.comments(type, id, sort),
+    queryFn: () => listResourceComments(type, id, sort),
+    enabled: Boolean(id),
+    retry: false,
+  });
 }
 
 export function useCreateComment(type: ResourceType, id: string) {

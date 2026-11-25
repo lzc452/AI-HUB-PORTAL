@@ -1,7 +1,7 @@
 import { fallbacks } from "@/apis/static-data";
 import { fixtureComments, fixtureHome } from "@/apis/fixtures";
 import { SESSION_INVALID_EVENT, UNAUTHORIZED_EVENT } from "@/apis/session";
-import type { ApiIssue, ApiProblem, ContentPageDto, DepartmentDto, EmployeeSummary, HomePayload, PortalCommentAuthorDto, PortalCommentItemDto, PortalResourceItemDto, ResourceComment, ResourceDetail, ResourceFileNode, ResourceSummary, ResourceType, SessionActor, SkillPackageDto } from "@/types";
+import type { ApiIssue, ApiProblem, ContentPageDto, DepartmentDto, EmployeeSummary, HomePayload, PortalCommentAuthorDto, PortalCommentItemDto, PortalCommentSort, PortalResourceItemDto, ResourceComment, ResourceDetail, ResourceFileNode, ResourceSummary, ResourceType, SessionActor, SkillPackageDto } from "@/types";
 
 export const useFixtures = import.meta.env.DEV && import.meta.env.VITE_PORTAL_USE_FIXTURES === "true";
 
@@ -256,9 +256,26 @@ export function mapResourceCommentTree(items: PortalCommentItemDto[]): ResourceC
     .map((item) => ({ ...mapPortalComment(item), replies: repliesOf.get(item.commentId) ?? [] }));
 }
 
-export async function listResourceComments(resourceType: ResourceType, resourceId: string): Promise<ResourceComment[]> {
+/**
+ * 评论排序归一化：只有 `new` 作为白名单值进入查询串；
+ * `hot` 与任何非法值、缺省一律回落，不向无契约的热门排序发请求。
+ */
+export function normalizeCommentSort(value?: string): PortalCommentSort | undefined {
+  return value === "new" ? "new" : undefined;
+}
+
+export async function listResourceComments(
+  resourceType: ResourceType,
+  resourceId: string,
+  sort?: PortalCommentSort,
+): Promise<ResourceComment[]> {
   if (useFixtures) return fixtureComments();
-  return mapResourceCommentTree(await apiFetch<PortalCommentItemDto[]>(`/internal/portal/${resourceType}/${resourceId}/comments`, {}, { allowAnonymousRetry: true }));
+  const query = queryString({ sort });
+  return mapResourceCommentTree(await apiFetch<PortalCommentItemDto[]>(
+    `/internal/portal/${resourceType}/${resourceId}/comments${query}`,
+    {},
+    { allowAnonymousRetry: true },
+  ));
 }
 
 export async function createResourceComment(resourceType: ResourceType, resourceId: string, body: string, parentCommentId: string | null): Promise<ResourceComment> {

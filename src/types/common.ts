@@ -150,6 +150,12 @@ export interface ResourceComment {
   replies: ResourceComment[];
 }
 
+/**
+ * 公开评论列表排序：仅 `new`（最新优先）有 created_at 列证据。
+ * `hot` 无点赞/评分/热度分列，不接；缺省回落后端默认最早优先。
+ */
+export type PortalCommentSort = "new";
+
 export interface HomePayload {
   apps: ResourceSummary[];
   skills: ResourceSummary[];
