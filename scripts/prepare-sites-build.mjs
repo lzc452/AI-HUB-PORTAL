@@ -8,8 +8,10 @@ const dist = path.join(root, "dist");
 const index = path.join(dist, "client", "index.html");
 const worker = path.join(root, "worker", "index.js");
 const hosting = path.join(root, ".openai", "hosting.json");
+const sitemap = path.join(dist, "client", "sitemap.xml");
+const robots = path.join(dist, "client", "robots.txt");
 
-for (const file of [index, worker, hosting]) {
+for (const file of [index, worker, hosting, sitemap, robots]) {
   if (!existsSync(file)) throw new Error("Missing Sites build input: " + file);
 }
 

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!--
+    T-P3-016 草案：本清单只登记门户一期已上线的公开列表 / 落地页路由。
+    - 域名基准 https://ai-hub.internal/ 为内部草案占位，正式部署域名确认后再替换（见执行记录未验证项）。
+    - 动态详情路由（:userId/:slug）、受保护 dashboard 路由、目标站排除模块均不收录。
+    - lastmod 无可靠构建日期证据，暂不填写；changefreq / priority 参照目标 §4.1 基线分级。
+  -->
+
+  <!-- 首页 -->
+  <url>
+    <loc>https://ai-hub.internal/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- 全部技能 -->
+  <url>
+    <loc>https://ai-hub.internal/skills</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 全部应用 -->
+  <url>
+    <loc>https://ai-hub.internal/apps</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 技能包（目标：专家包） -->
+  <url>
+    <loc>https://ai-hub.internal/skillpackage</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- 插件广场 -->
+  <url>
+    <loc>https://ai-hub.internal/plugins</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- MCP 广场 -->
+  <url>
+    <loc>https://ai-hub.internal/mcp</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- 应用猎手（员工投票周榜，不等同目标大赛） -->
+  <url>
+    <loc>https://ai-hub.internal/apps-hunt</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- 部门中心（不等同目标企业专区） -->
+  <url>
+    <loc>https://ai-hub.internal/department-zone</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- 使用指南 -->
+  <url>
+    <loc>https://ai-hub.internal/tutorials</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- 更新日志 -->
+  <url>
+    <loc>https://ai-hub.internal/updates</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- 关于我们 -->
+  <url>
+    <loc>https://ai-hub.internal/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+</urlset>
