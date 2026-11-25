@@ -74,7 +74,7 @@ for (const id of taskIds) ok(idRe.test(id), `任务编号格式非法: ${id}`);
 // 3. 八节计数与快照一致
 const expectedCounts = {
   tasks: 55, routes: 9, phasePlan: 9, mapping: 23, diffs: 28,
-  troubles: 18, acceptance: 35, pending: 28,
+  troubles: 18, acceptance: 35, pending: 29,
 };
 for (const [sect, count] of Object.entries(expectedCounts)) {
   const actual = planData[sect].length;
@@ -157,10 +157,20 @@ ok(pendingIds.join() === expectedPending.join(), '待确认清单与基线 8 项
 const completed = validation.baseSnapshot.completed;
 ok(completed.length === 45, `快照已完成清单应为 45，实际 ${completed.length}`);
 
-// 8. 已知观察项（非结构失败）：未挂 08 待补资料的待确认任务
-for (const tid of validation.baseSnapshot.pendingOrBlockedNotLinkedToG || []) {
-  warn(`${tid} 为待确认/阻塞但未在 08 待补充资料表登记解除阻塞条目（差异登记，不改原始计划）`);
+// 8. 待确认/阻塞任务均须挂接 08 待补资料条目（G 表闭环）
+const linkedByG = new Set();
+for (const row of planData.pending) {
+  for (const x of String(row['解除阻塞任务'] || '').split(',')) {
+    if (x.trim()) linkedByG.add(x.trim());
+  }
 }
+const needLinked = planData.tasks
+  .filter((t) => ['待确认', '阻塞'].includes(t['状态']))
+  .map((t) => t['编号']);
+const unlinked = needLinked.filter((t) => !linkedByG.has(t));
+ok(unlinked.length === 0, `待确认/阻塞未挂 08 条目: ${unlinked.join('; ')}`);
+const snapshotUnlinked = validation.baseSnapshot.pendingOrBlockedNotLinkedToG || [];
+ok(snapshotUnlinked.join() === unlinked.join(), '快照未挂 G 清单与源数据不一致');
 
 // 9. 结论口径：结构通过与功能完成必须分开表达
 ok(/PASS/.test(validation.conclusion.structureValidation), '结构校验结论未标记 PASS');
