@@ -767,8 +767,9 @@ describe("Portal 基础约束", () => {
     await waitFor(() => expect(screen.getByRole("dialog")).toBeInTheDocument());
     // 弹窗（modal）会把背后的页面标记 aria-hidden，关闭后再断言登录提示面板。
     useLoginDialogStore.setState({ request: null });
-    await waitFor(() => expect(screen.getByRole("heading", { name: "登录后继续" })).toBeInTheDocument());
+    await waitFor(() => expect(screen.getByRole("heading", { name: "需要登录才能访问" })).toBeInTheDocument());
     expect(screen.getByRole("button", { name: "立即登录" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "注册账号" })).toBeInTheDocument();
     useLoginDialogStore.setState({ request: null });
   });
 

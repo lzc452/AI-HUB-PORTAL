@@ -42,6 +42,7 @@ function LoginRequiredPanel() {
           <h1 className="mt-5 text-2xl font-semibold tracking-[-0.03em]">{copy.login.requiredTitle}</h1>
           <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{copy.login.requiredDescription}</p>
           <Button className="mt-6 w-full" onClick={() => openLoginDialog({ returnTo })}>{copy.login.requiredButton}</Button>
+          <Button variant="outline" className="mt-3 w-full" onClick={() => openLoginDialog({ returnTo })}>{copy.login.requiredRegisterButton}</Button>
         </CardContent>
       </Card>
     </div>

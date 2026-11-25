@@ -178,8 +178,9 @@ describe("T-P2-009 游客动作登录守卫", () => {
 
     await waitFor(() => expect(screen.getByRole("dialog")).toBeInTheDocument());
     useLoginDialogStore.setState({ request: null });
-    await waitFor(() => expect(screen.getByRole("heading", { name: "登录后继续" })).toBeInTheDocument());
+    await waitFor(() => expect(screen.getByRole("heading", { name: "需要登录才能访问" })).toBeInTheDocument());
     expect(screen.getByRole("button", { name: "立即登录" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "注册账号" })).toBeInTheDocument();
     useLoginDialogStore.setState({ request: null });
   });
 
