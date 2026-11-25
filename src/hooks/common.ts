@@ -2,7 +2,8 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useSearchParams } from "react-router-dom";
 import { createResourceComment, favoriteResource, getCurrentActor, getHome, listResourceComments, listResourceVersions, logout } from "@/apis";
 import { parseListQueryParams } from "@/schemas";
-import type { ListQuery, PortalCommentSort, ResourceDetail, ResourceType } from "@/types";
+import { patchFavoriteCache } from "@/utils";
+import type { ListQuery, PortalCommentSort, ResourceType } from "@/types";
 
 export const commonKeys = {
   actor: ["portal", "common", "actor"] as const,
@@ -76,19 +77,34 @@ export function useCreateComment(type: ResourceType, id: string) {
   });
 }
 
+/**
+ * 收藏切换：先在详情/列表/首页三类缓存上乐观更新，失败回滚，成功后按失效重取对齐服务端。
+ * 缓存形态与首页字段映射见 utils/favorite.ts。
+ */
 export function useFavoriteMutation(type: ResourceType, id: string) {
   const client = useQueryClient();
   return useMutation({
     mutationFn: (active: boolean) => favoriteResource(type, id, active),
     onMutate: async (active) => {
-      await client.cancelQueries({ queryKey: ["portal", type] });
-      const snapshots = client.getQueriesData<ResourceDetail>({ queryKey: ["portal", type] });
+      // 取消在途读取，避免旧响应覆盖乐观值；同时快照用于回滚。
+      await Promise.all([
+        client.cancelQueries({ queryKey: ["portal", type] }),
+        client.cancelQueries({ queryKey: commonKeys.home }),
+      ]);
+      const targets = [
+        ...client.getQueriesData({ queryKey: ["portal", type] }),
+        ...client.getQueriesData({ queryKey: commonKeys.home }),
+      ];
+      const snapshots = targets.filter(([, value]) => value !== undefined);
       snapshots.forEach(([key, value]) => {
-        if (value?.id === id) client.setQueryData(key, { ...value, isStarred: active, stars: Math.max(0, value.stars + (active ? 1 : -1)) });
+        const next = patchFavoriteCache(value, type, id, active);
+        if (next !== undefined) client.setQueryData(key, next);
       });
       return snapshots;
     },
-    onError: (_error, _active, snapshots) => snapshots?.forEach(([key, value]) => client.setQueryData(key, value)),
+    onError: (_error, _active, snapshots) => {
+      snapshots?.forEach(([key, value]) => client.setQueryData(key, value));
+    },
     onSettled: () => {
       client.invalidateQueries({ queryKey: ["portal", type] });
       client.invalidateQueries({ queryKey: ["portal", "dashboard"] });
