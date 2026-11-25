@@ -4,7 +4,8 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { ArrowRight, ArrowUpRight, Star } from "lucide-react";
-import { copy, homeAccordionSlices, homeHeroTitle, homeMarqueeItems, homeTypeCards, interpolate } from "@/apis/static-data";
+import { interpolate } from "@/apis/static-data";
+import { homeAccordionSlices, homeCopy, homeHeroTitle, homeMarqueeItems, homeTypeCards } from "@/apis/home-content";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 import { ErrorState, LoadingState, ResourceBadge } from "@/components/common";
@@ -175,17 +176,17 @@ function HeroSection() {
         </h1>
 
         <p className="hero-meta mt-7 max-w-[560px] text-[15px] leading-relaxed text-zinc-500">
-          {copy.home.heroSubtitle}
+          {homeCopy.heroSubtitle}
         </p>
         <div className="hero-meta mt-8 flex gap-2.5 max-md:w-full max-md:flex-col">
           <Button asChild className="h-11 rounded-full px-6">
             <Link to="/apps?sortBy=score">
-              {copy.home.exploreAll}
+              {homeCopy.exploreAll}
               <ArrowRight size={16} />
             </Link>
           </Button>
           <Button asChild variant="outline" className="h-11 rounded-full border-zinc-300 px-6">
-            <Link to="/tutorials">{copy.home.readGuide}</Link>
+            <Link to="/tutorials">{homeCopy.readGuide}</Link>
           </Button>
         </div>
       </div>
@@ -217,7 +218,7 @@ function SectionHeading({
   title,
   description,
   href,
-  hrefLabel = copy.home.viewAll,
+  hrefLabel = homeCopy.viewAll,
 }: {
   title: string;
   description: string;
@@ -250,10 +251,10 @@ function BentoGrid({ data }: { data: HomePayload }) {
   return (
     <section className="mx-auto w-[min(1180px,calc(100%-48px))] py-20 md:py-28 max-md:w-[calc(100%-28px)]">
       <SectionHeading
-        title={copy.home.ecosystemTitle}
-        description={copy.home.ecosystemDescription}
+        title={homeCopy.ecosystemTitle}
+        description={homeCopy.ecosystemDescription}
         href="/apps?sortBy=score"
-        hrefLabel={copy.home.exploreAll}
+        hrefLabel={homeCopy.exploreAll}
       />
       <div className="grid grid-flow-dense grid-cols-1 gap-3.5 md:grid-cols-2 lg:grid-cols-4">
         {topApp && (
@@ -263,9 +264,9 @@ function BentoGrid({ data }: { data: HomePayload }) {
           >
             <div className="flex items-start justify-between gap-4">
               <div>
-                <span className="text-[11px] font-bold tracking-[0.14em] text-zinc-500">{copy.home.hotPicks}</span>
-                <h3 className="mt-2 text-2xl font-semibold tracking-[-0.03em]">{copy.home.hotTitle}</h3>
-                <p className="mt-1 text-sm text-zinc-400">{copy.home.hotDescription}</p>
+                <span className="text-[11px] font-bold tracking-[0.14em] text-zinc-500">{homeCopy.hotPicks}</span>
+                <h3 className="mt-2 text-2xl font-semibold tracking-[-0.03em]">{homeCopy.hotTitle}</h3>
+                <p className="mt-1 text-sm text-zinc-400">{homeCopy.hotDescription}</p>
               </div>
               <ArrowUpRight size={20} className="mt-1 shrink-0 text-zinc-500 transition-colors group-hover:text-white" />
             </div>
@@ -303,7 +304,7 @@ function BentoGrid({ data }: { data: HomePayload }) {
                     {formatCompactNumber(topApp.stars)}
                   </span>
                   <span className="inline-flex items-center gap-1">
-                    {topApp.downloads === undefined ? copy.home.noUsage : interpolate(copy.home.usageCount, { count: formatCompactNumber(topApp.downloads) })}
+                    {topApp.downloads === undefined ? homeCopy.noUsage : interpolate(homeCopy.usageCount, { count: formatCompactNumber(topApp.downloads) })}
                   </span>
                 </div>
               </div>
@@ -338,10 +339,10 @@ function AccordionSection({ onHover }: { onHover: () => void }) {
   return (
     <section className="mx-auto w-[min(1180px,calc(100%-48px))] py-20 md:py-28 max-md:w-[calc(100%-28px)]">
       <SectionHeading
-        title={copy.home.discoverTitle}
-        description={copy.home.discoverDescription}
+        title={homeCopy.discoverTitle}
+        description={homeCopy.discoverDescription}
         href="/skills"
-        hrefLabel={copy.home.browseSkills}
+        hrefLabel={homeCopy.browseSkills}
       />
       <div className="flex h-[440px] gap-2.5 overflow-x-auto snap-x max-md:h-[420px] [scrollbar-width:none] md:overflow-visible [&::-webkit-scrollbar]:hidden">
         {homeAccordionSlices.map(({ icon: Icon, eyebrow, title, text, href, action }) => (
@@ -380,8 +381,8 @@ function AppStack({ apps }: { apps: ResourceSummary[] }) {
   return (
     <section className="mx-auto w-[min(1180px,calc(100%-48px))] py-20 md:py-32 max-md:w-[calc(100%-28px)]">
       <SectionHeading
-        title={copy.home.appsInUse}
-        description={copy.home.appsInUseDescription}
+        title={homeCopy.appsInUse}
+        description={homeCopy.appsInUseDescription}
         href="/apps?sortBy=score"
       />
       <div className="mt-12">
@@ -421,9 +422,9 @@ function StackCard({ rank, resource }: { rank: number; resource: ResourceSummary
               <Star size={13} />
               {formatCompactNumber(resource.stars)}
             </span>
-            {resource.downloads !== undefined && <span>{interpolate(copy.home.usageCount, { count: formatCompactNumber(resource.downloads) })}</span>}
+            {resource.downloads !== undefined && <span>{interpolate(homeCopy.usageCount, { count: formatCompactNumber(resource.downloads) })}</span>}
           </div>
-          <span className="text-xs text-zinc-400">{interpolate(copy.home.recommendedBy, { name: resource.owner.displayName })}</span>
+          <span className="text-xs text-zinc-400">{interpolate(homeCopy.recommendedBy, { name: resource.owner.displayName })}</span>
         </div>
         <ArrowUpRight size={19} className="shrink-0 text-zinc-400 transition-all duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-zinc-950" />
       </div>
@@ -442,8 +443,8 @@ function StackCta() {
       </span>
       <div className="flex h-full min-h-[146px] items-center justify-between gap-6 max-md:min-h-0 max-md:flex-col max-md:items-start max-md:justify-center">
         <div>
-          <h3 className="text-2xl font-semibold tracking-[-0.03em]">{copy.home.stackCtaTitle}</h3>
-          <p className="mt-2 text-sm text-zinc-400">{copy.home.stackCtaDescription}</p>
+          <h3 className="text-2xl font-semibold tracking-[-0.03em]">{homeCopy.stackCtaTitle}</h3>
+          <p className="mt-2 text-sm text-zinc-400">{homeCopy.stackCtaDescription}</p>
         </div>
         <Button
           asChild
@@ -451,7 +452,7 @@ function StackCta() {
           className="shrink-0 rounded-full bg-white px-6 text-zinc-950 hover:bg-zinc-100"
         >
           <span className="inline-flex items-center gap-1.5">
-            {copy.home.browseAllApps}
+            {homeCopy.browseAllApps}
             <ArrowRight size={15} />
           </span>
         </Button>
@@ -469,10 +470,10 @@ function CtaBand({ updates }: { updates: HomePayload["updates"] }) {
         <div className="relative grid items-center gap-12 md:grid-cols-[1.25fr_0.75fr]">
           <div>
             <h2 className="m-0 text-[clamp(2.1rem,4.2vw,3.4rem)] leading-[1.12] font-semibold tracking-[-0.045em]">
-              {copy.home.ctaTitle}
+              {homeCopy.ctaTitle}
             </h2>
             <p className="mt-5 max-w-md text-[15px] leading-relaxed text-zinc-400">
-              {copy.home.ctaDescription}
+              {homeCopy.ctaDescription}
             </p>
             <div className="mt-9 flex flex-wrap gap-2.5 max-md:w-full max-md:flex-col">
               <Button
@@ -481,7 +482,7 @@ function CtaBand({ updates }: { updates: HomePayload["updates"] }) {
                 className="h-11 rounded-full bg-white px-6 text-zinc-950 hover:bg-zinc-100"
               >
                 <Link to="/dashboard/publish">
-                  {copy.home.publishResource}
+                  {homeCopy.publishResource}
                   <ArrowRight size={16} />
                 </Link>
               </Button>
@@ -490,7 +491,7 @@ function CtaBand({ updates }: { updates: HomePayload["updates"] }) {
                 variant="outline"
                 className="h-11 rounded-full border-white/25 text-white hover:bg-white/10 hover:text-white"
               >
-                <Link to="/updates">{copy.home.viewChangelog}</Link>
+                <Link to="/updates">{homeCopy.viewChangelog}</Link>
               </Button>
             </div>
           </div>
@@ -500,12 +501,12 @@ function CtaBand({ updates }: { updates: HomePayload["updates"] }) {
               className="group rounded-2xl border border-white/15 bg-white/5 p-6 transition-colors duration-500 hover:border-white/25 hover:bg-white/10"
             >
               <span className="text-xs font-semibold tracking-[0.08em] text-zinc-500">
-                {copy.home.latestEyebrow}{new Date(updates.updatedAt).toLocaleDateString("zh-CN")}
+                {homeCopy.latestEyebrow}{new Date(updates.updatedAt).toLocaleDateString("zh-CN")}
               </span>
               <h3 className="mt-2 text-xl font-semibold tracking-[-0.02em]">{updates.title}</h3>
               {updates.summary && <p className="mt-2 text-sm leading-relaxed text-zinc-400">{updates.summary}</p>}
               <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-white">
-                {copy.home.viewUpdates}
+                {homeCopy.viewUpdates}
                 <ArrowRight size={15} className="transition-transform duration-300 group-hover:translate-x-1" />
               </span>
             </Link>
