@@ -39,10 +39,11 @@ import { currentReturnTo } from "@/utils";
 function NotificationBell({ requireLogin }: { requireLogin: (onSuccess?: () => void) => boolean }) {
   const actor = useCurrentActor();
   const navigate = useNavigate();
-  const unreadQuery = usePortalUnreadCount();
-  const listQuery = usePortalNotificationsList();
-  const markRead = useMarkPortalNotificationRead();
   const [open, setOpen] = useState(false);
+  const unreadQuery = usePortalUnreadCount();
+  // 全量列表只在铃铛展开时拉取；未读数由 summary 查询独立常驻轮询。
+  const listQuery = usePortalNotificationsList(open);
+  const markRead = useMarkPortalNotificationRead();
   const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -103,7 +104,9 @@ function NotificationBell({ requireLogin }: { requireLogin: (onSuccess?: () => v
               查看全部
             </button>
           </div>
-          {recentUnread.length === 0 ? (
+          {listQuery.isPending ? (
+            <p className="px-4 py-6 text-center text-sm text-muted-foreground">正在加载通知…</p>
+          ) : recentUnread.length === 0 ? (
             <p className="px-4 py-6 text-center text-sm text-muted-foreground">暂无新通知</p>
           ) : (
             <ul className="m-0 list-none p-0">
