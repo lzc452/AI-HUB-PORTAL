@@ -24,7 +24,10 @@ const ACTOR_QUERY_KEY = ["portal", "common", "actor"] as const;
  */
 export function handleUnauthorized(client: Pick<QueryClient, "invalidateQueries">): void {
   void client.invalidateQueries({ queryKey: ACTOR_QUERY_KEY });
-  useLoginDialogStore.getState().openLoginDialog({ returnTo: currentReturnTo() });
+  const state = useLoginDialogStore.getState();
+  // 弹窗已由主动动作或守卫打开：保留原 onSuccess 与 returnTo，不二次覆盖、不重复弹窗。
+  if (state.request) return;
+  state.openLoginDialog({ returnTo: currentReturnTo() });
 }
 
 /**
