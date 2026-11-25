@@ -1,11 +1,11 @@
-import { resourceCategories } from "@/apis/static-data";
 import { ResourceListView } from "@/components/common";
-import { useAppsQuery, useListUrlState } from "@/hooks";
+import { useAppsQuery, useCategoriesQuery, useListUrlState } from "@/hooks";
 import { useAppsStore } from "@/store";
 
 export default function AppsPage() {
   const { query } = useListUrlState();
   const result = useAppsQuery(query);
+  const { data: categories } = useCategoriesQuery();
   const display = useAppsStore((state) => state.display);
   const setDisplay = useAppsStore((state) => state.setDisplay);
   return (
@@ -18,7 +18,7 @@ export default function AppsPage() {
       retry={() => result.refetch()}
       display={display}
       onDisplayChange={setDisplay}
-      categories={[...resourceCategories.app]}
+      categories={categories ?? []}
     />
   );
 }

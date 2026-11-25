@@ -1,6 +1,13 @@
 export type ResourceType = "app" | "skill" | "plugin" | "mcp";
 export type PublishStatus = "draft" | "in_review" | "approved" | "published" | "withdrawn" | "archived";
 
+/** 目录筛选选项（Portal 适配层投影后的页面模型；选择值为稳定 categoryId）。 */
+export interface CategorySummary {
+  categoryId: string;
+  name: string;
+  isHot: boolean;
+}
+
 export interface ApiIssue {
   code: string;
   message: string;

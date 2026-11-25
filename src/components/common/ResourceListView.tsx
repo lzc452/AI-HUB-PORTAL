@@ -1,6 +1,6 @@
 import { copy, resourceSortOptions } from "@/apis/static-data";
 import { Grid2X2, List, SlidersHorizontal } from "lucide-react";
-import type { PageResult, ResourceSummary } from "@/types";
+import type { CategorySummary, PageResult, ResourceSummary } from "@/types";
 import {
   EmptyState,
   ErrorState,
@@ -29,7 +29,7 @@ interface ResourceListViewProps<T extends ResourceSummary> {
   retry: () => void;
   display: "grid" | "list";
   onDisplayChange: (display: "grid" | "list") => void;
-  categories?: string[];
+  categories?: CategorySummary[];
 }
 
 export function ResourceListView<T extends ResourceSummary>({
@@ -117,8 +117,8 @@ export function ResourceListView<T extends ResourceSummary>({
               <SelectContent>
                 <SelectItem value="all">{copy.listView.allCategories}</SelectItem>
                 {categories.map((category) => (
-                  <SelectItem key={category} value={category}>
-                    {category}
+                  <SelectItem key={category.categoryId} value={category.categoryId}>
+                    {category.name}
                   </SelectItem>
                 ))}
               </SelectContent>

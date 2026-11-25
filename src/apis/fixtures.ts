@@ -3,6 +3,7 @@ import type {
   AppHuntPayload,
   AppPage,
   AppSummary,
+  CategorySummary,
   ContentPage,
   DashboardCommentItem,
   DashboardCommentPage,
@@ -27,6 +28,7 @@ import type {
   SkillPage,
   SkillSummary,
 } from "@/types";
+import { resourceCategories } from "@/apis/static-data";
 
 const owner = (employeeId: string, displayName: string, departmentName: string) => ({
   employeeId,
@@ -176,10 +178,32 @@ const comments: ResourceComment[] = [
 
 const allResources = (): ResourceSummary[] => [...fixtureApps, ...fixtureSkills, ...fixturePlugins, ...fixtureMcps];
 
+/**
+ * 离线 fixture 分类选项：本地 `fx-<type>-<n>` id ↔ 既有中文标签的显式映射。
+ * 仅 dev / 测试离线态使用，不对应线上 categoryId，也不回填目标分类全集。
+ */
+export function fixtureCategories(): CategorySummary[] {
+  const seen = new Map<string, CategorySummary>();
+  (Object.keys(resourceCategories) as ResourceType[]).forEach((type) => {
+    resourceCategories[type].forEach((name, index) => {
+      const categoryId = `fx-${type}-${index + 1}`;
+      if (!seen.has(name)) seen.set(name, { categoryId, name, isHot: false });
+    });
+  });
+  return [...seen.values()];
+}
+
+function fixtureCategoryName(categoryId: string): string | undefined {
+  return fixtureCategories().find((item) => item.categoryId === categoryId)?.name;
+}
+
 export function fixtureList<T extends ResourceSummary>(items: T[], query: ListQuery): PageResult<T> {
   const keyword = query.q?.trim().toLowerCase();
   let filtered = keyword ? items.filter((item) => `${item.name} ${item.description} ${item.tags.join(" ")}`.toLowerCase().includes(keyword)) : [...items];
-  if (query.category) filtered = filtered.filter((item) => item.tags.includes(query.category!));
+  if (query.category) {
+    const categoryName = fixtureCategoryName(query.category);
+    filtered = categoryName ? filtered.filter((item) => item.tags.includes(categoryName)) : [];
+  }
   const sortBy = query.sortBy ?? "score";
   filtered.sort((a, b) => sortBy === "updatedAt" ? b.updatedAt.localeCompare(a.updatedAt) : sortBy === "downloads" ? (b.downloads ?? 0) - (a.downloads ?? 0) : (b.score ?? 0) - (a.score ?? 0));
   const page = query.page ?? 1;

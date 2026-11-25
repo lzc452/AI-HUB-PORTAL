@@ -35,7 +35,10 @@ import {
 import type { PublishStatus, ResourceType } from "@/types";
 
 // ---------------------------------------------------------------------------
-// 1. 资源分类（后端暂无分类目录读取接口，前端静态维护筛选选项）
+// 1. 资源分类（fixture / 离线回退用中文标签）
+//
+// 生产选项来自 GET /internal/portal/categories（见 src/apis/catalog.ts）；
+// 本数组仅服务 fixture 离线态与既有 sanity 测试，不代表线上分类全集，不得回填目标分类。
 // ---------------------------------------------------------------------------
 
 export const resourceCategories: Record<ResourceType, readonly string[]> = {
