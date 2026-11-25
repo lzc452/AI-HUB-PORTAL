@@ -4,7 +4,7 @@ import { FormEvent, useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { toast } from "sonner";
 import type { AppDetail, McpDetail, PortalCommentSort, ResourceDetail, ResourceVersion, SkillDetail } from "@/types";
-import { useCreateComment, useFavoriteMutation, useRequireLogin, useResourceComments, useResourceVersions } from "@/hooks";
+import { useCreateComment, useFavoriteMutation, useRequireLogin, useCurrentActor, useResourceComments, useResourceVersions } from "@/hooks";
 import { formatCompactNumber, formatDate, initials, resourceLabel } from "@/utils";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -26,6 +26,7 @@ import { MarkdownContent } from "@/components/common/MarkdownContent";
 import { ResourceBadge, StatusBadge } from "@/components/common/ResourceBadge";
 import { ResourceCodeViewer } from "@/components/common/ResourceCodeViewer";
 import { SkillCodeViewer } from "@/components/common/SkillCodeViewer";
+import { AuthorActionOutline } from "@/components/dashboard/AuthorActionOutline";
 
 const securityState = {
   passed: { label: copy.detail.scanPassed, tone: "text-emerald-600", card: "border-emerald-200 bg-emerald-50/60 text-emerald-900", icon: "text-emerald-600" },
@@ -41,6 +42,7 @@ export function ResourceDetailView({ detail }: { detail: ResourceDetail }) {
   const active = tabs.some((tab) => tab.key === requestedTab) ? requestedTab : "overview";
   const favorite = useFavoriteMutation(detail.type, detail.id);
   const requireLogin = useRequireLogin();
+  const actor = useCurrentActor();
   const changeTab = (tab: string) => setParams((current) => { if (tab === "overview") current.delete("tab"); else current.set("tab", tab); return current; }, { replace: true });
   const toggleFavorite = () => requireLogin(() => favorite.mutate(!detail.isStarred, { onSuccess: (_, activeValue) => activeValue ? toast.success(copy.detail.favoriteAdded) : toast.success(copy.detail.favoriteRemoved), onError: () => toast.error(copy.detail.favoriteFailed) }));
   const resourcePath = resourcePaths[detail.type];
@@ -61,6 +63,7 @@ export function ResourceDetailView({ detail }: { detail: ResourceDetail }) {
         </div>
         <Button variant={detail.isStarred ? "default" : "outline"} className="shrink-0 max-md:w-full" disabled={favorite.isPending} onClick={toggleFavorite}><Heart size={16} fill={detail.isStarred ? "currentColor" : "none"} />{detail.isStarred ? copy.detail.favorited : copy.detail.favorite}</Button>
       </section>
+      <AuthorActionOutline detail={detail} actor={actor.data ?? null} />
       <Tabs value={active} onValueChange={changeTab} className="mt-5 w-full">
         <DetailTabs tabs={tabs} />
         <div className="mt-7 grid grid-cols-[minmax(0,1fr)_300px] items-start gap-8 max-[900px]:flex max-[900px]:flex-col">
