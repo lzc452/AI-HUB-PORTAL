@@ -24,6 +24,7 @@ import { EmptyState, ErrorState, LoadingState } from "@/components/common/StateP
 import { MarkdownContent } from "@/components/common/MarkdownContent";
 import { ResourceBadge, StatusBadge } from "@/components/common/ResourceBadge";
 import { ResourceCodeViewer } from "@/components/common/ResourceCodeViewer";
+import { SkillCodeViewer } from "@/components/common/SkillCodeViewer";
 
 const securityState = {
   passed: { label: copy.detail.scanPassed, tone: "text-emerald-600", card: "border-emerald-200 bg-emerald-50/60 text-emerald-900", icon: "text-emerald-600" },
@@ -34,7 +35,7 @@ const securityState = {
 
 export function ResourceDetailView({ detail }: { detail: ResourceDetail }) {
   const [params, setParams] = useSearchParams();
-  const tabs = detail.files?.length ? [...resourceTabs.slice(0, 2), { key: "code", label: copy.detail.codeTab }, ...resourceTabs.slice(2)] : [...resourceTabs];
+  const tabs = detail.type === "skill" || detail.files?.length ? [...resourceTabs.slice(0, 2), { key: "code", label: copy.detail.codeTab }, ...resourceTabs.slice(2)] : [...resourceTabs];
   const requestedTab = params.get("tab") ?? "overview";
   const active = tabs.some((tab) => tab.key === requestedTab) ? requestedTab : "overview";
   const favorite = useFavoriteMutation(detail.type, detail.id);
@@ -65,7 +66,12 @@ export function ResourceDetailView({ detail }: { detail: ResourceDetail }) {
           <section className="min-w-0">
             {active === "overview" && <Overview detail={detail} />}
             {active === "versions" && <Versions detail={detail} />}
-            {active === "code" && detail.files && <ResourceCodeViewer files={detail.files} />}
+            {active === "code" &&
+        (detail.type === "skill" ? (
+          <SkillCodeViewer ownerEmployeeId={detail.owner.employeeId} slug={detail.slug} />
+        ) : detail.files ? (
+          <ResourceCodeViewer files={detail.files} />
+        ) : null)}
             {active === "install" && <Install detail={detail} />}
             {active === "comments" && <Comments detail={detail} />}
             {active === "security" && <Security detail={detail} />}

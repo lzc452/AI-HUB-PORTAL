@@ -24,6 +24,8 @@ import type {
   ResourceSummary,
   ResourceType,
   SkillDetail,
+  SkillFileItem,
+  SkillFilePreview,
   SkillPackageSummary,
   SkillPage,
   SkillSummary,
@@ -257,6 +259,53 @@ function fixtureFiles(type: ResourceType, slug: string): ResourceFileNode[] {
     ] },
     { id: `${slug}-config`, name: "mcp.json", path: "mcp.json", type: "file", language: "json", size: 316, content: `{"name":"${slug}","transport":"streamable_http","tools":["search_logs","get_trace"],"authentication":"enterprise_sso"}\n` },
   ];
+}
+
+function flattenFixtureFiles(nodes: ResourceFileNode[]): ResourceFileNode[] {
+  return nodes.flatMap((node) =>
+    node.type === "directory" && node.children ? flattenFixtureFiles(node.children) : [node],
+  );
+}
+
+function fixtureMimeType(node: ResourceFileNode): string {
+  if (node.language === "markdown") return "text/markdown";
+  if (node.language === "json") return "application/json";
+  return "text/plain";
+}
+
+/** 离线 fixture：技能文件清单（扁平文件名，不做目录分组）。 */
+export function fixtureSkillFiles(slug: string): SkillFileItem[] {
+  return flattenFixtureFiles(fixtureFiles("skill", slug)).map((node) => ({
+    fileId: node.id,
+    path: node.path,
+    sizeBytes: node.size ?? 0,
+    sha256: null,
+    mimeType: fixtureMimeType(node),
+    scanStatus: "passed",
+    version: "1.6.0",
+  }));
+}
+
+/** 离线 fixture：单文件预览，content 取既有内嵌演示文本；未命中按不可预览处理。 */
+export function fixtureSkillFilePreview(slug: string, path: string): SkillFilePreview {
+  const node = flattenFixtureFiles(fixtureFiles("skill", slug)).find((item) => item.path === path);
+  const base = fixtureSkillFiles(slug).find((item) => item.path === path);
+  if (!node || !base) {
+    return {
+      fileId: path,
+      path,
+      sizeBytes: 0,
+      sha256: null,
+      mimeType: "application/octet-stream",
+      scanStatus: "pending",
+      version: "1.6.0",
+      language: undefined,
+      binary: true,
+      truncated: false,
+      content: null,
+    };
+  }
+  return { ...base, language: node.language, binary: false, truncated: false, content: node.content ?? null };
 }
 
 export function fixtureDetail(type: ResourceType, slug: string): AppDetail | SkillDetail | PluginDetail | McpDetail {

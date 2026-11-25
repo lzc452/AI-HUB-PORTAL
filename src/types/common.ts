@@ -103,6 +103,44 @@ export interface ResourceFileNode {
   children?: ResourceFileNode[];
 }
 
+/** 技能文件清单后端 DTO（portal_skill_files 投影；表无目录层级列，`path` 即文件名）。 */
+export interface PortalSkillFileItemDto {
+  fileId: string;
+  path: string;
+  sizeBytes: number;
+  sha256: string | null;
+  mimeType: string;
+  scanStatus: "pending" | "passed" | "failed";
+  version: string;
+}
+
+/** 技能单文件预览 DTO：条目字段追加文本解码 / 二进制 / 截断标记。 */
+export interface PortalSkillFilePreviewDto extends PortalSkillFileItemDto {
+  language: string | undefined;
+  binary: boolean;
+  truncated: boolean;
+  content: string | null;
+}
+
+/** 前端文件清单页面模型，字段名与后端投影一一对应。 */
+export interface SkillFileItem {
+  fileId: string;
+  path: string;
+  sizeBytes: number;
+  sha256: string | null;
+  mimeType: string;
+  scanStatus: "pending" | "passed" | "failed";
+  version: string;
+}
+
+/** 前端单文件预览页面模型；二进制 / 扫描未通过 / 超限时 `content` 为 null。 */
+export interface SkillFilePreview extends SkillFileItem {
+  language: string | undefined;
+  binary: boolean;
+  truncated: boolean;
+  content: string | null;
+}
+
 export interface ResourceComment {
   commentId: string;
   body: string;

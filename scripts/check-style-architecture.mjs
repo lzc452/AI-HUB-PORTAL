@@ -25,6 +25,7 @@ const sourceFiles = files.filter((file) => /\.(tsx?|css)$/.test(file));
 const legacyClassPattern = /(?:portal|resource|dashboard|home|hunt|package|docs|department|publish|settings?|comments?|login|system|detail|member|status)-/;
 const inlineStyleAllowlist = new Set([
   path.normalize("src/components/common/ResourceCodeViewer.tsx"),
+  path.normalize("src/components/common/SkillCodeViewer.tsx"),
 ]);
 
 for (const file of sourceFiles) {

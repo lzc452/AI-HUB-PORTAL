@@ -1,6 +1,21 @@
 import { apiFetch, mapPortalResource, mapPortalResourceDetail, portalMetadata, queryString, useFixtures } from "@/apis/common";
-import { fixtureDetail, fixturePackages, fixtureSkillPage } from "@/apis/fixtures";
-import type { ListQuery, PageResult, PortalResourceItemDto, SkillDetail, SkillPackageDetail, SkillPackageDetailDto, SkillPackageDto, SkillPackageSummary, SkillPage, SkillSummary } from "@/types";
+import { fixtureDetail, fixturePackages, fixtureSkillFilePreview, fixtureSkillFiles, fixtureSkillPage } from "@/apis/fixtures";
+import type {
+  ListQuery,
+  PageResult,
+  PortalResourceItemDto,
+  PortalSkillFileItemDto,
+  PortalSkillFilePreviewDto,
+  SkillDetail,
+  SkillFileItem,
+  SkillFilePreview,
+  SkillPackageDetail,
+  SkillPackageDetailDto,
+  SkillPackageDto,
+  SkillPackageSummary,
+  SkillPage,
+  SkillSummary,
+} from "@/types";
 
 function mapSkillSummary(item: PortalResourceItemDto): SkillSummary {
   const metadata = portalMetadata(item.metadata);
@@ -54,5 +69,54 @@ export async function getSkillPackage(packageSlug: string): Promise<SkillPackage
       owner: { employeeId: skill.ownerEmployeeId, displayName: skill.ownerName },
       href: `/skills/${encodeURIComponent(skill.ownerEmployeeId)}/${encodeURIComponent(skill.skillSlug)}`,
     })),
+  };
+}
+
+function mapSkillFileItem(dto: PortalSkillFileItemDto): SkillFileItem {
+  return {
+    fileId: dto.fileId,
+    path: dto.path,
+    sizeBytes: dto.sizeBytes,
+    sha256: dto.sha256,
+    mimeType: dto.mimeType,
+    scanStatus: dto.scanStatus,
+    version: dto.version,
+  };
+}
+
+/** 技能文件清单：表内只有扁平文件名，不做目录分组；空树返回空数组。 */
+export async function listSkillFiles(
+  ownerEmployeeId: string,
+  slug: string,
+  version?: string,
+): Promise<SkillFileItem[]> {
+  if (useFixtures) return fixtureSkillFiles(slug);
+  const result = await apiFetch<{ items: PortalSkillFileItemDto[]; total: number }>(
+    `/internal/portal/skills/${encodeURIComponent(ownerEmployeeId)}/${encodeURIComponent(slug)}/files${queryString({ version })}`,
+    {},
+    { allowAnonymousRetry: true },
+  );
+  return result.items.map(mapSkillFileItem);
+}
+
+/** 单文件预览：二进制 / 扫描未通过 / 超限时 `content` 为 null，不回外流。 */
+export async function getSkillFilePreview(
+  ownerEmployeeId: string,
+  slug: string,
+  path: string,
+  version?: string,
+): Promise<SkillFilePreview> {
+  if (useFixtures) return fixtureSkillFilePreview(slug, path);
+  const dto = await apiFetch<PortalSkillFilePreviewDto>(
+    `/internal/portal/skills/${encodeURIComponent(ownerEmployeeId)}/${encodeURIComponent(slug)}/file${queryString({ path, version })}`,
+    {},
+    { allowAnonymousRetry: true },
+  );
+  return {
+    ...mapSkillFileItem(dto),
+    language: dto.language,
+    binary: dto.binary,
+    truncated: dto.truncated,
+    content: dto.content,
   };
 }

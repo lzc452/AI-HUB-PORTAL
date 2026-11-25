@@ -345,6 +345,12 @@ export const copy = {
     copy: "复制",
     copied: "已复制",
     selectFile: "请选择一个文件查看内容",
+    filesEmpty: "暂无可预览的文件",
+    binary: "二进制文件，不提供在线预览",
+    unavailable: "该文件暂不可预览",
+    truncated: "内容已截断",
+    sha256Label: "SHA-256",
+    sizeSuffix: "B",
   },
   detail: {
     favoriteAdded: "已加入收藏",

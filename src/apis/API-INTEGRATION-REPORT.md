@@ -113,7 +113,14 @@
 - `GET /api/v1/skills/<slug>/starred?namespace=`：本机无独立 starred 读端点；收藏态以详情 DTO `isFavorited` 为准，不发二次收藏探测。
 - 下载量、独立评分无列证据：缺省保持 `undefined` / 不渲染，不把收藏计数冒充评分或下载量。
 
-### 4.2 后端支持契约门禁（已满足，前端不越界实现）
+### 4.2 技能文件树清单与单文件预览（T-P3-020 已接线）
+
+- `GET /internal/portal/skills/:ownerEmployeeId/:slug/files?version=`：清单 `{ items, total }`，条目投影 `fileId / path / sizeBytes / sha256 / mimeType / scanStatus / version`；表内无目录层级列，前端按扁平文件名展示，不虚构目录分组。
+- `GET /internal/portal/skills/:ownerEmployeeId/:slug/file?path=&version=`：预览追加 `language / binary / truncated / content`；二进制、扫描未通过（pending/failed）或 256 KiB 超限截断时 `content = null`，不进语法高亮、不回外流。
+- 非法路径归 400、不存在或不可见归 404，均进入错误态；匿名 401 按公开读链路重试一次，仍失败落错误态，不弹登录弹窗。
+- 未实现：目录层级展开、302 签名 URL / 下载跳转、sha256 完整性校验结论、其余文件类型预览；下载与唤起协议不补。
+
+### 4.3 后端支持契约门禁（已满足，前端不越界实现）
 
 - handoff v1.2 已提供同源 Portal 资产上传四段式接口；前端统一发送 `application/octet-stream` raw bytes，服务端在上传内容路由兼容真实文件 MIME；前端不暴露底层存储键，也不把文件名当作 `assetId`。
 - handoff v1.2 已提供应用草稿读取接口；前端以 `resourceId/applicationId` 作为稳定身份，刷新时回读完整草稿。
