@@ -3,11 +3,12 @@ import { CheckCircle2, Download, ExternalLink, File, Heart, ImagePlus, MessageCi
 import { FormEvent, useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { toast } from "sonner";
-import type { AppDetail, McpDetail, PluginDetail, PortalCommentSort, ResourceDetail, SkillDetail } from "@/types";
-import { useCreateComment, useFavoriteMutation, useRequireLogin, useResourceComments } from "@/hooks";
+import type { AppDetail, McpDetail, PluginDetail, PortalCommentSort, ResourceDetail, ResourceVersion, SkillDetail } from "@/types";
+import { useCreateComment, useFavoriteMutation, useRequireLogin, useResourceComments, useResourceVersions } from "@/hooks";
 import { formatCompactNumber, formatDate, initials, resourceLabel } from "@/utils";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
 import { Textarea } from "@/components/ui/textarea";
 import { Tabs } from "@/components/ui/tabs";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
@@ -91,9 +92,81 @@ function Overview({ detail }: { detail: ResourceDetail }) {
   return <article className="space-y-8 text-[15px] leading-relaxed text-muted-foreground"><span className="text-xs font-semibold uppercase tracking-[0.08em] text-muted-foreground">{copy.detail.overviewEyebrow}</span><MarkdownContent markdown={detail.overview} /><div><h3 className="mb-4 text-2xl font-semibold tracking-tight text-foreground">{copy.detail.capabilityTags}</h3><div className="grid grid-cols-2 gap-3 max-md:grid-cols-1">{detail.tags.map((tag) => <div className="flex flex-col gap-2 rounded-xl border border-border p-4" key={tag}><strong className="text-sm text-foreground">{tag}</strong></div>)}</div></div></article>;
 }
 
+/** 版本历史时间线：仅 skill/plugin/mcp 拉取；app 走草稿/审核域，不调用本端点。 */
+function VersionTimeline({ items }: { items: ResourceVersion[] }) {
+  return (
+    <div className="space-y-3">
+      {items.map((item) => {
+        const scan = securityState[item.scanStatus];
+        return (
+          <article key={item.versionId} className="rounded-xl border border-border p-4">
+            <div className="flex flex-wrap items-center gap-2">
+              <strong className="text-foreground">v{item.version}</strong>
+              {item.isCurrent && (
+                <Badge variant="outline" className="rounded-full text-[11px] font-semibold">
+                  {copy.detail.currentVersion}
+                </Badge>
+              )}
+              <span className={`inline-flex items-center gap-1 text-xs font-semibold ${scan.tone}`}>
+                {scan.label}
+              </span>
+              <time className="ml-auto text-xs text-muted-foreground">{formatDate(item.createdAt)}</time>
+            </div>
+            <p className="m-0 mt-2 text-sm">
+              {item.changelog || copy.detail.versionChangelogEmpty}
+            </p>
+          </article>
+        );
+      })}
+    </div>
+  );
+}
+
 function Versions({ detail }: { detail: ResourceDetail }) {
   const rootFiles = detail.files ?? [];
-  return <div className="space-y-4 text-muted-foreground"><h2 className="m-0 text-2xl font-semibold tracking-tight text-foreground">{copy.detail.versionsTitle}</h2><Card className="flex-row items-center justify-between gap-4 p-4 shadow-none"><div className="flex flex-col gap-1"><strong className="text-foreground">{detail.version ? `v${detail.version}` : copy.detail.versionUnknown}</strong><span className="text-xs">{interpolate(copy.detail.currentStableWithDate, { date: formatDate(detail.updatedAt) })}</span></div><StatusBadge status={detail.status} /></Card>{rootFiles.map((file) => <div className="flex items-center gap-3 border-b border-border py-3 text-sm" key={file.path}><File size={17} /><span className="text-foreground">{file.name}</span><small className="ml-auto">{file.type === "directory" ? `${file.children?.length ?? 0} 项` : `${file.size ?? 0} B`}</small></div>)}<p className="m-0 text-xs">{copy.detail.versionAssetsNote}</p></div>;
+  const versions = useResourceVersions(detail.type, detail.id);
+  const isNative = detail.type !== "app";
+  return (
+    <div className="space-y-4 text-muted-foreground">
+      <h2 className="m-0 text-2xl font-semibold tracking-tight text-foreground">
+        {copy.detail.versionsTitle}
+      </h2>
+      <Card className="flex-row items-center justify-between gap-4 p-4 shadow-none">
+        <div className="flex flex-col gap-1">
+          <strong className="text-foreground">
+            {detail.version ? `v${detail.version}` : copy.detail.versionUnknown}
+          </strong>
+          <span className="text-xs">
+            {interpolate(copy.detail.currentStableWithDate, { date: formatDate(detail.updatedAt) })}
+          </span>
+        </div>
+        <StatusBadge status={detail.status} />
+      </Card>
+      {isNative &&
+        (versions.isPending ? (
+          <LoadingState />
+        ) : versions.isError ? (
+          <ErrorState retry={() => void versions.refetch()} />
+        ) : !versions.data?.length ? (
+          <EmptyState
+            title={copy.detail.versionsEmpty}
+            description={copy.detail.versionsEmptyDescription}
+          />
+        ) : (
+          <VersionTimeline items={versions.data} />
+        ))}
+      {rootFiles.map((file) => (
+        <div className="flex items-center gap-3 border-b border-border py-3 text-sm" key={file.path}>
+          <File size={17} />
+          <span className="text-foreground">{file.name}</span>
+          <small className="ml-auto">
+            {file.type === "directory" ? `${file.children?.length ?? 0} 项` : `${file.size ?? 0} B`}
+          </small>
+        </div>
+      ))}
+      <p className="m-0 text-xs">{copy.detail.versionAssetsNote}</p>
+    </div>
+  );
 }
 
 function Install({ detail }: { detail: ResourceDetail }) {

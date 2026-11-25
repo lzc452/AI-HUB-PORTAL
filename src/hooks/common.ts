@@ -1,6 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useSearchParams } from "react-router-dom";
-import { createResourceComment, favoriteResource, getCurrentActor, getHome, listResourceComments, logout } from "@/apis";
+import { createResourceComment, favoriteResource, getCurrentActor, getHome, listResourceComments, listResourceVersions, logout } from "@/apis";
 import { parseListQueryParams } from "@/schemas";
 import type { ListQuery, PortalCommentSort, ResourceDetail, ResourceType } from "@/types";
 
@@ -8,6 +8,7 @@ export const commonKeys = {
   actor: ["portal", "common", "actor"] as const,
   home: ["portal", "common", "home"] as const,
   comments: (type: ResourceType, id: string, sort?: string) => ["portal", "common", "comments", type, id, sort ?? "default"] as const,
+  versions: (type: ResourceType, id: string) => ["portal", "common", "versions", type, id] as const,
 };
 
 export function useCurrentActor() {
@@ -50,6 +51,16 @@ export function useResourceComments(type: ResourceType, id: string, sort?: Porta
     queryKey: commonKeys.comments(type, id, sort),
     queryFn: () => listResourceComments(type, id, sort),
     enabled: Boolean(id),
+    retry: false,
+  });
+}
+
+/** 版本历史仅 skill/plugin/mcp 接入；app 走草稿/审核域，不调用本端点。 */
+export function useResourceVersions(type: ResourceType, id: string) {
+  return useQuery({
+    queryKey: commonKeys.versions(type, id),
+    queryFn: () => listResourceVersions(type, id),
+    enabled: Boolean(id) && type !== "app",
     retry: false,
   });
 }

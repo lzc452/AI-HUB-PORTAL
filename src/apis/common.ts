@@ -1,7 +1,7 @@
 import { fallbacks } from "@/apis/static-data";
 import { fixtureComments, fixtureHome } from "@/apis/fixtures";
 import { SESSION_INVALID_EVENT, UNAUTHORIZED_EVENT } from "@/apis/session";
-import type { ApiIssue, ApiProblem, ContentPageDto, DepartmentDto, EmployeeSummary, HomePayload, PortalCommentAuthorDto, PortalCommentItemDto, PortalCommentSort, PortalResourceItemDto, ResourceComment, ResourceDetail, ResourceFileNode, ResourceSummary, ResourceType, SessionActor, SkillPackageDto } from "@/types";
+import type { ApiIssue, ApiProblem, ContentPageDto, DepartmentDto, EmployeeSummary, HomePayload, PortalCommentAuthorDto, PortalCommentItemDto, PortalCommentSort, PortalResourceItemDto, PortalResourceVersionItemDto, ResourceComment, ResourceDetail, ResourceFileNode, ResourceSummary, ResourceType, ResourceVersion, SessionActor, SkillPackageDto } from "@/types";
 
 export const useFixtures = import.meta.env.DEV && import.meta.env.VITE_PORTAL_USE_FIXTURES === "true";
 
@@ -281,4 +281,29 @@ export async function listResourceComments(
 export async function createResourceComment(resourceType: ResourceType, resourceId: string, body: string, parentCommentId: string | null): Promise<ResourceComment> {
   if (useFixtures) return { commentId: crypto.randomUUID(), body, parentCommentId, createdAt: new Date().toISOString(), author: { employeeId: "DEMO-EMPLOYEE", displayName: "林知行", avatarUrl: null, departmentName: null }, replies: [] };
   return mapPortalComment(await apiFetch<PortalCommentItemDto>(`/internal/portal/${resourceType}/${resourceId}/comments`, { method: "POST", body: JSON.stringify({ body, parentCommentId }) }));
+}
+
+function mapResourceVersion(dto: PortalResourceVersionItemDto): ResourceVersion {
+  return {
+    versionId: dto.versionId,
+    version: dto.version,
+    changelog: dto.changelog ?? "",
+    createdAt: dto.createdAt,
+    isCurrent: dto.isCurrent,
+    scanStatus: dto.scanStatus,
+  };
+}
+
+/** native 资源版本历史：skill/plugin/mcp 公开只读；app 不接入本端点。 */
+export async function listResourceVersions(
+  resourceType: ResourceType,
+  resourceId: string,
+): Promise<ResourceVersion[]> {
+  if (useFixtures) return [];
+  const items = await apiFetch<PortalResourceVersionItemDto[]>(
+    `/internal/portal/${resourceType}/${resourceId}/versions`,
+    {},
+    { allowAnonymousRetry: true },
+  );
+  return items.map(mapResourceVersion);
 }

@@ -141,6 +141,26 @@ export interface SkillFilePreview extends SkillFileItem {
   content: string | null;
 }
 
+/** 服务端 native 资源版本历史条目（skill/plugin/mcp 版本表投影）。 */
+export interface PortalResourceVersionItemDto {
+  versionId: string;
+  version: string;
+  changelog: string;
+  createdAt: string;
+  isCurrent: boolean;
+  scanStatus: "pending" | "passed" | "failed";
+}
+
+/** 前端版本历史时间线条目，字段名与后端投影一一对应。 */
+export interface ResourceVersion {
+  versionId: string;
+  version: string;
+  changelog: string;
+  createdAt: string;
+  isCurrent: boolean;
+  scanStatus: "pending" | "passed" | "failed";
+}
+
 export interface ResourceComment {
   commentId: string;
   body: string;
