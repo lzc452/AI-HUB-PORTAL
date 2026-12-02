@@ -1,6 +1,16 @@
-import { apiFetch, mapPortalResource, mapPortalResourceDetail, portalMetadata, queryString, useFixtures } from "@/apis/common";
+import { apiFetch, fetchResourceList, mapPortalResource, mapPortalResourceDetail, portalMetadata, useFixtures } from "@/apis/common";
 import { fixtureDetail, fixtureMcpPage, fixturePluginPage } from "@/apis/fixtures";
-import type { ListQuery, McpDetail, McpPage, McpSummary, PageResult, PluginDetail, PluginPage, PluginSummary, PortalResourceItemDto } from "@/types";
+import type { ListQuery, McpDetail, McpPage, McpSummary, PluginDetail, PluginPage, PluginSummary, PortalResourceItemDto } from "@/types";
+
+/** MCP 工具条目（McpDetail.tools 的元素形状）。 */
+type McpToolInfo = { name: string; description: string };
+
+/** metadata.tools 是 unknown 数组，需逐项校验 name/description 都是字符串才是合法工具。 */
+function isMcpToolInfo(value: unknown): value is McpToolInfo {
+  if (value === null || typeof value !== "object") return false;
+  const record = value as Record<string, unknown>;
+  return typeof record.name === "string" && typeof record.description === "string";
+}
 
 function mapPluginSummary(item: PortalResourceItemDto): PluginSummary {
   // 插件无头像资产关联；行内 metadata 自由键不构造 repositoryUrl / syncStatus 等模型字段。
@@ -17,8 +27,7 @@ function mapMcpSummary(item: PortalResourceItemDto): McpSummary {
 
 export async function listPlugins(query: ListQuery): Promise<PluginPage> {
   if (useFixtures) return fixturePluginPage(query);
-  const result = await apiFetch<PageResult<PortalResourceItemDto>>(`/internal/portal/plugins${queryString({ q: query.q, category: query.category, sortBy: query.sortBy, page: query.page, pageSize: query.pageSize })}`, {}, { allowAnonymousRetry: true });
-  return { ...result, items: result.items.map(mapPluginSummary) };
+  return fetchResourceList("/internal/portal/plugins", query, mapPluginSummary);
 }
 
 export async function getPlugin(userId: string, slug: string): Promise<PluginDetail> {
@@ -42,15 +51,14 @@ export async function getPlugin(userId: string, slug: string): Promise<PluginDet
 
 export async function listMcps(query: ListQuery): Promise<McpPage> {
   if (useFixtures) return fixtureMcpPage(query);
-  const result = await apiFetch<PageResult<PortalResourceItemDto>>(`/internal/portal/mcps${queryString({ q: query.q, category: query.category, sortBy: query.sortBy, page: query.page, pageSize: query.pageSize })}`, {}, { allowAnonymousRetry: true });
-  return { ...result, items: result.items.map(mapMcpSummary) };
+  return fetchResourceList("/internal/portal/mcps", query, mapMcpSummary);
 }
 
 export async function getMcp(slug: string): Promise<McpDetail> {
   if (useFixtures) return fixtureDetail("mcp", slug) as McpDetail;
   const item = await apiFetch<PortalResourceItemDto>(`/internal/portal/mcps/${encodeURIComponent(slug)}`, {}, { allowAnonymousRetry: true });
   const metadata = portalMetadata(item.metadata);
-  const tools = Array.isArray(metadata.tools) ? metadata.tools.filter((value): value is { name: string; description: string } => value !== null && typeof value === "object" && typeof (value as Record<string, unknown>).name === "string" && typeof (value as Record<string, unknown>).description === "string") : [];
+  const tools = Array.isArray(metadata.tools) ? metadata.tools.filter(isMcpToolInfo) : [];
   return {
     ...mapPortalResourceDetail(item),
     ...mapMcpSummary(item),

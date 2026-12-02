@@ -1,13 +1,28 @@
 import { z } from "zod";
 import { resourceTypeSchema } from "@/schemas/common";
 
+/**
+ * Dashboard 评论页的 URL 状态。参数来自 location.search（不可信），
+ * 因此非法枚举/越界分页一律回落到默认值而不是抛错，理由同 schemas/common.ts。
+ */
 export const dashboardCommentsQuerySchema = z.object({
-  view: z.enum(["replies", "mine"]).default("replies"),
-  resourceType: resourceTypeSchema.optional(),
-  sort: z.enum(["latest", "oldest"]).default("latest"),
-  page: z.coerce.number().int().positive().default(1),
-  pageSize: z.coerce.number().int().min(1).max(100).default(20),
+  view: z.enum(["replies", "mine"]).catch("replies"),
+  resourceType: resourceTypeSchema.optional().catch(undefined),
+  sort: z.enum(["latest", "oldest"]).catch("latest"),
+  page: z.coerce.number().int().min(1).catch(1),
+  pageSize: z.coerce.number().int().min(1).max(100).catch(20),
 });
+
+/** 从 URLSearchParams 归一化出评论页查询状态。 */
+export function parseDashboardCommentsParams(params: URLSearchParams) {
+  return dashboardCommentsQuerySchema.parse({
+    view: params.get("view") || undefined,
+    resourceType: params.get("resourceType") || undefined,
+    sort: params.get("sort") || undefined,
+    page: params.get("page") || undefined,
+    pageSize: params.get("pageSize") || undefined,
+  });
+}
 
 export const publishDraftSchema = z.object({
   type: resourceTypeSchema,

@@ -1,0 +1,18 @@
+# 本地 Portal 静态站容器构建（P02 评测用，不推送 GHCR）。
+# 用法（官方 compose 插件 + npipe）：
+#   docker-compose -f compose.local.yaml build portal
+# registry 通过 NPM_CONFIG_REGISTRY 注入 npm 构建阶段，默认 npmmirror。
+services:
+  portal:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        # 本机离线评测使用已缓存的等价基础镜像；生产默认值见 Dockerfile。
+        NODE_IMAGE: ${LOCAL_NODE_IMAGE:-node:24.15.0-bookworm-slim}
+        NGINX_IMAGE: ${LOCAL_NGINX_IMAGE:-nginx:1.29.4-alpine}
+        NPM_CONFIG_REGISTRY: ${NPM_CONFIG_REGISTRY:-https://registry.npmmirror.com}
+    image: ai-hub-portal:local
+    expose:
+      - "80"
+    restart: "no"

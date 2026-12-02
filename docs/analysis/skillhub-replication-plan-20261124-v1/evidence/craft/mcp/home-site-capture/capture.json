@@ -1,0 +1,5410 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "contentinfo": 1,
+      "main": 1,
+      "navigation": 1
+    },
+    "lang": "",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "background_images": [],
+    "fonts": [],
+    "images": [
+      {
+        "alt": "SkillHub",
+        "h": 64,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+        "w": 256
+      },
+      {
+        "alt": "Ebony-Vinyl/dsh-our-free-model 图标",
+        "h": 128,
+        "src": "https://skillhub-1388575217.cos.ap-guangzhou.myqcloud.com/dsh-plugins/avatars/by-hash/d832ba5ba74c2a7b9bdc7f34466220093eaf640d590d53e9c21120796dd98a62.png",
+        "w": 128
+      },
+      {
+        "alt": "alchaincyf/nuwa-skill 图标",
+        "h": 128,
+        "src": "https://skillhub-1388575217.cos.ap-guangzhou.myqcloud.com/dsh-plugins/avatars/by-hash/07fbdac4c7ad50f00e7b4d1dfa0b0ea91cb0771d298b2e116733d8a6a6dff6b0.jpg",
+        "w": 128
+      },
+      {
+        "alt": "alchaincyf/huashu-design 图标",
+        "h": 128,
+        "src": "https://skillhub-1388575217.cos.ap-guangzhou.myqcloud.com/dsh-plugins/avatars/by-hash/07fbdac4c7ad50f00e7b4d1dfa0b0ea91cb0771d298b2e116733d8a6a6dff6b0.jpg",
+        "w": 128
+      },
+      {
+        "alt": "",
+        "h": 82,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/usage-chart.a3468698.svg",
+        "w": 164
+      },
+      {
+        "alt": "",
+        "h": 82,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/revenue-chart.cefaa0ab.svg",
+        "w": 194
+      },
+      {
+        "alt": "",
+        "h": 554,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-bg.cf328e2b.png",
+        "w": 1030
+      },
+      {
+        "alt": "携程",
+        "h": 64,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-ctrip.f2d47c6d.png",
+        "w": 133
+      },
+      {
+        "alt": "瑞幸咖啡",
+        "h": 64,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-luckin.7c851066.png",
+        "w": 204
+      },
+      {
+        "alt": "腾讯",
+        "h": 64,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-tencent.f9d0943e.png",
+        "w": 200
+      },
+      {
+        "alt": "国泰海通",
+        "h": 64,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-guotai.04fe90c1.png",
+        "w": 172
+      },
+      {
+        "alt": "",
+        "h": 64,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-ctrip.f2d47c6d.png",
+        "w": 133
+      },
+      {
+        "alt": "",
+        "h": 64,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-luckin.7c851066.png",
+        "w": 204
+      },
+      {
+        "alt": "",
+        "h": 64,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-tencent.f9d0943e.png",
+        "w": 200
+      },
+      {
+        "alt": "",
+        "h": 64,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-guotai.04fe90c1.png",
+        "w": 172
+      },
+      {
+        "alt": "",
+        "h": 554,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-bg.cf328e2b.png",
+        "w": 1030
+      },
+      {
+        "alt": "携程",
+        "h": 64,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-ctrip.f2d47c6d.png",
+        "w": 133
+      },
+      {
+        "alt": "瑞幸咖啡",
+        "h": 64,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-luckin.7c851066.png",
+        "w": 204
+      },
+      {
+        "alt": "腾讯",
+        "h": 64,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-tencent.f9d0943e.png",
+        "w": 200
+      },
+      {
+        "alt": "国泰海通",
+        "h": 64,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-guotai.04fe90c1.png",
+        "w": 172
+      },
+      {
+        "alt": "",
+        "h": 64,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-ctrip.f2d47c6d.png",
+        "w": 133
+      },
+      {
+        "alt": "",
+        "h": 64,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-luckin.7c851066.png",
+        "w": 204
+      },
+      {
+        "alt": "",
+        "h": 64,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-tencent.f9d0943e.png",
+        "w": 200
+      },
+      {
+        "alt": "",
+        "h": 64,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-guotai.04fe90c1.png",
+        "w": 172
+      },
+      {
+        "alt": "",
+        "h": 736,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/top1-bg.d7dfc6ea.png",
+        "w": 691
+      },
+      {
+        "alt": "培训工坊 图标",
+        "h": 96,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/401a454b-4b16-4aee-a18c-4e3467ca48f1.png",
+        "w": 96
+      },
+      {
+        "alt": "培训工坊 图标",
+        "h": 96,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/401a454b-4b16-4aee-a18c-4e3467ca48f1.png",
+        "w": 96
+      },
+      {
+        "alt": "全国电子印章互认平台 图标",
+        "h": 1024,
+        "src": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/825470/1e6ceba2d62840d6b3b8466d3432ba56.png",
+        "w": 1024
+      },
+      {
+        "alt": "文章去AI味工具 图标",
+        "h": 96,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/81015f94-5620-494e-bbd6-ac3268e7ccd3.png",
+        "w": 96
+      },
+      {
+        "alt": "多引擎搜索 图标",
+        "h": 64,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+        "w": 256
+      },
+      {
+        "alt": "全网搜索 图标",
+        "h": 512,
+        "src": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/791758/9b408cdd91cb414bbc1b1ea55bdb30e2.png",
+        "w": 512
+      },
+      {
+        "alt": "ima-skills 图标",
+        "h": 96,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a78375f1-773e-4817-b4f3-0557b6afd777.png",
+        "w": 96
+      },
+      {
+        "alt": "编程专家.Skill 图标",
+        "h": 96,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a00e31c7-8d6a-4e65-84fc-16a177f95674.png",
+        "w": 96
+      },
+      {
+        "alt": "flm-expert 图标",
+        "h": 96,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a4e49550-e527-4406-b761-c4f2e607b757.png",
+        "w": 96
+      },
+      {
+        "alt": "DeepSeek Harness 中的 Plugin 广场，展示搜索、分类、详情与安装入口",
+        "h": 1110,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/harness-plugin-market.f20448b7.jpg",
+        "w": 1800
+      },
+      {
+        "alt": "dsh-market/dsh-market 图标",
+        "h": 128,
+        "src": "https://skillhub-1388575217.cos.ap-guangzhou.myqcloud.com/dsh-plugins/avatars/by-hash/dd20393589626bce4cca6be099289788ae0682894c76d0cc0624730c715520ed.png",
+        "w": 128
+      },
+      {
+        "alt": "实名认证后发布",
+        "h": 534,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/8f935465-27eb-4318-88c7-78b9053ac647.png",
+        "w": 880
+      },
+      {
+        "alt": "安全与内容审核",
+        "h": 534,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/3dfa01c6-a55b-4ecb-9bcc-97b815a658d9.png",
+        "w": 880
+      },
+      {
+        "alt": "强制安全准入",
+        "h": 534,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/8cc8683a-37b8-469d-a14c-7945c1778fca.png",
+        "w": 880
+      },
+      {
+        "alt": "多种发布方式",
+        "h": 534,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/b835e70f-096f-4bc4-a336-50fb55138e34.png",
+        "w": 880
+      },
+      {
+        "alt": "实名认证界面",
+        "h": 534,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/8f935465-27eb-4318-88c7-78b9053ac647.png",
+        "w": 880
+      },
+      {
+        "alt": "安全与内容审核",
+        "h": 534,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/3dfa01c6-a55b-4ecb-9bcc-97b815a658d9.png",
+        "w": 880
+      },
+      {
+        "alt": "Skill 强制安全准入",
+        "h": 534,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/8cc8683a-37b8-469d-a14c-7945c1778fca.png",
+        "w": 880
+      },
+      {
+        "alt": "网页发布",
+        "h": 534,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/b835e70f-096f-4bc4-a336-50fb55138e34.png",
+        "w": 880
+      },
+      {
+        "alt": "",
+        "h": 518,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-pay-lines.9dc07180.svg",
+        "w": 1080
+      },
+      {
+        "alt": "企业服务发布与调用收益界面",
+        "h": 972,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-pay-visual-2x.4e654278.png",
+        "w": 1440
+      },
+      {
+        "alt": "",
+        "h": 60,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/tiezhi.01dbc5c1.svg",
+        "w": 88
+      },
+      {
+        "alt": "SkillHub",
+        "h": 455,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/skillhub-logo-wordmark-cropped.83ead68b.png",
+        "w": 2716
+      },
+      {
+        "alt": "SkillHub 官方公众号关注二维码",
+        "h": 160,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/official-account-qr.80128f9e.png",
+        "w": 160
+      },
+      {
+        "alt": "SkillHub 官方交流群入群二维码",
+        "h": 396,
+        "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/75df8e21-0608-4127-b16b-2b980000ae0c.png",
+        "w": 396
+      }
+    ],
+    "inline_scripts": 6,
+    "requests": [
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/skill-hub.h4tlu3dh.css"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/main/scripts/release/common/vendors/babel/polyfill.6.26.min.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/skill-hub.mt5ocsdm.js"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://tam.cdn-go.cn/aegis-sdk/1.43.7/aegis.min.js"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://oth.str.beacon.qq.com/trpc.beacon.configserver.BeaconConfigService/QueryConfig"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://otheve.beacon.qq.com/analytics/v2_upload"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://otheve.beacon.qq.com/analytics/v2_upload"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://otheve.beacon.qq.com/analytics/v2_upload"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://oth.str.beacon.qq.com/trpc.beacon.configserver.BeaconConfigService/QueryConfig"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://otheve.beacon.qq.com/analytics/v2_upload"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://otheve.beacon.qq.com/analytics/v2_upload"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://api.skillhub.cn/api/skills"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://api.skillhub.cn/api/v1/showcase/trending"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/featured"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-r64ixwde"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-1p7vfy73"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-yvge8exz"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-qm8l8iwu"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://api.skillhub.cn/api/skills"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://api.skillhub.cn/api/skills"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://api.skillhub.cn/api/skills"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://api.skillhub.cn/api/v1/enterprises"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://api.skillhub.cn/api/v1/plugins"
+      },
+      {
+        "bytes": 8206,
+        "type": "fetch",
+        "url": "https://www.skillhub.cn/ajax/rainbow"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://api.skillhub.cn/api/v1/auth/me"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://api.skillhub.cn/api/v1/categories"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://api.skillhub.cn/api/skills"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/usage-chart.a3468698.svg"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/revenue-chart.cefaa0ab.svg"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-bg.cf328e2b.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-ctrip.f2d47c6d.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-luckin.7c851066.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-guotai.04fe90c1.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-tencent.f9d0943e.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/8f935465-27eb-4318-88c7-78b9053ac647.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/3dfa01c6-a55b-4ecb-9bcc-97b815a658d9.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/8cc8683a-37b8-469d-a14c-7945c1778fca.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/b835e70f-096f-4bc4-a336-50fb55138e34.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-pay-lines.9dc07180.svg"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-pay-visual-2x.4e654278.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/tiezhi.01dbc5c1.svg"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/skillhub-logo-wordmark-cropped.83ead68b.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/harness-plugin-market.f20448b7.jpg"
+      },
+      {
+        "bytes": 300,
+        "type": "xmlhttprequest",
+        "url": "https://rumt-zh.com/collect/pv"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://skillhub-1388575217.cos.ap-guangzhou.myqcloud.com/dsh-plugins/avatars/by-hash/d832ba5ba74c2a7b9bdc7f34466220093eaf640d590d53e9c21120796dd98a62.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://skillhub-1388575217.cos.ap-guangzhou.myqcloud.com/dsh-plugins/avatars/by-hash/07fbdac4c7ad50f00e7b4d1dfa0b0ea91cb0771d298b2e116733d8a6a6dff6b0.jpg"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://skillhub-1388575217.cos.ap-guangzhou.myqcloud.com/dsh-plugins/avatars/by-hash/dd20393589626bce4cca6be099289788ae0682894c76d0cc0624730c715520ed.png"
+      },
+      {
+        "bytes": 371,
+        "type": "xmlhttprequest",
+        "url": "https://rumt-zh.com/collect/whitelist"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/top1-bg.d7dfc6ea.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/401a454b-4b16-4aee-a18c-4e3467ca48f1.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/81015f94-5620-494e-bbd6-ac3268e7ccd3.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/791758/9b408cdd91cb414bbc1b1ea55bdb30e2.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/825470/1e6ceba2d62840d6b3b8466d3432ba56.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a78375f1-773e-4817-b4f3-0557b6afd777.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a4e49550-e527-4406-b761-c4f2e607b757.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a00e31c7-8d6a-4e65-84fc-16a177f95674.png"
+      },
+      {
+        "bytes": 0,
+        "type": "fetch",
+        "url": "https://otheve.beacon.qq.com/analytics/v2_upload"
+      },
+      {
+        "bytes": 0,
+        "type": "other",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/2e166ec6-6f47-4c6d-9915-3f0d75192b56.png"
+      },
+      {
+        "bytes": 300,
+        "type": "xmlhttprequest",
+        "url": "https://rumt-zh.com/speed"
+      },
+      {
+        "bytes": 300,
+        "type": "xmlhttprequest",
+        "url": "https://rumt-zh.com/speed/performance"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-bg.cf328e2b.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-ctrip.f2d47c6d.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-luckin.7c851066.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-tencent.f9d0943e.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-guotai.04fe90c1.png"
+      },
+      {
+        "bytes": 300,
+        "type": "xmlhttprequest",
+        "url": "https://rumt-zh.com/speed"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/75df8e21-0608-4127-b16b-2b980000ae0c.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/official-account-qr.80128f9e.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/8f935465-27eb-4318-88c7-78b9053ac647.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/3dfa01c6-a55b-4ecb-9bcc-97b815a658d9.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/b835e70f-096f-4bc4-a336-50fb55138e34.png"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/8cc8683a-37b8-469d-a14c-7945c1778fca.png"
+      }
+    ],
+    "scripts": [
+      "https://tam.cdn-go.cn/aegis-sdk/1.43.7/aegis.min.js",
+      "https://cloudcache.tencent-cloud.com/qcloud/main/scripts/release/common/vendors/babel/polyfill.6.26.min.js?max_age=31536000",
+      "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/skill-hub.mt5ocsdm.js?max_age=31536000"
+    ],
+    "stylesheets": [
+      "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/skill-hub.h4tlu3dh.css?max_age=31536000"
+    ]
+  },
+  "breakpoints": [
+    {
+      "count": 1,
+      "px": 600,
+      "query": "max-width 600px"
+    }
+  ],
+  "design": {
+    "backgrounds": [
+      {
+        "count": 17,
+        "value": "#ffffff"
+      },
+      {
+        "count": 9,
+        "value": "#f5f5f5"
+      },
+      {
+        "count": 5,
+        "value": "#f2f2f2"
+      },
+      {
+        "count": 4,
+        "value": "#000000"
+      },
+      {
+        "count": 3,
+        "value": "#202020"
+      },
+      {
+        "count": 3,
+        "value": "#00000033"
+      },
+      {
+        "count": 2,
+        "value": "#ffffffb2"
+      },
+      {
+        "count": 2,
+        "value": "#00000026"
+      },
+      {
+        "count": 1,
+        "value": "#ffffffbd"
+      },
+      {
+        "count": 1,
+        "value": "#3359ff14"
+      },
+      {
+        "count": 1,
+        "value": "#f2f3f5"
+      },
+      {
+        "count": 1,
+        "value": "#00000008"
+      },
+      {
+        "count": 1,
+        "value": "#0000000f"
+      },
+      {
+        "count": 1,
+        "value": "#e6e9ef"
+      },
+      {
+        "count": 1,
+        "value": "#111111"
+      },
+      {
+        "count": 1,
+        "value": "#eef0f2"
+      }
+    ],
+    "css_variables": {},
+    "font_faces": [
+      {
+        "family": "Literata",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Literata",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Literata",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Literata",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Literata",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Literata",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Literata",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "ChuangJiHei",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "BoHeHaiYan",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 46,
+        "value": "14px"
+      },
+      {
+        "count": 39,
+        "value": "12px"
+      },
+      {
+        "count": 24,
+        "value": "20px"
+      },
+      {
+        "count": 22,
+        "value": "56px"
+      },
+      {
+        "count": 15,
+        "value": "15px"
+      },
+      {
+        "count": 10,
+        "value": "16px"
+      },
+      {
+        "count": 9,
+        "value": "24px"
+      },
+      {
+        "count": 7,
+        "value": "13px"
+      },
+      {
+        "count": 7,
+        "value": "11px"
+      },
+      {
+        "count": 5,
+        "value": "9px"
+      },
+      {
+        "count": 5,
+        "value": "10px"
+      },
+      {
+        "count": 4,
+        "value": "36px"
+      },
+      {
+        "count": 3,
+        "value": "40px"
+      },
+      {
+        "count": 2,
+        "value": "46px"
+      },
+      {
+        "count": 2,
+        "value": "13.974px"
+      },
+      {
+        "count": 1,
+        "value": "8px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 103,
+        "value": "400"
+      },
+      {
+        "count": 87,
+        "value": "500"
+      },
+      {
+        "count": 16,
+        "value": "600"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 164,
+        "value": "\"Plus Jakarta Sans\", -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"PingFang SC\", sans-serif"
+      },
+      {
+        "count": 22,
+        "value": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      },
+      {
+        "count": 14,
+        "value": "Outfit, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"PingFang SC\", sans-serif"
+      },
+      {
+        "count": 4,
+        "value": "\"PingFang SC\", -apple-system, BlinkMacSystemFont, \"Microsoft YaHei\", \"Segoe UI\", sans-serif"
+      },
+      {
+        "count": 2,
+        "value": "\"PingFang SC\", -apple-system, BlinkMacSystemFont, sans-serif"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 3,
+        "value": "1280px"
+      },
+      {
+        "count": 1,
+        "value": "1100px"
+      },
+      {
+        "count": 1,
+        "value": "820px"
+      },
+      {
+        "count": 1,
+        "value": "605px"
+      },
+      {
+        "count": 1,
+        "value": "460px"
+      },
+      {
+        "count": 1,
+        "value": "440px"
+      },
+      {
+        "count": 1,
+        "value": "1277px"
+      },
+      {
+        "count": 1,
+        "value": "559px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 25,
+        "value": "9999px"
+      },
+      {
+        "count": 15,
+        "value": "12px"
+      },
+      {
+        "count": 9,
+        "value": "20px"
+      },
+      {
+        "count": 9,
+        "value": "8px"
+      },
+      {
+        "count": 6,
+        "value": "4px"
+      },
+      {
+        "count": 5,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "7px"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "100px"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 3,
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.03) 0px 12px 20px 0.5px"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.06) 0px 4px 16px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(187, 187, 187, 0.05) 0px 2px 0px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(187, 187, 187, 0.05) 0px 2px 0px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(32, 40, 62, 0.09) 0px 14px 26px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(30, 38, 56, 0.08) 0px 16px 40px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 4px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.08) 0px 1px 3px 0px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 65,
+        "value": "4px"
+      },
+      {
+        "count": 54,
+        "value": "12px"
+      },
+      {
+        "count": 44,
+        "value": "20px"
+      },
+      {
+        "count": 43,
+        "value": "16px"
+      },
+      {
+        "count": 31,
+        "value": "6px"
+      },
+      {
+        "count": 30,
+        "value": "8px"
+      },
+      {
+        "count": 26,
+        "value": "24px"
+      },
+      {
+        "count": 24,
+        "value": "32px"
+      },
+      {
+        "count": 22,
+        "value": "10px"
+      },
+      {
+        "count": 14,
+        "value": "80px"
+      },
+      {
+        "count": 12,
+        "value": "2px"
+      },
+      {
+        "count": 11,
+        "value": "40px"
+      },
+      {
+        "count": 6,
+        "value": "64px"
+      },
+      {
+        "count": 4,
+        "value": "150px"
+      },
+      {
+        "count": 4,
+        "value": "3px"
+      },
+      {
+        "count": 4,
+        "value": "60px"
+      },
+      {
+        "count": 3,
+        "value": "5px"
+      },
+      {
+        "count": 3,
+        "value": "28px"
+      },
+      {
+        "count": 3,
+        "value": "120px"
+      },
+      {
+        "count": 3,
+        "value": "36px"
+      },
+      {
+        "count": 2,
+        "value": "-1px"
+      },
+      {
+        "count": 2,
+        "value": "4.4625px"
+      },
+      {
+        "count": 2,
+        "value": "10.2px"
+      },
+      {
+        "count": 2,
+        "value": "7.9815px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 64,
+        "value": "#000000"
+      },
+      {
+        "count": 29,
+        "value": "#00000099"
+      },
+      {
+        "count": 25,
+        "value": "#00000080"
+      },
+      {
+        "count": 16,
+        "value": "#00000059"
+      },
+      {
+        "count": 11,
+        "value": "#ffffff"
+      },
+      {
+        "count": 11,
+        "value": "#00000073"
+      },
+      {
+        "count": 10,
+        "value": "#00000066"
+      },
+      {
+        "count": 8,
+        "value": "#000000e6"
+      },
+      {
+        "count": 8,
+        "value": "#00000040"
+      },
+      {
+        "count": 7,
+        "value": "#ffffff99"
+      },
+      {
+        "count": 3,
+        "value": "#1c1c1e"
+      },
+      {
+        "count": 3,
+        "value": "#0000008c"
+      },
+      {
+        "count": 1,
+        "value": "#1f2c8f"
+      },
+      {
+        "count": 1,
+        "value": "#3a3a3c"
+      },
+      {
+        "count": 1,
+        "value": "#0000007a"
+      },
+      {
+        "count": 1,
+        "value": "#000000b3"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "让 你 的 A I 装 上 S k i l l H u b ， 解 锁 更 多 能 力"
+    },
+    {
+      "level": 2,
+      "text": "发现当下值得使用的 Skill"
+    },
+    {
+      "level": 2,
+      "text": "DeepSeek Harness Plugin 广场"
+    },
+    {
+      "level": 3,
+      "text": "精选 Plugin"
+    },
+    {
+      "level": 3,
+      "text": "dsh-market/dsh-market"
+    },
+    {
+      "level": 2,
+      "text": "把专业能力，发布成可信的 Skill"
+    },
+    {
+      "level": 2,
+      "text": "把专业能力， 发布成可信的 Skill"
+    },
+    {
+      "level": 2,
+      "text": "企业服务， 按真实调用获得收入"
+    },
+    {
+      "level": 2,
+      "text": "越来越多优质企业，正在接入 SkillHub"
+    },
+    {
+      "level": 3,
+      "text": "腾讯"
+    },
+    {
+      "level": 3,
+      "text": "中国银河证券"
+    },
+    {
+      "level": 3,
+      "text": "国泰海通"
+    },
+    {
+      "level": 2,
+      "text": "一个专家包，完成一类工作"
+    },
+    {
+      "level": 3,
+      "text": "快捷入口"
+    },
+    {
+      "level": 3,
+      "text": "友情链接"
+    }
+  ],
+  "health": {
+    "errors": [],
+    "failed_requests": [
+      {
+        "status": 401,
+        "type": "Fetch",
+        "url": "https://api.skillhub.cn/api/v1/auth/me"
+      }
+    ]
+  },
+  "lang": "",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "background": "#ffffffbc",
+          "column": {
+            "max_w": 1280,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 1280,
+            "x": 78
+          },
+          "h": 61,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "header",
+          "w": 1435,
+          "y": 0
+        },
+        {
+          "gap": 16,
+          "h": 40,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "nav",
+          "w": 491,
+          "y": 10
+        },
+        {
+          "column": {
+            "max_w": 1280,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 1280,
+            "x": 78
+          },
+          "h": 6075,
+          "heading": "让 你 的 A I 装 上 S k i l l H u b ， 解 锁 更 多 能 力",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 6,
+          "tag": "main",
+          "w": 1435,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 1280,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 1280,
+            "x": 78
+          },
+          "h": 428,
+          "heading": "让 你 的 A I 装 上 S k i l l H u b ， 解 锁 更 多 能 力",
+          "pad": [
+            200,
+            0,
+            0,
+            0
+          ],
+          "per_row": 6,
+          "tag": "section",
+          "w": 1435,
+          "y": 0
+        },
+        {
+          "h": 376,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 4,
+          "tag": "section",
+          "w": 1435,
+          "y": 533
+        },
+        {
+          "h": 505,
+          "heading": "发现当下值得使用的 Skill",
+          "pad": [
+            0,
+            80,
+            0,
+            80
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 1435,
+          "y": 1059
+        },
+        {
+          "column": {
+            "max_w": 460,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 393,
+            "x": 120
+          },
+          "h": 635,
+          "heading": "DeepSeek Harness Plugin 广场",
+          "pad": [
+            0,
+            80,
+            0,
+            80
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 1435,
+          "y": 1684
+        },
+        {
+          "h": 1432,
+          "heading": "把专业能力， 发布成可信的 Skill",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 1435,
+          "y": 2469
+        },
+        {
+          "h": 200,
+          "pad": [
+            0,
+            80,
+            0,
+            80
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 1435,
+          "y": 4021
+        },
+        {
+          "column": {
+            "max_w": 1277,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 1275,
+            "x": 80
+          },
+          "h": 613,
+          "heading": "企业服务， 按真实调用获得收入",
+          "pad": [
+            0,
+            80,
+            0,
+            80
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 1435,
+          "y": 4321
+        },
+        {
+          "h": 561,
+          "heading": "越来越多优质企业，正在接入 SkillHub",
+          "pad": [
+            0,
+            80,
+            0,
+            80
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 1435,
+          "y": 5084
+        },
+        {
+          "h": 160,
+          "heading": "一个专家包，完成一类工作",
+          "pad": [
+            0,
+            80,
+            0,
+            80
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 1435,
+          "y": 5795
+        },
+        {
+          "background": "#ffffffcc",
+          "column": {
+            "max_w": 1280,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 1280,
+            "x": 78
+          },
+          "h": 338,
+          "heading": "快捷入口",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "footer",
+          "w": 1435,
+          "y": 6075
+        }
+      ],
+      "page_h": 6413,
+      "page_w": 1435,
+      "type": {
+        "body": 15,
+        "h1": 56,
+        "h2": 40,
+        "h3": 16
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "background": "#ffffffb9",
+          "column": {
+            "max_w": 1280,
+            "pad": [
+              16,
+              16
+            ],
+            "w": 948,
+            "x": 16
+          },
+          "h": 61,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "header",
+          "w": 980,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 1280,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 980,
+            "x": 0
+          },
+          "h": 6575,
+          "heading": "让 你 的 A I 装 上 S k i l l H u b ， 解 锁 更 多 能 力",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 6,
+          "tag": "main",
+          "w": 980,
+          "y": 0
+        },
+        {
+          "column": {
+            "max_w": 1280,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 980,
+            "x": 0
+          },
+          "h": 492,
+          "heading": "让 你 的 A I 装 上 S k i l l H u b ， 解 锁 更 多 能 力",
+          "pad": [
+            200,
+            0,
+            0,
+            0
+          ],
+          "per_row": 6,
+          "tag": "section",
+          "w": 980,
+          "y": 0
+        },
+        {
+          "h": 376,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 4,
+          "tag": "section",
+          "w": 980,
+          "y": 597
+        },
+        {
+          "h": 849,
+          "heading": "发现当下值得使用的 Skill",
+          "pad": [
+            0,
+            80,
+            0,
+            80
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 980,
+          "y": 1123
+        },
+        {
+          "column": {
+            "max_w": 460,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 460,
+            "x": 116
+          },
+          "h": 942,
+          "heading": "DeepSeek Harness Plugin 广场",
+          "pad": [
+            0,
+            80,
+            0,
+            80
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 980,
+          "y": 2092
+        },
+        {
+          "h": 1432,
+          "heading": "把专业能力， 发布成可信的 Skill",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 980,
+          "y": 3183
+        },
+        {
+          "h": 200,
+          "pad": [
+            0,
+            80,
+            0,
+            80
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 980,
+          "y": 4735
+        },
+        {
+          "column": {
+            "max_w": 1277,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 820,
+            "x": 80
+          },
+          "h": 394,
+          "heading": "企业服务， 按真实调用获得收入",
+          "pad": [
+            0,
+            80,
+            0,
+            80
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 980,
+          "y": 5036
+        },
+        {
+          "h": 565,
+          "heading": "越来越多优质企业，正在接入 SkillHub",
+          "pad": [
+            0,
+            80,
+            0,
+            80
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 980,
+          "y": 5580
+        },
+        {
+          "h": 160,
+          "heading": "一个专家包，完成一类工作",
+          "pad": [
+            0,
+            80,
+            0,
+            80
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 980,
+          "y": 6295
+        },
+        {
+          "background": "#ffffffcc",
+          "column": {
+            "max_w": 1280,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 980,
+            "x": 0
+          },
+          "h": 550,
+          "heading": "快捷入口",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "footer",
+          "w": 980,
+          "y": 6575
+        }
+      ],
+      "page_h": 7125,
+      "page_w": 980,
+      "type": {
+        "body": 15,
+        "h1": 56,
+        "h2": 40,
+        "h3": 16
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "https://www.skillhub.cn/",
+      "text": "SkillHub 首页"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills?sortBy=score",
+      "text": "全部技能"
+    },
+    {
+      "href": "https://www.skillhub.cn/enterprise-zone",
+      "text": "企业专区"
+    },
+    {
+      "href": "https://www.skillhub.cn/skillpay",
+      "text": "SkillPay"
+    },
+    {
+      "href": "https://www.skillhub.cn/plugins",
+      "text": "插件"
+    },
+    {
+      "href": "https://www.skillhub.cn/tutorials",
+      "text": "使用指南"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills?sortBy=score",
+      "text": "浏览全部技能"
+    },
+    {
+      "href": "https://www.skillhub.cn/plugins",
+      "text": "GitHub MIT 开源 可安装 Ebony-Vinyl/dsh-our-free-model 7.9 万 alchaincyf/nuwa-skill 3.9 万 alchaincyf/huashu"
+    },
+    {
+      "href": "https://www.skillhub.cn/skillpay",
+      "text": "示例数据 本月调用 12.8 万次 本月收益 ¥ 3.19 万 企业 PAY SKILL SkillPay 企业服务按调用计费 了解 SkillPay"
+    },
+    {
+      "href": "https://www.skillhub.cn/enterprise-zone",
+      "text": "优质企业持续入驻 企业专区 认证企业与官方 Skills 浏览入驻企业"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills?sortBy=trending",
+      "text": "查看更多"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills/user_49f77659/training-material-generator-userhgp",
+      "text": "查看 培训工坊 详情"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills/user_49f77659/training-material-generator-userhgp",
+      "text": "培训工坊"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills/user_49f77659/training-material-generator-userhgp",
+      "text": "查看 培训工坊 详情"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills/user_49f77659/training-material-generator-userhgp",
+      "text": "培训工坊"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills/cic-cd/cic",
+      "text": "查看 全国电子印章互认平台 详情"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills/cic-cd/cic",
+      "text": "全国电子印章互认平台"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills/user_ab5ae6ee/unclecheng-reduce-ai-perception-v2",
+      "text": "查看 文章去AI味工具 详情"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills/user_ab5ae6ee/unclecheng-reduce-ai-perception-v2",
+      "text": "文章去AI味工具"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills/zcwl/multi-search-engine",
+      "text": "查看 多引擎搜索 详情"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills/zcwl/multi-search-engine",
+      "text": "多引擎搜索"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills/zhaopintong/multi-search-engine",
+      "text": "查看 全网搜索 详情"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills/zhaopintong/multi-search-engine",
+      "text": "全网搜索"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills/tencent-adm/ima-skills",
+      "text": "查看 ima-skills 详情"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills/tencent-adm/ima-skills",
+      "text": "ima-skills"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills/indiv-weishui/dev-expert",
+      "text": "查看 编程专家.Skill 详情"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills/indiv-weishui/dev-expert",
+      "text": "编程专家.Skill"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills/user_28275a78/dev-expert",
+      "text": "查看 flm-expert 详情"
+    },
+    {
+      "href": "https://www.skillhub.cn/skills/user_28275a78/dev-expert",
+      "text": "flm-expert"
+    },
+    {
+      "href": "https://www.skillhub.cn/plugins",
+      "text": "浏览 Plugin 广场"
+    },
+    {
+      "href": "https://www.skillhub.cn/plugins",
+      "text": "精选 Plugin"
+    },
+    {
+      "href": "https://www.skillhub.cn/plugins/dsh-market/dsh-market",
+      "text": "dsh-market/dsh-market 在 Harness 内浏览、搜索和安装 Plugin 可安装 GitHub Stars 1.3 万"
+    },
+    {
+      "href": "https://www.skillhub.cn/dashboard/publish?from=home",
+      "text": "发布个人 Skill"
+    },
+    {
+      "href": "https://www.skillhub.cn/dashboard/publish?from=home",
+      "text": "发布个人 Skill"
+    },
+    {
+      "href": "https://www.skillhub.cn/skillpay",
+      "text": "让企业服务开始变现"
+    },
+    {
+      "href": "https://www.skillhub.cn/enterprise-zone",
+      "text": "查看企业专区"
+    },
+    {
+      "href": "https://www.skillhub.cn/enterprise/org-bv6b8qcb",
+      "text": "腾讯 腾讯是一家世界领先的互联网科技公司，用创新的产品和服务提升全球各地人们的生活品质。 165 SKILLS 919.0 万 次下载"
+    },
+    {
+      "href": "https://www.skillhub.cn/enterprise/org-rwhv0nty",
+      "text": "中国银河证券 公众号: 中国银河证券星耀数智。 中国银河证券公司为个人、企业、机构、国际及资本市场客户提供财富管理、投资银行、机构业务、国际业务、投资交易等全方位、多层次、专业高效的综合金融服务。 1"
+    },
+    {
+      "href": "https://www.skillhub.cn/enterprise/org-gaflu0dl",
+      "text": "国泰海通 由国泰君安与海通证券合并而成，是中国资本市场长期、持续、全面领先的综合金融服务商，提供一站财富管理综合服务。 6 SKILLS 3.4 万 次下载"
+    },
+    {
+      "href": "https://www.skillhub.cn/skillspackage",
+      "text": "浏览全部专家包"
+    },
+    {
+      "href": "https://www.skillhub.cn/",
+      "text": "SkillHub 首页"
+    },
+    {
+      "href": "https://privacy.qq.com/document/preview/5bd4610b10f043d98df5dd69233cc3b3",
+      "text": "服务协议"
+    },
+    {
+      "href": "https://privacy.qq.com/document/preview/af7cf7a60e444f93a3fbff81c929cca8",
+      "text": "隐私协议"
+    },
+    {
+      "href": "https://wj.qq.com/s2/26026989/0c20",
+      "text": "建议反馈"
+    },
+    {
+      "href": "https://clawhub.ai/",
+      "text": "ClawHub"
+    },
+    {
+      "href": "mailto:skillhub_ipr@tencent.com",
+      "text": "skillhub_ipr@tencent.com"
+    },
+    {
+      "href": "https://wj.qq.com/s2/26026989/0c20",
+      "text": "建议反馈"
+    }
+  ],
+  "meta": {
+    "description": "SkillHub 是专为中国用户优化的 AI Skills 社区，SkillHub 精选 Top 50 高质量 AI Skills，经过安全审核与多维度评估，助你发现最实用的 AI 技能。",
+    "icons": [
+      "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/2e166ec6-6f47-4c6d-9915-3f0d75192b56.png"
+    ],
+    "og_image": "",
+    "og_title": "",
+    "theme_color": ""
+  },
+  "outline": [
+    {
+      "background": "#ffffffbd",
+      "box": {
+        "h": 61,
+        "w": 1435,
+        "x": 0,
+        "y": 0
+      },
+      "class": "fixed left-0 right-0 z-50 nav-header nav-header-default",
+      "color": "#1c1c1e",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 128,
+        "x": 78,
+        "y": 14
+      },
+      "class": "group flex items-center gap-2",
+      "color": "#1c1c1e",
+      "depth": 7,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/",
+      "tag": "a"
+    },
+    {
+      "alt": "SkillHub",
+      "box": {
+        "h": 32,
+        "w": 128,
+        "x": 78,
+        "y": 14
+      },
+      "class": "h-7 w-auto min-[1280px]:h-8 object-contain",
+      "color": "#1c1c1e",
+      "depth": 8,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 491,
+        "x": 246,
+        "y": 10
+      },
+      "class": "nav-primary",
+      "color": "#1c1c1e",
+      "depth": 6,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 75,
+        "x": 246,
+        "y": 10
+      },
+      "class": "nav-link",
+      "color": "#00000099",
+      "depth": 7,
+      "font": "14px 500",
+      "href": "https://www.skillhub.cn/skills?sortBy=score",
+      "tag": "a",
+      "text": "全部技能"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 75,
+        "x": 337,
+        "y": 10
+      },
+      "class": "nav-link",
+      "color": "#00000099",
+      "depth": 7,
+      "font": "14px 500",
+      "href": "https://www.skillhub.cn/enterprise-zone",
+      "tag": "a",
+      "text": "企业专区"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 69,
+        "x": 428,
+        "y": 10
+      },
+      "class": "nav-link",
+      "color": "#00000099",
+      "depth": 7,
+      "font": "14px 500",
+      "href": "https://www.skillhub.cn/skillpay",
+      "tag": "a",
+      "text": "SkillPay"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 48,
+        "x": 513,
+        "y": 10
+      },
+      "class": "nav-link",
+      "color": "#00000099",
+      "depth": 7,
+      "font": "14px 500",
+      "href": "https://www.skillhub.cn/plugins",
+      "tag": "a",
+      "text": "插件"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 75,
+        "x": 577,
+        "y": 10
+      },
+      "class": "nav-link",
+      "color": "#00000099",
+      "depth": 7,
+      "font": "14px 500",
+      "href": "https://www.skillhub.cn/tutorials",
+      "tag": "a",
+      "text": "使用指南"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 68,
+        "x": 668,
+        "y": 10
+      },
+      "class": "nav-link group",
+      "color": "#00000099",
+      "depth": 7,
+      "font": "14px 500",
+      "id": "radix-_r_0_",
+      "tag": "button",
+      "text": "更多"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 710,
+        "y": 22
+      },
+      "color": "#00000099",
+      "depth": 8,
+      "font": "14px 500",
+      "tag": "svg"
+    },
+    {
+      "background": "#3359ff14",
+      "box": {
+        "h": 36,
+        "w": 98,
+        "x": 1058,
+        "y": 12
+      },
+      "class": "nav-open-source-trigger group",
+      "color": "#1f2c8f",
+      "depth": 7,
+      "font": "14px 500",
+      "id": "radix-_r_2_",
+      "tag": "button",
+      "text": "开源"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1072,
+        "y": 22
+      },
+      "color": "#1f2c8f",
+      "depth": 8,
+      "font": "14px 500",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1128,
+        "y": 22
+      },
+      "color": "#1f2c8f",
+      "depth": 8,
+      "font": "14px 500",
+      "tag": "svg"
+    },
+    {
+      "background": "#202020",
+      "box": {
+        "h": 36,
+        "w": 116,
+        "x": 1168,
+        "y": 12
+      },
+      "class": "inline-flex items-center justify-center whitespace-nowrap select-none rounded-full font-medium font-[PingFang_SC,_-apple",
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "14px 500",
+      "tag": "button",
+      "text": "发布 Skill"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1185,
+        "y": 20
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "14px 500",
+      "tag": "svg"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 36,
+        "w": 62,
+        "x": 1296,
+        "y": 12
+      },
+      "class": "nav-login-btn",
+      "color": "#000000e6",
+      "depth": 8,
+      "font": "14px 500",
+      "tag": "button",
+      "text": "登录"
+    },
+    {
+      "box": {
+        "h": 6075,
+        "w": 1435,
+        "x": 0,
+        "y": 0
+      },
+      "class": "flex-1 flex flex-col",
+      "color": "#1c1c1e",
+      "depth": 4,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "main"
+    },
+    {
+      "box": {
+        "h": 428,
+        "w": 1435,
+        "x": 0,
+        "y": 0
+      },
+      "class": "relative overflow-clip pt-[140px] md:pt-[200px]",
+      "color": "#1c1c1e",
+      "depth": 6,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 64,
+        "w": 1100,
+        "x": 168,
+        "y": 180
+      },
+      "class": "m-0 flex items-center justify-center font-sans text-[30px] font-[500] leading-[1.15] tracking-0 text-black sm:text-[44px",
+      "color": "#000000",
+      "depth": 9,
+      "font": "56px 500",
+      "tag": "h1",
+      "text": "让 你 的 A I 装 上 S k i l l H u b ， 解 锁 更 多 能 力"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 50,
+        "x": 788,
+        "y": 180
+      },
+      "color": "#000000",
+      "depth": 13,
+      "font": "56px 500",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 46,
+        "w": 603,
+        "x": 330,
+        "y": 361
+      },
+      "color": "#999999",
+      "depth": 11,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#f5f5f5",
+      "box": {
+        "h": 36,
+        "w": 155,
+        "x": 773,
+        "y": 366
+      },
+      "class": "relative z-10 flex h-9 shrink-0 items-center rounded-full bg-[#F5F5F5] px-5 text-[14px] font-medium leading-[22px] text-",
+      "color": "#000000",
+      "depth": 10,
+      "font": "14px 500",
+      "tag": "button",
+      "text": "复制给 AI 安装"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 793,
+        "y": 376
+      },
+      "color": "#000000",
+      "depth": 12,
+      "font": "14px 500",
+      "tag": "svg"
+    },
+    {
+      "background": "#202020",
+      "box": {
+        "h": 48,
+        "w": 156,
+        "x": 950,
+        "y": 360
+      },
+      "class": "inline-flex h-12 shrink-0 items-center justify-center gap-2 rounded-full bg-[#202020] px-6 text-[14px] font-medium leadi",
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "14px 500",
+      "href": "https://www.skillhub.cn/skills?sortBy=score",
+      "tag": "a",
+      "text": "浏览全部技能"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1066,
+        "y": 376
+      },
+      "color": "#ffffff",
+      "depth": 10,
+      "font": "14px 500",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 376,
+        "w": 1435,
+        "x": 0,
+        "y": 533
+      },
+      "class": "relative mt-[72px] w-full overflow-x-clip overflow-y-visible md:mt-[105px]",
+      "color": "#1c1c1e",
+      "depth": 6,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 300,
+        "w": 634,
+        "x": 40,
+        "y": 533
+      },
+      "class": "block h-full w-full overflow-hidden rounded-[16px] outline-none focus-visible:ring-2 focus-visible:ring-brand-blue focus",
+      "color": "#1c1c1e",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/plugins",
+      "tag": "a",
+      "text": "GitHub MIT 开源 可安装 Ebony-Vinyl/dsh-our-free-model 7.9 万 alchaincyf/nuwa-skill 3.9 万 alchaincyf/huashu-design 3.0 万 DeepSeek Harness Plugin 广场 发现可安装的开源 Plugin 浏览 Plugin 广场"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 325,
+        "y": 581
+      },
+      "color": "#00000080",
+      "depth": 16,
+      "font": "9px 500",
+      "tag": "svg"
+    },
+    {
+      "alt": "Ebony-Vinyl/dsh-our-free-model 图标",
+      "box": {
+        "h": 32,
+        "w": 32,
+        "x": 325,
+        "y": 618
+      },
+      "class": "w-10 h-10 rounded-[7px] object-cover !h-8 !w-8 shrink-0",
+      "color": "#1c1c1e",
+      "depth": 16,
+      "font": "16px 400",
+      "src": "https://skillhub-1388575217.cos.ap-guangzhou.myqcloud.com/dsh-plugins/avatars/by-hash/d832ba5ba74c2a7b9bdc7f34466220093eaf640d590d53e9c21120796dd98a62.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 10,
+        "w": 10,
+        "x": 595,
+        "y": 628
+      },
+      "color": "#00000059",
+      "depth": 17,
+      "font": "9px 400",
+      "tag": "svg"
+    },
+    {
+      "alt": "alchaincyf/nuwa-skill 图标",
+      "box": {
+        "h": 32,
+        "w": 32,
+        "x": 325,
+        "y": 674
+      },
+      "class": "w-10 h-10 rounded-[7px] object-cover !h-8 !w-8 shrink-0",
+      "color": "#1c1c1e",
+      "depth": 16,
+      "font": "16px 400",
+      "src": "https://skillhub-1388575217.cos.ap-guangzhou.myqcloud.com/dsh-plugins/avatars/by-hash/07fbdac4c7ad50f00e7b4d1dfa0b0ea91cb0771d298b2e116733d8a6a6dff6b0.jpg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 10,
+        "w": 10,
+        "x": 595,
+        "y": 684
+      },
+      "color": "#00000059",
+      "depth": 17,
+      "font": "9px 400",
+      "tag": "svg"
+    },
+    {
+      "alt": "alchaincyf/huashu-design 图标",
+      "box": {
+        "h": 32,
+        "w": 32,
+        "x": 325,
+        "y": 730
+      },
+      "class": "w-10 h-10 rounded-[7px] object-cover !h-8 !w-8 shrink-0",
+      "color": "#1c1c1e",
+      "depth": 16,
+      "font": "16px 400",
+      "src": "https://skillhub-1388575217.cos.ap-guangzhou.myqcloud.com/dsh-plugins/avatars/by-hash/07fbdac4c7ad50f00e7b4d1dfa0b0ea91cb0771d298b2e116733d8a6a6dff6b0.jpg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 10,
+        "w": 10,
+        "x": 595,
+        "y": 741
+      },
+      "color": "#00000059",
+      "depth": 17,
+      "font": "9px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 221,
+        "x": 72,
+        "y": 565
+      },
+      "class": "m-0 text-[15px] leading-[22px]",
+      "color": "#00000080",
+      "depth": 14,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "DeepSeek Harness"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 221,
+        "x": 72,
+        "y": 599
+      },
+      "class": "m-0",
+      "color": "#000000",
+      "depth": 15,
+      "font": "20px 500",
+      "tag": "p",
+      "text": "Plugin 广场"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 221,
+        "x": 72,
+        "y": 632
+      },
+      "class": "m-0",
+      "color": "#000000",
+      "depth": 15,
+      "font": "20px 500",
+      "tag": "p",
+      "text": "发现可安装的开源 Plugin"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 186,
+        "y": 782
+      },
+      "color": "#00000099",
+      "depth": 14,
+      "font": "15px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 300,
+        "w": 634,
+        "x": 690,
+        "y": 533
+      },
+      "class": "block h-full w-full overflow-hidden rounded-[16px] outline-none focus-visible:ring-2 focus-visible:ring-brand-blue focus",
+      "color": "#1c1c1e",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/skillpay",
+      "tag": "a",
+      "text": "示例数据 本月调用 12.8 万次 本月收益 ¥ 3.19 万 企业 PAY SKILL SkillPay 企业服务按调用计费 了解 SkillPay"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 163,
+        "x": 997,
+        "y": 593
+      },
+      "class": "m-0 text-[13px] leading-5 text-black/50",
+      "color": "#00000080",
+      "depth": 15,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "本月调用"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 81,
+        "w": 162,
+        "x": 997,
+        "y": 669
+      },
+      "class": "absolute bottom-0 left-0 h-[81px] w-auto",
+      "color": "#1c1c1e",
+      "depth": 15,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/usage-chart.a3468698.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 193,
+        "x": 1199,
+        "y": 593
+      },
+      "class": "m-0 text-[13px] leading-5 text-black/50",
+      "color": "#00000080",
+      "depth": 15,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "本月收益"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 81,
+        "w": 192,
+        "x": 1199,
+        "y": 669
+      },
+      "class": "absolute bottom-0 left-0 h-[81px] w-auto",
+      "color": "#1c1c1e",
+      "depth": 15,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/revenue-chart.cefaa0ab.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 180,
+        "x": 722,
+        "y": 565
+      },
+      "class": "m-0 text-[15px] leading-[22px]",
+      "color": "#00000080",
+      "depth": 14,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "企业 PAY SKILL"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 180,
+        "x": 722,
+        "y": 599
+      },
+      "class": "m-0",
+      "color": "#000000",
+      "depth": 15,
+      "font": "20px 500",
+      "tag": "p",
+      "text": "SkillPay"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 180,
+        "x": 722,
+        "y": 632
+      },
+      "class": "m-0",
+      "color": "#000000",
+      "depth": 15,
+      "font": "20px 500",
+      "tag": "p",
+      "text": "企业服务按调用计费"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 814,
+        "y": 782
+      },
+      "color": "#00000099",
+      "depth": 14,
+      "font": "15px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 300,
+        "w": 634,
+        "x": 1340,
+        "y": 533
+      },
+      "class": "block h-full w-full overflow-hidden rounded-[16px] outline-none focus-visible:ring-2 focus-visible:ring-brand-blue focus",
+      "color": "#1c1c1e",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/enterprise-zone",
+      "tag": "a",
+      "text": "优质企业持续入驻 企业专区 认证企业与官方 Skills 浏览入驻企业"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 343,
+        "w": 642,
+        "x": 1336,
+        "y": 492
+      },
+      "class": "pointer-events-none absolute left-[-4px] top-[-41px] h-[343px] w-[calc(100%+8px)] max-w-none select-none object-cover",
+      "color": "#1c1c1e",
+      "depth": 13,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-bg.cf328e2b.png",
+      "tag": "img"
+    },
+    {
+      "alt": "携程",
+      "box": {
+        "h": 32,
+        "w": 67,
+        "x": 1437,
+        "y": 776
+      },
+      "class": "block h-8 w-auto max-w-none shrink-0 object-contain",
+      "color": "#1c1c1e",
+      "depth": 16,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-ctrip.f2d47c6d.png",
+      "tag": "img"
+    },
+    {
+      "alt": "瑞幸咖啡",
+      "box": {
+        "h": 32,
+        "w": 102,
+        "x": 1536,
+        "y": 776
+      },
+      "class": "block h-8 w-auto max-w-none shrink-0 object-contain",
+      "color": "#1c1c1e",
+      "depth": 16,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-luckin.7c851066.png",
+      "tag": "img"
+    },
+    {
+      "alt": "腾讯",
+      "box": {
+        "h": 32,
+        "w": 100,
+        "x": 1670,
+        "y": 776
+      },
+      "class": "block h-8 w-auto max-w-none shrink-0 object-contain",
+      "color": "#1c1c1e",
+      "depth": 16,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-tencent.f9d0943e.png",
+      "tag": "img"
+    },
+    {
+      "alt": "国泰海通",
+      "box": {
+        "h": 32,
+        "w": 86,
+        "x": 1802,
+        "y": 776
+      },
+      "class": "block h-8 w-auto max-w-none shrink-0 object-contain",
+      "color": "#1c1c1e",
+      "depth": 16,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-guotai.04fe90c1.png",
+      "tag": "img"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 32,
+        "w": 67,
+        "x": 1920,
+        "y": 776
+      },
+      "class": "block h-8 w-auto max-w-none shrink-0 object-contain",
+      "color": "#1c1c1e",
+      "depth": 16,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-ctrip.f2d47c6d.png",
+      "tag": "img"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 32,
+        "w": 102,
+        "x": 2018,
+        "y": 776
+      },
+      "class": "block h-8 w-auto max-w-none shrink-0 object-contain",
+      "color": "#1c1c1e",
+      "depth": 16,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-luckin.7c851066.png",
+      "tag": "img"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 32,
+        "w": 100,
+        "x": 2152,
+        "y": 776
+      },
+      "class": "block h-8 w-auto max-w-none shrink-0 object-contain",
+      "color": "#1c1c1e",
+      "depth": 16,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-tencent.f9d0943e.png",
+      "tag": "img"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 32,
+        "w": 86,
+        "x": 2284,
+        "y": 776
+      },
+      "class": "block h-8 w-auto max-w-none shrink-0 object-contain",
+      "color": "#1c1c1e",
+      "depth": 16,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-guotai.04fe90c1.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 192,
+        "x": 1372,
+        "y": 565
+      },
+      "class": "m-0 text-[15px] leading-[22px]",
+      "color": "#ffffff99",
+      "depth": 14,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "优质企业持续入驻"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 192,
+        "x": 1372,
+        "y": 599
+      },
+      "class": "m-0",
+      "color": "#ffffff",
+      "depth": 15,
+      "font": "20px 500",
+      "tag": "p",
+      "text": "企业专区"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 192,
+        "x": 1372,
+        "y": 632
+      },
+      "class": "m-0",
+      "color": "#ffffff",
+      "depth": 15,
+      "font": "20px 500",
+      "tag": "p",
+      "text": "认证企业与官方 Skills"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1466,
+        "y": 782
+      },
+      "color": "#ffffff99",
+      "depth": 14,
+      "font": "15px 400",
+      "tag": "svg"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 343,
+        "w": 642,
+        "x": 3286,
+        "y": 492
+      },
+      "class": "pointer-events-none absolute left-[-4px] top-[-41px] h-[343px] w-[calc(100%+8px)] max-w-none select-none object-cover",
+      "color": "#1c1c1e",
+      "depth": 12,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-bg.cf328e2b.png",
+      "tag": "img"
+    },
+    {
+      "alt": "携程",
+      "box": {
+        "h": 32,
+        "w": 67,
+        "x": 3537,
+        "y": 776
+      },
+      "class": "block h-8 w-auto max-w-none shrink-0 object-contain",
+      "color": "#1c1c1e",
+      "depth": 15,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-ctrip.f2d47c6d.png",
+      "tag": "img"
+    },
+    {
+      "alt": "瑞幸咖啡",
+      "box": {
+        "h": 32,
+        "w": 102,
+        "x": 3636,
+        "y": 776
+      },
+      "class": "block h-8 w-auto max-w-none shrink-0 object-contain",
+      "color": "#1c1c1e",
+      "depth": 15,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-luckin.7c851066.png",
+      "tag": "img"
+    },
+    {
+      "alt": "腾讯",
+      "box": {
+        "h": 32,
+        "w": 100,
+        "x": 3770,
+        "y": 776
+      },
+      "class": "block h-8 w-auto max-w-none shrink-0 object-contain",
+      "color": "#1c1c1e",
+      "depth": 15,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-tencent.f9d0943e.png",
+      "tag": "img"
+    },
+    {
+      "alt": "国泰海通",
+      "box": {
+        "h": 32,
+        "w": 86,
+        "x": 3902,
+        "y": 776
+      },
+      "class": "block h-8 w-auto max-w-none shrink-0 object-contain",
+      "color": "#1c1c1e",
+      "depth": 15,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-guotai.04fe90c1.png",
+      "tag": "img"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 32,
+        "w": 67,
+        "x": 4020,
+        "y": 776
+      },
+      "class": "block h-8 w-auto max-w-none shrink-0 object-contain",
+      "color": "#1c1c1e",
+      "depth": 15,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-ctrip.f2d47c6d.png",
+      "tag": "img"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 32,
+        "w": 102,
+        "x": 4118,
+        "y": 776
+      },
+      "class": "block h-8 w-auto max-w-none shrink-0 object-contain",
+      "color": "#1c1c1e",
+      "depth": 15,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-luckin.7c851066.png",
+      "tag": "img"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 32,
+        "w": 100,
+        "x": 4252,
+        "y": 776
+      },
+      "class": "block h-8 w-auto max-w-none shrink-0 object-contain",
+      "color": "#1c1c1e",
+      "depth": 15,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-tencent.f9d0943e.png",
+      "tag": "img"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 32,
+        "w": 86,
+        "x": 4384,
+        "y": 776
+      },
+      "class": "block h-8 w-auto max-w-none shrink-0 object-contain",
+      "color": "#1c1c1e",
+      "depth": 15,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-logo-guotai.04fe90c1.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 192,
+        "x": 3322,
+        "y": 565
+      },
+      "class": "m-0 text-[15px] leading-[22px]",
+      "color": "#ffffff99",
+      "depth": 13,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "优质企业持续入驻"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 192,
+        "x": 3322,
+        "y": 599
+      },
+      "class": "m-0",
+      "color": "#ffffff",
+      "depth": 14,
+      "font": "20px 500",
+      "tag": "p",
+      "text": "企业专区"
+    },
+    {
+      "box": {
+        "h": 33,
+        "w": 192,
+        "x": 3322,
+        "y": 632
+      },
+      "class": "m-0",
+      "color": "#ffffff",
+      "depth": 14,
+      "font": "20px 500",
+      "tag": "p",
+      "text": "认证企业与官方 Skills"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 3416,
+        "y": 782
+      },
+      "color": "#ffffff99",
+      "depth": 13,
+      "font": "15px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#f2f2f2",
+      "box": {
+        "h": 52,
+        "w": 52,
+        "x": 658,
+        "y": 857
+      },
+      "class": "flex h-[52px] w-[52px] items-center justify-center rounded-full bg-[#F2F2F2] text-black transition-[background-color,col",
+      "color": "#000000",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 24,
+        "x": 672,
+        "y": 871
+      },
+      "color": "#000000",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#f2f2f2",
+      "box": {
+        "h": 52,
+        "w": 52,
+        "x": 726,
+        "y": 857
+      },
+      "class": "flex h-[52px] w-[52px] items-center justify-center rounded-full bg-[#F2F2F2] text-black transition-[background-color,col",
+      "color": "#000000",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 24,
+        "x": 740,
+        "y": 871
+      },
+      "color": "#000000",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 1,
+        "w": 1,
+        "x": -1,
+        "y": 908
+      },
+      "class": "sr-only",
+      "color": "#3a3a3c",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "当前卡片：DeepSeek Harness Plugin 广场"
+    },
+    {
+      "box": {
+        "h": 505,
+        "w": 1435,
+        "x": 0,
+        "y": 1059
+      },
+      "class": "w-full px-4 md:px-[max(80px,calc((100%-1280px)/2))]",
+      "color": "#1c1c1e",
+      "depth": 7,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 52,
+        "w": 1275,
+        "x": 80,
+        "y": 1059
+      },
+      "class": "text-[32px] font-medium leading-[1.3] text-black md:text-[40px]",
+      "color": "#000000",
+      "depth": 8,
+      "font": "40px 500",
+      "tag": "h2",
+      "text": "发现当下值得使用的 Skill"
+    },
+    {
+      "box": {
+        "h": 26,
+        "w": 1275,
+        "x": 80,
+        "y": 1123
+      },
+      "class": "mt-3 text-[16px] text-black/60",
+      "color": "#00000099",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "从近期趋势和收藏热度中，快速找到值得尝试的 Skill。"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 148,
+        "x": 80,
+        "y": 1181
+      },
+      "class": "flex items-center gap-7",
+      "color": "#1c1c1e",
+      "depth": 9,
+      "font": "16px 400",
+      "role": "tablist",
+      "tag": "div",
+      "text": "近期飙升 人气热榜"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 60,
+        "x": 80,
+        "y": 1181
+      },
+      "class": "relative pb-3 text-[15px] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black/30 ",
+      "color": "#000000",
+      "depth": 10,
+      "font": "15px 500",
+      "id": "home-ranking-tab-trending",
+      "role": "tab",
+      "tag": "button",
+      "text": "近期飙升"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 60,
+        "x": 168,
+        "y": 1181
+      },
+      "class": "relative pb-3 text-[15px] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black/30 ",
+      "color": "#00000066",
+      "depth": 10,
+      "font": "15px 400",
+      "id": "home-ranking-tab-hot",
+      "role": "tab",
+      "tag": "button",
+      "text": "人气热榜"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 72,
+        "x": 1283,
+        "y": 1185
+      },
+      "class": "group mb-3 inline-flex shrink-0 items-center gap-1.5 text-[13px] font-medium text-black/45 transition-colors hover:text-",
+      "color": "#00000073",
+      "depth": 9,
+      "font": "13px 500",
+      "href": "https://www.skillhub.cn/skills?sortBy=trending",
+      "tag": "a",
+      "text": "查看更多"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 1341,
+        "y": 1188
+      },
+      "color": "#00000073",
+      "depth": 10,
+      "font": "13px 500",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 321,
+        "w": 1275,
+        "x": 80,
+        "y": 1242
+      },
+      "class": "mt-6",
+      "color": "#1c1c1e",
+      "depth": 8,
+      "font": "16px 400",
+      "id": "home-ranking-panel-trending",
+      "role": "tabpanel",
+      "tag": "div",
+      "text": "飙升榜首 培训工坊 自动生成培训材料的技能。当用户需要制作培训课件、培训文档、互动脑图、穿透式脑图、HTML培训材料、培训方案、课程大纲、讲师手册、学员讲义、培训PPT或培训考核题时使用，并支持将成果导出为 Word、Excel、PPT、PDF、图片等多种格式，且支持按用户提供的模板格式生成。适用于企业内训、新员工入职培训、产品培训、岗位技能培训、业务系统上线培训（如ERP/供应链初始化）等场景。"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 321,
+        "w": 346,
+        "x": 80,
+        "y": 1242
+      },
+      "class": "pointer-events-none absolute inset-0 h-full w-full select-none object-cover",
+      "color": "#1c1c1e",
+      "depth": 11,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/top1-bg.d7dfc6ea.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 48,
+        "w": 48,
+        "x": 100,
+        "y": 1308
+      },
+      "class": "mt-7 w-fit",
+      "color": "#1c1c1e",
+      "depth": 12,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/skills/user_49f77659/training-material-generator-userhgp",
+      "tag": "a"
+    },
+    {
+      "alt": "培训工坊 图标",
+      "box": {
+        "h": 48,
+        "w": 48,
+        "x": 100,
+        "y": 1308
+      },
+      "class": "w-12 h-12 rounded-[10px] object-cover shrink-0",
+      "color": "#1c1c1e",
+      "depth": 13,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/401a454b-4b16-4aee-a18c-4e3467ca48f1.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 306,
+        "x": 100,
+        "y": 1372
+      },
+      "class": "mt-4 line-clamp-2 text-[22px] font-semibold leading-tight text-white transition-opacity hover:opacity-70",
+      "color": "#ffffff",
+      "depth": 12,
+      "font": "22px 600",
+      "href": "https://www.skillhub.cn/skills/user_49f77659/training-material-generator-userhgp",
+      "tag": "a",
+      "text": "培训工坊"
+    },
+    {
+      "box": {
+        "h": 59,
+        "w": 306,
+        "x": 100,
+        "y": 1411
+      },
+      "class": "mt-3 line-clamp-3 text-[12px] leading-relaxed text-white/60",
+      "color": "#ffffff99",
+      "depth": 12,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "自动生成培训材料的技能。当用户需要制作培训课件、培训文档、互动脑图、穿透式脑图、HTML培训材料、培训方案、课程大纲、讲师手册、学员讲义、培训PPT或培训考核题时使用，并支持将成果导出为 Word、Excel、PPT、PDF、图片等多种格式，且支持按用户提供的模板格式生成。适用于企业内训、新员工入职培训、产品培训、岗位技能培训、业务系统上线培训（如ERP/供应链初始化）等场景。触发词包括：培训材料"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 333,
+        "y": 1525
+      },
+      "color": "#ffffff",
+      "depth": 14,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 478,
+        "y": 1264
+      },
+      "class": "shrink-0",
+      "color": "#1c1c1e",
+      "depth": 12,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/skills/user_49f77659/training-material-generator-userhgp",
+      "tag": "a"
+    },
+    {
+      "alt": "培训工坊 图标",
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 478,
+        "y": 1264
+      },
+      "class": "w-10 h-10 rounded-[8px] object-cover shrink-0 !h-9 !w-9",
+      "color": "#1c1c1e",
+      "depth": 13,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/401a454b-4b16-4aee-a18c-4e3467ca48f1.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 272,
+        "x": 526,
+        "y": 1262
+      },
+      "class": "block truncate text-[14px] font-medium leading-tight text-black transition-opacity hover:opacity-60",
+      "color": "#000000",
+      "depth": 13,
+      "font": "14px 500",
+      "href": "https://www.skillhub.cn/skills/user_49f77659/training-material-generator-userhgp",
+      "tag": "a",
+      "text": "培训工坊"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 272,
+        "x": 526,
+        "y": 1282
+      },
+      "class": "mt-0.5 truncate text-[12px] text-black/35",
+      "color": "#00000059",
+      "depth": 13,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "user_49f77659 · 教育学习"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 814,
+        "y": 1275
+      },
+      "color": "#00000073",
+      "depth": 13,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 947,
+        "y": 1264
+      },
+      "class": "shrink-0",
+      "color": "#1c1c1e",
+      "depth": 12,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/skills/cic-cd/cic",
+      "tag": "a"
+    },
+    {
+      "alt": "全国电子印章互认平台 图标",
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 947,
+        "y": 1264
+      },
+      "class": "w-10 h-10 rounded-[8px] object-cover shrink-0 !h-9 !w-9",
+      "color": "#1c1c1e",
+      "depth": 13,
+      "font": "16px 400",
+      "src": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/825470/1e6ceba2d62840d6b3b8466d3432ba56.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 272,
+        "x": 995,
+        "y": 1262
+      },
+      "class": "block truncate text-[14px] font-medium leading-tight text-black transition-opacity hover:opacity-60",
+      "color": "#000000",
+      "depth": 13,
+      "font": "14px 500",
+      "href": "https://www.skillhub.cn/skills/cic-cd/cic",
+      "tag": "a",
+      "text": "全国电子印章互认平台"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 272,
+        "x": 995,
+        "y": 1282
+      },
+      "class": "mt-0.5 truncate text-[12px] text-black/35",
+      "color": "#00000059",
+      "depth": 13,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "成都国信公链科技有限公司 · IT 运维与安全"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 1282,
+        "y": 1275
+      },
+      "color": "#00000073",
+      "depth": 13,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 478,
+        "y": 1344
+      },
+      "class": "shrink-0",
+      "color": "#1c1c1e",
+      "depth": 12,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/skills/user_ab5ae6ee/unclecheng-reduce-ai-perception-v2",
+      "tag": "a"
+    },
+    {
+      "alt": "文章去AI味工具 图标",
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 478,
+        "y": 1344
+      },
+      "class": "w-10 h-10 rounded-[8px] object-cover shrink-0 !h-9 !w-9",
+      "color": "#1c1c1e",
+      "depth": 13,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/81015f94-5620-494e-bbd6-ac3268e7ccd3.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 272,
+        "x": 526,
+        "y": 1343
+      },
+      "class": "block truncate text-[14px] font-medium leading-tight text-black transition-opacity hover:opacity-60",
+      "color": "#000000",
+      "depth": 13,
+      "font": "14px 500",
+      "href": "https://www.skillhub.cn/skills/user_ab5ae6ee/unclecheng-reduce-ai-perception-v2",
+      "tag": "a",
+      "text": "文章去AI味工具"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 272,
+        "x": 526,
+        "y": 1362
+      },
+      "class": "mt-0.5 truncate text-[12px] text-black/35",
+      "color": "#00000059",
+      "depth": 13,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "user_ab5ae6ee · 内容创作"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 814,
+        "y": 1355
+      },
+      "color": "#00000073",
+      "depth": 13,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 947,
+        "y": 1344
+      },
+      "class": "shrink-0",
+      "color": "#1c1c1e",
+      "depth": 12,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/skills/zcwl/multi-search-engine",
+      "tag": "a"
+    },
+    {
+      "alt": "多引擎搜索 图标",
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 947,
+        "y": 1344
+      },
+      "class": "w-10 h-10 rounded-[8px] object-cover shrink-0 !h-9 !w-9",
+      "color": "#1c1c1e",
+      "depth": 13,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 265,
+        "x": 995,
+        "y": 1343
+      },
+      "class": "block truncate text-[14px] font-medium leading-tight text-black transition-opacity hover:opacity-60",
+      "color": "#000000",
+      "depth": 13,
+      "font": "14px 500",
+      "href": "https://www.skillhub.cn/skills/zcwl/multi-search-engine",
+      "tag": "a",
+      "text": "多引擎搜索"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 265,
+        "x": 995,
+        "y": 1362
+      },
+      "class": "mt-0.5 truncate text-[12px] text-black/35",
+      "color": "#00000059",
+      "depth": 13,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "智创未来 · 知识管理"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 1275,
+        "y": 1355
+      },
+      "color": "#00000073",
+      "depth": 13,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 478,
+        "y": 1425
+      },
+      "class": "shrink-0",
+      "color": "#1c1c1e",
+      "depth": 12,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/skills/zhaopintong/multi-search-engine",
+      "tag": "a"
+    },
+    {
+      "alt": "全网搜索 图标",
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 478,
+        "y": 1425
+      },
+      "class": "w-10 h-10 rounded-[8px] object-cover shrink-0 !h-9 !w-9",
+      "color": "#1c1c1e",
+      "depth": 13,
+      "font": "16px 400",
+      "src": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/791758/9b408cdd91cb414bbc1b1ea55bdb30e2.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 279,
+        "x": 526,
+        "y": 1423
+      },
+      "class": "block truncate text-[14px] font-medium leading-tight text-black transition-opacity hover:opacity-60",
+      "color": "#000000",
+      "depth": 13,
+      "font": "14px 500",
+      "href": "https://www.skillhub.cn/skills/zhaopintong/multi-search-engine",
+      "tag": "a",
+      "text": "全网搜索"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 279,
+        "x": 526,
+        "y": 1442
+      },
+      "class": "mt-0.5 truncate text-[12px] text-black/35",
+      "color": "#00000059",
+      "depth": 13,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "招聘通AI · 知识管理"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 821,
+        "y": 1436
+      },
+      "color": "#00000073",
+      "depth": 13,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 947,
+        "y": 1425
+      },
+      "class": "shrink-0",
+      "color": "#1c1c1e",
+      "depth": 12,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/skills/tencent-adm/ima-skills",
+      "tag": "a"
+    },
+    {
+      "alt": "ima-skills 图标",
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 947,
+        "y": 1425
+      },
+      "class": "w-10 h-10 rounded-[8px] object-cover shrink-0 !h-9 !w-9",
+      "color": "#1c1c1e",
+      "depth": 13,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a78375f1-773e-4817-b4f3-0557b6afd777.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 272,
+        "x": 995,
+        "y": 1423
+      },
+      "class": "block truncate text-[14px] font-medium leading-tight text-black transition-opacity hover:opacity-60",
+      "color": "#000000",
+      "depth": 13,
+      "font": "14px 500",
+      "href": "https://www.skillhub.cn/skills/tencent-adm/ima-skills",
+      "tag": "a",
+      "text": "ima-skills"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 272,
+        "x": 995,
+        "y": 1442
+      },
+      "class": "mt-0.5 truncate text-[12px] text-black/35",
+      "color": "#00000059",
+      "depth": 13,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "tencent-ima · 知识管理"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 1282,
+        "y": 1436
+      },
+      "color": "#00000073",
+      "depth": 13,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 478,
+        "y": 1505
+      },
+      "class": "shrink-0",
+      "color": "#1c1c1e",
+      "depth": 12,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/skills/indiv-weishui/dev-expert",
+      "tag": "a"
+    },
+    {
+      "alt": "编程专家.Skill 图标",
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 478,
+        "y": 1505
+      },
+      "class": "w-10 h-10 rounded-[8px] object-cover shrink-0 !h-9 !w-9",
+      "color": "#1c1c1e",
+      "depth": 13,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a00e31c7-8d6a-4e65-84fc-16a177f95674.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 279,
+        "x": 526,
+        "y": 1503
+      },
+      "class": "block truncate text-[14px] font-medium leading-tight text-black transition-opacity hover:opacity-60",
+      "color": "#000000",
+      "depth": 13,
+      "font": "14px 500",
+      "href": "https://www.skillhub.cn/skills/indiv-weishui/dev-expert",
+      "tag": "a",
+      "text": "编程专家.Skill"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 279,
+        "x": 526,
+        "y": 1523
+      },
+      "class": "mt-0.5 truncate text-[12px] text-black/35",
+      "color": "#00000059",
+      "depth": 13,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "user_613b33ea · 开发编程"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 821,
+        "y": 1516
+      },
+      "color": "#00000073",
+      "depth": 13,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 947,
+        "y": 1505
+      },
+      "class": "shrink-0",
+      "color": "#1c1c1e",
+      "depth": 12,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/skills/user_28275a78/dev-expert",
+      "tag": "a"
+    },
+    {
+      "alt": "flm-expert 图标",
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 947,
+        "y": 1505
+      },
+      "class": "w-10 h-10 rounded-[8px] object-cover shrink-0 !h-9 !w-9",
+      "color": "#1c1c1e",
+      "depth": 13,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a4e49550-e527-4406-b761-c4f2e607b757.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 279,
+        "x": 995,
+        "y": 1503
+      },
+      "class": "block truncate text-[14px] font-medium leading-tight text-black transition-opacity hover:opacity-60",
+      "color": "#000000",
+      "depth": 13,
+      "font": "14px 500",
+      "href": "https://www.skillhub.cn/skills/user_28275a78/dev-expert",
+      "tag": "a",
+      "text": "flm-expert"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 279,
+        "x": 995,
+        "y": 1523
+      },
+      "class": "mt-0.5 truncate text-[12px] text-black/35",
+      "color": "#00000059",
+      "depth": 13,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "user_28275a78 · 开发编程"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 1290,
+        "y": 1516
+      },
+      "color": "#00000073",
+      "depth": 13,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 635,
+        "w": 1435,
+        "x": 0,
+        "y": 1684
+      },
+      "class": "w-full px-4 md:px-[max(80px,calc((100%-1280px)/2))]",
+      "color": "#1c1c1e",
+      "depth": 7,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 81,
+        "w": 393,
+        "x": 120,
+        "y": 1810
+      },
+      "class": "max-w-[calc(100%-52px)] text-black sm:max-w-none",
+      "color": "#000000",
+      "depth": 11,
+      "font": "16px 700",
+      "id": "home-plugin-showcase-title",
+      "tag": "h2",
+      "text": "DeepSeek Harness Plugin 广场"
+    },
+    {
+      "box": {
+        "h": 48,
+        "w": 393,
+        "x": 120,
+        "y": 1903
+      },
+      "class": "mt-3 max-w-[440px] text-[14px] leading-6 text-black/50 md:text-[15px]",
+      "color": "#00000080",
+      "depth": 11,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "安装 SkillHub 官方 Plugin，在 DeepSeek Harness 中探索 2.5万个 GitHub MIT 开源 Plugin。"
+    },
+    {
+      "background": "#202020",
+      "box": {
+        "h": 40,
+        "w": 149,
+        "x": 120,
+        "y": 1971
+      },
+      "class": "inline-flex items-center justify-center whitespace-nowrap select-none rounded-full font-medium font-[PingFang_SC,_-apple",
+      "color": "#ffffff",
+      "depth": 13,
+      "font": "13px 500",
+      "tag": "button",
+      "text": "复制安装提示词"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 137,
+        "y": 1983
+      },
+      "color": "#ffffff",
+      "depth": 14,
+      "font": "13px 500",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 127,
+        "x": 281,
+        "y": 1971
+      },
+      "class": "group inline-flex h-10 items-center gap-2 rounded-sm px-1 text-[13px] font-medium text-black no-underline outline-none t",
+      "color": "#000000",
+      "depth": 13,
+      "font": "13px 500",
+      "href": "https://www.skillhub.cn/plugins",
+      "tag": "a",
+      "text": "浏览 Plugin 广场"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 388,
+        "y": 1983
+      },
+      "color": "#000000",
+      "depth": 14,
+      "font": "13px 500",
+      "tag": "svg"
+    },
+    {
+      "alt": "DeepSeek Harness 中的 Plugin 广场，展示搜索、分类、详情与安装入口",
+      "box": {
+        "h": 380,
+        "w": 760,
+        "x": 554,
+        "y": 1721
+      },
+      "class": "h-full w-full object-cover object-[62%_top] sm:object-left-top",
+      "color": "#1c1c1e",
+      "depth": 12,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/harness-plugin-market.f20448b7.jpg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 102,
+        "x": 120,
+        "y": 2139
+      },
+      "class": "group mb-4 inline-flex items-center gap-2 rounded-sm text-black no-underline outline-none transition-opacity hover:opaci",
+      "color": "#000000",
+      "depth": 10,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/plugins",
+      "tag": "a",
+      "text": "精选 Plugin"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 78,
+        "x": 120,
+        "y": 2139
+      },
+      "class": "text-[16px] font-medium leading-6",
+      "color": "#1c1c1e",
+      "depth": 11,
+      "font": "16px 500",
+      "tag": "h3",
+      "text": "精选 Plugin"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 206,
+        "y": 2143
+      },
+      "color": "#000000",
+      "depth": 11,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 104,
+        "w": 398,
+        "x": 120,
+        "y": 2179
+      },
+      "class": "group flex min-h-[104px] items-center gap-4 py-4 no-underline outline-none transition-opacity duration-200 hover:opacity",
+      "color": "#1c1c1e",
+      "depth": 11,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/plugins/dsh-market/dsh-market",
+      "tag": "a",
+      "text": "dsh-market/dsh-market 在 Harness 内浏览、搜索和安装 Plugin 可安装 GitHub Stars 1.3 万"
+    },
+    {
+      "alt": "dsh-market/dsh-market 图标",
+      "box": {
+        "h": 48,
+        "w": 48,
+        "x": 120,
+        "y": 2207
+      },
+      "class": "w-12 h-12 rounded-[10px] object-cover shrink-0",
+      "color": "#1c1c1e",
+      "depth": 12,
+      "font": "16px 400",
+      "src": "https://skillhub-1388575217.cos.ap-guangzhou.myqcloud.com/dsh-plugins/avatars/by-hash/dd20393589626bce4cca6be099289788ae0682894c76d0cc0624730c715520ed.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 302,
+        "x": 184,
+        "y": 2195
+      },
+      "class": "truncate text-[14px] font-semibold leading-6 text-black",
+      "color": "#000000",
+      "depth": 13,
+      "font": "14px 600",
+      "tag": "h3",
+      "text": "dsh-market/dsh-market"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 302,
+        "x": 184,
+        "y": 2223
+      },
+      "class": "mt-1 line-clamp-2 text-[12px] leading-5 text-black/48",
+      "color": "#0000007a",
+      "depth": 13,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "在 Harness 内浏览、搜索和安装 Plugin"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 184,
+        "y": 2253
+      },
+      "color": "#00000059",
+      "depth": 15,
+      "font": "10px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 246,
+        "y": 2253
+      },
+      "color": "#00000059",
+      "depth": 15,
+      "font": "10px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 502,
+        "y": 2223
+      },
+      "color": "#00000040",
+      "depth": 12,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 1432,
+        "w": 1435,
+        "x": 0,
+        "y": 2469
+      },
+      "class": "hidden md:block w-full",
+      "color": "#1c1c1e",
+      "depth": 7,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 104,
+        "w": 446,
+        "x": 80,
+        "y": 2469
+      },
+      "class": "text-[32px] md:text-[40px] font-medium text-black leading-[52px] mb-3",
+      "color": "#000000",
+      "depth": 11,
+      "font": "40px 500",
+      "tag": "h2",
+      "text": "把专业能力， 发布成可信的 Skill"
+    },
+    {
+      "box": {
+        "h": 26,
+        "w": 446,
+        "x": 80,
+        "y": 2585
+      },
+      "class": "text-[16px] text-black/60 leading-relaxed mb-8",
+      "color": "#00000099",
+      "depth": 11,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "个人与企业都能发布，并获得完整的可信分发保障。"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 88,
+        "x": 83,
+        "y": 2646
+      },
+      "class": "relative flex h-8 w-[88px] items-center justify-center rounded-[4px] border-none bg-transparent text-[14px] leading-[22p",
+      "color": "#000000e6",
+      "depth": 12,
+      "font": "14px 500",
+      "tag": "button",
+      "text": "个人发布"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 88,
+        "x": 171,
+        "y": 2646
+      },
+      "class": "relative flex h-8 w-[88px] items-center justify-center rounded-[4px] border-none bg-transparent text-[14px] leading-[22p",
+      "color": "#000000b3",
+      "depth": 12,
+      "font": "14px 400",
+      "tag": "button",
+      "text": "企业发布"
+    },
+    {
+      "background": "#000000",
+      "box": {
+        "h": 40,
+        "w": 146,
+        "x": 80,
+        "y": 2893
+      },
+      "class": "inline-flex items-center gap-2 h-[40px] px-5 bg-black text-white text-[14px] font-medium rounded-full no-underline hover",
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "14px 500",
+      "href": "https://www.skillhub.cn/dashboard/publish?from=home",
+      "tag": "a",
+      "text": "发布个人 Skill"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 194,
+        "y": 2907
+      },
+      "color": "#ffffff",
+      "depth": 12,
+      "font": "14px 500",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 48,
+        "w": 252,
+        "x": 622,
+        "y": 2501
+      },
+      "class": "absolute text-[36px] font-medium text-black leading-[48px] whitespace-nowrap",
+      "color": "#000000",
+      "depth": 13,
+      "font": "36px 500",
+      "tag": "p",
+      "text": "实名认证后发布"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 96,
+        "x": 622,
+        "y": 2557
+      },
+      "class": "absolute text-[12px] text-black/50 leading-[18px]",
+      "color": "#00000080",
+      "depth": 13,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "建立可信发布身份"
+    },
+    {
+      "box": {
+        "h": 72,
+        "w": 239,
+        "x": 622,
+        "y": 2705
+      },
+      "class": "absolute text-[12px] text-black/50 leading-[18px] w-[239px]",
+      "color": "#00000080",
+      "depth": 13,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "实名后方可发布 Skill，平台通过腾讯云人脸核身完成验证，信息加密存储，仅用于身份核实，不作他用。所有认证信息受严格隐私保护，全程合规合法。"
+    },
+    {
+      "alt": "实名认证界面",
+      "box": {
+        "h": 267,
+        "w": 440,
+        "x": 915,
+        "y": 2514
+      },
+      "class": "w-full -translate-y-7 object-contain object-right-bottom",
+      "color": "#1c1c1e",
+      "depth": 14,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/8f935465-27eb-4318-88c7-78b9053ac647.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 48,
+        "w": 110,
+        "x": 622,
+        "y": 2865
+      },
+      "class": "absolute text-[36px] font-medium text-black leading-[48px] whitespace-nowrap",
+      "color": "#000000",
+      "depth": 13,
+      "font": "36px 500",
+      "tag": "p",
+      "text": "82,788"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 161,
+        "x": 622,
+        "y": 2921
+      },
+      "class": "absolute text-[12px] text-black/50 leading-[18px]",
+      "color": "#00000080",
+      "depth": 13,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "累计已审核发布个人 Skill 总量"
+    },
+    {
+      "box": {
+        "h": 54,
+        "w": 239,
+        "x": 622,
+        "y": 3087
+      },
+      "class": "absolute text-[12px] text-black/50 leading-[18px] w-[239px]",
+      "color": "#00000080",
+      "depth": 13,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "平台对所有发布内容进行多维度自动审核，结合关键词过滤与 AI 语义理解，识别违规与低质内容，保障 Skill 生态的安全与可信。"
+    },
+    {
+      "alt": "安全与内容审核",
+      "box": {
+        "h": 267,
+        "w": 440,
+        "x": 915,
+        "y": 2878
+      },
+      "class": "w-full -translate-y-7 object-contain object-right-bottom",
+      "color": "#1c1c1e",
+      "depth": 14,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/3dfa01c6-a55b-4ecb-9bcc-97b815a658d9.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 48,
+        "w": 92,
+        "x": 622,
+        "y": 3229
+      },
+      "class": "absolute text-[36px] font-medium text-black leading-[48px] whitespace-nowrap",
+      "color": "#000000",
+      "depth": 13,
+      "font": "36px 500",
+      "tag": "p",
+      "text": "100%"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 622,
+        "y": 3287
+      },
+      "color": "#1c1c1e",
+      "depth": 14,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 97,
+        "x": 642,
+        "y": 3285
+      },
+      "class": "text-[12px] text-black/50 leading-[18px]",
+      "color": "#00000080",
+      "depth": 14,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Skill 强制安全准入"
+    },
+    {
+      "box": {
+        "h": 90,
+        "w": 239,
+        "x": 622,
+        "y": 3415
+      },
+      "class": "absolute text-[12px] text-black/50 leading-[18px] w-[239px]",
+      "color": "#00000080",
+      "depth": 13,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "每个 Skill 上架前都必须通过三线并行的安全审核流水线——内容合规过滤、科恩实验室深度漏洞扫描、云鼎实验室 AI 模型安全评估——全部通过才能自动上架，任一不通即刻拒绝。"
+    },
+    {
+      "alt": "Skill 强制安全准入",
+      "box": {
+        "h": 267,
+        "w": 440,
+        "x": 915,
+        "y": 3242
+      },
+      "class": "w-full -translate-y-7 object-contain object-right-bottom",
+      "color": "#1c1c1e",
+      "depth": 14,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/8cc8683a-37b8-469d-a14c-7945c1778fca.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 48,
+        "w": 216,
+        "x": 622,
+        "y": 3593
+      },
+      "class": "absolute text-[36px] font-medium text-black leading-[48px]",
+      "color": "#000000",
+      "depth": 13,
+      "font": "36px 500",
+      "tag": "p",
+      "text": "多种发布方式"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 197,
+        "x": 622,
+        "y": 3649
+      },
+      "class": "absolute text-[12px] text-black/50 leading-[18px]",
+      "color": "#00000080",
+      "depth": 13,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "网页 / CLI 命令行 / Agent 自动化部署"
+    },
+    {
+      "box": {
+        "h": 90,
+        "w": 239,
+        "x": 622,
+        "y": 3779
+      },
+      "class": "absolute text-[12px] text-black/50 leading-[18px] w-[239px]",
+      "color": "#00000080",
+      "depth": 13,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "支持网页可视化发布、CLI 命令行一键推送、以及 Agent 自动化部署三种方式。无论是个人开发者还是企业团队，都能以最顺手的方式把 Skill 推向平台，全程版本可追溯，随时回滚。"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 26,
+        "w": 68,
+        "x": 1119,
+        "y": 3594
+      },
+      "class": "px-3 py-1 text-[11px] rounded-[4px] border-none cursor-pointer transition-all duration-200 bg-white text-black shadow-[0",
+      "color": "#000000",
+      "depth": 14,
+      "font": "11px 500",
+      "tag": "button",
+      "text": "网页发布"
+    },
+    {
+      "box": {
+        "h": 26,
+        "w": 75,
+        "x": 1191,
+        "y": 3594
+      },
+      "class": "px-3 py-1 text-[11px] rounded-[4px] border-none cursor-pointer transition-all duration-200 bg-transparent text-black/40 ",
+      "color": "#00000066",
+      "depth": 14,
+      "font": "11px 400",
+      "tag": "button",
+      "text": "Agent发布"
+    },
+    {
+      "box": {
+        "h": 26,
+        "w": 63,
+        "x": 1270,
+        "y": 3594
+      },
+      "class": "px-3 py-1 text-[11px] rounded-[4px] border-none cursor-pointer transition-all duration-200 bg-transparent text-black/40 ",
+      "color": "#00000066",
+      "depth": 14,
+      "font": "11px 400",
+      "tag": "button",
+      "text": "CLI发布"
+    },
+    {
+      "alt": "网页发布",
+      "box": {
+        "h": 267,
+        "w": 440,
+        "x": 915,
+        "y": 3629
+      },
+      "class": "w-full object-contain object-right-bottom",
+      "color": "#1c1c1e",
+      "depth": 14,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/b835e70f-096f-4bc4-a336-50fb55138e34.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 200,
+        "w": 1435,
+        "x": 0,
+        "y": 4021
+      },
+      "class": "w-full px-4 md:px-[max(80px,calc((100%-1280px)/2))] py-0",
+      "color": "#1c1c1e",
+      "depth": 7,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 613,
+        "w": 1435,
+        "x": 0,
+        "y": 4321
+      },
+      "class": "w-full px-4 md:px-20",
+      "color": "#1c1c1e",
+      "depth": 7,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 613,
+        "w": 1275,
+        "x": 80,
+        "y": 4321
+      },
+      "class": "pointer-events-none absolute inset-0 h-full w-full select-none object-cover",
+      "color": "#1c1c1e",
+      "depth": 9,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-pay-lines.9dc07180.svg",
+      "tag": "img"
+    },
+    {
+      "alt": "企业服务发布与调用收益界面",
+      "box": {
+        "h": 485,
+        "w": 719,
+        "x": 144,
+        "y": 4385
+      },
+      "class": "absolute left-[5.01%] top-[10.42%] h-[79.15%] w-[56.38%] rounded-[12px] object-contain object-left-top",
+      "color": "#1c1c1e",
+      "depth": 9,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/home-feature-layers/enterprise-pay-visual-2x.4e654278.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 92,
+        "w": 353,
+        "x": 930,
+        "y": 4516
+      },
+      "class": "m-0 whitespace-nowrap text-[3.132cqw] font-medium leading-[3.602cqw] tracking-[-0.059cqw] text-black",
+      "color": "#000000",
+      "depth": 10,
+      "font": "39.933px 500",
+      "tag": "h2",
+      "text": "企业服务， 按真实调用获得收入"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 353,
+        "x": 930,
+        "y": 4623
+      },
+      "class": "mt-[1.175cqw] whitespace-nowrap text-[1.096cqw] leading-[1.754cqw] text-black/40",
+      "color": "#00000066",
+      "depth": 10,
+      "font": "13.974px 400",
+      "tag": "p",
+      "text": "把已有付费服务接入 Agent 任务，按次计费并完成结算。"
+    },
+    {
+      "background": "#000000",
+      "box": {
+        "h": 40,
+        "w": 185,
+        "x": 930,
+        "y": 4681
+      },
+      "class": "absolute left-[66.64%] top-[58.63%] flex h-[6.52%] w-[14.49%] items-center justify-center gap-[0.626cqw] rounded-full bg",
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "13.974px 500",
+      "href": "https://www.skillhub.cn/skillpay",
+      "tag": "a",
+      "text": "让企业服务开始变现"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 12,
+        "x": 1083,
+        "y": 4695
+      },
+      "color": "#ffffff",
+      "depth": 10,
+      "font": "13.974px 500",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 561,
+        "w": 1435,
+        "x": 0,
+        "y": 5084
+      },
+      "class": "w-full px-4 md:px-[max(80px,calc((100%-1280px)/2))]",
+      "color": "#1c1c1e",
+      "depth": 7,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 48,
+        "w": 1275,
+        "x": 80,
+        "y": 5084
+      },
+      "class": "mb-4 text-[40px] font-medium leading-[48px] text-black",
+      "color": "#000000",
+      "depth": 9,
+      "font": "40px 500",
+      "tag": "h2",
+      "text": "越来越多优质企业，正在接入 SkillHub"
+    },
+    {
+      "box": {
+        "h": 26,
+        "w": 1275,
+        "x": 80,
+        "y": 5148
+      },
+      "class": "text-[16px] text-black/60",
+      "color": "#00000099",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "来自企业专区的认证企业与官方 Skills，数据实时更新。"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 106,
+        "x": 665,
+        "y": 5195
+      },
+      "class": "group inline-flex items-center gap-1.5 text-[14px] font-medium text-black/65 no-underline transition-colors hover:text-b",
+      "color": "#000000a6",
+      "depth": 10,
+      "font": "14px 500",
+      "href": "https://www.skillhub.cn/enterprise-zone",
+      "tag": "a",
+      "text": "查看企业专区"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 755,
+        "y": 5198
+      },
+      "color": "#000000a6",
+      "depth": 11,
+      "font": "14px 500",
+      "tag": "svg"
+    },
+    {
+      "background": "#f5f5f5",
+      "box": {
+        "h": 300,
+        "w": 414,
+        "x": 80,
+        "y": 5274
+      },
+      "class": "group flex min-h-[300px] flex-col rounded-[12px] bg-[#f5f5f5] p-6 no-underline transition-transform duration-300 hover:-",
+      "color": "#1c1c1e",
+      "depth": 10,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/enterprise/org-bv6b8qcb",
+      "tag": "a",
+      "text": "腾讯 腾讯是一家世界领先的互联网科技公司，用创新的产品和服务提升全球各地人们的生活品质。 165 SKILLS 919.0 万 次下载"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 366,
+        "x": 104,
+        "y": 5298
+      },
+      "class": "truncate text-[24px] font-semibold leading-tight text-black",
+      "color": "#000000",
+      "depth": 11,
+      "font": "24px 600",
+      "tag": "h3",
+      "text": "腾讯"
+    },
+    {
+      "box": {
+        "h": 103,
+        "w": 366,
+        "x": 104,
+        "y": 5368
+      },
+      "class": "mt-10 line-clamp-3 flex-1 text-[14px] leading-7 text-black/55",
+      "color": "#0000008c",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "腾讯是一家世界领先的互联网科技公司，用创新的产品和服务提升全球各地人们的生活品质。"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 450,
+        "y": 5530
+      },
+      "color": "#00000059",
+      "depth": 12,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#f5f5f5",
+      "box": {
+        "h": 300,
+        "w": 414,
+        "x": 510,
+        "y": 5274
+      },
+      "class": "group flex min-h-[300px] flex-col rounded-[12px] bg-[#f5f5f5] p-6 no-underline transition-transform duration-300 hover:-",
+      "color": "#1c1c1e",
+      "depth": 10,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/enterprise/org-rwhv0nty",
+      "tag": "a",
+      "text": "中国银河证券 公众号: 中国银河证券星耀数智。 中国银河证券公司为个人、企业、机构、国际及资本市场客户提供财富管理、投资银行、机构业务、国际业务、投资交易等全方位、多层次、专业高效的综合金融服务。 15 SKILLS 14.5 万 次下载"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 366,
+        "x": 534,
+        "y": 5298
+      },
+      "class": "truncate text-[24px] font-semibold leading-tight text-black",
+      "color": "#000000",
+      "depth": 11,
+      "font": "24px 600",
+      "tag": "h3",
+      "text": "中国银河证券"
+    },
+    {
+      "box": {
+        "h": 103,
+        "w": 366,
+        "x": 534,
+        "y": 5368
+      },
+      "class": "mt-10 line-clamp-3 flex-1 text-[14px] leading-7 text-black/55",
+      "color": "#0000008c",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "公众号: 中国银河证券星耀数智。 中国银河证券公司为个人、企业、机构、国际及资本市场客户提供财富管理、投资银行、机构业务、国际业务、投资交易等全方位、多层次、专业高效的综合金融服务。"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 881,
+        "y": 5530
+      },
+      "color": "#00000059",
+      "depth": 12,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#f5f5f5",
+      "box": {
+        "h": 300,
+        "w": 414,
+        "x": 941,
+        "y": 5274
+      },
+      "class": "group flex min-h-[300px] flex-col rounded-[12px] bg-[#f5f5f5] p-6 no-underline transition-transform duration-300 hover:-",
+      "color": "#1c1c1e",
+      "depth": 10,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/enterprise/org-gaflu0dl",
+      "tag": "a",
+      "text": "国泰海通 由国泰君安与海通证券合并而成，是中国资本市场长期、持续、全面领先的综合金融服务商，提供一站财富管理综合服务。 6 SKILLS 3.4 万 次下载"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 366,
+        "x": 965,
+        "y": 5298
+      },
+      "class": "truncate text-[24px] font-semibold leading-tight text-black",
+      "color": "#000000",
+      "depth": 11,
+      "font": "24px 600",
+      "tag": "h3",
+      "text": "国泰海通"
+    },
+    {
+      "box": {
+        "h": 103,
+        "w": 366,
+        "x": 965,
+        "y": 5368
+      },
+      "class": "mt-10 line-clamp-3 flex-1 text-[14px] leading-7 text-black/55",
+      "color": "#0000008c",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "由国泰君安与海通证券合并而成，是中国资本市场长期、持续、全面领先的综合金融服务商，提供一站财富管理综合服务。"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1311,
+        "y": 5530
+      },
+      "color": "#00000059",
+      "depth": 12,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 32,
+        "w": 32,
+        "x": 634,
+        "y": 5614
+      },
+      "class": "flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-black/[0.1] bg-white transition-all d",
+      "color": "#1c1c1e",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "button",
+      "text": "←"
+    },
+    {
+      "background": "#000000",
+      "box": {
+        "h": 8,
+        "w": 20,
+        "x": 678,
+        "y": 5626
+      },
+      "class": "cursor-pointer rounded-full border-none transition-all duration-200 h-2 w-5 bg-black",
+      "color": "#1c1c1e",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "background": "#00000033",
+      "box": {
+        "h": 8,
+        "w": 8,
+        "x": 710,
+        "y": 5626
+      },
+      "class": "cursor-pointer rounded-full border-none transition-all duration-200 h-2 w-2 bg-black/20 hover:bg-black/40",
+      "color": "#1c1c1e",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "background": "#00000033",
+      "box": {
+        "h": 8,
+        "w": 8,
+        "x": 730,
+        "y": 5626
+      },
+      "class": "cursor-pointer rounded-full border-none transition-all duration-200 h-2 w-2 bg-black/20 hover:bg-black/40",
+      "color": "#1c1c1e",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "background": "#00000033",
+      "box": {
+        "h": 8,
+        "w": 8,
+        "x": 750,
+        "y": 5626
+      },
+      "class": "cursor-pointer rounded-full border-none transition-all duration-200 h-2 w-2 bg-black/20 hover:bg-black/40",
+      "color": "#1c1c1e",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 32,
+        "w": 32,
+        "x": 770,
+        "y": 5614
+      },
+      "class": "flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-black/[0.1] bg-white transition-all d",
+      "color": "#1c1c1e",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "button",
+      "text": "→"
+    },
+    {
+      "box": {
+        "h": 160,
+        "w": 1435,
+        "x": 0,
+        "y": 5795
+      },
+      "class": "w-full px-4 md:px-[max(80px,calc((100%-1280px)/2))]",
+      "color": "#1c1c1e",
+      "depth": 7,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "alt": "",
+      "box": {
+        "h": 44,
+        "w": 64,
+        "x": 69,
+        "y": 5784
+      },
+      "class": "pointer-events-none absolute -left-3 -top-3 z-10 w-16 select-none",
+      "color": "#1c1c1e",
+      "depth": 9,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/tiezhi.01dbc5c1.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 46,
+        "w": 375,
+        "x": 145,
+        "y": 5834
+      },
+      "class": "m-0 whitespace-nowrap text-[24px] font-medium leading-[36px] tracking-[-0.0234em] text-black md:text-[32px] md:leading-[",
+      "color": "#000000",
+      "depth": 10,
+      "font": "32px 500",
+      "tag": "h2",
+      "text": "一个专家包，完成一类工作"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 375,
+        "x": 145,
+        "y": 5880
+      },
+      "class": "m-0 pt-3 text-[16px] font-normal leading-[24.38px] tracking-[-0.0146em] text-black/40",
+      "color": "#00000066",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "多个 Skills 连续协作，从任务输入推进到完整交付。"
+    },
+    {
+      "background": "#141413",
+      "box": {
+        "h": 40,
+        "w": 160,
+        "x": 1130,
+        "y": 5855
+      },
+      "class": "inline-flex h-10 shrink-0 items-center justify-center whitespace-nowrap rounded-[20px] bg-[#141413] px-6 text-[16px] fon",
+      "color": "#faf9f5",
+      "depth": 9,
+      "font": "16px 500",
+      "href": "https://www.skillhub.cn/skillspackage",
+      "tag": "a",
+      "text": "浏览全部专家包"
+    },
+    {
+      "background": "#ffffffcc",
+      "box": {
+        "h": 338,
+        "w": 1435,
+        "x": 0,
+        "y": 6075
+      },
+      "class": "footer-glass",
+      "color": "#1c1c1e",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "footer"
+    },
+    {
+      "box": {
+        "h": 13,
+        "w": 80,
+        "x": 78,
+        "y": 6116
+      },
+      "class": "mb-3 flex w-fit items-center",
+      "color": "#1c1c1e",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "https://www.skillhub.cn/",
+      "tag": "a"
+    },
+    {
+      "alt": "SkillHub",
+      "box": {
+        "h": 13,
+        "w": 80,
+        "x": 78,
+        "y": 6116
+      },
+      "class": "h-auto w-[80px] object-contain",
+      "color": "#1c1c1e",
+      "depth": 10,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/skillhub-logo-wordmark-cropped.83ead68b.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 582,
+        "x": 78,
+        "y": 6141
+      },
+      "class": "text-sm text-black/50 leading-relaxed",
+      "color": "#00000080",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 276,
+        "x": 78,
+        "y": 6196
+      },
+      "class": "text-sm font-medium text-black/90 mb-4 tracking-[-0.01em]",
+      "color": "#000000e6",
+      "depth": 10,
+      "font": "14px 500",
+      "tag": "h3",
+      "text": "快捷入口"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 76,
+        "x": 78,
+        "y": 6232
+      },
+      "class": "inline-flex items-center gap-1 text-sm text-black/50 hover:text-foreground transition-colors duration-250 cursor-pointer",
+      "color": "#00000080",
+      "depth": 11,
+      "font": "14px 400",
+      "href": "https://privacy.qq.com/document/preview/5bd4610b10f043d98df5dd69233cc3b3",
+      "tag": "a",
+      "text": "服务协议"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 78,
+        "y": 6234
+      },
+      "color": "#00000080",
+      "depth": 12,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 76,
+        "x": 178,
+        "y": 6232
+      },
+      "class": "inline-flex items-center gap-1 text-sm text-black/50 hover:text-foreground transition-colors duration-250 cursor-pointer",
+      "color": "#00000080",
+      "depth": 11,
+      "font": "14px 400",
+      "href": "https://privacy.qq.com/document/preview/af7cf7a60e444f93a3fbff81c929cca8",
+      "tag": "a",
+      "text": "隐私协议"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 178,
+        "y": 6234
+      },
+      "color": "#00000080",
+      "depth": 12,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 76,
+        "x": 278,
+        "y": 6232
+      },
+      "class": "inline-flex items-center gap-1 text-sm text-black/50 hover:text-foreground transition-colors duration-250 cursor-pointer",
+      "color": "#00000080",
+      "depth": 11,
+      "font": "14px 400",
+      "href": "https://wj.qq.com/s2/26026989/0c20",
+      "tag": "a",
+      "text": "建议反馈"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 278,
+        "y": 6234
+      },
+      "color": "#00000080",
+      "depth": 12,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 77,
+        "x": 418,
+        "y": 6196
+      },
+      "class": "text-sm font-medium text-black/90 mb-4 tracking-[-0.01em]",
+      "color": "#000000e6",
+      "depth": 10,
+      "font": "14px 500",
+      "tag": "h3",
+      "text": "友情链接"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 77,
+        "x": 418,
+        "y": 6232
+      },
+      "class": "inline-flex items-center gap-1 text-sm text-black/50 hover:text-foreground transition-colors duration-250 cursor-pointer",
+      "color": "#00000080",
+      "depth": 11,
+      "font": "14px 400",
+      "href": "https://clawhub.ai/",
+      "tag": "a",
+      "text": "ClawHub"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 418,
+        "y": 6234
+      },
+      "color": "#00000080",
+      "depth": 12,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "alt": "SkillHub 官方公众号关注二维码",
+      "box": {
+        "h": 80,
+        "w": 80,
+        "x": 716,
+        "y": 6144
+      },
+      "class": "shrink-0",
+      "color": "#1c1c1e",
+      "depth": 10,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/official-account-qr.80128f9e.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 179,
+        "x": 812,
+        "y": 6150
+      },
+      "class": "m-0 text-[rgba(0,0,0,0.9)] mb-2",
+      "color": "#000000e6",
+      "depth": 11,
+      "font": "12px 500",
+      "tag": "p",
+      "text": "关注官方公众号"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 179,
+        "x": 812,
+        "y": 6178
+      },
+      "class": "m-0",
+      "color": "#00000080",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。"
+    },
+    {
+      "alt": "SkillHub 官方交流群入群二维码",
+      "box": {
+        "h": 80,
+        "w": 80,
+        "x": 1059,
+        "y": 6144
+      },
+      "class": "shrink-0",
+      "color": "#1c1c1e",
+      "depth": 10,
+      "font": "16px 400",
+      "src": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/75df8e21-0608-4127-b16b-2b980000ae0c.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 179,
+        "x": 1155,
+        "y": 6150
+      },
+      "class": "m-0 text-[rgba(0,0,0,0.9)] mb-2",
+      "color": "#000000e6",
+      "depth": 11,
+      "font": "12px 500",
+      "tag": "p",
+      "text": "加入官方交流群"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 179,
+        "x": 1155,
+        "y": 6178
+      },
+      "class": "m-0",
+      "color": "#00000080",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "对接创作者与同好，交流技能开发，共建 AI 技能生态。"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 559,
+        "x": 78,
+        "y": 6313
+      },
+      "class": "text-xs text-black/50 leading-[1.5]",
+      "color": "#00000080",
+      "depth": 9,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 559,
+        "x": 78,
+        "y": 6353
+      },
+      "class": "text-xs text-black/50 leading-[1.67]",
+      "color": "#00000080",
+      "depth": 9,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 skillhub_ipr@tencent.com，我们将在收到通知后及时核实并予以下架处理。"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 138,
+        "x": 338,
+        "y": 6356
+      },
+      "class": "text-black/50 hover:text-foreground transition-colors duration-250 cursor-pointer",
+      "color": "#00000080",
+      "depth": 10,
+      "font": "12px 400",
+      "href": "mailto:skillhub_ipr@tencent.com",
+      "tag": "a",
+      "text": "skillhub_ipr@tencent.com"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 288,
+        "x": 1070,
+        "y": 6313
+      },
+      "class": "text-xs text-black/50 leading-[1.67]",
+      "color": "#00000080",
+      "depth": 9,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 288,
+        "x": 1070,
+        "y": 6337
+      },
+      "class": "text-xs text-[#71717B] leading-[1.67]",
+      "color": "#71717b",
+      "depth": 9,
+      "font": "12px 400",
+      "tag": "p",
+      "text": "技能数据来源于公开渠道、认证企业及用户自主发布。"
+    },
+    {
+      "background": "#ffffffd9",
+      "box": {
+        "h": 44,
+        "w": 42,
+        "x": 1369,
+        "y": 676
+      },
+      "class": "fixed right-6 bottom-[20%] z-50 flex items-center justify-center w-[42px] py-5 px-2 rounded-xl glass-strong cursor-point",
+      "color": "#1c1c1e",
+      "depth": 3,
+      "font": "16px 400",
+      "href": "https://wj.qq.com/s2/26026989/0c20",
+      "tag": "a",
+      "text": "建议反馈"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 48,
+        "w": 48,
+        "x": 1297,
+        "y": 507
+      },
+      "class": "fixed z-[60] flex h-12 w-12 items-center justify-center rounded-full bg-white border border-gray-200 shadow-lg text-gray",
+      "color": "#4a5565",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 1311,
+        "y": 521
+      },
+      "color": "#4a5565",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "svg"
+    }
+  ],
+  "page": {
+    "h": 6413,
+    "w": 1435
+  },
+  "text": "全部技能 企业专区 SkillPay 插件 使用指南 更多 开源 发布 Skill 登录 让 你 的 A I 装 上 S k i l l H u b ， 解 锁 更 多 能 力 让 专 业 能 力 被 使 用 、 被 复 用 、 被 变 现 根据 https://skillhub.cn/install/skillhub.md 安装 SkillHub 商店。 复制给 AI 安装 浏览全部技能 GitHub MIT 开源 可安装 Ebony-Vinyl/dsh-our-free-model 7.9 万 alchaincyf/nuwa-skill 3.9 万 alchaincyf/huashu-design 3.0 万 DeepSeek Harness Plugin 广场 发现可安装的开源 Plugin 浏览 Plugin 广场 示例数据 本月调用 12.8 万次 本月收益 ¥ 3.19 万 企业 PAY SKILL SkillPay 企业服务按调用计费 了解 SkillPay 优质企业持续入驻 企业专区 认证企业与官方 Skills 浏览入驻企业 优质企业持续入驻 企业专区 认证企业与官方 Skills 浏览入驻企业 当前卡片：DeepSeek Harness Plugin 广场 发现当下值得使用的 Skill 从近期趋势和收藏热度中，快速找到值得尝试的 Skill。 近期飙升 人气热榜 查看更多 飙升榜首 培训工坊 自动生成培训材料的技能。当用户需要制作培训课件、培训文档、互动脑图、穿透式脑图、HTML培训材料、培训方案、课程大纲、讲师手册、学员讲义、培训PPT或培训考核题时使用，并支持将成果导出为 Word、Excel、PPT、PDF、图片等多种格式，且支持按用户提供的模板格式生成。适用于企业内训、新员工入职培训、产品培训、岗位技能培训、业务系统上线培训（如ERP/供应链初始化）等场景。触发词包括：培训材料、培训课件、培训文档、互动脑图、穿透式脑图、HTML培训、培训方案、课程大纲、讲师手册、学员讲义、培训PPT、出培训考题、导出Word、导出Excel、转PDF、导出图片、多格式导出、按模板生成、套用模板。 user_49f77659 501.2 万 01 培训工坊 user_49f77659 · 教育学习 501.2 万 02 全国电子印章互认平台 成都国信公链科技有限公司 · IT 运维与安全 173.2 万 03 文章去AI味工具 user_ab5ae6ee · 内容创作 134.7 万 04 多引擎搜索 智创未来 · 知识管理 1125.0 万 05 全网搜索 招聘通AI · 知识管理 99.0 万 06 ima-skills tencent-ima · 知识管理 165.4 万 07 编程专家.Skill user_613b33ea · 开发编程 88.5 万 08 flm-expert user_28275a78 · 开发编程 53.6 万 DeepSeek Harness Plugin 广场 安装 SkillHub 官方 Plugin，在 DeepSeek Harness 中探索 2.5万个 GitHub MIT 开源 Plugin。 复制安装提示词 浏览 Plugin 广场 精选 Plugin dsh-market/dsh-market 在 Harness 内浏览、搜索和安装 Plugin 可安装 GitHub Stars 1.3 万 把专业能力， 发布成可信的 Skill 个人与企业都能发布，并获得完整的可信分发保障。 个人发布 企业发布 实名认证 安全与内容审核 强制安全准入 网页、CLI 与 Agent 发布 发布个人 Skill 实名认证后发布 建立可信发布身份 实名后方可发布 Skill，平台通过腾讯云人脸核身完成验证，信息加密存储，仅用于身份核实，不作他用。所有认证信息受严格隐私保护，全程合规合法。 82,788 累计已审核发布个人 Skill 总量 平台对所有发布内容进行多维度自动审核，结合关键词过滤与 AI 语义理解，识别违规与低质内容，保障 Skill 生态的安全与可信。 100% Skill 强制安全准入 每个 Skill 上架前都必须通过三线并行的安全审核流水线——内容合规过滤、科恩实验室深度漏洞扫描、云鼎实验室 AI 模型安全评估——全部通过才能自动上架，任一不通即刻拒绝。 多种发布方式 网页 / CLI 命令行 / Agent 自动化部署 支持网页可视化发布、CLI 命令行一键推送、以及 Agent 自动化部署三种方式。无论是个人开发者还是企业团队，都能以最顺手的方式把 Skill 推向平台，全程版本可追溯，随时回滚。 网页发布 Agent发布 CLI发布 2,683 万 月 Skills 下载量 1,972 家 企业用户 示例数据 企业服务， 按真实调用获得收入 把已有付费服务接入 Agent 任务，按次计费并完成结算。 让企业服务开始变现 越来越多优质企业，正在接入 SkillHub 来自企业专区的认证企业与官方 Skills，数据实时更新。 查看企业专区 腾讯 腾讯是一家世界领先的互联网科技公司，用创新的产品和服务提升全球各地人们的生活品质。 165 SKILLS 919.0 万 次下载 中国银河证券 公众号: 中国银河证券星耀数智。 中国银河证券公司为个人、企业、机构、国际及资本市场客户提供财富管理、投资银行、机构业务、国际业务、投资交易等全方位、多层次、专业高效的综合金融服务。 15 SKILLS 14.5 万 次下载 国泰海通 由国泰君安与海通证券合并而成，是中国资本市场长期、持续、全面领先的综合金融服务商，提供一站财富管理综合服务。 6 SKILLS 3.4 万 次下载 ← → 一个专家包，完成一类工作 多个 Skills 连续协作，从任务输入推进到完整交付。 浏览全部专家包 专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。 快捷入口 服务协议 隐私协议 建议反馈 友情链接 ClawHub 关注官方公众号 抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。 加入官方交流群 对接创作者与同好，交流技能开发，共建 AI 技能生态。 来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。 侵权处理：如 Skill 涉及版权问题，请发送邮件至 skillhub_ipr@tencent.com，我们将在收到通知后及时核实并予以下架处理。 Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台 技能数据来源于公开渠道、认证企业及用户自主发布。 建议反馈",
+  "title": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+  "unreadable_stylesheets": 1,
+  "url": "https://www.skillhub.cn/",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

@@ -2,11 +2,55 @@ import { fallbacks } from "@/apis/static-data";
 import { create } from "zustand";
 import type { ApplicationDraft, PublishDraft, ResourceType } from "@/types";
 
-const emptyApplicationDraft = (): ApplicationDraft => ({ name: "", departmentId: "", maintainerEmployeeIds: [], categoryId: "", applicationType: "web_app", tagIds: [], customCategoryName: "", customTagNames: [], icon: { mode: "auto", backgroundColor: null, text: null, assetId: null }, screenshotAssetIds: [], attachmentAssetIds: [], summaryHtml: "", manualHtml: null, manualAssetId: null, examplesHtml: null, examplesAssetId: null, faq: [], audience: [{ audienceType: "all", departmentId: null, employeeId: null, includeChildren: false }], risk: { handlesSensitiveData: false, sendsDataExternally: false, retainsConversations: false, retentionPeriod: null, modelProviders: [], providerNote: null, affectsHighRiskDecisions: false, inputRestrictionDisclaimer: "" }, deliveries: [{ channel: "web", entryUrl: "", minClientVersion: null, enabled: true, assetIds: [] }], version: fallbacks.defaultVersion, changelog: fallbacks.defaultChangelog });
+/** 新建应用草稿的初始值；字段需与服务端 ApplicationDraft 契约保持一致。 */
+const emptyApplicationDraft = (): ApplicationDraft => ({
+  name: "",
+  departmentId: "",
+  maintainerEmployeeIds: [],
+  categoryId: "",
+  applicationType: "web_app",
+  tagIds: [],
+  customCategoryName: "",
+  customTagNames: [],
+  icon: { mode: "auto", backgroundColor: null, text: null, assetId: null },
+  screenshotAssetIds: [],
+  attachmentAssetIds: [],
+  summaryHtml: "",
+  manualHtml: null,
+  manualAssetId: null,
+  examplesHtml: null,
+  examplesAssetId: null,
+  faq: [],
+  audience: [{ audienceType: "all", departmentId: null, employeeId: null, includeChildren: false }],
+  risk: {
+    handlesSensitiveData: false,
+    sendsDataExternally: false,
+    retainsConversations: false,
+    retentionPeriod: null,
+    modelProviders: [],
+    providerNote: null,
+    affectsHighRiskDecisions: false,
+    inputRestrictionDisclaimer: "",
+  },
+  deliveries: [{ channel: "web", entryUrl: "", minClientVersion: null, enabled: true, assetIds: [] }],
+  version: fallbacks.defaultVersion,
+  changelog: fallbacks.defaultChangelog,
+});
 
-const emptyDraft = (type: ResourceType): PublishDraft => type === "app"
-  ? { type, name: "", slug: "", description: "", tags: [], version: fallbacks.defaultVersion, assetNames: [], applicationDraft: emptyApplicationDraft() }
-  : { type, name: "", slug: "", description: "", tags: [], version: fallbacks.defaultVersion, metadata: {}, assetNames: [] };
+/** 新建发布草稿；app 需要额外的 applicationDraft，其余类型走 metadata。 */
+const emptyDraft = (type: ResourceType): PublishDraft =>
+  type === "app"
+    ? {
+        type,
+        name: "",
+        slug: "",
+        description: "",
+        tags: [],
+        version: fallbacks.defaultVersion,
+        assetNames: [],
+        applicationDraft: emptyApplicationDraft(),
+      }
+    : { type, name: "", slug: "", description: "", tags: [], version: fallbacks.defaultVersion, metadata: {}, assetNames: [] };
 
 interface DashboardState {
   drafts: Record<ResourceType, PublishDraft>;

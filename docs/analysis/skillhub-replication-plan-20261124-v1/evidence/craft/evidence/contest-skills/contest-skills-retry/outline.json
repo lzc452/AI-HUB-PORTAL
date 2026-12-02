@@ -1,0 +1,54 @@
+{
+  "requests": [
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://www.skillhub.cn/contest/skills"
+    },
+    {
+      "method": "OPTIONS",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/auth/me"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/contest/info"
+    },
+    {
+      "method": "POST",
+      "status": 200,
+      "url": "https://www.skillhub.cn/ajax/rainbow?action=getRainbowConfig"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/auth/me"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/categories"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24"
+    }
+  ],
+  "other_hosts": {
+    "cloudcache.tencent-cloud.com": 7,
+    "fonts.googleapis.com": 1,
+    "oth.str.beacon.qq.com": 4,
+    "otheve.beacon.qq.com": 10,
+    "tam.cdn-go.cn": 1
+  },
+  "events": [
+    {
+      "kind": "console",
+      "level": "log",
+      "step_index": 1,
+      "text": "集群标示：others-node-prod-gz-2"
+    }
+  ]
+}

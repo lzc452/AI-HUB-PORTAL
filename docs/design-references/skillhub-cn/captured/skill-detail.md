@@ -683,7 +683,7 @@
     - text: 查看报告
   - paragraph: 云鼎实验室 安全，无风险
   - link "查看报告":
-    - /url: https://static.cloudsec.tencent.com/html-report-v2/2026/08/23/1498339_a7ddda21db96ce502b7faaa8a8074d9f.html?q-sign-algorithm=sha1&q-ak=AKID8JMG1bzBC1dz96qNhssfFftujT1NCoFi&q-sign-time=1787494121%3B1819030121&q-key-time=1787494121%3B1819030121&q-header-list=host&q-url-param-list=&q-signature=8101a268cf8804e16d37ca4edec566aa471af74c
+    - /url: https://static.cloudsec.tencent.com/html-report-v2/2026/08/23/1498339_a7ddda21db96ce502b7faaa8a8074d9f.html?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1787494121%3B1819030121&q-key-time=1787494121%3B1819030121&q-header-list=host&q-url-param-list=&q-signature=8101a268cf8804e16d37ca4edec566aa471af74c
     - text: 查看报告
   - button "内容指纹"
   - button "查看完整":

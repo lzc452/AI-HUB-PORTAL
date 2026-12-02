@@ -1,0 +1,4366 @@
+[
+  {
+    "name": "全部 AI Skills - SkillHub",
+    "role": "RootWebArea"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "banner"
+  },
+  {
+    "name": "",
+    "role": "main"
+  },
+  {
+    "name": "",
+    "role": "contentinfo"
+  },
+  {
+    "name": "Notifications alt+T",
+    "role": "region"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部技能",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部",
+    "role": "button"
+  },
+  {
+    "name": "近期飙升",
+    "role": "button"
+  },
+  {
+    "name": "收藏量",
+    "role": "button"
+  },
+  {
+    "name": "最近上新",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "搜索技能",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "列表",
+    "role": "button"
+  },
+  {
+    "name": "卡片",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "搜索技能名称、描述或关键词…",
+    "role": "textbox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "编程大神.Skill 图标 编程大神.Skill 已认证 开发编程 【全栈能力】编程大神.Skill：面向复杂真实项目的高阶全栈编程助手。不止生成代码，而是从一句目标接手陌生代码库，拆解需求、补齐实现、追到根因、完成重构、联调前后端，并把结果推进到能运行、能验证、能交付。覆盖 Web、后端、脚本、iOS、安卓、鸿蒙 ArkUI、微信小程序及其他技术栈，支持中英文工程、疑难 Bug、跨模块任务和长任务续做；用构建、日志、真实入口、设备或接口证据说明结果。仅问概念时直接回答，要求落地时持续推进到验收或明确阻塞。 145 1221.9 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "中国移动安全管家 图标 中国移动安全管家 已认证 IT 运维与安全 需配置 Key 中国移动安全管家：中国移动出品的安全守护服务，支持安全服务状态查询、防护开关与守护操作设置、家人管理、会员权益查询、短信风险鉴别等。 0 93 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可信搜索助手 图标 可信搜索助手 知识管理 需配置 Key 面向需要政策依据与办事指引的人——企业行政、人事、财务与法务，政策研究与咨询从业者，以及要办证、办事、做决策的个人，把\"政策到底怎么规定、这件事该怎么办、两地口径有什么不同\"一路查到底：每个结论都挂载权威原文、点开就能核对，全程可溯源到政府与权威部门公开发布的文件。 能查：税务社保、补贴税惠、资质证照、行业标准、合规义务、公积金、公共服务等各类政策法规与标准的原文依据；各类事项的申办条件、材料、流程与时限；从国家到省市的政策体系梳理。 能比：任意城市政策口径对比与本地化查询——如多市补贴政策横向对比、跨地域待遇差异（就医地目录·参保地待遇这类组合口径）、新旧版本政策衔接，用同一把尺子把差异摆清楚。 凭什么可信：每条结论都从权威文件库检索而来，正文引用逐处带来源角标、可点击回看原文原段（含发文字号、机构与日期），并单独生成一份能逐条核对的溯源核验报告；交付前经 AI 自验收——逐条比对原文、核对材料时效、五项检查全透明。不是\"网络说法\"，是\"翻得着、点得开、对得上\"。 交付：一份含\"正文（干净可直接用）、溯源核验报告、知识专库\"三页的单文件 HTML，可导出 Markdown 与 PDF；正文页干净无角标，核验内容集中在报告页，检索到的全部材料在知识专库页可见。 0 53 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "AI音乐MV短片制作 图标 AI音乐MV短片制作 设计多媒体 需配置 Key 用一首歌的情绪、节奏和视觉概念，制作一个短视觉短片。这个 AI 音乐 MV 短片制作与歌曲生成视频工作流可以把音乐片段和视觉方向变成电影感音乐宣传短片，把确认的封面图或人物肖像随音乐动起来，在严格的首尾画面之间生成过渡动作，或把音频作为松散的氛围参考生成全新的视觉概念。适合新歌预告、专辑宣传短片、封面图动画、氛围视觉、虚拟歌手场景和社交媒体音乐预告，从歌曲的副歌、能量、配色和落幅画面构建音频-视觉映射。 16 66.4 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "工业气体招投标商机查询 图标 工业气体招投标商机查询 已认证 商业运营 需配置 Key 新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力支持；本包只直接实现Agent列表与正文详情，其他能力不表示均已接入。实际覆盖、历史范围、权限、费用及开通权益以服务商为准。默认全国近30个自然日、发布时间、第1页10条，一次组合检索招标与中标，不自动补页、全量或读取全部详情附件。按原文区分气体品种纯度与用途、瓶装/杜瓦罐/槽车/管束车/管道/现场制气等供应方式，核验数量频次、配送储存、容器权属、资质人员与单价结算。不自行补纯度、压力、标准编号或可投结论。 0 6.2 千 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "农膜回收利用招投标商机雷达 图标 农膜回收利用招投标商机雷达 已认证 商业运营 需配置 Key 新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向和企业监控等数据能力，面向废旧地膜、棚膜等农膜回收网点与清运、去杂分拣、清洗破碎、造粒再生与材料化利用，以及残膜回收机、清洗造粒设备的采购安装与运营服务项目。默认全国近30个自然日、发布时间降序、第1页，每页10条；第1页不是全部数据，不为补满筛选结果自动翻页或逐条读取详情。核验时区分设备采购、工程建设、回收清运服务、运营维护、技术服务和再生产品采购，整理回收对象与来源、回收体系与季节、去杂清洗破碎造粒工艺、设计处理能力、再生产品用途去向、清洗废水与二次污染、消防安全、公用工程、安装调试、运营绩效、验收和金额构成。不把新膜采购、秸秆粪污尾菜等其他农业废弃物、农药包装废弃物、生活垃圾、一般工业固废或单纯清运默认归入，也不补造回收量、产能、减排、补贴、收益、许可、资格或中标概率。 0 5.4 千 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "职 职场任务拆解与项目管理 已认证 商业运营 Pay Skill 职场任务拆解与项目管理助手，接到大任务先问清三件事（目标、交付标准、截止时间）；把任务拆成能单独动手的小步并写清产出；用重要紧急给每步排序；按步骤累加估工期并留缓冲；风险提前同步不硬扛；每日看进度、交付前对清单。 新人最怕 \"大任务砸下来不知从哪下手、截止日才暴雷 \"。这个助手把模糊任务变成可执行的步骤和排期，延期风险提前暴露。 学校里作业拆好发给你，职场要自己拆。第一次独立扛项目，容易要么瞎忙要么拖到最后一刻。把拆法和排期钉死，你不再是被动等指令的人，进度握在自己手里。 0 70 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "机床维修招投标商机查询 图标 机床维修招投标商机查询 已认证 商业运营 需配置 Key 新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体功能以账户权限、接口实际支持及数据覆盖为准，本技能并未实现全部数据类型或自动监控。围绕机床维修招采，依据公告区分故障维修、大修、检修保养、数控改造、备件及整机采购，按需核验机床型号、数控系统、故障部位、服务地点和期限、停机安排、备件费用、调试精度、验收、质保及资格。纯整机或备件采购不自动认作维修服务，综合项目整包金额不冒充维修分项金额。默认全国近30个自然日按发布时间查询第1页、每页10条；先快速列表，选定项目后深度核验。分析默认近6个月，无适用聚合接口时最多5页有限样本，不代表平台仅有6个月历史。可参与性、资格、截止和技术要求以最新公告和采购文件为准。 0 5.4 千 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "快手评论采集 图标 快手评论采集 已认证 数据分析 需配置 Key 快手视频评论采集工具（分步会话）。当用户需要采集快手视频下面的评论——发布者昵称、评论内容、时间、点赞数、回复@、评论回复，导出评论 CSV（Excel 直开），或提到\"快手评论/评论采集/评论导出/评论分析/评论区舆情\"时使用本 skill。支持 kuaishou.com/short-video/<id> 直链、/f/<串> 分享页与 v.kuaishou.com 短链（短链由节点自动还原）。分步会话制：start 建会话（免费）后按页采集主评论、按需展开回复，每一步实时返回最新增量结果，由 AI 询问用户是否继续（每步 1 点数，注册送 10 点）。适合评论舆情分析、用户口碑调研、评论区选题、直播/活动效果评估等场景。 1 14.4 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "行业标探｜垂直标讯筛选师 图标 行业标探｜垂直标讯筛选师 已认证 行业专业 需配置 Key 新用户注册免费调用300次！！！ 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等服务能力；本 Skill 随包提供已核实的公告列表/详情调用组件及API契约，具体可用数据受接口、权限、额度和目标平台执行能力限制。本包没有独立行业分类接口、官方分类树或全行业覆盖保证。 0 6.3 千 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "电梯设备、电梯安装工程招投标数据 图标 电梯设备、电梯安装工程招投标数据 已认证 商业运营 需配置 Key 面向电梯设备与电梯安装工程项目的公开招投标数据查询、公告解析、企业与采购人监控、项目对比和结果核验助手；由世舶招投标数据 API 提供全国公开招采数据，支持按乘客电梯、载货电梯、医用电梯、自动扶梯、自动人行道、电梯设备采购、电梯安装、改造、维修、维保、检测、梯种、服务模块、地区、时间、采购人、企业和项目阶段筛选，帮助销售、市场、投标、采购和行业研究人员快速定位相关项目，提取项目位置、设备数量、载重、速度、层站、提升高度、供货范围、安装/改造范围、交付节点、计划工期、质保期限、维保期限、预算/最高限价、报价方式、资格条件、评分办法和结果状态，并回溯原文证据。对电梯设备采购、供货安装、安装工程、更新改造、维修、维保、检测和综合机电工程进行明确区分；缺失字段标记未披露，不把相似关键词命中或模型推断当作公告事实。 0 4.2 千 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "储能项目招标查询助手 图标 储能项目招标查询助手 已认证 商业运营 需配置 Key 面向储能项目的公开招投标查询、公告解析、企业与采购人监控、项目对比和结果核验助手；由世舶招投标数据 API 提供全国公开招采数据，支持按独立储能、共享储能、用户侧储能、风光储一体化、源网荷储、储能设备、系统集成、储能电站建设、运维服务、应用场景、技术路线、地区、时间、采购人、企业和项目阶段筛选，帮助销售、市场、投标、采购和行业研究人员快速定位相关项目，提取项目类型、建设地点、功率、容量、时长、技术路线、供货范围、交付节点、施工范围、运维期限、质保要求、预算/最高限价、资格条件、评分办法和结果状态，并回溯原文证据。对设备采购、系统集成、电站建设、EPC/工程服务、运行维护和综合新能源项目进行明确区分；缺失字段标记未披露，不把相似关键词命中或模型推断当作公告事实。 0 6.6 千 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "园林绿化招采商机雷达 图标 园林绿化招采商机雷达 已认证 商业运营 需配置 Key 新用户注册免费调用300次！！！ 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体功能以账户权限、接口实际支持及数据覆盖为准，本技能并未实现全部数据类型或自动监控。围绕园林绿化招采，依据公告区分施工、养护、设计和苗木供货，核验项目范围、期限、资格及金额口径，保留原文和核验状态。综合项目整包金额不冒充绿化分项金额。默认全国近30个自然日按发布时间查询第1页、每页10条；先快速列表，选定项目后深度核验。分析默认近6个月，无适用聚合接口时最多5页有限样本，不代表平台仅有6个月历史。可参与性、资格、截止和技术要求以最新公告和采购文件为准。 0 6.0 千 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "离心机招投标商机查询 图标 离心机招投标商机查询 已认证 商业运营 需配置 Key 新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向和企业监控等数据能力，面向工业分离、污泥脱水、实验室及医用离心机查询，覆盖卧螺、碟式、管式、三足式、平板式、刮刀卸料、活塞推料、吊袋、高速和冷冻离心机。默认全国近30个自然日、发布时间降序、第1页，每页10条；第1页不是全部数据，不为补满筛选结果自动翻页或逐条读取详情。核验时按原文区分过滤式、沉降式、分离式，连续与间歇运行，以及整机、成套系统、零部件、改造维保和二手设备，整理分离任务、物料相态与性质、处理量、固液比、粒径与密度差、转鼓尺寸、转速和离心因数、差速与卸料、驱动润滑、接液材质、耐磨耐腐、密封气密、防护防爆、振动噪声、控制监测、清洗灭菌、制造试验、安装调试、性能验收及金额构成。不把离心泵、离心风机、离心压缩机、离心铸造机、旋流器、普通洗衣脱水机或家用甩干机默认归入，也不补造处理能力、材质、防爆等级、资格或中标概率。实验室与医用离心机单列，不与工业设备直接比价。 0 5.4 千 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "智慧种植系统招投标商机雷达 图标 智慧种植系统招投标商机雷达 已认证 商业运营 需配置 Key 新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦露地、温室、果园、茶园、育苗和植物工厂等作物生产场景中形成“感知—分析—决策—控制—记录”闭环的系统建设、升级、改造和运维，覆盖气象、土壤、环境、苗情长势、物候、病虫害和图像监测，灌溉水肥、温室环境、补光、通风遮阳控制，种植计划、农事作业、预警决策、移动端、生产档案和接口集成等公告已披露范围。 0 6.2 千 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "城市投资数字管控系统招投标商机雷达 图标 城市投资数字管控系统招投标商机雷达 已认证 商业运营 需配置 Key 新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体以账户权限、接口支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。围绕城投集团、城市建设投资公司、国有资本投资运营公司的数字管控平台建设，覆盖平台整体建设（集团管控一体化平台、投资管控、资金与融资管控、资产运营、工程项目建设管控、经营分析与决策支持、风险预警与内控合规、数据报送对接、移动端、可视化驾驶舱）、模块与专项子系统（投资项目管理、股权管理、资金管理、融资管理、资产运营、成本与结算、经营分析、内控合规等单一方向的新建、扩建或改造）与集成和数据服务（与财务核算、预算、合同、招标采购、人力资源、主数据、国资监管报送等系统的接口开发，数据治理与主数据清洗、指标库建设、可视化大屏、历史数据迁移），涵盖新建、二期迭代、升级改造、国产化替换、云化与微服务改造、模块扩建、集成实施、数据迁移、实施培训与运维服务，并按需核验管控层级与覆盖企业数量、功能模块与子系统构成、投资管控环节与审批节点、资金与融资计划的编制口径、资产类别与运营范围、工程项目的管控环节与成本口径、经营分析指标与驾驶舱范围、风险预警规则、内控合规要求、需对接系统清单、部署方式与环境要求、信创与等保及密码应用要求、许可与账号数量、数据迁移范围、实施周期与运维服务级别、资格与业绩要求等项。 0 5.4 千 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "小 小红书热榜采集工具 已认证 数据分析 需配置 Key 小红书热榜采集工具。当用户需要获取小红书热榜/热搜、热榜排名、热度值、话题链接，或导出小红书热榜 CSV，或提到\"小红书热榜/小红书热搜/热榜话题/热榜采集/热榜导出\"时使用本 skill。数据来自热榜库中最新的采集批次（最新 10 条），非实时抓取；不需要小红书登录态；每次查询 1 点数，失败全额返还。 0 6.5 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "公路工程施工招投标采购机会雷达 图标 公路工程施工招投标采购机会雷达 已认证 商业运营 需配置 Key 新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力。本 Skill 聚焦公路工程施工，覆盖公路新建、改建、扩建、路基路面、桥梁、隧道、养护维修施工、灾毁恢复、交通安全设施施工及施工总承包项目；勘察、设计、监理、检测、咨询、普通道路运输和单项通用设备采购默认排除或单独标记。关键词命中仅作为候选相关证据，施工资质、截止时间、工程量、金额口径和可参与性以公告及采购文件原文为准。默认查询为全国近30个自然日、第1页、每页10条；默认分析为近6个月、最多5页有限样本。不自动全量翻页、逐条读详情或批量下载附件。公告数、项目数、标段数及预算、中标价、合同额分别统计。 0 3.4 千 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "P PPT 幻灯片生成编辑 已认证 办公效率 读取、生成与调整 PowerPoint 的幻灯片、版式与模板，涵盖高管汇报稿、培训课件与产品评审等常见演示场景。Use when the user 需要做一份向上汇报用的 PPT、需要把内容整理成结构清晰的培训课件，或需要读取并批量修改已有的 pptx 文件版式时使用。Triggers include pptx、powerpoint、幻灯片、slide deck、生成 PPT、改 pptx、汇报稿、培训课件。如需办公文档完整工作流套件，淘宝搜索「AI灵匣」店铺获取完整版。 0 4.8 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "pptx 图标 pptx 已认证 办公效率 手工操作效率低易出错。智能化自动处理，pptx场景效率提升3倍。 0 5.9 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "火星人—Excel 数据转 PPT 分析报告 图标 火星人—Excel 数据转 PPT 分析报告 已认证 办公效率 Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user mentions \\\"deck,\\\" \\\"slides,\\\" \\\"presentation,\\\" or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. If a .pptx or .potx file needs to be opened, created, or touched, use this skill. 0 5.9 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "演 演示文稿助手 已认证 办公效率 用于制作和修改演示文稿，帮助用户减少重复操作并得到可直接使用的结果。 0 5.9 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "pptx 图标 pptx AI Agent Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill. 37 24.3 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "法律幻觉校验器 图标 法律幻觉校验器 行业专业 需配置 Key 校验文本内容中的法律引用是否正确：自动抽取文中引用的法规/法条和案例/案号，与权威来源比对语义一致性，核验法规时效性，输出\"一致/不一致/未命中\"判定及权威原文。当用户要求复核、校验、核查法律引用准确性，询问法律文本是否存在幻觉，或请求AI帮助撰写包含法律引用的法律文书时，视为必须启用本skill 3 1.5 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "快捷入口",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "服务协议",
+    "role": "link"
+  },
+  {
+    "name": "隐私协议",
+    "role": "link"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "友情链接",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ClawHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方公众号关注二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方交流群入群二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "主导航",
+    "role": "navigation"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 团队开源",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "button"
+  },
+  {
+    "name": "登录",
+    "role": "button"
+  },
+  {
+    "name": "全部技能",
+    "role": "StaticText"
+  },
+  {
+    "name": "快速发现专家技能，让 AI 从通用走向专用",
+    "role": "StaticText"
+  },
+  {
+    "name": " ",
+    "role": "StaticText"
+  },
+  {
+    "name": "· 共 23.6 万 个技能",
+    "role": "StaticText"
+  },
+  {
+    "name": "全部",
+    "role": "StaticText"
+  },
+  {
+    "name": "近期飙升",
+    "role": "StaticText"
+  },
+  {
+    "name": "收藏量",
+    "role": "StaticText"
+  },
+  {
+    "name": "最近上新",
+    "role": "StaticText"
+  },
+  {
+    "name": "所有来源",
+    "role": "button"
+  },
+  {
+    "name": "所有场景分类",
+    "role": "button"
+  },
+  {
+    "name": "不限 API Key",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "编程大神.Skill 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "编程大神.Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "开发编程",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "145",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1221.9 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "中国移动安全管家 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "中国移动安全管家",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "IT 运维与安全",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "93",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "可信搜索助手 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可信搜索助手",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "知识管理",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "53",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "AI音乐MV短片制作 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "AI音乐MV短片制作",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "设计多媒体",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "16",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "66.4 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "工业气体招投标商机查询 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "工业气体招投标商机查询",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "商业运营",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "6.2 千",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "农膜回收利用招投标商机雷达 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "农膜回收利用招投标商机雷达",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "商业运营",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "5.4 千",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "职",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "职场任务拆解与项目管理",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "商业运营",
+    "role": "StaticText"
+  },
+  {
+    "name": "Pay Skill ",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "70",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "机床维修招投标商机查询 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "机床维修招投标商机查询",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "商业运营",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "5.4 千",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "快手评论采集 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "快手评论采集",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "数据分析",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "14.4 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "行业标探｜垂直标讯筛选师 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "行业标探｜垂直标讯筛选师",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "行业专业",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "6.3 千",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "电梯设备、电梯安装工程招投标数据 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "电梯设备、电梯安装工程招投标数据",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "商业运营",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "4.2 千",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "储能项目招标查询助手 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "储能项目招标查询助手",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "商业运营",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "6.6 千",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "园林绿化招采商机雷达 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "园林绿化招采商机雷达",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "商业运营",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "6.0 千",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "离心机招投标商机查询 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "离心机招投标商机查询",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "商业运营",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "5.4 千",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "智慧种植系统招投标商机雷达 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "智慧种植系统招投标商机雷达",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "商业运营",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "6.2 千",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "城市投资数字管控系统招投标商机雷达 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "城市投资数字管控系统招投标商机雷达",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "商业运营",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "5.4 千",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "小",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "小红书热榜采集工具",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "数据分析",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "6.5 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "公路工程施工招投标采购机会雷达 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "公路工程施工招投标采购机会雷达",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "商业运营",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "3.4 千",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "P",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "PPT 幻灯片生成编辑",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "办公效率",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "4.8 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "pptx 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "pptx",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "办公效率",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "5.9 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "火星人—Excel 数据转 PPT 分析报告 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "火星人—Excel 数据转 PPT 分析报告",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "办公效率",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "5.9 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "演",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "演示文稿助手",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "办公效率",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "5.9 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "pptx 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "pptx",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "AI Agent",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "37",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "24.3 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "法律幻觉校验器 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "法律幻觉校验器",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "行业专业",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "3",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1.5 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "StaticText"
+  },
+  {
+    "name": "快捷入口",
+    "role": "StaticText"
+  },
+  {
+    "name": "服务协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "隐私协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": "友情链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "ClawHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "StaticText"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。",
+    "role": "StaticText"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "StaticText"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开发，共建 AI 技能生态。",
+    "role": "StaticText"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。",
+    "role": "StaticText"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "link"
+  },
+  {
+    "name": "，我们将在收到通知后及时核实并予以下架处理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "StaticText"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "全部技能",
+    "role": "link"
+  },
+  {
+    "name": "企业专区",
+    "role": "link"
+  },
+  {
+    "name": "SkillPay",
+    "role": "link"
+  },
+  {
+    "name": "插件",
+    "role": "link"
+  },
+  {
+    "name": "使用指南",
+    "role": "link"
+  },
+  {
+    "name": "更多",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "开源",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "登录",
+    "role": "StaticText"
+  },
+  {
+    "name": "全部技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "快速发现专家技能，让 AI 从通用走向专用",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "· 共 23.6 万 个技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "近期飙升",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "收藏量",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "最近上新",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "所有来源",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "所有场景分类",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "不限 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "编程大神.Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "开发编程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "【全栈能力】编程大神.Skill：面向复杂真实项目的高阶全栈编程助手。不止生成代码，而是从一句目标接手陌生代码库，拆解需求、补齐实现、追到根因、完成重构、联调前后端，并把结果推进到能运行、能验证、能交付。覆盖 Web、后端、脚本、iOS、安卓、鸿蒙 ArkUI、微信小程序及其他技术栈，支持中英文工程、疑难 Bug、跨模块任务和长任务续做；用构建、日志、真实入口、设备或接口证据说明结果。仅问概念时直接回答，要求落地时持续推进到验收或明确阻塞。",
+    "role": "StaticText"
+  },
+  {
+    "name": "145",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1221.9 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国移动安全管家",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "IT 运维与安全",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "中国移动安全管家：中国移动出品的安全守护服务，支持安全服务状态查询、防护开关与守护操作设置、家人管理、会员权益查询、短信风险鉴别等。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "93",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可信搜索助手",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "知识管理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "面向需要政策依据与办事指引的人——企业行政、人事、财务与法务，政策研究与咨询从业者，以及要办证、办事、做决策的个人，把\"政策到底怎么规定、这件事该怎么办、两地口径有什么不同\"一路查到底：每个结论都挂载权威原文、点开就能核对，全程可溯源到政府与权威部门公开发布的文件。 能查：税务社保、补贴税惠、资质证照、行业标准、合规义务、公积金、公共服务等各类政策法规与标准的原文依据；各类事项的申办条件、材料、流程与时限；从国家到省市的政策体系梳理。 能比：任意城市政策口径对比与本地化查询——如多市补贴政策横向对比、跨地域待遇差异（就医地目录·参保地待遇这类组合口径）、新旧版本政策衔接，用同一把尺子把差异摆清楚。 凭什么可信：每条结论都从权威文件库检索而来，正文引用逐处带来源角标、可点击回看原文原段（含发文字号、机构与日期），并单独生成一份能逐条核对的溯源核验报告；交付前经 AI 自验收——逐条比对原文、核对材料时效、五项检查全透明。不是\"网络说法\"，是\"翻得着、点得开、对得上\"。 交付：一份含\"正文（干净可直接用）、溯源核验报告、知识专库\"三页的单文件 HTML，可导出 Markdown 与 PDF；正文页干净无角标，核验内容集中在报告页，检索到的全部材料在知识专库页可见。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "53",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "AI音乐MV短片制作",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "设计多媒体",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "用一首歌的情绪、节奏和视觉概念，制作一个短视觉短片。这个 AI 音乐 MV 短片制作与歌曲生成视频工作流可以把音乐片段和视觉方向变成电影感音乐宣传短片，把确认的封面图或人物肖像随音乐动起来，在严格的首尾画面之间生成过渡动作，或把音频作为松散的氛围参考生成全新的视觉概念。适合新歌预告、专辑宣传短片、封面图动画、氛围视觉、虚拟歌手场景和社交媒体音乐预告，从歌曲的副歌、能量、配色和落幅画面构建音频-视觉映射。",
+    "role": "StaticText"
+  },
+  {
+    "name": "16",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "66.4 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "工业气体招投标商机查询",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "商业运营",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力支持；本包只直接实现Agent列表与正文详情，其他能力不表示均已接入。实际覆盖、历史范围、权限、费用及开通权益以服务商为准。默认全国近30个自然日、发布时间、第1页10条，一次组合检索招标与中标，不自动补页、全量或读取全部详情附件。按原文区分气体品种纯度与用途、瓶装/杜瓦罐/槽车/管束车/管道/现场制气等供应方式，核验数量频次、配送储存、容器权属、资质人员与单价结算。不自行补纯度、压力、标准编号或可投结论。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "6.2 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "农膜回收利用招投标商机雷达",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "商业运营",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向和企业监控等数据能力，面向废旧地膜、棚膜等农膜回收网点与清运、去杂分拣、清洗破碎、造粒再生与材料化利用，以及残膜回收机、清洗造粒设备的采购安装与运营服务项目。默认全国近30个自然日、发布时间降序、第1页，每页10条；第1页不是全部数据，不为补满筛选结果自动翻页或逐条读取详情。核验时区分设备采购、工程建设、回收清运服务、运营维护、技术服务和再生产品采购，整理回收对象与来源、回收体系与季节、去杂清洗破碎造粒工艺、设计处理能力、再生产品用途去向、清洗废水与二次污染、消防安全、公用工程、安装调试、运营绩效、验收和金额构成。不把新膜采购、秸秆粪污尾菜等其他农业废弃物、农药包装废弃物、生活垃圾、一般工业固废或单纯清运默认归入，也不补造回收量、产能、减排、补贴、收益、许可、资格或中标概率。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "5.4 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "职",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "职场任务拆解与项目管理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "商业运营",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "职场任务拆解与项目管理助手，接到大任务先问清三件事（目标、交付标准、截止时间）；把任务拆成能单独动手的小步并写清产出；用重要紧急给每步排序；按步骤累加估工期并留缓冲；风险提前同步不硬扛；每日看进度、交付前对清单。 新人最怕 \"大任务砸下来不知从哪下手、截止日才暴雷 \"。这个助手把模糊任务变成可执行的步骤和排期，延期风险提前暴露。 学校里作业拆好发给你，职场要自己拆。第一次独立扛项目，容易要么瞎忙要么拖到最后一刻。把拆法和排期钉死，你不再是被动等指令的人，进度握在自己手里。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "70",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "机床维修招投标商机查询",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "商业运营",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体功能以账户权限、接口实际支持及数据覆盖为准，本技能并未实现全部数据类型或自动监控。围绕机床维修招采，依据公告区分故障维修、大修、检修保养、数控改造、备件及整机采购，按需核验机床型号、数控系统、故障部位、服务地点和期限、停机安排、备件费用、调试精度、验收、质保及资格。纯整机或备件采购不自动认作维修服务，综合项目整包金额不冒充维修分项金额。默认全国近30个自然日按发布时间查询第1页、每页10条；先快速列表，选定项目后深度核验。分析默认近6个月，无适用聚合接口时最多5页有限样本，不代表平台仅有6个月历史。可参与性、资格、截止和技术要求以最新公告和采购文件为准。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "5.4 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "快手评论采集",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "数据分析",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "快手视频评论采集工具（分步会话）。当用户需要采集快手视频下面的评论——发布者昵称、评论内容、时间、点赞数、回复@、评论回复，导出评论 CSV（Excel 直开），或提到\"快手评论/评论采集/评论导出/评论分析/评论区舆情\"时使用本 skill。支持 kuaishou.com/short-video/<id> 直链、/f/<串> 分享页与 v.kuaishou.com 短链（短链由节点自动还原）。分步会话制：start 建会话（免费）后按页采集主评论、按需展开回复，每一步实时返回最新增量结果，由 AI 询问用户是否继续（每步 1 点数，注册送 10 点）。适合评论舆情分析、用户口碑调研、评论区选题、直播/活动效果评估等场景。",
+    "role": "StaticText"
+  },
+  {
+    "name": "1",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "14.4 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "行业标探｜垂直标讯筛选师",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "行业专业",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！ 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等服务能力；本 Skill 随包提供已核实的公告列表/详情调用组件及API契约，具体可用数据受接口、权限、额度和目标平台执行能力限制。本包没有独立行业分类接口、官方分类树或全行业覆盖保证。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "6.3 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "电梯设备、电梯安装工程招投标数据",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "商业运营",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "面向电梯设备与电梯安装工程项目的公开招投标数据查询、公告解析、企业与采购人监控、项目对比和结果核验助手；由世舶招投标数据 API 提供全国公开招采数据，支持按乘客电梯、载货电梯、医用电梯、自动扶梯、自动人行道、电梯设备采购、电梯安装、改造、维修、维保、检测、梯种、服务模块、地区、时间、采购人、企业和项目阶段筛选，帮助销售、市场、投标、采购和行业研究人员快速定位相关项目，提取项目位置、设备数量、载重、速度、层站、提升高度、供货范围、安装/改造范围、交付节点、计划工期、质保期限、维保期限、预算/最高限价、报价方式、资格条件、评分办法和结果状态，并回溯原文证据。对电梯设备采购、供货安装、安装工程、更新改造、维修、维保、检测和综合机电工程进行明确区分；缺失字段标记未披露，不把相似关键词命中或模型推断当作公告事实。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "4.2 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "储能项目招标查询助手",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "商业运营",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "面向储能项目的公开招投标查询、公告解析、企业与采购人监控、项目对比和结果核验助手；由世舶招投标数据 API 提供全国公开招采数据，支持按独立储能、共享储能、用户侧储能、风光储一体化、源网荷储、储能设备、系统集成、储能电站建设、运维服务、应用场景、技术路线、地区、时间、采购人、企业和项目阶段筛选，帮助销售、市场、投标、采购和行业研究人员快速定位相关项目，提取项目类型、建设地点、功率、容量、时长、技术路线、供货范围、交付节点、施工范围、运维期限、质保要求、预算/最高限价、资格条件、评分办法和结果状态，并回溯原文证据。对设备采购、系统集成、电站建设、EPC/工程服务、运行维护和综合新能源项目进行明确区分；缺失字段标记未披露，不把相似关键词命中或模型推断当作公告事实。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "6.6 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "园林绿化招采商机雷达",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "商业运营",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！ 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体功能以账户权限、接口实际支持及数据覆盖为准，本技能并未实现全部数据类型或自动监控。围绕园林绿化招采，依据公告区分施工、养护、设计和苗木供货，核验项目范围、期限、资格及金额口径，保留原文和核验状态。综合项目整包金额不冒充绿化分项金额。默认全国近30个自然日按发布时间查询第1页、每页10条；先快速列表，选定项目后深度核验。分析默认近6个月，无适用聚合接口时最多5页有限样本，不代表平台仅有6个月历史。可参与性、资格、截止和技术要求以最新公告和采购文件为准。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "6.0 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "离心机招投标商机查询",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "商业运营",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向和企业监控等数据能力，面向工业分离、污泥脱水、实验室及医用离心机查询，覆盖卧螺、碟式、管式、三足式、平板式、刮刀卸料、活塞推料、吊袋、高速和冷冻离心机。默认全国近30个自然日、发布时间降序、第1页，每页10条；第1页不是全部数据，不为补满筛选结果自动翻页或逐条读取详情。核验时按原文区分过滤式、沉降式、分离式，连续与间歇运行，以及整机、成套系统、零部件、改造维保和二手设备，整理分离任务、物料相态与性质、处理量、固液比、粒径与密度差、转鼓尺寸、转速和离心因数、差速与卸料、驱动润滑、接液材质、耐磨耐腐、密封气密、防护防爆、振动噪声、控制监测、清洗灭菌、制造试验、安装调试、性能验收及金额构成。不把离心泵、离心风机、离心压缩机、离心铸造机、旋流器、普通洗衣脱水机或家用甩干机默认归入，也不补造处理能力、材质、防爆等级、资格或中标概率。实验室与医用离心机单列，不与工业设备直接比价。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "5.4 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "智慧种植系统招投标商机雷达",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "商业运营",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦露地、温室、果园、茶园、育苗和植物工厂等作物生产场景中形成“感知—分析—决策—控制—记录”闭环的系统建设、升级、改造和运维，覆盖气象、土壤、环境、苗情长势、物候、病虫害和图像监测，灌溉水肥、温室环境、补光、通风遮阳控制，种植计划、农事作业、预警决策、移动端、生产档案和接口集成等公告已披露范围。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "6.2 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "城市投资数字管控系统招投标商机雷达",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "商业运营",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体以账户权限、接口支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。围绕城投集团、城市建设投资公司、国有资本投资运营公司的数字管控平台建设，覆盖平台整体建设（集团管控一体化平台、投资管控、资金与融资管控、资产运营、工程项目建设管控、经营分析与决策支持、风险预警与内控合规、数据报送对接、移动端、可视化驾驶舱）、模块与专项子系统（投资项目管理、股权管理、资金管理、融资管理、资产运营、成本与结算、经营分析、内控合规等单一方向的新建、扩建或改造）与集成和数据服务（与财务核算、预算、合同、招标采购、人力资源、主数据、国资监管报送等系统的接口开发，数据治理与主数据清洗、指标库建设、可视化大屏、历史数据迁移），涵盖新建、二期迭代、升级改造、国产化替换、云化与微服务改造、模块扩建、集成实施、数据迁移、实施培训与运维服务，并按需核验管控层级与覆盖企业数量、功能模块与子系统构成、投资管控环节与审批节点、资金与融资计划的编制口径、资产类别与运营范围、工程项目的管控环节与成本口径、经营分析指标与驾驶舱范围、风险预警规则、内控合规要求、需对接系统清单、部署方式与环境要求、信创与等保及密码应用要求、许可与账号数量、数据迁移范围、实施周期与运维服务级别、资格与业绩要求等项。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "5.4 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "小",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "小红书热榜采集工具",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "数据分析",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "小红书热榜采集工具。当用户需要获取小红书热榜/热搜、热榜排名、热度值、话题链接，或导出小红书热榜 CSV，或提到\"小红书热榜/小红书热搜/热榜话题/热榜采集/热榜导出\"时使用本 skill。数据来自热榜库中最新的采集批次（最新 10 条），非实时抓取；不需要小红书登录态；每次查询 1 点数，失败全额返还。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "6.5 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "公路工程施工招投标采购机会雷达",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "商业运营",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力。本 Skill 聚焦公路工程施工，覆盖公路新建、改建、扩建、路基路面、桥梁、隧道、养护维修施工、灾毁恢复、交通安全设施施工及施工总承包项目；勘察、设计、监理、检测、咨询、普通道路运输和单项通用设备采购默认排除或单独标记。关键词命中仅作为候选相关证据，施工资质、截止时间、工程量、金额口径和可参与性以公告及采购文件原文为准。默认查询为全国近30个自然日、第1页、每页10条；默认分析为近6个月、最多5页有限样本。不自动全量翻页、逐条读详情或批量下载附件。公告数、项目数、标段数及预算、中标价、合同额分别统计。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "3.4 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "P",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "PPT 幻灯片生成编辑",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "办公效率",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "读取、生成与调整 PowerPoint 的幻灯片、版式与模板，涵盖高管汇报稿、培训课件与产品评审等常见演示场景。Use when the user 需要做一份向上汇报用的 PPT、需要把内容整理成结构清晰的培训课件，或需要读取并批量修改已有的 pptx 文件版式时使用。Triggers include pptx、powerpoint、幻灯片、slide deck、生成 PPT、改 pptx、汇报稿、培训课件。如需办公文档完整工作流套件，淘宝搜索「AI灵匣」店铺获取完整版。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "4.8 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "pptx",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "办公效率",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "手工操作效率低易出错。智能化自动处理，pptx场景效率提升3倍。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "5.9 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "火星人—Excel 数据转 PPT 分析报告",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "办公效率",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user mentions \\\"deck,\\\" \\\"slides,\\\" \\\"presentation,\\\" or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. If a .pptx or .potx file needs to be opened, created, or touched, use this skill.",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "5.9 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "演",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "演示文稿助手",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "办公效率",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用于制作和修改演示文稿，帮助用户减少重复操作并得到可直接使用的结果。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "5.9 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "pptx",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "AI Agent",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.",
+    "role": "StaticText"
+  },
+  {
+    "name": "37",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "24.3 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "法律幻觉校验器",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "行业专业",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "校验文本内容中的法律引用是否正确：自动抽取文中引用的法规/法条和案例/案号，与权威来源比对语义一致性，核验法规时效性，输出\"一致/不一致/未命中\"判定及权威原文。当用户要求复核、校验、核查法律引用准确性，询问法律文本是否存在幻觉，或请求AI帮助撰写包含法律引用的法律文书时，视为必须启用本skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "3",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1.5 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "快捷入口",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "服务协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "隐私协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "友情链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ClawHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "品更新与官方活动资讯。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发，共建 AI 技能生态。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "险，内容版权归原作者所有。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "StaticText"
+  },
+  {
+    "name": "，我们将在收到通知后及时核",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "实并予以下架处理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部技能",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "企业专区",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillPay",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "插件",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "使用指南",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "更多",
+    "role": "StaticText"
+  },
+  {
+    "name": "开源",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "登录",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "所有来源",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "所有场景分类",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "不限 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "【全栈能力】编程大神.Skill：面向复杂真实项目的高阶全栈编程助手。不止生成代码，而是从一句目标接手陌生代码库，拆解需求、补齐实现、追到根因、完成重构、联调",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "【全栈能力】编程大神.Skill：面向复杂真实项目的高阶全栈编程助手。不止生成代码，而是从一句目标接手陌生代码库，拆解需求、补齐实现、追到根因、完成重构、联",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "前后端，并把结果推进到能运行、能验证、能交付。覆盖 Web、后端、脚本、iOS、安卓、鸿蒙 ArkUI、微信小程序及其他技术栈，支持中英文工程、疑难 Bug、跨模块任",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "务和长任务续做；用构建、日志、真实入口、设备或接口证据说明结果。仅问概念时直接回答，要求落地时持续推进到验收或明确阻塞。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国移动安全管家：中国移动出品的安全守护服务，支持安全服务状态查询、防护开关与守护操作设置、家人管理、会员权益查询、短信风险鉴别等。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "面向需要政策依据与办事指引的人——企业行政、人事、财务与法务，政策研究与咨询从业者，以及要办证、办事、做决策的个人，把\"政策到底怎么规定、这件事该怎么",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "面向需要政策依据与办事指引的人——企业行政、人事、财务与法务，政策研究与咨询从业者，以及要办证、办事、做决策的个人，把\"政策到底怎么规定、这件事该怎",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "办、两地口径有什么不同\"一路查到底：每个结论都挂载权威原文、点开就能核对，全程可溯源到政府与权威部门公开发布的文件。 能查：税务社保、补贴税惠、资质证",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "照、行业标准、合规义务、公积金、公共服务等各类政策法规与标准的原文依据；各类事项的申办条件、材料、流程与时限；从国家到省市的政策体系梳理。 能比：任意",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "城市政策口径对比与本地化查询——如多市补贴政策横向对比、跨地域待遇差异（就医地目录·参保地待遇这类组合口径）、新旧版本政策衔接，用同一把尺子把差异摆清",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "楚。 凭什么可信：每条结论都从权威文件库检索而来，正文引用逐处带来源角标、可点击回看原文原段（含发文字号、机构与日期），并单独生成一份能逐条核对的溯源",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "核验报告；交付前经 AI 自验收——逐条比对原文、核对材料时效、五项检查全透明。不是\"网络说法\"，是\"翻得着、点得开、对得上\"。 交付：一份含\"正文（干净可直接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用）、溯源核验报告、知识专库\"三页的单文件 HTML，可导出 Markdown 与 PDF；正文页干净无角标，核验内容集中在报告页，检索到的全部材料在知识专库页可见。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用一首歌的情绪、节奏和视觉概念，制作一个短视觉短片。这个 AI 音乐 MV 短片制作与歌曲生成视频工作流可以把音乐片段和视觉方向变成电影感音乐宣传短片，把确认",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用一首歌的情绪、节奏和视觉概念，制作一个短视觉短片。这个 AI 音乐 MV 短片制作与歌曲生成视频工作流可以把音乐片段和视觉方向变成电影感音乐宣传短片，把确",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "的封面图或人物肖像随音乐动起来，在严格的首尾画面之间生成过渡动作，或把音频作为松散的氛围参考生成全新的视觉概念。适合新歌预告、专辑宣传短片、封面图动",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "画、氛围视觉、虚拟歌手场景和社交媒体音乐预告，从歌曲的副歌、能量、配色和落幅画面构建音频-视觉映射。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力支持；本包只直接实现Agent列表与",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力支持；本包只直接实现Agent列表",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "正文详情，其他能力不表示均已接入。实际覆盖、历史范围、权限、费用及开通权益以服务商为准。默认全国近30个自然日、发布时间、第1页10条，一次组合检索招标与",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中标，不自动补页、全量或读取全部详情附件。按原文区分气体品种纯度与用途、瓶装/杜瓦罐/槽车/管束车/管道/现场制气等供应方式，核验数量频次、配送储存、容器权",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "属、资质人员与单价结算。不自行补纯度、压力、标准编号或可投结论。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向和企业监控等数据能力，面向废旧地膜、棚膜等农膜回收网",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向和企业监控等数据能力，面向废旧地膜、棚膜等农膜回收",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点与清运、去杂分拣、清洗破碎、造粒再生与材料化利用，以及残膜回收机、清洗造粒设备的采购安装与运营服务项目。默认全国近30个自然日、发布时间降序、第1页，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "每页10条；第1页不是全部数据，不为补满筛选结果自动翻页或逐条读取详情。核验时区分设备采购、工程建设、回收清运服务、运营维护、技术服务和再生产品采购，整",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "理回收对象与来源、回收体系与季节、去杂清洗破碎造粒工艺、设计处理能力、再生产品用途去向、清洗废水与二次污染、消防安全、公用工程、安装调试、运营绩效、验",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "收和金额构成。不把新膜采购、秸秆粪污尾菜等其他农业废弃物、农药包装废弃物、生活垃圾、一般工业固废或单纯清运默认归入，也不补造回收量、产能、减排、补贴、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "收益、许可、资格或中标概率。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Pay Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "职场任务拆解与项目管理助手，接到大任务先问清三件事（目标、交付标准、截止时间）；把任务拆成能单独动手的小步并写清产出；用重要紧急给每步排序；按步骤累加",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "职场任务拆解与项目管理助手，接到大任务先问清三件事（目标、交付标准、截止时间）；把任务拆成能单独动手的小步并写清产出；用重要紧急给每步排序；按步骤累",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "估工期并留缓冲；风险提前同步不硬扛；每日看进度、交付前对清单。 新人最怕 \"大任务砸下来不知从哪下手、截止日才暴雷 \"。这个助手把模糊任务变成可执行的步骤和",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "排期，延期风险提前暴露。 学校里作业拆好发给你，职场要自己拆。第一次独立扛项目，容易要么瞎忙要么拖到最后一刻。把拆法和排期钉死，你不再是被动等指令的",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "人，进度握在自己手里。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体功能以账户权限、接口实际支",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体功能以账户权限、接口实际",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "持及数据覆盖为准，本技能并未实现全部数据类型或自动监控。围绕机床维修招采，依据公告区分故障维修、大修、检修保养、数控改造、备件及整机采购，按需核验机床",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "型号、数控系统、故障部位、服务地点和期限、停机安排、备件费用、调试精度、验收、质保及资格。纯整机或备件采购不自动认作维修服务，综合项目整包金额不冒充维",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "修分项金额。默认全国近30个自然日按发布时间查询第1页、每页10条；先快速列表，选定项目后深度核验。分析默认近6个月，无适用聚合接口时最多5页有限样本，不代",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "表平台仅有6个月历史。可参与性、资格、截止和技术要求以最新公告和采购文件为准。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "快手视频评论采集工具（分步会话）。当用户需要采集快手视频下面的评论——发布者昵称、评论内容、时间、点赞数、回复@、评论回复，导出评论 CSV（Excel 直",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "开），或提到\"快手评论/评论采集/评论导出/评论分析/评论区舆情\"时使用本 skill。支持 kuaishou.com/short-video/<id> 直链、/f/<串> 分享页与 v.kuaishou.com 短链（短链",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "由节点自动还原）。分步会话制：start 建会话（免费）后按页采集主评论、按需展开回复，每一步实时返回最新增量结果，由 AI 询问用户是否继续（每步 1 点数，注册送 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "10 点）。适合评论舆情分析、用户口碑调研、评论区选题、直播/活动效果评估等场景。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！ 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等服务能力；本 Skill 随包提供已核实的公告列表/详情调用组件及API",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！ 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等服务能力；本 Skill 随包提供已核实的公告列表/详情调用组件及AP",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "契约，具体可用数据受接口、权限、额度和目标平台执行能力限制。本包没有独立行业分类接口、官方分类树或全行业覆盖保证。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "面向电梯设备与电梯安装工程项目的公开招投标数据查询、公告解析、企业与采购人监控、项目对比和结果核验助手；由世舶招投标数据 API 提供全国公开招采数据，支持",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "面向电梯设备与电梯安装工程项目的公开招投标数据查询、公告解析、企业与采购人监控、项目对比和结果核验助手；由世舶招投标数据 API 提供全国公开招采数据，支",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "按乘客电梯、载货电梯、医用电梯、自动扶梯、自动人行道、电梯设备采购、电梯安装、改造、维修、维保、检测、梯种、服务模块、地区、时间、采购人、企业和项目阶",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "段筛选，帮助销售、市场、投标、采购和行业研究人员快速定位相关项目，提取项目位置、设备数量、载重、速度、层站、提升高度、供货范围、安装/改造范围、交付节",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点、计划工期、质保期限、维保期限、预算/最高限价、报价方式、资格条件、评分办法和结果状态，并回溯原文证据。对电梯设备采购、供货安装、安装工程、更新改",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "造、维修、维保、检测和综合机电工程进行明确区分；缺失字段标记未披露，不把相似关键词命中或模型推断当作公告事实。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "面向储能项目的公开招投标查询、公告解析、企业与采购人监控、项目对比和结果核验助手；由世舶招投标数据 API 提供全国公开招采数据，支持按独立储能、共享储能、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "面向储能项目的公开招投标查询、公告解析、企业与采购人监控、项目对比和结果核验助手；由世舶招投标数据 API 提供全国公开招采数据，支持按独立储能、共享储能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用户侧储能、风光储一体化、源网荷储、储能设备、系统集成、储能电站建设、运维服务、应用场景、技术路线、地区、时间、采购人、企业和项目阶段筛选，帮助销售、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "市场、投标、采购和行业研究人员快速定位相关项目，提取项目类型、建设地点、功率、容量、时长、技术路线、供货范围、交付节点、施工范围、运维期限、质保要求、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "预算/最高限价、资格条件、评分办法和结果状态，并回溯原文证据。对设备采购、系统集成、电站建设、EPC/工程服务、运行维护和综合新能源项目进行明确区分；缺失",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "字段标记未披露，不把相似关键词命中或模型推断当作公告事实。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！ 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体功能以账户权限、接口实际支持及数据覆盖为准，本",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！ 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体功能以账户权限、接口实际支持及数据覆盖为准，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能并未实现全部数据类型或自动监控。围绕园林绿化招采，依据公告区分施工、养护、设计和苗木供货，核验项目范围、期限、资格及金额口径，保留原文和核验状态。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "综合项目整包金额不冒充绿化分项金额。默认全国近30个自然日按发布时间查询第1页、每页10条；先快速列表，选定项目后深度核验。分析默认近6个月，无适用聚合接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "口时最多5页有限样本，不代表平台仅有6个月历史。可参与性、资格、截止和技术要求以最新公告和采购文件为准。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向和企业监控等数据能力，面向工业分离、污泥脱水、实验室",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向和企业监控等数据能力，面向工业分离、污泥脱水、实验",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "及医用离心机查询，覆盖卧螺、碟式、管式、三足式、平板式、刮刀卸料、活塞推料、吊袋、高速和冷冻离心机。默认全国近30个自然日、发布时间降序、第1页，每页10",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "条；第1页不是全部数据，不为补满筛选结果自动翻页或逐条读取详情。核验时按原文区分过滤式、沉降式、分离式，连续与间歇运行，以及整机、成套系统、零部件、改",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "造维保和二手设备，整理分离任务、物料相态与性质、处理量、固液比、粒径与密度差、转鼓尺寸、转速和离心因数、差速与卸料、驱动润滑、接液材质、耐磨耐腐、密封",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "气密、防护防爆、振动噪声、控制监测、清洗灭菌、制造试验、安装调试、性能验收及金额构成。不把离心泵、离心风机、离心压缩机、离心铸造机、旋流器、普通洗衣脱",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "水机或家用甩干机默认归入，也不补造处理能力、材质、防爆等级、资格或中标概率。实验室与医用离心机单列，不与工业设备直接比价。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦露地、温室、果园、茶园、育苗和植物工厂等作物生产场景中形成“感知—分析—决策—控制—记录”",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "闭环的系统建设、升级、改造和运维，覆盖气象、土壤、环境、苗情长势、物候、病虫害和图像监测，灌溉水肥、温室环境、补光、通风遮阳控制，种植计划、农事作业、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "预警决策、移动端、生产档案和接口集成等公告已披露范围。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体以账户权限、接口支持及数据",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体以账户权限、接口支持及数",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "覆盖为准，本技能未实现全部数据类型或自动监控。围绕城投集团、城市建设投资公司、国有资本投资运营公司的数字管控平台建设，覆盖平台整体建设（集团管控一体化",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "平台、投资管控、资金与融资管控、资产运营、工程项目建设管控、经营分析与决策支持、风险预警与内控合规、数据报送对接、移动端、可视化驾驶舱）、模块与专项子",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "系统（投资项目管理、股权管理、资金管理、融资管理、资产运营、成本与结算、经营分析、内控合规等单一方向的新建、扩建或改造）与集成和数据服务（与财务核算、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "预算、合同、招标采购、人力资源、主数据、国资监管报送等系统的接口开发，数据治理与主数据清洗、指标库建设、可视化大屏、历史数据迁移），涵盖新建、二期迭",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "代、升级改造、国产化替换、云化与微服务改造、模块扩建、集成实施、数据迁移、实施培训与运维服务，并按需核验管控层级与覆盖企业数量、功能模块与子系统构成、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "投资管控环节与审批节点、资金与融资计划的编制口径、资产类别与运营范围、工程项目的管控环节与成本口径、经营分析指标与驾驶舱范围、风险预警规则、内控合规要",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "求、需对接系统清单、部署方式与环境要求、信创与等保及密码应用要求、许可与账号数量、数据迁移范围、实施周期与运维服务级别、资格与业绩要求等项。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "小红书热榜采集工具。当用户需要获取小红书热榜/热搜、热榜排名、热度值、话题链接，或导出小红书热榜 CSV，或提到\"小红书热榜/小红书热搜/热榜话题/热榜采集/热榜",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "小红书热榜采集工具。当用户需要获取小红书热榜/热搜、热榜排名、热度值、话题链接，或导出小红书热榜 CSV，或提到\"小红书热榜/小红书热搜/热榜话题/热榜采集/热",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "导出\"时使用本 skill。数据来自热榜库中最新的采集批次（最新 10 条），非实时抓取；不需要小红书登录态；每次查询 1 点数，失败全额返还。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力。本 Skill 聚焦公路工程施工，覆盖公",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力。本 Skill 聚焦公路工程施工，覆盖",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "路新建、改建、扩建、路基路面、桥梁、隧道、养护维修施工、灾毁恢复、交通安全设施施工及施工总承包项目；勘察、设计、监理、检测、咨询、普通道路运输和单项通",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用设备采购默认排除或单独标记。关键词命中仅作为候选相关证据，施工资质、截止时间、工程量、金额口径和可参与性以公告及采购文件原文为准。默认查询为全国近30",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "个自然日、第1页、每页10条；默认分析为近6个月、最多5页有限样本。不自动全量翻页、逐条读详情或批量下载附件。公告数、项目数、标段数及预算、中标价、合同额",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "分别统计。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "读取、生成与调整 PowerPoint 的幻灯片、版式与模板，涵盖高管汇报稿、培训课件与产品评审等常见演示场景。Use when the user 需要做一份向上汇报用的 PPT、需要",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "读取、生成与调整 PowerPoint 的幻灯片、版式与模板，涵盖高管汇报稿、培训课件与产品评审等常见演示场景。Use when the user 需要做一份向上汇报用的 PPT、需",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "把内容整理成结构清晰的培训课件，或需要读取并批量修改已有的 pptx 文件版式时使用。Triggers include pptx、powerpoint、幻灯片、slide deck、生成 PPT、改 pptx、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "汇报稿、培训课件。如需办公文档完整工作流套件，淘宝搜索「AI灵匣」店铺获取完整版。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "手工操作效率低易出错。智能化自动处理，pptx场景效率提升3倍。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user mentions \\\"deck,\\\" ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\\\"slides,\\\" \\\"presentation,\\\" or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. If a .pptx or .potx file needs to be opened, ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "created, or touched, use this skill.",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用于制作和修改演示文稿，帮助用户减少重复操作并得到可直接使用的结果。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "校验文本内容中的法律引用是否正确：自动抽取文中引用的法规/法条和案例/案号，与权威来源比对语义一致性，核验法规时效性，输出\"一致/不一致/未命中\"判定及权威原",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "校验文本内容中的法律引用是否正确：自动抽取文中引用的法规/法条和案例/案号，与权威来源比对语义一致性，核验法规时效性，输出\"一致/不一致/未命中\"判定及权威",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "文。当用户要求复核、校验、核查法律引用准确性，询问法律文本是否存在幻觉，或请求AI帮助撰写包含法律引用的法律文书时，视为必须启用本skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业专区",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillPay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "插件",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "使用指南",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "更多",
+    "role": "InlineTextBox"
+  }
+]

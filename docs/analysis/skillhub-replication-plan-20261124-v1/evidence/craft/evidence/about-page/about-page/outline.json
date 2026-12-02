@@ -1,0 +1,57 @@
+{
+  "requests": [
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://www.skillhub.cn/about"
+    },
+    {
+      "method": "OPTIONS",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/auth/me"
+    },
+    {
+      "method": "POST",
+      "status": 200,
+      "url": "https://www.skillhub.cn/ajax/rainbow?action=getRainbowConfig"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/auth/me"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/categories"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24"
+    }
+  ],
+  "other_hosts": {
+    "cloudcache.tencent-cloud.com": 7,
+    "fonts.googleapis.com": 2,
+    "cloudcache.tencent-cloud.cn": 1,
+    "oth.str.beacon.qq.com": 4,
+    "otheve.beacon.qq.com": 10,
+    "tam.cdn-go.cn": 1,
+    "rumt-zh.com": 1
+  },
+  "events": [
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 1,
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    },
+    {
+      "kind": "console",
+      "level": "log",
+      "step_index": 1,
+      "text": "集群标示：others-node-prod-gz-0"
+    }
+  ]
+}

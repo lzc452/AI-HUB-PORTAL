@@ -1,0 +1,9 @@
+{
+  "content_hash": "aed90adaaac903bdd3fbe46249218b5099332d6a81a80e21ec6d2364ccf9c5e9",
+  "hash_version": 1,
+  "key_id": "skillhub-platform-v1",
+  "payload": "{\"content_hash\":\"aed90adaaac903bdd3fbe46249218b5099332d6a81a80e21ec6d2364ccf9c5e9\",\"file_count\":12,\"issued_at\":1781783054492,\"issuer\":\"skillhub.cn\",\"package_md5\":\"0d7abb88d831fbf3b8da2b9872d00208\",\"publisher_id\":70280,\"publisher_real_name_verified\":false,\"publisher_user_name\":\"iswalle\",\"skill_slug\":\"getnote\",\"skill_version\":\"1.5.7\",\"v\":1,\"version_id\":28860}",
+  "signature": "n61ci0WUFe78rJHywMr7ACm/jRsVebiUDmMH0+eg/Er93aXZEugiXYIx/U7xZ0hdsnfRySGerTwSpFZi+zBpCQ==",
+  "signed": true,
+  "signed_at": 1781783054492
+}

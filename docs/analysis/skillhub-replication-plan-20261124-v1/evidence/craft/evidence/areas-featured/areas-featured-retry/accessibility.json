@@ -1,0 +1,2314 @@
+[
+  {
+    "name": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "role": "RootWebArea"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "banner"
+  },
+  {
+    "name": "",
+    "role": "main"
+  },
+  {
+    "name": "",
+    "role": "contentinfo"
+  },
+  {
+    "name": "Notifications alt+T",
+    "role": "region"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "精选榜单专区",
+    "role": "region"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "快捷入口",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "服务协议",
+    "role": "link"
+  },
+  {
+    "name": "隐私协议",
+    "role": "link"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "友情链接",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ClawHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方公众号关注二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方交流群入群二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "主导航",
+    "role": "navigation"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 团队开源",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "button"
+  },
+  {
+    "name": "登录",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 find skill 详情",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 Khazix Writer 卡兹克写作 详情",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 番茄小说写作助手（单章2200-2800字） 详情",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 产品经理综合技能（PM Master） 详情",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 腾讯自选股-金融数据查询 详情",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 自媒体爆款标题生成器 详情",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 Seedance 2.0 提示词专家 详情",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 高情商回复 详情",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 电商价格比较 详情",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 电商爆款文案生成器 详情",
+    "role": "link"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "StaticText"
+  },
+  {
+    "name": "快捷入口",
+    "role": "StaticText"
+  },
+  {
+    "name": "服务协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "隐私协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": "友情链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "ClawHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "StaticText"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。",
+    "role": "StaticText"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "StaticText"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开发，共建 AI 技能生态。",
+    "role": "StaticText"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。",
+    "role": "StaticText"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "link"
+  },
+  {
+    "name": "，我们将在收到通知后及时核实并予以下架处理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "StaticText"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "全部技能",
+    "role": "link"
+  },
+  {
+    "name": "企业专区",
+    "role": "link"
+  },
+  {
+    "name": "SkillPay",
+    "role": "link"
+  },
+  {
+    "name": "插件",
+    "role": "link"
+  },
+  {
+    "name": "使用指南",
+    "role": "link"
+  },
+  {
+    "name": "更多",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "开源",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "登录",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "精选榜单专区",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "热度飙升 · 实用精选",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "综合热度趋势与核心实用价值入榜",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已通过 Trace 测评",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "能力维度逐项评估，达标方可入榜",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部经过沙箱模拟对话",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "在真实场景下完成多轮对话演练，效果可复现",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "find skill 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "find skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "32.1 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "265",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "工作流编排",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "工具调用",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Khazix Writer 卡兹克写作 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Khazix Writer 卡兹克写作",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1.4 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "64",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "文章写作",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "内容改写",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "番茄小说写作助手（单章2200-2800字） 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "番茄小说写作助手（单章2200-2800字）",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "18.7 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "377",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "文章写作",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "产品经理综合技能（PM Master） 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "产品经理综合技能（PM Master）",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "12.5 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "373",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "增长分析",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "项目管理",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "腾讯自选股-金融数据查询 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "腾讯自选股-金融数据查询",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "43.1 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "196",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "金融分析",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "自媒体爆款标题生成器 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "自媒体爆款标题生成器",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2.7 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "62",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "营销文案",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "自媒体运营",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "标题生成",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Seedance 2.0 提示词专家 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Seedance 2.0 提示词专家",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "10.4 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "219",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "短视频脚本",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "标题生成",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "高情商回复 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "高情商回复",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1.1 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "27",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "用户运营",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "电商价格比较 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "电商价格比较",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2.9 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "56",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "电商运营",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "电商爆款文案生成器 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "电商爆款文案生成器",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2.5 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "36",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "营销文案",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "标题生成",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "快捷入口",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "服务协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "隐私协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "友情链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ClawHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "品更新与官方活动资讯。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发，共建 AI 技能生态。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "险，内容版权归原作者所有。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "StaticText"
+  },
+  {
+    "name": "，我们将在收到通知后及时核",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "实并予以下架处理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部技能",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "企业专区",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillPay",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "插件",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "使用指南",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "更多",
+    "role": "StaticText"
+  },
+  {
+    "name": "开源",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "登录",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "7月精选",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "精选榜单专区",
+    "role": "StaticText"
+  },
+  {
+    "name": "本期榜单基于近期",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "综合精选，",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "。",
+    "role": "StaticText"
+  },
+  {
+    "name": "热度飙升 · 实用精选",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "综合热度趋势与核心实用价值入",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "榜",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "已通过 Trace 测评",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "能力维度逐项评估，达标方可入",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "榜",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部经过沙箱模拟对话",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "在真实场景下完成多轮对话演",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "练，效果可复现",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "find skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "在 SkillHub 平台查找/搜索 Skill 技能。基于 skills 列表接口，支持关键词分词搜索、一级标签（一级分类）筛选、以及二者组合检索。当用户说『找个 xxx 技能』『有没有处理 PDF 的 skill』『SkillHub 上搜一下 xxx』『按分类看技能』『办公效率类有哪些技能』『推荐一个做数据分析的 skill』『这个需求有现成技能吗』等需要在 SkillHub 上发现/检索/推荐 Skill 的场景时使用本技能。",
+    "role": "StaticText"
+  },
+  {
+    "name": "32.1 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "265",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "工作流编排",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "工具调用",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "StaticText"
+  },
+  {
+    "name": "SkillHub 官方出品的 Skill 发现助手，一句话描述你的需求，即可在海量 Skill 中精准匹配并推荐最合适的那一个，找 Skill 不再大海捞针。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Khazix Writer 卡兹克写作",
+    "role": "StaticText"
+  },
+  {
+    "name": "数字生命卡兹克（Khazix）的公众号长文写作skill。包含完整的写作风格规则、四层自检体系、内容方法论和风格示例库。 当用户需要撰写公众号文章、写稿子、续写文章、根据素材产出长文时使用。适用于用户丢过来素材说\"帮我写篇文章\"的场景。",
+    "role": "StaticText"
+  },
+  {
+    "name": "1.4 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "64",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "文章写作",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "内容改写",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "StaticText"
+  },
+  {
+    "name": "数字生命卡兹克同款长文写作系统，内置完整写作风格规则与四层自检体系，适合公众号深度内容创作，下笔即有“人味”。",
+    "role": "StaticText"
+  },
+  {
+    "name": "番茄小说写作助手（单章2200-2800字）",
+    "role": "StaticText"
+  },
+  {
+    "name": "专为番茄小说平台优化的分章节创作助手。先用 6 个问题锁定情绪标签、题材、反差点与目标字数，再产出黄金开篇、情绪曲线、分章大纲和文风样本；逐章写正文，每章 2200-2500 字（男频 2500-3000 字），每章结尾必设悬念钩子，交付前自动过字数与去 AI 味机检，并按 12 项硬门槛逐项验收。支持长篇连载：分卷归档、悬念登记、进度看板，写到几百章不失控。当用户要求：写番茄小说、创作网文、分章节写作、连续剧情、章节悬念、长篇小说时使用。 大家有意见可以在评论区提出",
+    "role": "StaticText"
+  },
+  {
+    "name": "18.7 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "377",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "文章写作",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "StaticText"
+  },
+  {
+    "name": "专为番茄小说平台优化的分章节创作助手，单章稳定输出 2200-2800 字，悬疑/言情/奇幻/科幻/历史多题材通吃，长篇连载省心。",
+    "role": "StaticText"
+  },
+  {
+    "name": "产品经理综合技能（PM Master）",
+    "role": "StaticText"
+  },
+  {
+    "name": "需求分析、PRD编写、产品需求文档、详细设计、BRD、MRD、PRD模板、用户故事、用户访谈、需求挖掘、痛点分析、功能设计、KANO模型、Y模型、5W1H、优先级排序、需求池管理、写过需求、写PRD、做需求分析、产品设计、产品策略、SWOT分析、波特五力、PESTLE、安索夫矩阵、商业模式画布、价值主张、产品愿景、OKR制定、Sprint规划、回顾会、发布说明、干系人管理、竞品分析、市场调研、用户研究、机会解决方案树、指标看板、测试场景、头脑风暴、假设验证",
+    "role": "StaticText"
+  },
+  {
+    "name": "12.5 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "373",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "增长分析",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "项目管理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "StaticText"
+  },
+  {
+    "name": "产品经理一站式利器，覆盖需求分析、PRD/BRD/MRD 编写、用户故事与访谈，把零散想法快速结构化为专业文档。",
+    "role": "StaticText"
+  },
+  {
+    "name": "腾讯自选股-金融数据查询",
+    "role": "StaticText"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": "金融市场结构化数据查询的权威入口。支持股票（A股/港股/美股）、ETF、指数、板块、期货、外汇、可转债的 K 线、技术指标、筹码、财报、研报、公告、风险事件、股东、分红、ETF 持仓、新股/投资日历、龙虎榜等数据查询(不同标的与市场支持的维度不同)；同时支持行业经营数据、申万行业估值/盈利预测/财务、全球宏观经济等数据查询；微信搜索\"腾讯微证券\"小程序，获取更多专业服务～",
+    "role": "StaticText"
+  },
+  {
+    "name": "43.1 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "196",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "金融分析",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "StaticText"
+  },
+  {
+    "name": "腾讯自选股官方数据工具，A股/港股/美股个股、指数、ETF 的 K 线、分时、三大财务报表一键查询，投研选股数据有据可依。",
+    "role": "StaticText"
+  },
+  {
+    "name": "自媒体爆款标题生成器",
+    "role": "StaticText"
+  },
+  {
+    "name": "自媒体爆款标题生成技能。为小红书/公众号/抖音/知乎/B 站创作者生成高点击率标题。使用场景：(1) 小红书种草标题，(2) 公众号文章标题，(3) 抖音视频标题，(4) 知乎问答标题，(5) B 站视频标题，(6) 标题优化/改写。",
+    "role": "StaticText"
+  },
+  {
+    "name": "2.7 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "62",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "营销文案",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "自媒体运营",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "标题生成",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "StaticText"
+  },
+  {
+    "name": "自媒体标题神器，为小红书/公众号/抖音/知乎/B站量身生成高点击率标题，告别“写得好却没人点”。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Seedance 2.0 提示词专家",
+    "role": "StaticText"
+  },
+  {
+    "name": "不是提示词模板库，是一套让 Seedance 2.0 听你指挥的导演思维系统。",
+    "role": "StaticText"
+  },
+  {
+    "name": "10.4 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "219",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "短视频脚本",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "标题生成",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "StaticText"
+  },
+  {
+    "name": "不止是提示词模板，而是一套让 Seedance 2.0 听话的导演思维系统，把脑中画面精准翻译成可执行的视频提示词。",
+    "role": "StaticText"
+  },
+  {
+    "name": "高情商回复",
+    "role": "StaticText"
+  },
+  {
+    "name": "社交、婚恋场景必备聊天搭讪技巧，暧昧升温、相亲得体、约会高效。支持\"温柔高情商\", \"甜妹\", \"奶狗\", \"御姐\", \"拽姐\", \"斯文\",\"直男\", \"搞笑沙雕\", \"清醒怼人\", \"高冷\", \"文艺走心\", \"社交达人\"等人设。用该技能辅助主流社交媒体“陌陌、探探、微信、QQ”等，为您润色人际关系。",
+    "role": "StaticText"
+  },
+  {
+    "name": "1.1 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "27",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用户运营",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "StaticText"
+  },
+  {
+    "name": "社交、相亲、暧昧升温场景的高情商搭讪助手，支持温柔/甜妹/奶系等多种风格，把每次回复都接得体又加分。",
+    "role": "StaticText"
+  },
+  {
+    "name": "电商价格比较",
+    "role": "StaticText"
+  },
+  {
+    "name": "从京东、淘宝、天猫、拼多多等中国电商平台抓取商品价格并进行比较分析。用于比较不同平台商品价格、寻找最佳性价比、监控价格变化。支持关键词搜索、商品链接分析、价格历史追踪和购买建议。",
+    "role": "StaticText"
+  },
+  {
+    "name": "2.9 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "56",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "电商运营",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "StaticText"
+  },
+  {
+    "name": "一键抓取京东/淘宝/天猫/拼多多商品价格并横向比对，下单前先知道哪家最划算，购物党与运营选品都用得上。",
+    "role": "StaticText"
+  },
+  {
+    "name": "电商爆款文案生成器",
+    "role": "StaticText"
+  },
+  {
+    "name": "电商爆款文案生成技能。为淘宝/拼多多/抖音/京东卖家生成高转化率的商品标题、详情页文案、卖点提炼和促销文案。使用场景：(1) 商品标题优化，(2) 详情页文案生成，(3) 卖点提炼，(4) 促销活动文案，(5) 竞品文案分析。",
+    "role": "StaticText"
+  },
+  {
+    "name": "2.5 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "36",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "营销文案",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "标题生成",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "StaticText"
+  },
+  {
+    "name": "面向淘宝/拼多多/抖音/京东卖家的爆款文案引擎，高转化标题、详情页文案、卖点提炼与促销话术一气呵成。",
+    "role": "StaticText"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业专区",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillPay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "插件",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "使用指南",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "更多",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "7月精选",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "精选榜单专区",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本期榜单基于近期",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "热度飙升趋势与核心实用价值",
+    "role": "StaticText"
+  },
+  {
+    "name": "综合精选，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "进入任一技能详情页即可查看真实对话效果",
+    "role": "StaticText"
+  },
+  {
+    "name": "。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "find skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "在 SkillHub 平台查找/搜索 Skill 技能。基于 skills 列表接口，支持关键词分词搜索、一级标签（一级分类）筛选、以及二者组合检索。当用户说『找个 xxx ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能』『有没有处理 PDF 的 skill』『SkillHub 上搜一下 xxx』『按分类看技能』『办公效率类有哪些技能』『推荐一个做数据分析的 skill』『这个需求有",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能』『有没有处理 PDF 的 skill』『SkillHub 上搜一下 xxx』『按分类看技能』『办公效率类有哪些技能』『推荐一个做数据分析的 skill』『这个需求",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "现成技能吗』等需要在 SkillHub 上发现/检索/推荐 Skill 的场景时使用本技能。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub 官方出品的 Skill 发现助手，一句话描述你的需求，即可在海量 Skill 中精准匹配并推荐最合适的那一个，找 Skill 不再大海捞针。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Khazix Writer 卡兹克写作",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "数字生命卡兹克（Khazix）的公众号长文写作skill。包含完整的写作风格规则、四层自检体系、内容方法论和风格示例库。 当用户需要撰写公众号文章、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "写稿子、续写文章、根据素材产出长文时使用。适用于用户丢过来素材说\"帮我写篇文章\"的场景。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "数字生命卡兹克同款长文写作系统，内置完整写作风格规则与四层自检体系，适合公众号深度内容创作，下笔即有“人味”。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "番茄小说写作助手（单章2200-2800字）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "专为番茄小说平台优化的分章节创作助手。先用 6 个问题锁定情绪标签、题材、反差点与目标字数，再产出黄金开篇、情绪曲线、分章大纲和文风样本；",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "逐章写正文，每章 2200-2500 字（男频 2500-3000 字），每章结尾必设悬念钩子，交付前自动过字数与去 AI 味机检，并按 12 项硬门槛逐项验收。支持",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "逐章写正文，每章 2200-2500 字（男频 2500-3000 字），每章结尾必设悬念钩子，交付前自动过字数与去 AI 味机检，并按 12 项硬门槛逐项验收。支",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "长篇连载：分卷归档、悬念登记、进度看板，写到几百章不失控。当用户要求：写番茄小说、创作网文、分章节写作、连续剧情、章节悬念、长篇小说时",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "使用。 大家有意见可以在评论区提出",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "专为番茄小说平台优化的分章节创作助手，单章稳定输出 2200-2800 字，悬疑/言情/奇幻/科幻/历史多题材通吃，长篇连载省心。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "产品经理综合技能（PM Master）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需求分析、PRD编写、产品需求文档、详细设计、BRD、MRD、PRD模板、用户故事、用户访谈、需求挖掘、痛点分析、功能设计、KANO模型、Y模",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "型、5W1H、优先级排序、需求池管理、写过需求、写PRD、做需求分析、产品设计、产品策略、SWOT分析、波特五力、PESTLE、安索夫矩阵、商业",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "型、5W1H、优先级排序、需求池管理、写过需求、写PRD、做需求分析、产品设计、产品策略、SWOT分析、波特五力、PESTLE、安索夫矩阵、商",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "模式画布、价值主张、产品愿景、OKR制定、Sprint规划、回顾会、发布说明、干系人管理、竞品分析、市场调研、用户研究、机会解决方案树、指标看",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "板、测试场景、头脑风暴、假设验证",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "产品经理一站式利器，覆盖需求分析、PRD/BRD/MRD 编写、用户故事与访谈，把零散想法快速结构化为专业文档。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "腾讯自选股-金融数据查询",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "金融市场结构化数据查询的权威入口。支持股票（A股/港股/美股）、ETF、指数、板块、期货、外汇、可转债的 K 线、技术指标、筹码、财报、研报、公",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "告、风险事件、股东、分红、ETF 持仓、新股/投资日历、龙虎榜等数据查询(不同标的与市场支持的维度不同)；同时支持行业经营数据、申万行业估值/盈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "告、风险事件、股东、分红、ETF 持仓、新股/投资日历、龙虎榜等数据查询(不同标的与市场支持的维度不同)；同时支持行业经营数据、申万行业估值/",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "利预测/财务、全球宏观经济等数据查询；微信搜索\"腾讯微证券\"小程序，获取更多专业服务～",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "腾讯自选股官方数据工具，A股/港股/美股个股、指数、ETF 的 K 线、分时、三大财务报表一键查询，投研选股数据有据可依。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "自媒体爆款标题生成器",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "自媒体爆款标题生成技能。为小红书/公众号/抖音/知乎/B 站创作者生成高点击率标题。使用场景：(1) 小红书种草标题，(2) 公众号文章标题，(3) 抖音视",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "频标题，(4) 知乎问答标题，(5) B 站视频标题，(6) 标题优化/改写。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "自媒体标题神器，为小红书/公众号/抖音/知乎/B站量身生成高点击率标题，告别“写得好却没人点”。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Seedance 2.0 提示词专家",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "不是提示词模板库，是一套让 Seedance 2.0 听你指挥的导演思维系统。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "不止是提示词模板，而是一套让 Seedance 2.0 听话的导演思维系统，把脑中画面精准翻译成可执行的视频提示词。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "高情商回复",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "社交、婚恋场景必备聊天搭讪技巧，暧昧升温、相亲得体、约会高效。支持\"温柔高情商\", \"甜妹\", \"奶狗\", \"御姐\", \"拽姐\", \"斯文\",\"直男\", \"搞笑沙雕\", \"清醒怼",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "人\", \"高冷\", \"文艺走心\", \"社交达人\"等人设。用该技能辅助主流社交媒体“陌陌、探探、微信、QQ”等，为您润色人际关系。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "社交、相亲、暧昧升温场景的高情商搭讪助手，支持温柔/甜妹/奶系等多种风格，把每次回复都接得体又加分。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "电商价格比较",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "从京东、淘宝、天猫、拼多多等中国电商平台抓取商品价格并进行比较分析。用于比较不同平台商品价格、寻找最佳性价比、监控价格变化。支持关键词",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "搜索、商品链接分析、价格历史追踪和购买建议。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "一键抓取京东/淘宝/天猫/拼多多商品价格并横向比对，下单前先知道哪家最划算，购物党与运营选品都用得上。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "电商爆款文案生成器",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "电商爆款文案生成技能。为淘宝/拼多多/抖音/京东卖家生成高转化率的商品标题、详情页文案、卖点提炼和促销文案。使用场景：(1) 商品标题优化，(2) ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "详情页文案生成，(3) 卖点提炼，(4) 促销活动文案，(5) 竞品文案分析。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "推荐理由：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "面向淘宝/拼多多/抖音/京东卖家的爆款文案引擎，高转化标题、详情页文案、卖点提炼与促销话术一气呵成。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "热度飙升趋势与核心实用价值",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "进入任一技能详情页即可",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查看真实对话效果",
+    "role": "InlineTextBox"
+  }
+]

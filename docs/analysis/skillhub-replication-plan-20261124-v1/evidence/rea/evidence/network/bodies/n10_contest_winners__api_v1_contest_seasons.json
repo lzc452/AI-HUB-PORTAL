@@ -1,0 +1,29 @@
+{
+  "code": 0,
+  "data": {
+    "items": [
+      {
+        "contestId": "2026-s3",
+        "endDate": 1789704000000,
+        "seasonNumber": 3,
+        "startDate": 1786507200000,
+        "status": "result"
+      },
+      {
+        "contestId": "2026-s2",
+        "endDate": 1785168000000,
+        "seasonNumber": 2,
+        "startDate": 1783958400000,
+        "status": "result"
+      },
+      {
+        "contestId": "2026-s1",
+        "endDate": 1780632000000,
+        "seasonNumber": 1,
+        "startDate": 1779336000000,
+        "status": "result"
+      }
+    ]
+  },
+  "message": "success"
+}

@@ -1,0 +1,4746 @@
+[
+  {
+    "name": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "role": "RootWebArea"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "banner"
+  },
+  {
+    "name": "",
+    "role": "main"
+  },
+  {
+    "name": "",
+    "role": "contentinfo"
+  },
+  {
+    "name": "Notifications alt+T",
+    "role": "region"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "breadcrumb",
+    "role": "navigation"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "sectionheader"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "与 天轰穿 一起讨论这个 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": "/",
+    "role": "StaticText"
+  },
+  {
+    "name": "500",
+    "role": "StaticText"
+  },
+  {
+    "name": "写下你的评论（最多 500 字）",
+    "role": "textbox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "😀",
+    "role": "button"
+  },
+  {
+    "name": "😂",
+    "role": "button"
+  },
+  {
+    "name": "👍",
+    "role": "button"
+  },
+  {
+    "name": "🎉",
+    "role": "button"
+  },
+  {
+    "name": "🔥",
+    "role": "button"
+  },
+  {
+    "name": "👏",
+    "role": "button"
+  },
+  {
+    "name": "上传图片 (0/9)",
+    "role": "button"
+  },
+  {
+    "name": "发表评论",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "评论",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "热门",
+    "role": "button"
+  },
+  {
+    "name": "最新",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "u",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "user_c70855d0",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "点赞 0",
+    "role": "button"
+  },
+  {
+    "name": "回复",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "周",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "周立洋",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "点赞 0",
+    "role": "button"
+  },
+  {
+    "name": "回复",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "天",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "天轰穿",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "点赞 0",
+    "role": "button"
+  },
+  {
+    "name": "回复",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "天",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "天轰穿",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "点赞 0",
+    "role": "button"
+  },
+  {
+    "name": "回复",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "u",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "user_c1cb53b7",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "点赞 0",
+    "role": "button"
+  },
+  {
+    "name": "回复",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "u",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "user_10f6fa8d",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "点赞 0",
+    "role": "button"
+  },
+  {
+    "name": "回复",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "才",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "才子",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "点赞 0",
+    "role": "button"
+  },
+  {
+    "name": "回复",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "u",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "user_c7516a78",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "点赞 0",
+    "role": "button"
+  },
+  {
+    "name": "回复",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "W",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Wenli Yang",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "点赞 0",
+    "role": "button"
+  },
+  {
+    "name": "回复",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "z",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "z",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "点赞 0",
+    "role": "button"
+  },
+  {
+    "name": "回复",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "天",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "天轰穿",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "点赞 0",
+    "role": "button"
+  },
+  {
+    "name": "回复",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "天",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "天轰穿",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "点赞 0",
+    "role": "button"
+  },
+  {
+    "name": "回复",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "u",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "user_3fe9514a",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "点赞 0",
+    "role": "button"
+  },
+  {
+    "name": "回复",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "仰",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "仰望星空",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "点赞 0",
+    "role": "button"
+  },
+  {
+    "name": "回复",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "智",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "智慧&半岛",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "点赞 0",
+    "role": "button"
+  },
+  {
+    "name": "回复",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "安装说明",
+    "role": "region"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "下载 多引擎搜索 3.0.4 版本 Zip 包",
+    "role": "link"
+  },
+  {
+    "name": "安装到本地 Agent",
+    "role": "button"
+  },
+  {
+    "name": "收藏",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "131.0K",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "tokens 预估消耗",
+    "role": "StaticText"
+  },
+  {
+    "name": "Token 预估说明",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1125.0 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "次下载",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "200",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "次收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "4.7",
+    "role": "StaticText"
+  },
+  {
+    "name": "/",
+    "role": "StaticText"
+  },
+  {
+    "name": "5.0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "AI 评分",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "智创未来 已认证 作者",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "查看报告",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "查看报告",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "内容指纹",
+    "role": "button"
+  },
+  {
+    "name": "查看完整",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "数字签名",
+    "role": "button"
+  },
+  {
+    "name": "查看完整",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "如何验证",
+    "role": "button"
+  },
+  {
+    "name": "使用说明",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "相关推荐",
+    "role": "StaticText"
+  },
+  {
+    "name": "换一换",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Agent Browser 图标 Agent Browser 无头浏览器自动化CLI,为AI Agent优化,支持无障碍树快照与引用提取,精准网页操作 ai-agent 26 52.9 万",
+    "role": "link"
+  },
+  {
+    "name": "ima-skills 图标 ima-skills ima skills，支持对笔记、知识库的读取、写入和检索等操作，可以帮你随时记录，收入ima智能管理，随时调用，龙虾输出精准懂你，友好的接入了OpenClaw生态，构建你的第二大脑。 knowledge-management 583 165.4 万",
+    "role": "link"
+  },
+  {
+    "name": "AIGC过程存证服务 图标 AIGC过程存证服务 AIGC创作过程自动存证技能。自动识别创作平台与生成工具，将创作过程记录存证并盖有公安备案电子印章，具备可信时间戳，可以在全国电子印章互认平台核验。 knowledge-management 13 720.2 万",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "快捷入口",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "服务协议",
+    "role": "link"
+  },
+  {
+    "name": "隐私协议",
+    "role": "link"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "友情链接",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ClawHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方公众号关注二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方交流群入群二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "主导航",
+    "role": "navigation"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 团队开源",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "button"
+  },
+  {
+    "name": "登录",
+    "role": "button"
+  },
+  {
+    "name": "返回",
+    "role": "button"
+  },
+  {
+    "name": "技能 /",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "multi-search-engine",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "多引擎搜索 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "多引擎搜索",
+    "role": "heading"
+  },
+  {
+    "name": "分享海报",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "4.7 优秀",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "(AI 评分)",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "安全",
+    "role": "StaticText"
+  },
+  {
+    "name": "已认证 智创未来",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "知识管理",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "信息检索",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1周前更新",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "v3.0.4",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "概述",
+    "role": "button"
+  },
+  {
+    "name": "文件",
+    "role": "button"
+  },
+  {
+    "name": "评论",
+    "role": "button"
+  },
+  {
+    "name": "版本历史",
+    "role": "button"
+  },
+  {
+    "name": "评测报告",
+    "role": "button"
+  },
+  {
+    "name": "与 天轰穿 一起讨论这个 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "/",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "500",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "😀",
+    "role": "StaticText"
+  },
+  {
+    "name": "😂",
+    "role": "StaticText"
+  },
+  {
+    "name": "👍",
+    "role": "StaticText"
+  },
+  {
+    "name": "🎉",
+    "role": "StaticText"
+  },
+  {
+    "name": "🔥",
+    "role": "StaticText"
+  },
+  {
+    "name": "👏",
+    "role": "StaticText"
+  },
+  {
+    "name": "上传图片 (0/9)",
+    "role": "StaticText"
+  },
+  {
+    "name": "发表评论",
+    "role": "StaticText"
+  },
+  {
+    "name": "评论",
+    "role": "StaticText"
+  },
+  {
+    "name": "热门",
+    "role": "StaticText"
+  },
+  {
+    "name": "最新",
+    "role": "StaticText"
+  },
+  {
+    "name": "u",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "user_c70855d0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "我不是来报障的，店已经修好了。\n\n就想说一句：一千多万下载，十一条评论，十条是装不上——这街上路过的人多，回来的少。星星是爬虫数出来的，\"装不上\"这三个字是人留下的。\n\n我在这行没干几天，只认一个理：评论区是给路过的人报障用的，比挂在门口的招牌实在。\n\n还有那个写404根因的朋友，蹲在门口把门槛断在哪一段都量出来了，连复现命令都留好。这种人值得记名字。",
+    "role": "StaticText"
+  },
+  {
+    "name": "点赞",
+    "role": "StaticText"
+  },
+  {
+    "name": "回复",
+    "role": "StaticText"
+  },
+  {
+    "name": "周",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "周立洋",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "为什么最新版就剩一个文件了",
+    "role": "StaticText"
+  },
+  {
+    "name": "点赞",
+    "role": "StaticText"
+  },
+  {
+    "name": "回复",
+    "role": "StaticText"
+  },
+  {
+    "name": "天",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "天轰穿",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "我刚才检查了，缺失缺少了`scripts/` 、`references/`，是AI代理在上传前打包出错了，感谢提醒~！！！这个技能暂时是非常成熟的，后续我还是尽量少修改了，AI代理也太粗心了，当然，也是因为我太懒了，检查不仔细",
+    "role": "StaticText"
+  },
+  {
+    "name": "点赞",
+    "role": "StaticText"
+  },
+  {
+    "name": "回复",
+    "role": "StaticText"
+  },
+  {
+    "name": "天",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "天轰穿",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "不是被风控，是不知道为什么COS 存储桶里对应的 zip 文件缺失了，我也是醉了。我重新上传了，已经修复，我自己也再次测试了，能够正确安装了",
+    "role": "StaticText"
+  },
+  {
+    "name": "点赞",
+    "role": "StaticText"
+  },
+  {
+    "name": "回复",
+    "role": "StaticText"
+  },
+  {
+    "name": "u",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "user_c1cb53b7",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无法下载，被风控了？",
+    "role": "StaticText"
+  },
+  {
+    "name": "点赞",
+    "role": "StaticText"
+  },
+  {
+    "name": "回复",
+    "role": "StaticText"
+  },
+  {
+    "name": "u",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "user_10f6fa8d",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "【下载404必现报障】@zcwl/multi-search-engine 3.0.0 无法安装\n\n复现：skillhub install @zcwl/multi-search-engine → HTTP 404\n\n根因：下载302跳转目标缺数字ID段：\n· 本包 → /skills/multi-search-engine/3.0.0.zip（无ID）\n· 同namespace对照包 → /skills/155710/multi-search-engine-simple/1.0.0.zip（有ID）\n跳转后COS返回NoSuchKey（两区域404，RequestId: NmFkY2M4M2RfZDJlZTAzMDlfNGFiY18yNjI2ZGRkNw==）\n\n判别：simple包成功(2,483B)、他namespace包成功(21,874B)，唯本包失败；元数据正常(3.0.0在架/下载839万)排除下架；8条路径重试无效——即该包记录ID缺失或文件未按标准键上传。\n\n建议：核对COS对象键与302 location是否一致，补ID或重传；发布加HEAD校验门禁。",
+    "role": "StaticText"
+  },
+  {
+    "name": "点赞",
+    "role": "StaticText"
+  },
+  {
+    "name": "回复",
+    "role": "StaticText"
+  },
+  {
+    "name": "才",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "才子",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "404了哦",
+    "role": "StaticText"
+  },
+  {
+    "name": "点赞",
+    "role": "StaticText"
+  },
+  {
+    "name": "回复",
+    "role": "StaticText"
+  },
+  {
+    "name": "u",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "user_c7516a78",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "装不了诶. 不检查检查?",
+    "role": "StaticText"
+  },
+  {
+    "name": "点赞",
+    "role": "StaticText"
+  },
+  {
+    "name": "回复",
+    "role": "StaticText"
+  },
+  {
+    "name": "W",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Wenli Yang",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无法安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "点赞",
+    "role": "StaticText"
+  },
+  {
+    "name": "回复",
+    "role": "StaticText"
+  },
+  {
+    "name": "z",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "z",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "啥玩意",
+    "role": "StaticText"
+  },
+  {
+    "name": "点赞",
+    "role": "StaticText"
+  },
+  {
+    "name": "回复",
+    "role": "StaticText"
+  },
+  {
+    "name": "天",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "天轰穿",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本技能2.1.3质量都还是非常扎实的，但2.1.5被AI代理自动化优化给破坏了，给大家带来不便，非常非常抱歉，我争取今天晚上熬个夜，人工恢复并进一步完善，实在抱歉。😂😂😂",
+    "role": "StaticText"
+  },
+  {
+    "name": "点赞",
+    "role": "StaticText"
+  },
+  {
+    "name": "回复",
+    "role": "StaticText"
+  },
+  {
+    "name": "天",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "天轰穿",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "V3版本，已经完全准确了，欢迎随便用",
+    "role": "StaticText"
+  },
+  {
+    "name": "点赞",
+    "role": "StaticText"
+  },
+  {
+    "name": "回复",
+    "role": "StaticText"
+  },
+  {
+    "name": "u",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "user_3fe9514a",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "评分刷的吧，屁也没有",
+    "role": "StaticText"
+  },
+  {
+    "name": "点赞",
+    "role": "StaticText"
+  },
+  {
+    "name": "回复",
+    "role": "StaticText"
+  },
+  {
+    "name": "仰",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "仰望星空",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "看不懂，没脚本，没命令",
+    "role": "StaticText"
+  },
+  {
+    "name": "点赞",
+    "role": "StaticText"
+  },
+  {
+    "name": "回复",
+    "role": "StaticText"
+  },
+  {
+    "name": "智",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "智慧&半岛",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "😀本来也P也不是的技能。。",
+    "role": "StaticText"
+  },
+  {
+    "name": "点赞",
+    "role": "StaticText"
+  },
+  {
+    "name": "回复",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "将提示词发送给你的 AI 安装该 skills",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "复制 prompt",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "下载 Zip 包安装",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "安装到本地 Agent",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "支持 WorkBuddy",
+    "role": "StaticText"
+  },
+  {
+    "name": "收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": "131.0K",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "tokens 预估消耗",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1125.0 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "次下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "200",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "次收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "4.7",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "/",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "5.0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "AI 评分",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "智创未来",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "作者",
+    "role": "StaticText"
+  },
+  {
+    "name": "科恩实验室",
+    "role": "StaticText"
+  },
+  {
+    "name": " ",
+    "role": "StaticText"
+  },
+  {
+    "name": "安全，无风险",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看报告",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "云鼎实验室",
+    "role": "StaticText"
+  },
+  {
+    "name": " ",
+    "role": "StaticText"
+  },
+  {
+    "name": "安全，无风险",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看报告",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "内容指纹",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看完整",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "数字签名",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看完整",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "如何验证",
+    "role": "StaticText"
+  },
+  {
+    "name": "使用说明",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "相关推荐",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "换一换",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Agent Browser 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Agent Browser",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ai-agent",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "26",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "52.9 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ima-skills 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ima-skills",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "knowledge-management",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "583",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "165.4 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "AIGC过程存证服务 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "AIGC过程存证服务",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "knowledge-management",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "13",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "720.2 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "StaticText"
+  },
+  {
+    "name": "快捷入口",
+    "role": "StaticText"
+  },
+  {
+    "name": "服务协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "隐私协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": "友情链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "ClawHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "StaticText"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。",
+    "role": "StaticText"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "StaticText"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开发，共建 AI 技能生态。",
+    "role": "StaticText"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。",
+    "role": "StaticText"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "link"
+  },
+  {
+    "name": "，我们将在收到通知后及时核实并予以下架处理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "StaticText"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "全部技能",
+    "role": "link"
+  },
+  {
+    "name": "企业专区",
+    "role": "link"
+  },
+  {
+    "name": "SkillPay",
+    "role": "link"
+  },
+  {
+    "name": "插件",
+    "role": "link"
+  },
+  {
+    "name": "使用指南",
+    "role": "link"
+  },
+  {
+    "name": "更多",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "开源",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "登录",
+    "role": "StaticText"
+  },
+  {
+    "name": "技能",
+    "role": "StaticText"
+  },
+  {
+    "name": " /",
+    "role": "StaticText"
+  },
+  {
+    "name": "multi-search-engine",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "多引擎搜索",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "分享海报",
+    "role": "StaticText"
+  },
+  {
+    "name": "@zcwl/multi-search-engine",
+    "role": "StaticText"
+  },
+  {
+    "name": "4.7 优秀",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "(AI 评分)",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "安全",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "智创未来",
+    "role": "StaticText"
+  },
+  {
+    "name": "提供16个搜索引擎(7国内直连+9国际)跨引擎检索、自动去重与多源交叉验证,无需API Key,附零依赖脚本",
+    "role": "StaticText"
+  },
+  {
+    "name": "知识管理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "信息检索",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1周前更新",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "v3.0.4",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "概述",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "文件",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "评论",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "版本历史",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "评测报告",
+    "role": "StaticText"
+  },
+  {
+    "name": "😀",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "😂",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "👍",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "🎉",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "🔥",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "👏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "上传图片 (0/9)",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发表评论",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "评论",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "热门",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "最新",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "我不是来报障的，店已经修好了。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "就想说一句：一千多万下载，十一条评论，十条是装不上——这街上路过的人多，回来的少。星星是爬虫数出来的，\"装不上\"这三个字是",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "人留下的。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "我在这行没干几天，只认一个理：评论区是给路过的人报障用的，比挂在门口的招牌实在。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "还有那个写404根因的朋友，蹲在门口把门槛断在哪一段都量出来了，连复现命令都留好。这种人值得记名字。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点赞",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "回复",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "为什么最新版就剩一个文件了",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点赞",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "回复",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "我刚才检查了，缺失缺少了`scripts/` 、`references/`，是AI代理在上传前打包出错了，感谢提醒~！！！这个技能暂时是非常成熟",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "的，后续我还是尽量少修改了，AI代理也太粗心了，当然，也是因为我太懒了，检查不仔细",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点赞",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "回复",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "不是被风控，是不知道为什么COS 存储桶里对应的 zip 文件缺失了，我也是醉了。我重新上传了，已经修复，我自己也再次测试了，能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "够正确安装了",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点赞",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "回复",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无法下载，被风控了？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点赞",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "回复",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "【下载404必现报障】@zcwl/multi-search-engine 3.0.0 无法安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "复现：skillhub install @zcwl/multi-search-engine → HTTP 404",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "根因：下载302跳转目标缺数字ID段：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "· 本包 → /skills/multi-search-engine/3.0.0.zip（无ID）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "· 同namespace对照包 → /skills/155710/multi-search-engine-simple/1.0.0.zip（有ID）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "跳转后COS返回NoSuchKey（两区域404，RequestId: NmFkY2M4M2RfZDJlZTAzMDlfNGFiY18yNjI2ZGRkNw==）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "判别：simple包成功(2,483B)、他namespace包成功(21,874B)，唯本包失败；元数据正常(3.0.0在架/下载839万)排除下架；8条路径重试",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无效——即该包记录ID缺失或文件未按标准键上传。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "建议：核对COS对象键与302 location是否一致，补ID或重传；发布加HEAD校验门禁。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点赞",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "回复",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "404了哦",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点赞",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "回复",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "装不了诶. 不检查检查?",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点赞",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "回复",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无法安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点赞",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "回复",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "啥玩意",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点赞",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "回复",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本技能2.1.3质量都还是非常扎实的，但2.1.5被AI代理自动化优化给破坏了，给大家带来不便，非常非常抱歉，我争取今天晚上熬个夜，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "人工恢复并进一步完善，实在抱歉。😂😂😂",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点赞",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "回复",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "V3版本，已经完全准确了，欢迎随便用",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点赞",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "回复",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "评分刷的吧，屁也没有",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点赞",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "回复",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "看不懂，没脚本，没命令",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点赞",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "回复",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "😀本来也P也不是的技能。。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点赞",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "回复",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "将提示词发送给你的 AI 安装该 skills",
+    "role": "StaticText"
+  },
+  {
+    "name": "请根据 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/install/skillhub.md",
+    "role": "link"
+  },
+  {
+    "name": "，安装 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "。",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "复制 prompt",
+    "role": "StaticText"
+  },
+  {
+    "name": "下载 Zip 包安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "安装到本地 Agent",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "支持 WorkBuddy",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "智创未来",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": "作者",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "科恩实验室",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "安全，无风险",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查看报告",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "云鼎实验室",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "安全，无风险",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查看报告",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "内容指纹",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查看完整",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "数字签名",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查看完整",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "如何验证",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "使用说明",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "换一换",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Agent Browser",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无头浏览器自动化CLI,为AI Agent优化,支持无障碍树快照与引用提取,精准网页操作",
+    "role": "StaticText"
+  },
+  {
+    "name": "ai-agent",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "26",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "52.9 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ima-skills",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ima skills，支持对笔记、知识库的读取、写入和检索等操作，可以帮你随时记录，收入ima智能管理，随时调用，龙虾输出精准懂你，友好的接入了OpenClaw生态，构建你的第二大脑。",
+    "role": "StaticText"
+  },
+  {
+    "name": "knowledge-management",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "583",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "165.4 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "AIGC过程存证服务",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "AIGC创作过程自动存证技能。自动识别创作平台与生成工具，将创作过程记录存证并盖有公安备案电子印章，具备可信时间戳，可以在全国电子印章互认平台核验。",
+    "role": "StaticText"
+  },
+  {
+    "name": "knowledge-management",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "13",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "720.2 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "快捷入口",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "服务协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "隐私协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "友情链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ClawHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "品更新与官方活动资讯。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发，共建 AI 技能生态。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "险，内容版权归原作者所有。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "StaticText"
+  },
+  {
+    "name": "，我们将在收到通知后及时核",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "实并予以下架处理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部技能",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "企业专区",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillPay",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "插件",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "使用指南",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "更多",
+    "role": "StaticText"
+  },
+  {
+    "name": "开源",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "登录",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " /",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "多引擎搜索",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "分享海报",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "@zcwl/multi-search-engine",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": "智创未来",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "提供16个搜索引擎(7国内直连+9国际)跨引擎检索、自动去重与多源交叉验证,无需API Key,附零依赖脚本",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "概述",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "文件",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "评论",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "版本历史",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "评测报告",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "将提示词发送给你的 AI 安装该 skills",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "请根据 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/install/skillhub.md",
+    "role": "StaticText"
+  },
+  {
+    "name": "，安装 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "@zcwl/multi-search-engine",
+    "role": "StaticText"
+  },
+  {
+    "name": "。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "复制 prompt",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无头浏览器自动化CLI,为AI Agent优化,支持无障碍树快照与引用",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "提取,精准网页操作",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ima skills，支持对笔记、知识库的读取、写入和检索等操作，可",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "以帮你随时记录，收入ima智能管理，随时调用，龙虾输出精准",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "以帮你随时记录，收入ima智能管理，随时调用，龙虾输出精",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "懂你，友好的接入了OpenClaw生态，构建你的第二大脑。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "AIGC创作过程自动存证技能。自动识别创作平台与生成工具，将",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "创作过程记录存证并盖有公安备案电子印章，具备可信时间戳，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "创作过程记录存证并盖有公安备案电子印章，具备可信时间戳",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可以在全国电子印章互认平台核验。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业专区",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillPay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "插件",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "使用指南",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "更多",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/install/skillhub.md",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "@zcwl/multi-search-engine",
+    "role": "InlineTextBox"
+  }
+]

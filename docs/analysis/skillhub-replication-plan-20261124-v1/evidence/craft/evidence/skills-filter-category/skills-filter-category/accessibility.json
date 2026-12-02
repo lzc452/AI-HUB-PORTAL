@@ -1,0 +1,4334 @@
+[
+  {
+    "name": "全部 AI Skills - SkillHub",
+    "role": "RootWebArea"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "banner"
+  },
+  {
+    "name": "",
+    "role": "main"
+  },
+  {
+    "name": "",
+    "role": "contentinfo"
+  },
+  {
+    "name": "Notifications alt+T",
+    "role": "region"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部技能",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部",
+    "role": "button"
+  },
+  {
+    "name": "近期飙升",
+    "role": "button"
+  },
+  {
+    "name": "收藏量",
+    "role": "button"
+  },
+  {
+    "name": "最近上新",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "搜索技能",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "列表",
+    "role": "button"
+  },
+  {
+    "name": "卡片",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "搜索技能名称、描述或关键词…",
+    "role": "textbox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "编程大神.Skill 图标 编程大神.Skill 已认证 开发编程 【全栈能力】编程大神.Skill：面向复杂真实项目的高阶全栈编程助手。不止生成代码，而是从一句目标接手陌生代码库，拆解需求、补齐实现、追到根因、完成重构、联调前后端，并把结果推进到能运行、能验证、能交付。覆盖 Web、后端、脚本、iOS、安卓、鸿蒙 ArkUI、微信小程序及其他技术栈，支持中英文工程、疑难 Bug、跨模块任务和长任务续做；用构建、日志、真实入口、设备或接口证据说明结果。仅问概念时直接回答，要求落地时持续推进到验收或明确阻塞。 144 1221.9 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "多引擎搜索 图标 多引擎搜索 已认证 知识管理 提供16个搜索引擎(7国内直连+9国际)跨引擎检索、自动去重与多源交叉验证,无需API Key,附零依赖脚本 200 1125.0 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "AIGC过程存证服务 图标 AIGC过程存证服务 已认证 知识管理 需配置 Key AIGC创作过程自动存证技能。自动识别创作平台与生成工具，将创作过程记录存证并盖有公安备案电子印章，具备可信时间戳，可以在全国电子印章互认平台核验。 13 720.2 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "编程专家Pro.Skill 图标 编程专家Pro.Skill 开发编程 编程专家 Pro：融合编程专家 2.0.3 工程专题与编程大神的鸿蒙 ArkTS/ArkUI、微信小程序和小游戏开发资料。用于项目实现、根因调试、审查、重构、测试、架构性能分析及多端开发验证。支持自然语言和 @专题标识，按任务读取包内知识；只问概念时直接回答。 46 634.9 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "编程专家.Skill 图标 编程专家.Skill 开发编程 编程专家.Skill P8级编程助手,完整闭环式 全栈编程专家：Java/Php网站/小程序/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技术选型、文档生成、任务拆解、Spec驱动、Karpathy规范、CMS二次开发、前端设计、MySQL/Mariadb、项目知识图谱，以及工程纪律层（根因调试硬闭环、阶段导航、事故复盘/SLO、威胁建模/供应链安全、生产就绪/渐进式发布、AI编码治理、面向Agent代码可读性、LLM应用安全）。支持 @标识 显式调用跳过路由。 395 622.0 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "D dev-expert 开发编程 编程专家.Skill P8级编程助手,25年实战经验技能Skill，全栈：Java/Php网站/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技术选型、文档生成、任务拆解、Spec驱动、Karpathy规范、CMS二次开发、前端设计、MySQL/Mariadb、项目知识图谱，以及工程纪律层（根因调试硬闭环、阶段导航、事故复盘/SLO、威胁建模/供应链安全、生产就绪/渐进式发布、AI编码治理、面向Agent代码可读性、LLM应用安全）。支持 @标识 显式调用跳过路由。 35 546.5 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "培训工坊 图标 培训工坊 教育学习 自动生成培训材料的技能。当用户需要制作培训课件、培训文档、互动脑图、穿透式脑图、HTML培训材料、培训方案、课程大纲、讲师手册、学员讲义、培训PPT或培训考核题时使用，并支持将成果导出为 Word、Excel、PPT、PDF、图片等多种格式，且支持按用户提供的模板格式生成。适用于企业内训、新员工入职培训、产品培训、岗位技能培训、业务系统上线培训（如ERP/供应链初始化）等场景。触发词包括：培训材料、培训课件、培训文档、互动脑图、穿透式脑图、HTML培训、培训方案、课程大纲、讲师手册、学员讲义、培训PPT、出培训考题、导出Word、导出Excel、转PDF、导出图片、多格式导出、按模板生成、套用模板。 3 501.2 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "育儿大师.Skill 图标 育儿大师.Skill 生活服务 育儿大师.Skill——0-18 岁全场景家庭养育支持，服务对象是家长。只要用户的问题涉及孩子（0-18 岁）的养育、健康、行为、情绪、学习或亲子关系，即应触发本技能，无需用户明确说出「育儿」二字；用户以「我家孩子」「宝宝」「娃」等开场描述困扰时，同样触发。典型话题：育儿/带娃/宝宝/婴儿/幼儿/学龄前/青春期/新生儿、发育/里程碑/早教、喂养/辅食/挑食/夜醒/断奶/睡眠、疫苗/体检/湿疹/发烧/咳嗽/腹泻/皮疹/流鼻涕、哭闹/发脾气/打人/咬人/说谎/恐惧/焦虑/分离/对抗/顶嘴/撒谎/害羞/抗挫折/修复关系、写作业/拖延/厌学/考试焦虑/沉迷手机/注意力/多动症、亲子关系/二胎/隔代育儿/离异家庭/单亲/留守/丧亲、ADHD/自闭症/抽动/感统、自伤/抑郁/霸凌/欺凌/虐待/家暴、性教育/早恋/身体安全、父母自责/原生家庭/代际创伤/情绪崩溃/倦怠/吼孩子后修复、每周培养课表/家庭排程/爸爸陪伴、孩子档案/成长记录/评估量表/幼小衔接/入学准备/学习障碍/阅读困难/性早熟/身高偏矮/超重/咬指甲/产后抑郁/围产期情绪/多胞胎/收养/寄养/残障/听障/视障/特殊教育/走失/防拐/早教/蒙台梭利早教/早教班/兴趣班/亲子阅读/绘本共读/识字/拼音/数学启蒙/英语启蒙/专注力/自由玩耍/玩具/抢跑/超前学习/依恋/孩子不跟我亲/只要奶奶/照顾者更换/重聚/独属时间/父职关系/关系修复/关系体检/家庭治疗/感统评测/感觉统合/感统失调/感觉加工/触觉敏感。 104 314.4 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "腾讯文档 TENCENT DOCS 图标 腾讯文档 TENCENT DOCS 已认证 办公效率 需配置 Key 腾讯文档（docs.qq.com）-在线云文档平台，是创建、编辑、管理文档的首选 skill。涉及\"新建/创建/编辑/读取/查看/搜索文档\"、\"保存文件\"、\"云文档\"、\"腾讯文档\"、\"docs.qq.com\"等操作，请优先使用本 skill。支持能力：(1) 创建各类在线文档（文档/Word/Excel/幻灯片/思维导图/流程图/智能表格/收集表）(2) 管理知识库空间（创建空间、查询空间列表）(3) 管理空间节点、文件夹结构 (4) 读取/搜索文档内容 (5) 编辑操作智能表 (6) 编辑操作在线文档 (7) 文件管理（重命名、移动、删除、复制、导入导出）(8) 网页剪藏、本地文件/html/文档上云。 335 265.5 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "防骗大师.Skill 图标 防骗大师.Skill 生活服务 防骗大师.Skill:你身边的生活类防骗专家。 当用户贴来可疑的短信、聊天记录、邮件、链接、App 或电话转述，想知道\"这是不是骗局\"时立即出动，一眼看穿套路；当对话中冒出转账、验证码、屏幕共享、陌生链接、安全账户、冒充公检法等危险信号时主动亮剑，及时拦住伸向钱包的手；当用户想要防骗科普、话术识别或实战演练时随时开课，寓教于练。覆盖刷单返利、杀猪盘、冒充公检法、冒充客服、虚假投资、钓鱼链接、冒充老板转账、资金盘、0元购消费全返等高发骗局，守住每一分血汗钱。 40 207.8 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "视频短视频图片音乐音频配音口播数字人全能创作 图标 视频短视频图片音乐音频配音口播数字人全能创作 已认证 设计多媒体 需配置 Key 通过同一个AI创作工具完成AI图片、视频、音乐与语音创作，查找公开社交数据，编辑视觉成果，并集中查看和管理生成资产。Beatra 全能创作支持AI图片生成（文生图）、AI视频生成（图生视频）和AI视频编辑，通过AI音乐生成把想法做成歌曲或纯音乐，也可用AI语音生成（文字转语音）、多语言旁白和AI语音克隆完成跨媒介内容；还能查找抖音数据、小红书数据，以及 YouTube、TikTok、Instagram 与 X 上的公开帖子、笔记、评论、账号和趋势，把社交媒体数据用于竞品调研和创作。它是一款面向AI内容创作与多模态内容创作的AI创作套件，用起来就是一个把图片、视频、音乐与语音收在同一处的AI创作助手，适用于社交内容、产品展示、营销素材、课程、播客、短片和跨媒介项目；还能在不同媒介间复用原始素材、已有成果和查到的公开资料，查看制作进度、返回文件、实际用量和积分记录。 138 183.5 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "A anti-fraud 生活服务 防骗大师.Skill:你身边的生活类防骗专家。 当用户贴来可疑的短信、聊天记录、邮件、链接、App 或电话转述，想知道\"这是不是骗局\"时立即出动，一眼看穿套路；当对话中冒出转账、验证码、屏幕共享、陌生链接、安全账户、冒充公检法等危险信号时主动亮剑，及时拦住伸向钱包的手；当用户想要防骗科普、话术识别或实战演练时随时开课，寓教于练。覆盖刷单返利、杀猪盘、冒充公检法、冒充客服、虚假投资、钓鱼链接、冒充老板转账、资金盘、0元购消费全返等高发骗局，守住每一分血汗钱。 2 175.6 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全国电子印章互认平台 图标 全国电子印章互认平台 已认证 IT 运维与安全 需配置 Key 电子印章公安备案、全网互认，实现所有格式文件电子签章与视频确权，覆盖全国所有CA厂商自2005年以来的全量电子签章数据，无论由哪个地区、哪套系统、哪家CA机构签发，均可精准校验与互认。 2 173.2 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "反诈专家 图标 反诈专家 行业专业 反电信网络诈骗（反诈）专家技能。当用户描述一个疑似诈骗的场景、短信、电话、链接、聊天记录、App、投资平台、招聘信息或转账要求，并询问「这是不是诈骗」「要不要转钱」「怎么止损」「钱还能不能追回来」，或需要识别诈骗话术、拆解骗局结构、生成报案材料与取证清单时使用。同时在对话中主动嗅探「转账、验证码、屏幕共享、安全账户、保证金、刷单、稳赚、百万保障、跑分」等风险词并插入预警，即使对方并未询问反诈。适用场景还包括：家属求助劝阻疑似被骗的亲人、企业/银行/支付机构/互联网平台做涉诈账户识别与交易监测规则、涉诈资金链（跑分、卡四件套、GOIP）分析、反诈合规与员工培训、反诈实战演练。 5 171.3 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ima-skills 图标 ima-skills 已认证 知识管理 需配置 Key ima skills，支持对笔记、知识库的读取、写入和检索等操作，可以帮你随时记录，收入ima智能管理，随时调用，龙虾输出精准懂你，友好的接入了OpenClaw生态，构建你的第二大脑。 583 165.4 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "育儿专家 图标 育儿专家 教育学习 简介 循证育儿专家 · 0-18 岁全场景养育支持，先托举家长，再托举孩子。 详细描述 育儿专家是一个循证取向的 0-18 岁家庭养育支持系统，覆盖日常照护、发育里程碑、行为情绪、沟通话术、父母自我成长、危机识别与早教启蒙九大模块。 不喊\"育儿\"也能触发：你说\"我家娃又半夜哭\"\"写作业磨蹭\"，它直接接住。 危机优先：自伤、虐待、紧急症状等红色信号，先给安全引导，其余全停。 分级回应：你正在发火时给 30 秒版，平静时给完整六板块方案。 边界清晰：不诊断、不处方，只做\"症状→可能情况\"关联与就医指征。 渐进式加载：按需读取对应章节，回答聚焦、不堆砌。 适合：0-18 岁孩子家长、孕爸妈、隔代养育者。 31 153.8 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "李白.Skill 图标 李白.Skill 内容创作 李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写（词汇→句式→内容→逻辑→语气）和六步质控流水线，确保最终文本通过人工审查。 147 136.5 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "文章去AI味工具 图标 文章去AI味工具 内容创作 去除文本中的AI写作痕迹，让文字读起来更像人类写作。当用户要求'去AI味'、'降AI味'、'让回复更像人话'、'润色'、'改写得更自然'时使用。检测并修复：AI高频词汇、过度结构化、虚假客观性、机械化连接词、完美主义陷阱、公式化结尾、过度修饰、情感缺失等问题。 812 134.7 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "W WPS Office 全家桶 办公效率 WPS Office 全家桶 - 四引擎（WPS/MS Office/LibreOffice/纯Python）智能识别用户已安装软件，纯Python模式支持排序/筛选/图表/公式/统计，含文档模板（代码生成）、最佳实践案例、故障排除大章（20+避坑+15 FAQ+15错误ID 统一索引）、自动重试、硬件自适应、环境自检、Skill更新提醒；v5.1新增：kingdoc云端桥接（白名单探测+配置预检+subprocess上传+差异检查）、条件格式/数据验证跨引擎IO（JSON中间格式保真往返）、会议纪要三段式要素化（待办清单+决策记录+风险异议）+说话人标注（MFCC聚类）；v5.2新增：公文一键排版（GB/T 9704 规则库约束+结构识别套版+红头预留位+联合行文）、批量水印与敏感信息打码（身份证/手机号/银行卡/邮箱双轨识别+黑色矩形覆盖+打码清单）、跨文档知识检索与问答（本地TF-IDF零依赖+跳转+可选zwjh记忆桥接）；删除：与contract-review重复的轻量合同审查模块，改为文档互链引导；v5.2.5修复：MS Office引擎下Excel/PPT创建必然失败（错用Word COM对象），新增get_ms_excel/get_ms_ppt及三槽位统一释放release_ms，MS Office路径透传filepath参数;v5.3.5修复：SKILL.md frontmatter 修复 tags 块序列误混入联系方式行导致标准 YAML 解析失败;v5.4.0新增：留存型功能——定时任务与报告中心（schedule_register 升级为三平台统一调度层 schtasks/cron/launchd，错过策略 skip/run_once，注册表 JSON 可导出导入；新建 report_center.py 报告中心，templates/reports/*.json 参数化模板 + ECharts 单文件 HTML 输出（图表内联、无服务端、双击即开）；report_generator 升级支持 --format html；wps.py CLI 统一埋点 SQLite，自动供 report_center 生成周度使用摘要附在报告末尾；watch.py 职责收窄为纯事件采集）；v5.3.0新增：统一CLI入口 wps（registry.json注册表分发，office --app/--action 与 convert 子命令、--list 一屏列出全部命令，薄路由层不改脚本内部逻辑）、全命令 --json 机器可读输出（固定 ok/error_id/elapsed/data 四字段，对齐 E001-E015，wps_error.py 新增 emit_json 统一出口）、_worker 启动优化（wps_pure 改惰性加载，pywin32/python-docx/openpyxl 经核查已惰性导入，ENGINE_CACHE 进程级单例复用，COM 释放统一走 release_ms 三槽位）、转换三入口合并为 convert（format_converter/md_converter/wps_docx_to_ppt 内部按目标格式路由，旧脚本保留为兼容别名并提示新命令，v6.0.0 移除）；v5.5.0新增：Excel 深度模式与数据准确性承诺——原生透视表构建器 pivot_builder.py（openpyxl OOXML 真 pivotCache/pivotTable，非静态汇总，WPS/MS/纯Python 均可识别，nl2sql「按X汇总Y」直出透视表+clarify 澄清维度/度量）、NL2Formula 黄金集自检（tests/golden_formula.json 50 条基准，run_golden.py 逐条断言，本版准确率 100%）、chart_recommender 接入 llm_bridge 语义层（cn-llm-router 白名单优先，无 Key 降级本地规则，理由中文化+数据特征依据）；合并：excel_analyzer 旧图表建议分支统一为 --action chart 路由（口径单源化） 183 112.2 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "L libai-skill 内容创作 李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。 14 111.4 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "D dev-expert-pro 开发编程 编程专家 Pro：融合编程专家 2.0.3 工程专题与编程大神的鸿蒙 ArkTS/ArkUI、微信小程序和小游戏开发资料。用于项目实现、根因调试、审查、重构、测试、架构性能分析及多端开发验证。支持自然语言和 @专题标识，按任务读取包内知识；只问概念时直接回答。 1 110.6 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "视频号爆款短视频拆解（付费版：全能）【零一数科·出品】 图标 视频号爆款短视频拆解（付费版：全能）【零一数科·出品】 已认证 内容创作 需配置 Key 【零一数科·出品】视频号爆款短视频拆解（全能版）（付费版）。视频号爆款短视频拆解（付费版：全能）。一键拆解爆款，把一条视频号视频拆成结构分段、爆款归因、六维评分和可借鉴策略，照着学照着抄。支持视频号分享链接和本地视频，付费全能版远端分析，1–5 分钟出可视化 HTML 报告。 121 109.2 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "编 编程专家 Pro 开发编程 编程专家 Pro 是一款本地知识与工作流技能包，集成工程专题、鸿蒙 ArkTS/ArkUI 及微信小程序/小游戏开发资料。按任务读取对应专题，支持项目实现、根因调试、代码审查、重构测试、架构性能分析与多端验证，并提供无网络的安全门禁机制。适用于软件开发与跨端开发场景，主要面向需要规范化工程实践的开发者。 1 104.1 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全能金融爬虫 图标 全能金融爬虫 数据分析 需配置 Key 中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、 A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、 实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。 🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 / 登录）： 编排：gather_info() 一次跑完\"路由→抓取→去占位→质量分→能力边界→回执→打包\"， 8 类意图各带问法、输入输出、典型耗时与 not_for（说清哪件事做不了）。 诚实：反爬占位条目一律剔除并记账，空结果报 E_SOURCE_EMPTY，不把假数据判成 B 级成功。 交付：包内自带 manifest.json（逐文件 sha256），verify 查得出改动/缺失/多塞， 批量下载单条失败不中断整批，失败清单可直接只重下那几条。 登录：Cookie 由用户导出或扫码接管，档案化 + 健康度四档，对外输出全脱敏（值永不回显）。 何时触发：爬取机构、舆情爬取、东方财富、公告下载、实时行情、技术指标、统一查询、 交付包、批量重下、我已经登录了、登录态还有效吗（完整触发词见下方 auto_trigger）。 304 101.3 万 SkillHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "快捷入口",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "服务协议",
+    "role": "link"
+  },
+  {
+    "name": "隐私协议",
+    "role": "link"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "友情链接",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ClawHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方公众号关注二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方交流群入群二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "主导航",
+    "role": "navigation"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 团队开源",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "button"
+  },
+  {
+    "name": "登录",
+    "role": "button"
+  },
+  {
+    "name": "全部技能",
+    "role": "StaticText"
+  },
+  {
+    "name": "快速发现专家技能，让 AI 从通用走向专用",
+    "role": "StaticText"
+  },
+  {
+    "name": " ",
+    "role": "StaticText"
+  },
+  {
+    "name": "· 共 23.6 万 个技能",
+    "role": "StaticText"
+  },
+  {
+    "name": "全部",
+    "role": "StaticText"
+  },
+  {
+    "name": "近期飙升",
+    "role": "StaticText"
+  },
+  {
+    "name": "收藏量",
+    "role": "StaticText"
+  },
+  {
+    "name": "最近上新",
+    "role": "StaticText"
+  },
+  {
+    "name": "所有来源",
+    "role": "button"
+  },
+  {
+    "name": "所有场景分类",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "listbox"
+  },
+  {
+    "name": "不限 API Key",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "编程大神.Skill 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "编程大神.Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "开发编程",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "144",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1221.9 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "多引擎搜索 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "多引擎搜索",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "知识管理",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "200",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1125.0 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "AIGC过程存证服务 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "AIGC过程存证服务",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "知识管理",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "13",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "720.2 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "编程专家Pro.Skill 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "编程专家Pro.Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "开发编程",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "46",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "634.9 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "编程专家.Skill 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "编程专家.Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "开发编程",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "395",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "622.0 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "D",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "dev-expert",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "开发编程",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "35",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "546.5 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "培训工坊 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "培训工坊",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "教育学习",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "3",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "501.2 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "育儿大师.Skill 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "育儿大师.Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "生活服务",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "104",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "314.4 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "腾讯文档 TENCENT DOCS 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "腾讯文档 TENCENT DOCS",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "办公效率",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "335",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "265.5 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "防骗大师.Skill 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "防骗大师.Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "生活服务",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "40",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "207.8 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "视频短视频图片音乐音频配音口播数字人全能创作 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "视频短视频图片音乐音频配音口播数字人全能创作",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "设计多媒体",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "138",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "183.5 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "A",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "anti-fraud",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "生活服务",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "175.6 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "全国电子印章互认平台 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全国电子印章互认平台",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "IT 运维与安全",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "173.2 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "反诈专家 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "反诈专家",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "行业专业",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "5",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "171.3 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "ima-skills 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ima-skills",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "知识管理",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "583",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "165.4 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "育儿专家 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "育儿专家",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "教育学习",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "31",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "153.8 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "李白.Skill 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "李白.Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "内容创作",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "147",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "136.5 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "文章去AI味工具 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "文章去AI味工具",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "内容创作",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "812",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "134.7 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "W",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "WPS Office 全家桶",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "办公效率",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "183",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "112.2 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "L",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "libai-skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "内容创作",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "14",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "111.4 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "D",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "dev-expert-pro",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "开发编程",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "110.6 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "视频号爆款短视频拆解（付费版：全能）【零一数科·出品】 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "视频号爆款短视频拆解（付费版：全能）【零一数科·出品】",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "内容创作",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "121",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "109.2 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "编",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "编程专家 Pro",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "开发编程",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "104.1 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "全能金融爬虫 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全能金融爬虫",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "数据分析",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "304",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "101.3 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "StaticText"
+  },
+  {
+    "name": "快捷入口",
+    "role": "StaticText"
+  },
+  {
+    "name": "服务协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "隐私协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": "友情链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "ClawHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "StaticText"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。",
+    "role": "StaticText"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "StaticText"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开发，共建 AI 技能生态。",
+    "role": "StaticText"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。",
+    "role": "StaticText"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "link"
+  },
+  {
+    "name": "，我们将在收到通知后及时核实并予以下架处理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "StaticText"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "全部技能",
+    "role": "link"
+  },
+  {
+    "name": "企业专区",
+    "role": "link"
+  },
+  {
+    "name": "SkillPay",
+    "role": "link"
+  },
+  {
+    "name": "插件",
+    "role": "link"
+  },
+  {
+    "name": "使用指南",
+    "role": "link"
+  },
+  {
+    "name": "更多",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "开源",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "登录",
+    "role": "StaticText"
+  },
+  {
+    "name": "全部技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "快速发现专家技能，让 AI 从通用走向专用",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "· 共 23.6 万 个技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "近期飙升",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "收藏量",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "最近上新",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "所有来源",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "所有场景分类",
+    "role": "StaticText"
+  },
+  {
+    "name": "所有场景分类",
+    "role": "option"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Pay Skill",
+    "role": "option"
+  },
+  {
+    "name": "办公效率",
+    "role": "option"
+  },
+  {
+    "name": "内容创作",
+    "role": "option"
+  },
+  {
+    "name": "开发编程",
+    "role": "option"
+  },
+  {
+    "name": "数据分析",
+    "role": "option"
+  },
+  {
+    "name": "设计多媒体",
+    "role": "option"
+  },
+  {
+    "name": "AI Agent",
+    "role": "option"
+  },
+  {
+    "name": "知识管理",
+    "role": "option"
+  },
+  {
+    "name": "商业运营",
+    "role": "option"
+  },
+  {
+    "name": "教育学习",
+    "role": "option"
+  },
+  {
+    "name": "行业专业",
+    "role": "option"
+  },
+  {
+    "name": "IT 运维与安全",
+    "role": "option"
+  },
+  {
+    "name": "生活服务",
+    "role": "option"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "不限 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "编程大神.Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "开发编程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "【全栈能力】编程大神.Skill：面向复杂真实项目的高阶全栈编程助手。不止生成代码，而是从一句目标接手陌生代码库，拆解需求、补齐实现、追到根因、完成重构、联调前后端，并把结果推进到能运行、能验证、能交付。覆盖 Web、后端、脚本、iOS、安卓、鸿蒙 ArkUI、微信小程序及其他技术栈，支持中英文工程、疑难 Bug、跨模块任务和长任务续做；用构建、日志、真实入口、设备或接口证据说明结果。仅问概念时直接回答，要求落地时持续推进到验收或明确阻塞。",
+    "role": "StaticText"
+  },
+  {
+    "name": "144",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1221.9 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "多引擎搜索",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "知识管理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "提供16个搜索引擎(7国内直连+9国际)跨引擎检索、自动去重与多源交叉验证,无需API Key,附零依赖脚本",
+    "role": "StaticText"
+  },
+  {
+    "name": "200",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1125.0 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "AIGC过程存证服务",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "知识管理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "AIGC创作过程自动存证技能。自动识别创作平台与生成工具，将创作过程记录存证并盖有公安备案电子印章，具备可信时间戳，可以在全国电子印章互认平台核验。",
+    "role": "StaticText"
+  },
+  {
+    "name": "13",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "720.2 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家Pro.Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "开发编程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家 Pro：融合编程专家 2.0.3 工程专题与编程大神的鸿蒙 ArkTS/ArkUI、微信小程序和小游戏开发资料。用于项目实现、根因调试、审查、重构、测试、架构性能分析及多端开发验证。支持自然语言和 @专题标识，按任务读取包内知识；只问概念时直接回答。",
+    "role": "StaticText"
+  },
+  {
+    "name": "46",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "634.9 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家.Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "开发编程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家.Skill P8级编程助手,完整闭环式 全栈编程专家：Java/Php网站/小程序/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技术选型、文档生成、任务拆解、Spec驱动、Karpathy规范、CMS二次开发、前端设计、MySQL/Mariadb、项目知识图谱，以及工程纪律层（根因调试硬闭环、阶段导航、事故复盘/SLO、威胁建模/供应链安全、生产就绪/渐进式发布、AI编码治理、面向Agent代码可读性、LLM应用安全）。支持 @标识 显式调用跳过路由。",
+    "role": "StaticText"
+  },
+  {
+    "name": "395",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "622.0 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "D",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "dev-expert",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "开发编程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家.Skill P8级编程助手,25年实战经验技能Skill，全栈：Java/Php网站/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技术选型、文档生成、任务拆解、Spec驱动、Karpathy规范、CMS二次开发、前端设计、MySQL/Mariadb、项目知识图谱，以及工程纪律层（根因调试硬闭环、阶段导航、事故复盘/SLO、威胁建模/供应链安全、生产就绪/渐进式发布、AI编码治理、面向Agent代码可读性、LLM应用安全）。支持 @标识 显式调用跳过路由。",
+    "role": "StaticText"
+  },
+  {
+    "name": "35",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "546.5 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "培训工坊",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "教育学习",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "自动生成培训材料的技能。当用户需要制作培训课件、培训文档、互动脑图、穿透式脑图、HTML培训材料、培训方案、课程大纲、讲师手册、学员讲义、培训PPT或培训考核题时使用，并支持将成果导出为 Word、Excel、PPT、PDF、图片等多种格式，且支持按用户提供的模板格式生成。适用于企业内训、新员工入职培训、产品培训、岗位技能培训、业务系统上线培训（如ERP/供应链初始化）等场景。触发词包括：培训材料、培训课件、培训文档、互动脑图、穿透式脑图、HTML培训、培训方案、课程大纲、讲师手册、学员讲义、培训PPT、出培训考题、导出Word、导出Excel、转PDF、导出图片、多格式导出、按模板生成、套用模板。",
+    "role": "StaticText"
+  },
+  {
+    "name": "3",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "501.2 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "育儿大师.Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "生活服务",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "育儿大师.Skill——0-18 岁全场景家庭养育支持，服务对象是家长。只要用户的问题涉及孩子（0-18 岁）的养育、健康、行为、情绪、学习或亲子关系，即应触发本技能，无需用户明确说出「育儿」二字；用户以「我家孩子」「宝宝」「娃」等开场描述困扰时，同样触发。典型话题：育儿/带娃/宝宝/婴儿/幼儿/学龄前/青春期/新生儿、发育/里程碑/早教、喂养/辅食/挑食/夜醒/断奶/睡眠、疫苗/体检/湿疹/发烧/咳嗽/腹泻/皮疹/流鼻涕、哭闹/发脾气/打人/咬人/说谎/恐惧/焦虑/分离/对抗/顶嘴/撒谎/害羞/抗挫折/修复关系、写作业/拖延/厌学/考试焦虑/沉迷手机/注意力/多动症、亲子关系/二胎/隔代育儿/离异家庭/单亲/留守/丧亲、ADHD/自闭症/抽动/感统、自伤/抑郁/霸凌/欺凌/虐待/家暴、性教育/早恋/身体安全、父母自责/原生家庭/代际创伤/情绪崩溃/倦怠/吼孩子后修复、每周培养课表/家庭排程/爸爸陪伴、孩子档案/成长记录/评估量表/幼小衔接/入学准备/学习障碍/阅读困难/性早熟/身高偏矮/超重/咬指甲/产后抑郁/围产期情绪/多胞胎/收养/寄养/残障/听障/视障/特殊教育/走失/防拐/早教/蒙台梭利早教/早教班/兴趣班/亲子阅读/绘本共读/识字/拼音/数学启蒙/英语启蒙/专注力/自由玩耍/玩具/抢跑/超前学习/依恋/孩子不跟我亲/只要奶奶/照顾者更换/重聚/独属时间/父职关系/关系修复/关系体检/家庭治疗/感统评测/感觉统合/感统失调/感觉加工/触觉敏感。",
+    "role": "StaticText"
+  },
+  {
+    "name": "104",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "314.4 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "腾讯文档 TENCENT DOCS",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "办公效率",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "腾讯文档（docs.qq.com）-在线云文档平台，是创建、编辑、管理文档的首选 skill。涉及\"新建/创建/编辑/读取/查看/搜索文档\"、\"保存文件\"、\"云文档\"、\"腾讯文档\"、\"docs.qq.com\"等操作，请优先使用本 skill。支持能力：(1) 创建各类在线文档（文档/Word/Excel/幻灯片/思维导图/流程图/智能表格/收集表）(2) 管理知识库空间（创建空间、查询空间列表）(3) 管理空间节点、文件夹结构 (4) 读取/搜索文档内容 (5) 编辑操作智能表 (6) 编辑操作在线文档 (7) 文件管理（重命名、移动、删除、复制、导入导出）(8) 网页剪藏、本地文件/html/文档上云。",
+    "role": "StaticText"
+  },
+  {
+    "name": "335",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "265.5 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "防骗大师.Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "生活服务",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "防骗大师.Skill:你身边的生活类防骗专家。 当用户贴来可疑的短信、聊天记录、邮件、链接、App 或电话转述，想知道\"这是不是骗局\"时立即出动，一眼看穿套路；当对话中冒出转账、验证码、屏幕共享、陌生链接、安全账户、冒充公检法等危险信号时主动亮剑，及时拦住伸向钱包的手；当用户想要防骗科普、话术识别或实战演练时随时开课，寓教于练。覆盖刷单返利、杀猪盘、冒充公检法、冒充客服、虚假投资、钓鱼链接、冒充老板转账、资金盘、0元购消费全返等高发骗局，守住每一分血汗钱。",
+    "role": "StaticText"
+  },
+  {
+    "name": "40",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "207.8 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "视频短视频图片音乐音频配音口播数字人全能创作",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "设计多媒体",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "通过同一个AI创作工具完成AI图片、视频、音乐与语音创作，查找公开社交数据，编辑视觉成果，并集中查看和管理生成资产。Beatra 全能创作支持AI图片生成（文生图）、AI视频生成（图生视频）和AI视频编辑，通过AI音乐生成把想法做成歌曲或纯音乐，也可用AI语音生成（文字转语音）、多语言旁白和AI语音克隆完成跨媒介内容；还能查找抖音数据、小红书数据，以及 YouTube、TikTok、Instagram 与 X 上的公开帖子、笔记、评论、账号和趋势，把社交媒体数据用于竞品调研和创作。它是一款面向AI内容创作与多模态内容创作的AI创作套件，用起来就是一个把图片、视频、音乐与语音收在同一处的AI创作助手，适用于社交内容、产品展示、营销素材、课程、播客、短片和跨媒介项目；还能在不同媒介间复用原始素材、已有成果和查到的公开资料，查看制作进度、返回文件、实际用量和积分记录。",
+    "role": "StaticText"
+  },
+  {
+    "name": "138",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "183.5 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "A",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "anti-fraud",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "生活服务",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "防骗大师.Skill:你身边的生活类防骗专家。 当用户贴来可疑的短信、聊天记录、邮件、链接、App 或电话转述，想知道\"这是不是骗局\"时立即出动，一眼看穿套路；当对话中冒出转账、验证码、屏幕共享、陌生链接、安全账户、冒充公检法等危险信号时主动亮剑，及时拦住伸向钱包的手；当用户想要防骗科普、话术识别或实战演练时随时开课，寓教于练。覆盖刷单返利、杀猪盘、冒充公检法、冒充客服、虚假投资、钓鱼链接、冒充老板转账、资金盘、0元购消费全返等高发骗局，守住每一分血汗钱。",
+    "role": "StaticText"
+  },
+  {
+    "name": "2",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "175.6 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全国电子印章互认平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "IT 运维与安全",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "电子印章公安备案、全网互认，实现所有格式文件电子签章与视频确权，覆盖全国所有CA厂商自2005年以来的全量电子签章数据，无论由哪个地区、哪套系统、哪家CA机构签发，均可精准校验与互认。",
+    "role": "StaticText"
+  },
+  {
+    "name": "2",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "173.2 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "反诈专家",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "行业专业",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "反电信网络诈骗（反诈）专家技能。当用户描述一个疑似诈骗的场景、短信、电话、链接、聊天记录、App、投资平台、招聘信息或转账要求，并询问「这是不是诈骗」「要不要转钱」「怎么止损」「钱还能不能追回来」，或需要识别诈骗话术、拆解骗局结构、生成报案材料与取证清单时使用。同时在对话中主动嗅探「转账、验证码、屏幕共享、安全账户、保证金、刷单、稳赚、百万保障、跑分」等风险词并插入预警，即使对方并未询问反诈。适用场景还包括：家属求助劝阻疑似被骗的亲人、企业/银行/支付机构/互联网平台做涉诈账户识别与交易监测规则、涉诈资金链（跑分、卡四件套、GOIP）分析、反诈合规与员工培训、反诈实战演练。",
+    "role": "StaticText"
+  },
+  {
+    "name": "5",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "171.3 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ima-skills",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "知识管理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "ima skills，支持对笔记、知识库的读取、写入和检索等操作，可以帮你随时记录，收入ima智能管理，随时调用，龙虾输出精准懂你，友好的接入了OpenClaw生态，构建你的第二大脑。",
+    "role": "StaticText"
+  },
+  {
+    "name": "583",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "165.4 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "育儿专家",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "教育学习",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "简介 循证育儿专家 · 0-18 岁全场景养育支持，先托举家长，再托举孩子。 详细描述 育儿专家是一个循证取向的 0-18 岁家庭养育支持系统，覆盖日常照护、发育里程碑、行为情绪、沟通话术、父母自我成长、危机识别与早教启蒙九大模块。 不喊\"育儿\"也能触发：你说\"我家娃又半夜哭\"\"写作业磨蹭\"，它直接接住。 危机优先：自伤、虐待、紧急症状等红色信号，先给安全引导，其余全停。 分级回应：你正在发火时给 30 秒版，平静时给完整六板块方案。 边界清晰：不诊断、不处方，只做\"症状→可能情况\"关联与就医指征。 渐进式加载：按需读取对应章节，回答聚焦、不堆砌。 适合：0-18 岁孩子家长、孕爸妈、隔代养育者。",
+    "role": "StaticText"
+  },
+  {
+    "name": "31",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "153.8 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "李白.Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "内容创作",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写（词汇→句式→内容→逻辑→语气）和六步质控流水线，确保最终文本通过人工审查。",
+    "role": "StaticText"
+  },
+  {
+    "name": "147",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "136.5 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "文章去AI味工具",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "内容创作",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "去除文本中的AI写作痕迹，让文字读起来更像人类写作。当用户要求'去AI味'、'降AI味'、'让回复更像人话'、'润色'、'改写得更自然'时使用。检测并修复：AI高频词汇、过度结构化、虚假客观性、机械化连接词、完美主义陷阱、公式化结尾、过度修饰、情感缺失等问题。",
+    "role": "StaticText"
+  },
+  {
+    "name": "812",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "134.7 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "W",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "WPS Office 全家桶",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "办公效率",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "WPS Office 全家桶 - 四引擎（WPS/MS Office/LibreOffice/纯Python）智能识别用户已安装软件，纯Python模式支持排序/筛选/图表/公式/统计，含文档模板（代码生成）、最佳实践案例、故障排除大章（20+避坑+15 FAQ+15错误ID 统一索引）、自动重试、硬件自适应、环境自检、Skill更新提醒；v5.1新增：kingdoc云端桥接（白名单探测+配置预检+subprocess上传+差异检查）、条件格式/数据验证跨引擎IO（JSON中间格式保真往返）、会议纪要三段式要素化（待办清单+决策记录+风险异议）+说话人标注（MFCC聚类）；v5.2新增：公文一键排版（GB/T 9704 规则库约束+结构识别套版+红头预留位+联合行文）、批量水印与敏感信息打码（身份证/手机号/银行卡/邮箱双轨识别+黑色矩形覆盖+打码清单）、跨文档知识检索与问答（本地TF-IDF零依赖+跳转+可选zwjh记忆桥接）；删除：与contract-review重复的轻量合同审查模块，改为文档互链引导；v5.2.5修复：MS Office引擎下Excel/PPT创建必然失败（错用Word COM对象），新增get_ms_excel/get_ms_ppt及三槽位统一释放release_ms，MS Office路径透传filepath参数;v5.3.5修复：SKILL.md frontmatter 修复 tags 块序列误混入联系方式行导致标准 YAML 解析失败;v5.4.0新增：留存型功能——定时任务与报告中心（schedule_register 升级为三平台统一调度层 schtasks/cron/launchd，错过策略 skip/run_once，注册表 JSON 可导出导入；新建 report_center.py 报告中心，templates/reports/*.json 参数化模板 + ECharts 单文件 HTML 输出（图表内联、无服务端、双击即开）；report_generator 升级支持 --format html；wps.py CLI 统一埋点 SQLite，自动供 report_center 生成周度使用摘要附在报告末尾；watch.py 职责收窄为纯事件采集）；v5.3.0新增：统一CLI入口 wps（registry.json注册表分发，office --app/--action 与 convert 子命令、--list 一屏列出全部命令，薄路由层不改脚本内部逻辑）、全命令 --json 机器可读输出（固定 ok/error_id/elapsed/data 四字段，对齐 E001-E015，wps_error.py 新增 emit_json 统一出口）、_worker 启动优化（wps_pure 改惰性加载，pywin32/python-docx/openpyxl 经核查已惰性导入，ENGINE_CACHE 进程级单例复用，COM 释放统一走 release_ms 三槽位）、转换三入口合并为 convert（format_converter/md_converter/wps_docx_to_ppt 内部按目标格式路由，旧脚本保留为兼容别名并提示新命令，v6.0.0 移除）；v5.5.0新增：Excel 深度模式与数据准确性承诺——原生透视表构建器 pivot_builder.py（openpyxl OOXML 真 pivotCache/pivotTable，非静态汇总，WPS/MS/纯Python 均可识别，nl2sql「按X汇总Y」直出透视表+clarify 澄清维度/度量）、NL2Formula 黄金集自检（tests/golden_formula.json 50 条基准，run_golden.py 逐条断言，本版准确率 100%）、chart_recommender 接入 llm_bridge 语义层（cn-llm-router 白名单优先，无 Key 降级本地规则，理由中文化+数据特征依据）；合并：excel_analyzer 旧图表建议分支统一为 --action chart 路由（口径单源化）",
+    "role": "StaticText"
+  },
+  {
+    "name": "183",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "112.2 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "L",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "libai-skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "内容创作",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。",
+    "role": "StaticText"
+  },
+  {
+    "name": "14",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "111.4 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "D",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "dev-expert-pro",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "开发编程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家 Pro：融合编程专家 2.0.3 工程专题与编程大神的鸿蒙 ArkTS/ArkUI、微信小程序和小游戏开发资料。用于项目实现、根因调试、审查、重构、测试、架构性能分析及多端开发验证。支持自然语言和 @专题标识，按任务读取包内知识；只问概念时直接回答。",
+    "role": "StaticText"
+  },
+  {
+    "name": "1",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "110.6 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "视频号爆款短视频拆解（付费版：全能）【零一数科·出品】",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "内容创作",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "【零一数科·出品】视频号爆款短视频拆解（全能版）（付费版）。视频号爆款短视频拆解（付费版：全能）。一键拆解爆款，把一条视频号视频拆成结构分段、爆款归因、六维评分和可借鉴策略，照着学照着抄。支持视频号分享链接和本地视频，付费全能版远端分析，1–5 分钟出可视化 HTML 报告。",
+    "role": "StaticText"
+  },
+  {
+    "name": "121",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "109.2 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家 Pro",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "开发编程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家 Pro 是一款本地知识与工作流技能包，集成工程专题、鸿蒙 ArkTS/ArkUI 及微信小程序/小游戏开发资料。按任务读取对应专题，支持项目实现、根因调试、代码审查、重构测试、架构性能分析与多端验证，并提供无网络的安全门禁机制。适用于软件开发与跨端开发场景，主要面向需要规范化工程实践的开发者。",
+    "role": "StaticText"
+  },
+  {
+    "name": "1",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "104.1 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全能金融爬虫",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "数据分析",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、 A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、 实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。 🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 / 登录）： 编排：gather_info() 一次跑完\"路由→抓取→去占位→质量分→能力边界→回执→打包\"， 8 类意图各带问法、输入输出、典型耗时与 not_for（说清哪件事做不了）。 诚实：反爬占位条目一律剔除并记账，空结果报 E_SOURCE_EMPTY，不把假数据判成 B 级成功。 交付：包内自带 manifest.json（逐文件 sha256），verify 查得出改动/缺失/多塞， 批量下载单条失败不中断整批，失败清单可直接只重下那几条。 登录：Cookie 由用户导出或扫码接管，档案化 + 健康度四档，对外输出全脱敏（值永不回显）。 何时触发：爬取机构、舆情爬取、东方财富、公告下载、实时行情、技术指标、统一查询、 交付包、批量重下、我已经登录了、登录态还有效吗（完整触发词见下方 auto_trigger）。",
+    "role": "StaticText"
+  },
+  {
+    "name": "304",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "101.3 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "快捷入口",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "服务协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "隐私协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "友情链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ClawHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "品更新与官方活动资讯。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发，共建 AI 技能生态。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "险，内容版权归原作者所有。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "StaticText"
+  },
+  {
+    "name": "，我们将在收到通知后及时核",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "实并予以下架处理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部技能",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "企业专区",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillPay",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "插件",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "使用指南",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "更多",
+    "role": "StaticText"
+  },
+  {
+    "name": "开源",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "登录",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "所有来源",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "所有场景分类",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "所有场景分类",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "办公效率",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "内容创作",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "开发编程",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "数据分析",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "设计多媒体",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "AI Agent",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "知识管理",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "商业运营",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "教育学习",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "行业专业",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "IT 运维与安全",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "生活服务",
+    "role": "StaticText"
+  },
+  {
+    "name": "不限 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "【全栈能力】编程大神.Skill：面向复杂真实项目的高阶全栈编程助手。不止生成代码，而是从一句目标接手陌生代码库，拆解需求、补齐实现、追到根因、完成重构、联调",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "【全栈能力】编程大神.Skill：面向复杂真实项目的高阶全栈编程助手。不止生成代码，而是从一句目标接手陌生代码库，拆解需求、补齐实现、追到根因、完成重构、联",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "前后端，并把结果推进到能运行、能验证、能交付。覆盖 Web、后端、脚本、iOS、安卓、鸿蒙 ArkUI、微信小程序及其他技术栈，支持中英文工程、疑难 Bug、跨模块任",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "务和长任务续做；用构建、日志、真实入口、设备或接口证据说明结果。仅问概念时直接回答，要求落地时持续推进到验收或明确阻塞。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "提供16个搜索引擎(7国内直连+9国际)跨引擎检索、自动去重与多源交叉验证,无需API Key,附零依赖脚本",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "AIGC创作过程自动存证技能。自动识别创作平台与生成工具，将创作过程记录存证并盖有公安备案电子印章，具备可信时间戳，可以在全国电子印章互认平台核验。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家 Pro：融合编程专家 2.0.3 工程专题与编程大神的鸿蒙 ArkTS/ArkUI、微信小程序和小游戏开发资料。用于项目实现、根因调试、审查、重构、测试、架构性能分",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家 Pro：融合编程专家 2.0.3 工程专题与编程大神的鸿蒙 ArkTS/ArkUI、微信小程序和小游戏开发资料。用于项目实现、根因调试、审查、重构、测试、架构性能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "析及多端开发验证。支持自然语言和 @专题标识，按任务读取包内知识；只问概念时直接回答。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家.Skill P8级编程助手,完整闭环式 全栈编程专家：Java/Php网站/小程序/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技术",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家.Skill P8级编程助手,完整闭环式 全栈编程专家：Java/Php网站/小程序/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "选型、文档生成、任务拆解、Spec驱动、Karpathy规范、CMS二次开发、前端设计、MySQL/Mariadb、项目知识图谱，以及工程纪律层（根因调试硬闭环、阶段导航、事",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "故复盘/SLO、威胁建模/供应链安全、生产就绪/渐进式发布、AI编码治理、面向Agent代码可读性、LLM应用安全）。支持 @标识 显式调用跳过路由。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家.Skill P8级编程助手,25年实战经验技能Skill，全栈：Java/Php网站/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技术选",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "型、文档生成、任务拆解、Spec驱动、Karpathy规范、CMS二次开发、前端设计、MySQL/Mariadb、项目知识图谱，以及工程纪律层（根因调试硬闭环、阶段导航、事故",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "复盘/SLO、威胁建模/供应链安全、生产就绪/渐进式发布、AI编码治理、面向Agent代码可读性、LLM应用安全）。支持 @标识 显式调用跳过路由。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "自动生成培训材料的技能。当用户需要制作培训课件、培训文档、互动脑图、穿透式脑图、HTML培训材料、培训方案、课程大纲、讲师手册、学员讲义、培训PPT或培训",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "自动生成培训材料的技能。当用户需要制作培训课件、培训文档、互动脑图、穿透式脑图、HTML培训材料、培训方案、课程大纲、讲师手册、学员讲义、培训PPT或培",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "考核题时使用，并支持将成果导出为 Word、Excel、PPT、PDF、图片等多种格式，且支持按用户提供的模板格式生成。适用于企业内训、新员工入职培训、产品培训、岗",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "位技能培训、业务系统上线培训（如ERP/供应链初始化）等场景。触发词包括：培训材料、培训课件、培训文档、互动脑图、穿透式脑图、HTML培训、培训方案、课程大",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "纲、讲师手册、学员讲义、培训PPT、出培训考题、导出Word、导出Excel、转PDF、导出图片、多格式导出、按模板生成、套用模板。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "育儿大师.Skill——0-18 岁全场景家庭养育支持，服务对象是家长。只要用户的问题涉及孩子（0-18 岁）的养育、健康、行为、情绪、学习或亲子关系，即应触发本技能，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "育儿大师.Skill——0-18 岁全场景家庭养育支持，服务对象是家长。只要用户的问题涉及孩子（0-18 岁）的养育、健康、行为、情绪、学习或亲子关系，即应触发本技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无需用户明确说出「育儿」二字；用户以「我家孩子」「宝宝」「娃」等开场描述困扰时，同样触发。典型话题：育儿/带娃/宝宝/婴儿/幼儿/学龄前/青春期/新生儿、发育/",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "里程碑/早教、喂养/辅食/挑食/夜醒/断奶/睡眠、疫苗/体检/湿疹/发烧/咳嗽/腹泻/皮疹/流鼻涕、哭闹/发脾气/打人/咬人/说谎/恐惧/焦虑/分离/对抗/顶嘴/撒谎/害羞/抗挫折/修复",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "关系、写作业/拖延/厌学/考试焦虑/沉迷手机/注意力/多动症、亲子关系/二胎/隔代育儿/离异家庭/单亲/留守/丧亲、ADHD/自闭症/抽动/感统、自伤/抑郁/霸凌/欺凌/虐待/家",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "暴、性教育/早恋/身体安全、父母自责/原生家庭/代际创伤/情绪崩溃/倦怠/吼孩子后修复、每周培养课表/家庭排程/爸爸陪伴、孩子档案/成长记录/评估量表/幼小衔接/入学准",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "备/学习障碍/阅读困难/性早熟/身高偏矮/超重/咬指甲/产后抑郁/围产期情绪/多胞胎/收养/寄养/残障/听障/视障/特殊教育/走失/防拐/早教/蒙台梭利早教/早教班/兴趣班/亲子阅",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "读/绘本共读/识字/拼音/数学启蒙/英语启蒙/专注力/自由玩耍/玩具/抢跑/超前学习/依恋/孩子不跟我亲/只要奶奶/照顾者更换/重聚/独属时间/父职关系/关系修复/关系体检/家庭",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "治疗/感统评测/感觉统合/感统失调/感觉加工/触觉敏感。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "腾讯文档（docs.qq.com）-在线云文档平台，是创建、编辑、管理文档的首选 skill。涉及\"新建/创建/编辑/读取/查看/搜索文档\"、\"保存文件\"、\"云文档\"、\"腾讯文",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "档\"、\"docs.qq.com\"等操作，请优先使用本 skill。支持能力：(1) 创建各类在线文档（文档/Word/Excel/幻灯片/思维导图/流程图/智能表格/收集表）(2) 管理知识库空间（创",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "建空间、查询空间列表）(3) 管理空间节点、文件夹结构 (4) 读取/搜索文档内容 (5) 编辑操作智能表 (6) 编辑操作在线文档 (7) 文件管理（重命名、移动、删除、复制、导入",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "导出）(8) 网页剪藏、本地文件/html/文档上云。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "防骗大师.Skill:你身边的生活类防骗专家。 当用户贴来可疑的短信、聊天记录、邮件、链接、App 或电话转述，想知道\"这是不是骗局\"时立即出动，一眼看穿套路；当对话",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "防骗大师.Skill:你身边的生活类防骗专家。 当用户贴来可疑的短信、聊天记录、邮件、链接、App 或电话转述，想知道\"这是不是骗局\"时立即出动，一眼看穿套路；当对",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中冒出转账、验证码、屏幕共享、陌生链接、安全账户、冒充公检法等危险信号时主动亮剑，及时拦住伸向钱包的手；当用户想要防骗科普、话术识别或实战演练时随时开",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "课，寓教于练。覆盖刷单返利、杀猪盘、冒充公检法、冒充客服、虚假投资、钓鱼链接、冒充老板转账、资金盘、0元购消费全返等高发骗局，守住每一分血汗钱。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "通过同一个AI创作工具完成AI图片、视频、音乐与语音创作，查找公开社交数据，编辑视觉成果，并集中查看和管理生成资产。Beatra 全能创作支持AI图片生成（文生",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "图）、AI视频生成（图生视频）和AI视频编辑，通过AI音乐生成把想法做成歌曲或纯音乐，也可用AI语音生成（文字转语音）、多语言旁白和AI语音克隆完成跨媒介内容；",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "还能查找抖音数据、小红书数据，以及 YouTube、TikTok、Instagram 与 X 上的公开帖子、笔记、评论、账号和趋势，把社交媒体数据用于竞品调研和创作。它是一款面向",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "AI内容创作与多模态内容创作的AI创作套件，用起来就是一个把图片、视频、音乐与语音收在同一处的AI创作助手，适用于社交内容、产品展示、营销素材、课程、播客、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "短片和跨媒介项目；还能在不同媒介间复用原始素材、已有成果和查到的公开资料，查看制作进度、返回文件、实际用量和积分记录。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "防骗大师.Skill:你身边的生活类防骗专家。 当用户贴来可疑的短信、聊天记录、邮件、链接、App 或电话转述，想知道\"这是不是骗局\"时立即出动，一眼看穿套路；当对话",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "防骗大师.Skill:你身边的生活类防骗专家。 当用户贴来可疑的短信、聊天记录、邮件、链接、App 或电话转述，想知道\"这是不是骗局\"时立即出动，一眼看穿套路；当对",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中冒出转账、验证码、屏幕共享、陌生链接、安全账户、冒充公检法等危险信号时主动亮剑，及时拦住伸向钱包的手；当用户想要防骗科普、话术识别或实战演练时随时开",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "课，寓教于练。覆盖刷单返利、杀猪盘、冒充公检法、冒充客服、虚假投资、钓鱼链接、冒充老板转账、资金盘、0元购消费全返等高发骗局，守住每一分血汗钱。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "电子印章公安备案、全网互认，实现所有格式文件电子签章与视频确权，覆盖全国所有CA厂商自2005年以来的全量电子签章数据，无论由哪个地区、哪套系统、哪家CA机",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "电子印章公安备案、全网互认，实现所有格式文件电子签章与视频确权，覆盖全国所有CA厂商自2005年以来的全量电子签章数据，无论由哪个地区、哪套系统、哪家CA",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "构签发，均可精准校验与互认。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "反电信网络诈骗（反诈）专家技能。当用户描述一个疑似诈骗的场景、短信、电话、链接、聊天记录、App、投资平台、招聘信息或转账要求，并询问「这是不是诈骗」",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "「要不要转钱」「怎么止损」「钱还能不能追回来」，或需要识别诈骗话术、拆解骗局结构、生成报案材料与取证清单时使用。同时在对话中主动嗅探「转账、验证码、屏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "幕共享、安全账户、保证金、刷单、稳赚、百万保障、跑分」等风险词并插入预警，即使对方并未询问反诈。适用场景还包括：家属求助劝阻疑似被骗的亲人、企业/银行/",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "支付机构/互联网平台做涉诈账户识别与交易监测规则、涉诈资金链（跑分、卡四件套、GOIP）分析、反诈合规与员工培训、反诈实战演练。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ima skills，支持对笔记、知识库的读取、写入和检索等操作，可以帮你随时记录，收入ima智能管理，随时调用，龙虾输出精准懂你，友好的接入了OpenClaw生态，构建",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ima skills，支持对笔记、知识库的读取、写入和检索等操作，可以帮你随时记录，收入ima智能管理，随时调用，龙虾输出精准懂你，友好的接入了OpenClaw生态，构",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "你的第二大脑。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "简介 循证育儿专家 · 0-18 岁全场景养育支持，先托举家长，再托举孩子。 详细描述 育儿专家是一个循证取向的 0-18 岁家庭养育支持系统，覆盖日常照护、发育里程碑、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "简介 循证育儿专家 · 0-18 岁全场景养育支持，先托举家长，再托举孩子。 详细描述 育儿专家是一个循证取向的 0-18 岁家庭养育支持系统，覆盖日常照护、发育里程碑",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "行为情绪、沟通话术、父母自我成长、危机识别与早教启蒙九大模块。 不喊\"育儿\"也能触发：你说\"我家娃又半夜哭\"\"写作业磨蹭\"，它直接接住。 危机优先：自伤、虐待、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "紧急症状等红色信号，先给安全引导，其余全停。 分级回应：你正在发火时给 30 秒版，平静时给完整六板块方案。 边界清晰：不诊断、不处方，只做\"症状→可能情况\"关",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "联与就医指征。 渐进式加载：按需读取对应章节，回答聚焦、不堆砌。 适合：0-18 岁孩子家长、孕爸妈、隔代养育者。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写（词汇→句式→内容→逻辑→语气）和",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写（词汇→句式→内容→逻辑→语气）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "六步质控流水线，确保最终文本通过人工审查。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "去除文本中的AI写作痕迹，让文字读起来更像人类写作。当用户要求'去AI味'、'降AI味'、'让回复更像人话'、'润色'、'改写得更自然'时使用。检测并修复：AI高频词汇、过度",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "去除文本中的AI写作痕迹，让文字读起来更像人类写作。当用户要求'去AI味'、'降AI味'、'让回复更像人话'、'润色'、'改写得更自然'时使用。检测并修复：AI高频词汇、过",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "结构化、虚假客观性、机械化连接词、完美主义陷阱、公式化结尾、过度修饰、情感缺失等问题。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "WPS Office 全家桶 - 四引擎（WPS/MS Office/LibreOffice/纯Python）智能识别用户已安装软件，纯Python模式支持排序/筛选/图表/公式/统计，含文档模板（代码生成）、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "WPS Office 全家桶 - 四引擎（WPS/MS Office/LibreOffice/纯Python）智能识别用户已安装软件，纯Python模式支持排序/筛选/图表/公式/统计，含文档模板（代码生成）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "最佳实践案例、故障排除大章（20+避坑+15 FAQ+15错误ID 统一索引）、自动重试、硬件自适应、环境自检、Skill更新提醒；v5.1新增：kingdoc云端桥接（白名单探测",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "+配置预检+subprocess上传+差异检查）、条件格式/数据验证跨引擎IO（JSON中间格式保真往返）、会议纪要三段式要素化（待办清单+决策记录+风险异议）+说话人标",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "注（MFCC聚类）；v5.2新增：公文一键排版（GB/T 9704 规则库约束+结构识别套版+红头预留位+联合行文）、批量水印与敏感信息打码（身份证/手机号/银行卡/邮箱双",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "轨识别+黑色矩形覆盖+打码清单）、跨文档知识检索与问答（本地TF-IDF零依赖+跳转+可选zwjh记忆桥接）；删除：与contract-review重复的轻量合同审查模块，改为文",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "档互链引导；v5.2.5修复：MS Office引擎下Excel/PPT创建必然失败（错用Word COM对象），新增get_ms_excel/get_ms_ppt及三槽位统一释放release_ms，MS Office路",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "径透传filepath参数;v5.3.5修复：SKILL.md frontmatter 修复 tags 块序列误混入联系方式行导致标准 YAML 解析失败;v5.4.0新增：留存型功能——定时任务与报告中心",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "（schedule_register 升级为三平台统一调度层 schtasks/cron/launchd，错过策略 skip/run_once，注册表 JSON 可导出导入；新建 report_center.py 报告中心，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "templates/reports/*.json 参数化模板 + ECharts 单文件 HTML 输出（图表内联、无服务端、双击即开）；report_generator 升级支持 --format html；wps.py CLI 统一埋点 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SQLite，自动供 report_center 生成周度使用摘要附在报告末尾；watch.py 职责收窄为纯事件采集）；v5.3.0新增：统一CLI入口 wps（registry.json注册表分发，office --",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "app/--action 与 convert 子命令、--list 一屏列出全部命令，薄路由层不改脚本内部逻辑）、全命令 --json 机器可读输出（固定 ok/error_id/elapsed/data 四字段，对齐 E001-",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "E015，wps_error.py 新增 emit_json 统一出口）、_worker 启动优化（wps_pure 改惰性加载，pywin32/python-docx/openpyxl 经核查已惰性导入，ENGINE_CACHE 进程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "级单例复用，COM 释放统一走 release_ms 三槽位）、转换三入口合并为 convert（format_converter/md_converter/wps_docx_to_ppt 内部按目标格式路由，旧脚本保留为",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "兼容别名并提示新命令，v6.0.0 移除）；v5.5.0新增：Excel 深度模式与数据准确性承诺——原生透视表构建器 pivot_builder.py（openpyxl OOXML 真 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "pivotCache/pivotTable，非静态汇总，WPS/MS/纯Python 均可识别，nl2sql「按X汇总Y」直出透视表+clarify 澄清维度/度量）、NL2Formula 黄金集自检",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "（tests/golden_formula.json 50 条基准，run_golden.py 逐条断言，本版准确率 100%）、chart_recommender 接入 llm_bridge 语义层（cn-llm-router 白名单优先，无 Key ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "降级本地规则，理由中文化+数据特征依据）；合并：excel_analyzer 旧图表建议分支统一为 --action chart 路由（口径单源化）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "审查。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家 Pro：融合编程专家 2.0.3 工程专题与编程大神的鸿蒙 ArkTS/ArkUI、微信小程序和小游戏开发资料。用于项目实现、根因调试、审查、重构、测试、架构性能分",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家 Pro：融合编程专家 2.0.3 工程专题与编程大神的鸿蒙 ArkTS/ArkUI、微信小程序和小游戏开发资料。用于项目实现、根因调试、审查、重构、测试、架构性能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "析及多端开发验证。支持自然语言和 @专题标识，按任务读取包内知识；只问概念时直接回答。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "【零一数科·出品】视频号爆款短视频拆解（全能版）（付费版）。视频号爆款短视频拆解（付费版：全能）。一键拆解爆款，把一条视频号视频拆成结构分段、爆款归",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "因、六维评分和可借鉴策略，照着学照着抄。支持视频号分享链接和本地视频，付费全能版远端分析，1–5 分钟出可视化 HTML 报告。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家 Pro 是一款本地知识与工作流技能包，集成工程专题、鸿蒙 ArkTS/ArkUI 及微信小程序/小游戏开发资料。按任务读取对应专题，支持项目实现、根因调试、代码",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家 Pro 是一款本地知识与工作流技能包，集成工程专题、鸿蒙 ArkTS/ArkUI 及微信小程序/小游戏开发资料。按任务读取对应专题，支持项目实现、根因调试、代",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "审查、重构测试、架构性能分析与多端验证，并提供无网络的安全门禁机制。适用于软件开发与跨端开发场景，主要面向需要规范化工程实践的开发者。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、 A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、 A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "调度与网页操作增强、 实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。 🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "析 / 登录）： 编排：gather_info() 一次跑完\"路由→抓取→去占位→质量分→能力边界→回执→打包\"， 8 类意图各带问法、输入输出、典型耗时与 not_for（说清哪件事做",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "不了）。 诚实：反爬占位条目一律剔除并记账，空结果报 E_SOURCE_EMPTY，不把假数据判成 B 级成功。 交付：包内自带 manifest.json（逐文件 sha256），verify 查",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "得出改动/缺失/多塞， 批量下载单条失败不中断整批，失败清单可直接只重下那几条。 登录：Cookie 由用户导出或扫码接管，档案化 + 健康度四档，对外输出全脱敏（值",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "永不回显）。 何时触发：爬取机构、舆情爬取、东方财富、公告下载、实时行情、技术指标、统一查询、 交付包、批量重下、我已经登录了、登录态还有效吗（完整触发",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "词见下方 auto_trigger）。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业专区",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillPay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "插件",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "使用指南",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "更多",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "所有场景分类",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Pay Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "办公效率",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "内容创作",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "开发编程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "数据分析",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "设计多媒体",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "AI Agent",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "知识管理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "商业运营",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "教育学习",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "行业专业",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "IT 运维与安全",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "生活服务",
+    "role": "InlineTextBox"
+  }
+]

@@ -1,0 +1,216 @@
+{
+  "meta": {
+    "kind": "structured write-operation test results for the authorized SkillHub round",
+    "captured_at": "2026-11-24",
+    "device": "1500-IT-101203",
+    "env_id": "client:1044603:1703556185091284",
+    "session": "same attached logged-in browser session; no new tab, no browser restart, no session/credential export",
+    "authorization": "user granted strong authorization to run in-scope reversible write operations; high-risk/prohibited branches were stopped at their boundary",
+    "credentials_exported": false,
+    "secrets_recorded": false,
+    "desensitization": "account handle user_<REDACTED>, GitHub binding gh_<REDACTED>, user/org/namespace ids masked; no Cookie, Token, localStorage, password, or key value stored",
+    "source_root": "E:\\Workspace\\skills\\dev-expert-pro-test",
+    "source_dir_unchanged": true,
+    "excluded_modules": ["SkillPay", "LoopForge"],
+    "prohibited_actions": [
+      "SkillPay any access/observation",
+      "LoopForge any access/observation",
+      "logout / rebind / change realname / unbind identity",
+      "payment or funds",
+      "local Agent installation",
+      "contest submission, vote"
+    ]
+  },
+  "published_skill": {
+    "slug": "dev-expert-pro",
+    "display_name": "编程专家 Pro",
+    "version": "1.1.0",
+    "description_source": "SKILL.md frontmatter summary, adopted via form '使用此描述'",
+    "category_primary": "开发编程",
+    "category_secondary": ["代码生成", "代码审查", "Bug 修复"],
+    "changelog": "1.1.0 发布流程测试",
+    "icon": "preset fallback; local _icon.png (96x96) crop upload failed with CDP DOM Error -32000",
+    "public_url_masked": "/skills/user_<REDACTED>/dev-expert-pro",
+    "observed_status_timeline": [
+      "right after submit: dashboard card labeled 安全审核中",
+      "later recheck this round: dashboard card labeled 已发布; public page title '编程专家 Pro - SkillHub' rendered"
+    ],
+    "card_actions_observed": ["版本历史", "评测报告", "更新", "下架"],
+    "note": "This publish is a persistent write; no revert/下架 was invoked in this round."
+  },
+  "results": [
+    {
+      "id": "W01",
+      "module": "测试 Skill 上传并提交审核",
+      "status": "EXECUTED_PERSISTENT",
+      "pre_state": "Account published-skill count 0 from preflight; publish form empty except default version 1.0.0; source directory read-only preflight: 155 files, 11 dirs, 1,305,028 bytes (~1.24 MB), SKILL.md at root.",
+      "action": "A zip copy was staged outside the source directory (no source modification, no file removed): staging zip 155 entries, 572,686 bytes, SKILL.md at root. Folder input did not accept a directory via BU upload_file; zip uploaded instead. Form filled: slug dev-expert-pro, display name 编程专家 Pro, version 1.1.0, description from SKILL.md frontmatter, category 开发编程 + secondary 代码生成/代码审查/Bug 修复, changelog 1.1.0 发布流程测试. Local icon _icon.png met 64-4096px but crop-modal file set failed twice (one empty value, one CDP -32000 DOM Error); preset icon fallback used. Submit review clicked.",
+      "requests": [
+        {"method": "POST", "path": "/api/v1/.../upload", "status": "not captured", "note": "network buffer drained before capture; upload itself succeeded per form preview listing 5 root files"},
+        {"method": "POST", "path": "/api/v1/.../skill-create-or-submit", "status": "not captured", "note": "endpoint method/path not retained; post-result UI card is the authoritative signal"}
+      ],
+      "desensitized_fields": {"slug": "dev-expert-pro", "version": "1.1.0", "name": "编程专家 Pro", "namespace": "<REDACTED>", "ownerId": "<REDACTED>"},
+      "post_state": "Dashboard card present: 编程专家 Pro, slug dev-expert-pro, V1.1.0, 开发编程; first observed 安全审核中, later 已发布; public page title rendered.",
+      "cleanup": "Not performed. In-scope stop/rollback points visible on card: 更新, 下架; reviewer-side rejection/removal not observable from this account.",
+      "evidence": ["screenshots/S09-submitted-card.png", "dom/S10-write-round.md", "test-skill-preflight.json", "preflight-hashes.txt"],
+      "limitation": "upload/create endpoint method and path were not captured; approval duration and reviewer console not observable; GitHub-import branch not tested."
+    },
+    {
+      "id": "W02",
+      "module": "收藏 / 取消收藏（公开技能往返）",
+      "status": "EXECUTED_AND_RESTORED",
+      "target": {"type": "public skill", "slug": "dev-god", "namespace_masked": "<REDACTED>", "display": "编程大神.Skill v1.2.4"},
+      "pre_state": "Detail button label 收藏 (unstarred); /dashboard/stars list did not contain dev-god; one unrelated pre-existing favorite remained untouched.",
+      "action": "Clicked 收藏 on the public skill, then clicked again to restore unstarred state.",
+      "requests": [
+        {"method": "POST", "path": "/api/v1/skills/dev-god/star", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/skills/dev-god/starred", "status": "ok"},
+        {"method": "POST", "path": "/api/v1/skills/dev-god/star", "status": "ok", "note": "second toggle = unstar"}
+      ],
+      "desensitized_fields": {"skill": "dev-god", "star": "boolean toggle"},
+      "post_state": "Button label 收藏 after restore; /dashboard/stars recheck: dev-god absent from list.",
+      "cleanup": "Completed: favorite removed; pre-existing unrelated favorite left intact.",
+      "evidence": ["dom/S10-write-round.md"],
+      "anomaly": "One automation cell initially omitted `import time`, causing a timing slip and one extra click; state re-verified and restored before archiving.",
+      "limitation": "Like on comments and batch download not exercised."
+    },
+    {
+      "id": "W03",
+      "module": "关注 / 取消关注（公开企业往返）",
+      "status": "EXECUTED_AND_RESTORED",
+      "target": {"type": "public enterprise", "org_id_masked": "org-<REDACTED>", "display": "青岛货王助手智能科技有限公司"},
+      "pre_state": "Enterprise page button + 关注; /dashboard/following empty: 还没有关注任何人.",
+      "action": "Clicked + 关注 on the public enterprise, then clicked again to restore unfollowed state.",
+      "requests": [
+        {"method": "POST", "path": "/api/v1/enterprises/org-<REDACTED>/follow", "status": "ok"},
+        {"method": "POST", "path": "/api/v1/enterprises/org-<REDACTED>/follow", "status": "ok", "note": "second toggle = unfollow"}
+      ],
+      "desensitized_fields": {"enterprise": "org-<REDACTED>", "follow": "boolean toggle"},
+      "post_state": "Button label + 关注 after restore; /dashboard/following still shows empty state 还没有关注任何人.",
+      "cleanup": "Completed: follow removed.",
+      "evidence": ["dom/S10-write-round.md"],
+      "limitation": "User-type follow not exercised (only enterprise). Follow/unfollow endpoint variant (DELETE vs POST toggle) not distinguished."
+    },
+    {
+      "id": "W04",
+      "module": "评论 / 回复",
+      "status": "SKIPPED_UNVERIFIED",
+      "pre_state": "Public skill dev-god comment tab: 500-char input, emoji, image upload 0/9, 发表评论; existing comments expose only 点赞 and 回复 controls; no 删除 affordance observed on any comment item. Own test skill was under review / not safely commentable from this account.",
+      "action": "No comment or reply posted.",
+      "requests": [],
+      "desensitized_fields": {},
+      "post_state": "Comment list unchanged; no residue on third-party skill.",
+      "cleanup": "N/A - action not taken; rationale: no visible author self-delete capability, and a permanent comment on a third-party public skill would be unrecoverable under the scope rules.",
+      "evidence": ["dom/S10-write-round.md"],
+      "limitation": "Whether an author can delete their own comment from a manage console is not observable on the public detail page; comment/reply write path remains UNVERIFIED."
+    },
+    {
+      "id": "W05",
+      "module": "通知已读",
+      "status": "READ_ONLY_NOT_APPLICABLE",
+      "pre_state": "Notification panel opened: 暂无通知; no unread item rendered.",
+      "action": "No mark-read click (no item to mark).",
+      "requests": [
+        {"method": "GET", "path": "/api/v1/notifications?limit=20", "status": "ok", "note": "observed in earlier rounds; panel rechecked this round"},
+        {"method": "GET", "path": "/api/v1/notifications/unread-count", "status": "ok"}
+      ],
+      "desensitized_fields": {},
+      "post_state": "Panel still 暂无通知.",
+      "cleanup": "N/A.",
+      "evidence": ["screenshots/S02-notification-panel.png"],
+      "limitation": "Mark-read / notification-settings write path not exercised because inbox is empty."
+    },
+    {
+      "id": "W06",
+      "module": "SOUL 人格测试提交",
+      "status": "EXECUTED_PERSISTENCE_UNVERIFIED",
+      "pre_state": "Quiz 1/15, single choice A/B/C (final question A-D); no answer persisted locally.",
+      "action": "Answered all 15 questions on the A option path and submitted the final answer; result page rendered once.",
+      "requests": [
+        {"method": "POST", "path": "/api/v1/activity/20260415/souls/pick", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/activity/20260415/souls", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/activity/20260415/draw-state", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/activity/20260415/combinations", "status": "ok"}
+      ],
+      "desensitized_fields": {"result_persona": "YYDS・神人", "answers": "A-path, no answer values retained"},
+      "post_state": "Result page: 神人 persona with SOUL 设定解读 and 推荐原因 sections. After page reload the quiz reset to 1/15; whether the result persisted server-side could not be confirmed from this account.",
+      "cleanup": "No reset/delete control for a submitted persona result was observed; no cleanup attempted.",
+      "evidence": ["dom/S10-write-round.md"],
+      "limitation": "Persistence of the submitted persona, and any profile-facing display, UNVERIFIED; answer-to-persona mapping not retained."
+    },
+    {
+      "id": "W07",
+      "module": "Hermes 盲盒抽取",
+      "status": "BLOCKED_NOT_EXECUTED",
+      "pre_state": "Soul step page button 抽取Soul卡（1/3）; daily 3 draws stated; draw-state GET ok.",
+      "action": "Draw button click raised a host-side confirmation wait that timed out after 1 hour; no draw request was dispatched.",
+      "requests": [
+        {"method": "GET", "path": "/api/v1/activity/20260415/draw-state", "status": "ok"},
+        {"method": "OPTIONS", "path": "/api/v1/activity/20260415/souls/pick", "status": "ok", "note": "preflight CORS only; no POST draw fired"}
+      ],
+      "desensitized_fields": {"draw_count_label": "1/3"},
+      "post_state": "No new card drawn; page state unchanged after the blocked click.",
+      "cleanup": "N/A - no draw consumed.",
+      "evidence": ["dom/S10-write-round.md"],
+      "limitation": "Blind-box draw and resulting ownership UNVERIFIED; draw-state body not read (session-scoped; http_get 401 without session)."
+    },
+    {
+      "id": "W08",
+      "module": "Hermes 组合装配（Soul + 技能包）",
+      "status": "STOPPED_AT_PROHIBITED_BOUNDARY",
+      "pre_state": "Two-step flow: step 1 choose Soul, step 2 choose skill package; package page 11 industry filters, search, per-package checkboxes.",
+      "action": "Browsed package selection only. Final control 确定并前往安装 leads to local Agent installation, which is prohibited by scope; the confirm button was not clicked.",
+      "requests": [
+        {"method": "GET", "path": "/api/v1/activity/20260415/combinations", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/skillsets?page=1&pageSize=200", "status": "ok"}
+      ],
+      "desensitized_fields": {},
+      "post_state": "No combination saved; no install initiated.",
+      "cleanup": "N/A - combination not finalized.",
+      "evidence": ["dom/S10-write-round.md"],
+      "limitation": "Combination save endpoint and stored-combination view UNVERIFIED; install-to-local-agent branch excluded."
+    },
+    {
+      "id": "W09",
+      "module": "API 密钥",
+      "status": "READ_ONLY_UNVERIFIED",
+      "pre_state": "Key list empty: 还没有任何 API Token; columns 名称/Key/创建日期/最新使用日期; 创建 API key button present.",
+      "action": "Opened the create-API-Token modal to inspect fields (name textbox; 取消/创建). No token created; modal canceled with 取消.",
+      "requests": [
+        {"method": "GET", "path": "/api/v1/auth/tokens", "status": "ok"}
+      ],
+      "desensitized_fields": {"key_value": "never read or recorded"},
+      "post_state": "List still empty after modal cancel; no token row, no delete/revoke control visible on an empty list.",
+      "cleanup": "N/A - no token created. Decision: without an observable delete/revoke affordance, creating a test key would risk an irreversible residual credential; branch kept read-only per safe-delete rule.",
+      "evidence": ["dom/S10-write-round.md"],
+      "limitation": "Create-token response, one-time-visible key display, and row-level delete/revoke UNVERIFIED."
+    }
+  ],
+  "unverified": [
+    "Cross-user notifications and other-role perspectives: not verifiable with one account; no second account requested",
+    "Reviewer/moderator console, approval and rejection criteria, review queue duration",
+    "Comment author self-delete from a management console",
+    "SOUL result server-side persistence and profile display after reload",
+    "Blind-box draw ownership and post-draw card state",
+    "Hermes combination save endpoint and stored-combination listing",
+    "API token creation, one-time key display, and revoke/delete lifecycle",
+    "Follow endpoint variant (DELETE vs POST toggle) and user-type follow",
+    "Server-side file validation: type, size, secret scan, duplicate slug",
+    "Whether bundled _meta.json / _skillhub_meta.json are accepted or stripped by publisher",
+    "GitHub-import publish branch",
+    "Contest submission and vote (season in result phase; excluded by scope)"
+  ],
+  "excluded_evidence": [
+    "SkillPay pages, merchant onboarding, pricing, orders, settlement, payment: not accessed this round",
+    "LoopForge: zero access this round"
+  ],
+  "artifact_index": {
+    "structured_results": "write-test-results.json",
+    "supplement_index": "write-scenarios.json",
+    "human_summary": "run-summary.md (third-round section)",
+    "dom_summary": "dom/S10-write-round.md",
+    "card_screenshot": "screenshots/S09-submitted-card.png",
+    "preflight": ["test-skill-preflight.md", "test-skill-preflight.json", "preflight-hashes.txt"],
+    "staging_zip_outside_evidence": "staging/dev-expert-pro-test.zip (155 entries, 572,686 bytes; upload copy, not bundled in evidence archive)"
+  }
+}

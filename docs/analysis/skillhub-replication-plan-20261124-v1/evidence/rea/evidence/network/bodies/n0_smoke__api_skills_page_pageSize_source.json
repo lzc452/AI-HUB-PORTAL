@@ -1,0 +1,62 @@
+{
+  "code": 0,
+  "data": {
+    "skills": [
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1795017995738,
+        "description": "新客引导：沿用上游「Onboarding CRO」骨架，补中文执行步骤与验收口径，交付执行方案。",
+        "description_zh": "新客引导：沿用上游「Onboarding CRO」骨架，补中文执行步骤与验收口径，交付执行方案。",
+        "downloads": 14,
+        "homepage": "https://api.skillhub.cn/kunlungrowth/growth-flywheel-onboarding",
+        "iconUrl": null,
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "新客引导-增长飞轮AI",
+        "namespace": {
+          "canonicalName": "@kunlungrowth/growth-flywheel-onboarding",
+          "displayName": "kunlungrowth",
+          "handle": "kunlungrowth",
+          "publicSlug": "growth-flywheel-onboarding"
+        },
+        "ownerName": "u_441b0ae9",
+        "publisher": {
+          "name": "昆仑增长",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "昆仑增长（深圳）技术有限公司",
+          "orgId": "org-zbk7xk96"
+        },
+        "score": 100000,
+        "slug": "growth-flywheel-onboarding",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-growth",
+            "name": "增长分析"
+          },
+          {
+            "key": "biz-user-ops",
+            "name": "用户运营"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422157483,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      }
+    ],
+    "total": 90122
+  },
+  "message": "success"
+}

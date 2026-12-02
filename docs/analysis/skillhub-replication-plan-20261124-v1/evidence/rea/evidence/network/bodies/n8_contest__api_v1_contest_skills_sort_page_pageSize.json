@@ -1,0 +1,200 @@
+{
+  "code": 0,
+  "data": {
+    "items": [
+      {
+        "category": "knowledge-management",
+        "downloads": 430,
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/701420/128d4cd0887d4764b02c75357708eca1.jpg",
+        "joinedAt": 1787807796680,
+        "name": "湖北美术学院—湖美宝藏指南Skill",
+        "namespace": {
+          "canonicalName": "@user_0a3ee5e5/hifa-treasure-guide",
+          "displayName": "user_0a3ee5e5",
+          "handle": "user_0a3ee5e5",
+          "publicSlug": "hifa-treasure-guide"
+        },
+        "ownerName": "user_0a3ee5e5",
+        "ownerNickname": "user_0a3ee5e5",
+        "priority": null,
+        "slug": "hifa-treasure-guide",
+        "stars": 32,
+        "summary": "湖北美术学院（湖美）母校宝藏指南。当用户提到母校湖美、询问新生报到/军训/选课/校园生活、宿舍条件/入住避坑、校园散步路线/拍照出片机位、画材采购/看展地图/写生地点/设计竞赛、返校参观、校友服务、校园周边攻略（昙华林/粮道街/藏龙岛）、校史校情、工业设计学院专业情况、招生咨询或给学弟学妹提建议时使用本技能。",
+        "summaryZh": "湖北美术学院（湖美）母校宝藏指南。当用户提到母校湖美、询问新生报到/军训/选课/校园生活、宿舍条件/入住避坑、校园散步路线/拍照出片机位、画材采购/看展地图/写生地点/设计竞赛、返校参观、校友服务、校园周边攻略（昙华林/粮道街/藏龙岛）、校史校情、工业设计学院专业情况、招生咨询或给学弟学妹提建议时使用本技能。",
+        "trasceScore": 65.69
+      },
+      {
+        "category": "life-service",
+        "downloads": 444,
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/635312/0f3005714bab4f688e82061b43fd9f06.png",
+        "joinedAt": 1788229730781,
+        "name": "湖北美术学院藏龙岛校区-生活娱乐指南",
+        "namespace": {
+          "canonicalName": "@user_b332ace1/hifa-canglongdao-guide",
+          "displayName": "user_b332ace1",
+          "handle": "user_b332ace1",
+          "publicSlug": "hifa-canglongdao-guide"
+        },
+        "ownerName": "user_b332ace1",
+        "ownerNickname": "十七支蜡笔",
+        "priority": null,
+        "slug": "hifa-canglongdao-guide",
+        "stars": 23,
+        "summary": "湖美藏龙岛校区（湖北美术学院藏龙岛校区）周边「店铺推荐 / 避雷 / 生活指南」知识库与决策 Skill。当用户提到湖美、藏龙岛、湖北美术学院、美院村、栗庙新村、小吃街、南二门、湖经、育贤斋、周边吃饭/探店/外卖/避雷/住宿/理发美甲/自习去处/运动健身，或任何关于\"湖美附近哪里好吃/别踩坑/去哪玩/怎么生活\"的问题时，使用本 Skill。内置双线评级（P/E/S 三维评分 + U 不可替代性）与需求画像匹配，能针对不同人给出不同推荐。",
+        "summaryZh": "湖美藏龙岛校区（湖北美术学院藏龙岛校区）周边「店铺推荐 / 避雷 / 生活指南」知识库与决策 Skill。当用户提到湖美、藏龙岛、湖北美术学院、美院村、栗庙新村、小吃街、南二门、湖经、育贤斋、周边吃饭/探店/外卖/避雷/住宿/理发美甲/自习去处/运动健身，或任何关于\"湖美附近哪里好吃/别踩坑/去哪玩/怎么生活\"的问题时，使用本 Skill。内置双线评级（P/E/S 三维评分 + U 不可替代性）与需求画像匹配，能针对不同人给出不同推荐，以及店铺精准位置与门头实拍素材，方便直接使用。",
+        "trasceScore": 54.41
+      },
+      {
+        "category": "life-service",
+        "downloads": 2878,
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/625177/b98c5fa9c41d471a8c90b1cbb2443a70.png",
+        "joinedAt": 1786521519685,
+        "name": "武汉大学周边美食（有图版）skill",
+        "namespace": {
+          "canonicalName": "@user_4f22cd5a/wuhandaxuemeishi",
+          "displayName": "user_4f22cd5a",
+          "handle": "user_4f22cd5a",
+          "publicSlug": "wuhandaxuemeishi"
+        },
+        "ownerName": "user_4f22cd5a",
+        "ownerNickname": "😀ོ",
+        "priority": null,
+        "slug": "wuhandaxuemeishi",
+        "stars": 20,
+        "summary": "武汉大学周边美食指南（公开图片链接版，纯文本可上传）。当用户是武大新生、在校生或游客，询问「武大附近/周边哪好吃」「吃什么」「推荐餐馆」「校外食堂」「校内食堂/食堂哪家好」「干饭」「觅食」「宵夜/夜宵」「过早/早点」「现在这个点还有啥吃的」「人均 XX 能去哪」「不带辣的/能刷校园卡的/能外卖的」「约会/带家长/考试周去哪吃」，或提到广八路、街道口、东湖新村、珞珈山路、八一路、南二门、梅园、信息学部、工学部、文理学部、医学部、CBD 等武大地名并寻求美食推荐时使用。支持快捷口令 /today /random /cheap /late /breakfast /date /parents /exam /week。按「美食聚集地」八大模块输出精选清单（店名/特色菜/人均/位置/标签/营业时间/公开图片链接），支持按位置、场景、预算、时段、口味、支付方式多维筛选、随机推荐和季节推荐。",
+        "summaryZh": "宝子们，武大周边美食地图（带图版）--就是专门给你们推荐武大周边美食的，不管是新生老生还是游客，本skill都会按美食聚集地把店名招牌菜人均价位和具体位置整理好带图发你，让你一眼锁定、快速决策、远离美食荒漠，全是学长亲自吃出来的经验，放心跟着干就对了！",
+        "trasceScore": 50.37
+      },
+      {
+        "category": "knowledge-management",
+        "downloads": 24797,
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/629174/8ea71b89e6a448c189ac134dbaeed808.png",
+        "joinedAt": 1786938115987,
+        "name": "佛山大学-新生入学指南skill",
+        "namespace": {
+          "canonicalName": "@user_89c611eb/foshan-university-enrollment-guide",
+          "displayName": "user_89c611eb",
+          "handle": "user_89c611eb",
+          "publicSlug": "foshan-university-enrollment-guide"
+        },
+        "ownerName": "user_89c611eb",
+        "ownerNickname": "(｢･ω･)｢嘿",
+        "priority": null,
+        "slug": "foshan-university-enrollment-guide",
+        "stars": 4,
+        "summary": "佛山大学（佛大 / FOSU / 佛山科学技术学院）新生入学一站式指南。当用户提问涉及「佛山大学入学」「佛大新生」「新生报到」「报到流程」「报到需要带什么」「佛大宿舍」「佛大食堂」「佛大选课」「查课表」「课表查询」「一百网」「教务系统」「校园卡」「校园网」「VPN」「学费」「助学贷款」「绿色通道」「转专业」「军训」「佛山大学怎么去」「仙溪校区」「江湾校区」「河滨校区」「新生攻略」等关键词，或任何佛山大学新生从录取到入学后适应期的问题时，使用本技能。覆盖三大校区（仙溪 / 江湾 / 河滨）、报到前准备、报到当日流程与交通、宿舍食堂图书馆、选课与教务（含一百网查课表 / 选课 / 查成绩）、校园卡与校园网区别、学费资助、军训社团与校园生活。**不回答**：录取分数线 / 投档位次 / 专业排名、考研保研具体名额、课程难度与老师评价、校外租房与非官方中介代办、实时动态（当天食堂 / 校巴状态）、医疗法律等专业判断——此类问题请引导至官网 / 招生办 / 教务处。",
+        "summaryZh": "佛山大学（佛大 / FOSU / 佛山科学技术学院）新生入学一站式指南。当用户提问涉及「佛山大学入学」「佛大新生」「新生报到」「报到流程」「报到需要带什么」「佛大宿舍」「佛大食堂」「佛大选课」「查课表」「课表查询」「一百网」「教务系统」「校园卡」「校园网」「VPN」「学费」「助学贷款」「绿色通道」「转专业」「军训」「佛山大学怎么去」「仙溪校区」「江湾校区」「河滨校区」「新生攻略」等关键词，或任何佛山大学新生从录取到入学后适应期的问题时，使用本技能。覆盖三大校区（仙溪 / 江湾 / 河滨）、报到前准备、报到当日流程与交通、宿舍食堂图书馆、选课与教务（含一百网查课表 / 选课 / 查成绩）、校园卡与校园网区别、学费资助、军训社团与校园生活。**不回答**：录取分数线 / 投档位次 / 专业排名、考研保研具体名额、课程难度与老师评价、校外租房与非官方中介代办、实时动态（当天食堂 / 校巴状态）、医疗法律等专业判断——此类问题请引导至官网 / 招生办 / 教务处。",
+        "trasceScore": 46.52
+      },
+      {
+        "category": "knowledge-management",
+        "downloads": 11457,
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/517263/6e65f995951d4e26b95e2374c63841d1.jpg",
+        "joinedAt": 1787227665773,
+        "name": "江西财经大学—新生通关",
+        "namespace": {
+          "canonicalName": "@user_46970df5/jxufe-freshman-guide-minimal",
+          "displayName": "user_46970df5",
+          "handle": "user_46970df5",
+          "publicSlug": "jxufe-freshman-guide-minimal"
+        },
+        "ownerName": "user_46970df5",
+        "ownerNickname": "解放思想",
+        "priority": null,
+        "slug": "jxufe-freshman-guide-minimal",
+        "stars": 6,
+        "summary": "江西财经大学校园生活问答指南——报到认证、选课上课、宿舍生活、南昌出行、食堂快递、空调电费、校园卡、教材、考证、四大就业、就业信息网全量爬虫、辅修、保研、助学贷款、转专业、缴费、奖学金、始业教育、组织申请、学生会与大自委组织架构、青年组织、三校区校园地图、校园脉搏聚合播报、入学必知（入学扫盲/专业学习/商赛实习考证/新生规划），1,700+ 条结构化问答 + 492 条官方文档链接 + IMA 知识库双源互补 + 官网实时爬取兜底（30 站点官网群+招生就业处招生API）+ 毒舌风聚合播报生成，全部标注可信度分级。不触发：其他高校、非江财政策、政治敏感话题、实时动态信息。",
+        "summaryZh": "江西财经大学校园生活问答指南——报到认证、选课上课、宿舍生活、南昌出行、食堂快递、空调电费、校园卡、教材、考证、四大就业、就业信息网全量爬虫、辅修、保研、助学贷款、转专业、缴费、奖学金、始业教育、组织申请、学生会与大自委组织架构、青年组织、三校区校园地图、校园脉搏聚合播报、入学必知（入学扫盲/专业学习/商赛实习考证/新生规划），1,700+ 条结构化问答 + 492 条官方文档链接 + IMA 知识库双源互补 + 官网实时爬取兜底（30 站点官网群+招生就业处招生API）+ 毒舌风聚合播报生成，全部标注可信度分级。不触发：其他高校、非江财政策、政治敏感话题、实时动态信息。",
+        "trasceScore": 44.55
+      },
+      {
+        "category": "life-service",
+        "downloads": 40269,
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/619216/667138c77a624fd69c51b927c7250756.jpg",
+        "joinedAt": 1788651991126,
+        "name": "上海海洋大学—横沙岛海岛骑行规划Skill",
+        "namespace": {
+          "canonicalName": "@user_a730098d/shanghai-ocean-university-hengsha-cycling-planner",
+          "displayName": "user_a730098d",
+          "handle": "user_a730098d",
+          "publicSlug": "shanghai-ocean-university-hengsha-cycling-planner"
+        },
+        "ownerName": "user_a730098d",
+        "ownerNickname": "Lvan 万",
+        "priority": null,
+        "slug": "shanghai-ocean-university-hengsha-cycling-planner",
+        "stars": 9,
+        "summary": "面向上海崇明横沙岛慢行旅行的一站式骑行规划助手。基于团队规模、活动时长、出行日期与出行场景（校内外实践、写生采风、团建等），生成含「上海客轮长横航线及吴淞航线售票」小程序直链、「生态横沙」公众号交通查询入口、携程/美团/飞猪三平台民宿可执行搜索链接、高德/百度/Apple Maps 导航直链、电动公交接驳、骑行路线串联、特色点位（海岛艺术田园、越野卡丁车、横沙渔港等）的个性化行程方案；附半日/一日/两日三个完整示例对话与 T-7/T-3/T-1/T-0 出行前提醒时间线。触发词：横沙岛骑行、横沙岛旅游攻略、长横渡口轮渡、横沙民宿、横沙岛团建、海岛写生、崇明三岛骑行、横沙岛一日游/两日游、海大实践出行、横沙客轮购票。",
+        "summaryZh": "上海还有座岛：没有网约车、没有红绿灯，只有30公里江堤等你骑完。横沙岛骑行规划Skill，输入需求直接出方案——上海海洋大学校友写给所有想上岛的人。",
+        "trasceScore": 33.91
+      },
+      {
+        "category": "education",
+        "downloads": 48350,
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/619216/3139ba3ce1754d02b83734ece5adb00f.jpg",
+        "joinedAt": 1788652242015,
+        "name": "上海海洋大学—候鸟湿地观察Skill",
+        "namespace": {
+          "canonicalName": "@user_a730098d/shanghai-ocean-university-hengsha-birdwatching",
+          "displayName": "user_a730098d",
+          "handle": "user_a730098d",
+          "publicSlug": "shanghai-ocean-university-hengsha-birdwatching"
+        },
+        "ownerName": "user_a730098d",
+        "ownerNickname": "Lvan 万",
+        "priority": null,
+        "slug": "shanghai-ocean-university-hengsha-birdwatching",
+        "stars": 11,
+        "summary": "面向横沙岛及长江口湿地的候鸟观察助手。当用户提到观鸟、候鸟、湿地观察、鸟类识别、物候记录、自然笔记、生态研学、写生采风、崇明三岛观鸟、横沙东滩等需求时使用。支持季节观鸟日历生成、鸟种识别辅助、物候打卡与观鸟笔记自动产出，贯穿生态保护伦理与观鸟行为规范，服务校内外实践、科普教育与生态旅游场景。",
+        "summaryZh": "面向横沙岛及长江口湿地的候鸟观察助手。当用户提到观鸟、候鸟、湿地观察、鸟类识别、物候记录、自然笔记、生态研学、写生采风、崇明三岛观鸟、横沙东滩等需求时使用。支持季节观鸟日历生成、鸟种识别辅助、物候打卡与观鸟笔记自动产出，贯穿生态保护伦理与观鸟行为规范，服务校内外实践、科普教育与生态旅游场景。",
+        "trasceScore": 33.81
+      },
+      {
+        "category": "content-creation",
+        "downloads": 401,
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/630627/fa9eadb436f0417082d4fe56d270660e.jpg",
+        "joinedAt": 1788084141332,
+        "name": "中北大学—校园猫咪档案Skill",
+        "namespace": {
+          "canonicalName": "@user_af7f6700/nuc-cat-starmap",
+          "displayName": "user_af7f6700",
+          "handle": "user_af7f6700",
+          "publicSlug": "nuc-cat-starmap"
+        },
+        "ownerName": "user_af7f6700",
+        "ownerNickname": "天问",
+        "priority": null,
+        "slug": "nuc-cat-starmap",
+        "stars": 7,
+        "summary": "把校园流浪猫实地普查数据做成可交互的猫咪星系网页星图：每只猫是一颗星（星色取毛色、星等取实拍数、星位为真实出没区），含军衔编制档案卡、十二星宿星座连线、星尘变身开卡动画、喵星导览自动剧场与纪录片录屏、本命猫测试、表情包工坊、喵星护照集章、猫星主题曲、今日喵签朗读、实地寻猫分区目录与寻猫海报导出、喵图鉴收集、星轨长曝光、极光首页与分享卡。「宝藏母校」参赛作品——开学季新生把它当藏宝图逛校园，军训断网也能离线双击使用。当用户想看中北校园猫档案、漫游喵星图、看导览、按区寻猫、抽喵签、测本命猫、做表情包、集喵星护照，或想为其他学校复刻同类猫咪可视化档案时调用。触发短语：中北喵星图、看看中北的猫、打开喵星图、校园猫档案、中北猫咪档案、喵星导览、实地寻猫、寻猫海报、抽个喵签、喵图鉴、十二星宿、本命猫测试、表情包工坊、喵星护照。",
+        "summaryZh": "把校园流浪猫实地普查数据做成可交互的猫咪星系网页星图：每只猫是一颗星（星色取毛色、星等取实拍数、星位为真实出没区），含军衔编制档案卡、十二星宿星座连线、星尘变身开卡动画、喵星导览自动剧场与纪录片录屏、本命猫测试、表情包工坊、喵星护照集章、猫星主题曲、今日喵签朗读、实地寻猫分区目录与寻猫海报导出、喵图鉴收集、星轨长曝光、极光首页与分享卡。「宝藏母校」参赛作品——开学季新生把它当藏宝图逛校园，军训断网也能离线双击使用。当用户想看中北校园猫档案、漫游喵星图、看导览、按区寻猫、抽喵签、测本命猫、做表情包、集喵星护照，或想为其他学校复刻同类猫咪可视化档案时调用。触发短语：中北喵星图、看看中北的猫、打开喵星图、校园猫档案、中北猫咪档案、喵星导览、实地寻猫、寻猫海报、抽个喵签、喵图鉴、十二星宿、本命猫测试、表情包工坊、喵星护照。",
+        "trasceScore": 28.98
+      },
+      {
+        "category": "knowledge-management",
+        "downloads": 424,
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/424614/a6c067530b3d43cbb0757d870bcb3836.jpg",
+        "joinedAt": 1786883648147,
+        "name": "清华大学—校园全攻略Skill",
+        "namespace": {
+          "canonicalName": "@user_ef64daef/qinghua",
+          "displayName": "user_ef64daef",
+          "handle": "user_ef64daef",
+          "publicSlug": "qinghua"
+        },
+        "ownerName": "user_ef64daef",
+        "ownerNickname": "洋洋",
+        "priority": null,
+        "slug": "qinghua",
+        "stars": 8,
+        "summary": "清华大学校园全攻略，涵盖入学通关时间线（报到注册/军训/选课/社团招新）、校园生活图鉴（食堂/自习室/图书馆/交通/生活设施/周边）、校园Walk路线（百年历史/皇家园林/摄影出片/现代建筑）、清华黑话、应急速查、食堂招牌菜和四季摄影指南。当用户提到清华、清华园、清华新生、清华入学、清华报到、清华军训、清华选课、清华食堂、清华宿舍、清华校园地图、清华怎么逛、清华拍照机位、清华攻略、清华生活、Tsinghua、清华园怎么玩、清华有什么好吃的、清华黑话、清华校医院等需求时使用。",
+        "summaryZh": "「清华大学—校园全攻略Skill」是一款覆盖清华园入学、生活、游览全场景的一站式AI攻略：通关时间线帮你搞定报到、军训、选课、社团等关键节点，生活图鉴收录食堂、自习、交通、快递等实用信息，4条校园Walk路线串联百年建筑与摄影出片机位，另附清华黑话速查、应急电话、食堂招牌菜和四季摄影指南。7大模块、300+条信息，加载即用，新生、在校生、访客、校友都能找到需要的内容。",
+        "trasceScore": 28.26
+      }
+    ],
+    "page": 1,
+    "pageSize": 9,
+    "total": 1432
+  },
+  "message": "success"
+}

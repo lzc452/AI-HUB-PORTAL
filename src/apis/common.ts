@@ -1,9 +1,61 @@
 import { fallbacks } from "@/apis/static-data";
 import { fixtureComments, fixtureHome } from "@/apis/fixtures";
 import { SESSION_INVALID_EVENT, UNAUTHORIZED_EVENT } from "@/apis/session";
-import type { ApiIssue, ApiProblem, ContentPageDto, DepartmentDto, EmployeeSummary, HomePayload, PortalCommentAuthorDto, PortalCommentItemDto, PortalCommentSort, PortalResourceItemDto, PortalResourceVersionItemDto, ResourceComment, ResourceDetail, ResourceFileNode, ResourceSummary, ResourceType, ResourceVersion, SessionActor, SkillPackageDto } from "@/types";
+import type {
+  ApiIssue,
+  ApiProblem,
+  ContentPageDto,
+  DepartmentDto,
+  EmployeeSummary,
+  HomePayload,
+  ListQuery,
+  PageResult,
+  PortalCommentAuthorDto,
+  PortalCommentItemDto,
+  PortalCommentSort,
+  PortalResourceItemDto,
+  PortalResourceVersionItemDto,
+  ResourceComment,
+  ResourceDetail,
+  ResourceFileNode,
+  ResourceSummary,
+  ResourceType,
+  ResourceVersion,
+  SessionActor,
+  SkillPackageDto,
+} from "@/types";
 
 export const useFixtures = import.meta.env.DEV && import.meta.env.VITE_PORTAL_USE_FIXTURES === "true";
+
+/**
+ * fixture 模式下的演示操作者身份。
+ *
+ * 这份「当前登录人」在 fixture 分支里出现十余次（各apis 的 fixture 返回值、
+ * notifications 的收件人、comments 的作者判定），此前是逐处手写字面量。
+ * 抽成常量后：改一次即全局生效，且不会漏掉某一处导致数据不自洽。
+ */
+export const FIXTURE_ACTOR = {
+  employeeId: "DEMO-EMPLOYEE",
+  displayName: "林知行",
+  avatarUrl: null,
+  departmentName: null,
+} as const satisfies EmployeeSummary;
+
+/** fixture 模式下操作者所属部门。 */
+export const FIXTURE_DEPARTMENT_ID = "dept-1";
+
+/**
+ * fixture 模式的完整会话（含角色与权限）。
+ * 真实模式由 /internal/identity/actor 返回，这里只服务 dev 离线态。
+ */
+export const FIXTURE_SESSION_ACTOR: SessionActor = {
+  ...FIXTURE_ACTOR,
+  roleCodes: ["employee"],
+  permissions: ["portal.read", "portal.publish"],
+  departmentIds: [FIXTURE_DEPARTMENT_ID],
+  primaryDepartmentId: FIXTURE_DEPARTMENT_ID,
+  sessionId: "fixture-session",
+};
 
 export class ApiError extends Error {
   constructor(
@@ -126,9 +178,7 @@ export async function logout(): Promise<void> {
 }
 
 export async function getCurrentActor(): Promise<SessionActor> {
-  if (useFixtures) {
-    return { employeeId: "DEMO-EMPLOYEE", displayName: "林知行", roleCodes: ["employee"], permissions: ["portal.read", "portal.publish"], departmentIds: ["dept-1"], primaryDepartmentId: "dept-1", sessionId: "fixture-session" };
-  }
+  if (useFixtures) return FIXTURE_SESSION_ACTOR;
   // 未登录浏览是合法状态：actor 返回 401 只表示当前为匿名访客，不应触发“会话失效”弹窗。
   return apiFetch<SessionActor>("/internal/identity/actor", {}, { announceUnauthorized: false });
 }
@@ -204,18 +254,99 @@ export function queryString(values: Record<string, string | number | boolean | u
   return value ? `?${value}` : "";
 }
 
+/**
+ * 列表排序参数映射。
+ *
+ * 取值已与后端白名单对齐（score/updated_at/stars/downloads/installs/latest/name），
+ * 前端只透传白名单值；后端在读模型内归一：stars/downloads/installs 无独立计数列，
+ * 落到收藏分排序；updated_at/latest 按更新时间降序；name 按名称升序。
+ * 白名单外的 trending/newest 由 schema 层回落 score，不透传给列表接口。
+ */
+const portalSortByParam: Record<NonNullable<ListQuery["sortBy"]>, NonNullable<ListQuery["sortBy"]>> = {
+  score: "score",
+  updated_at: "updated_at",
+  stars: "stars",
+  downloads: "downloads",
+  installs: "installs",
+  latest: "latest",
+  name: "name",
+};
+
+/**
+ * 统一拉取资源列表：拼接查询串、允许匿名重试、把 DTO 映射为页面模型。
+ * 四类资源（App/Skill/Plugin/MCP）的列表页都是 PageResult<T>，因此只用一个元素类型参数。
+ */
+export async function fetchResourceList<TItem>(
+  path: string,
+  query: ListQuery,
+  mapItem: (item: PortalResourceItemDto) => TItem,
+): Promise<PageResult<TItem>> {
+  const result = await apiFetch<PageResult<PortalResourceItemDto>>(
+    `${path}${queryString({
+      q: query.q,
+      category: query.category,
+      sortBy: query.sortBy ? portalSortByParam[query.sortBy] : undefined,
+      page: query.page,
+      pageSize: query.pageSize,
+    })}`,
+    {},
+    { allowAnonymousRetry: true },
+  );
+  return { ...result, items: result.items.map(mapItem) };
+}
+
+/**
+ * `/internal/portal/home` 的服务端响应形状。
+ *
+ * 与 `HomePayload` 的差别：列表项仍是 DTO（需 `mapPortalResource` 转换），
+ * 且 departments / skillPackages / updates 的字段名与前端模型不同
+ * （如 `applicationCount` → `resourceCount`、`packageSlug` → `slug`）。
+ * 抽成别名避免把这段 400+ 字符的内联泛型堆在调用处。
+ */
+type HomeResponseDto = Omit<
+  HomePayload,
+  "apps" | "skills" | "plugins" | "mcps" | "departments" | "skillPackages" | "updates"
+> & {
+  apps: PortalResourceItemDto[];
+  skills: PortalResourceItemDto[];
+  plugins: PortalResourceItemDto[];
+  mcps: PortalResourceItemDto[];
+  departments: DepartmentDto[];
+  skillPackages: SkillPackageDto[];
+  updates: ContentPageDto | null;
+};
+
 export async function getHome(): Promise<HomePayload> {
   if (useFixtures) return fixtureHome();
-  const result = await apiFetch<Omit<HomePayload, "apps" | "skills" | "plugins" | "mcps" | "departments" | "skillPackages" | "updates"> & { apps: PortalResourceItemDto[]; skills: PortalResourceItemDto[]; plugins: PortalResourceItemDto[]; mcps: PortalResourceItemDto[]; departments: DepartmentDto[]; skillPackages: SkillPackageDto[]; updates: ContentPageDto | null }>("/internal/portal/home", {}, { allowAnonymousRetry: true });
+  const result = await apiFetch<HomeResponseDto>(
+    "/internal/portal/home",
+    {},
+    { allowAnonymousRetry: true },
+  );
   return {
     ...result,
     apps: result.apps.map(mapPortalResource),
     skills: result.skills.map(mapPortalResource),
     plugins: result.plugins.map(mapPortalResource),
     mcps: result.mcps.map(mapPortalResource),
-    departments: result.departments.map((item) => ({ departmentId: item.departmentId, name: item.name, description: item.description, memberCount: item.memberCount, resourceCount: item.applicationCount, logoUrl: null })),
-    skillPackages: result.skillPackages.map((item) => ({ id: item.packageId, slug: item.packageSlug, name: item.name, description: item.summary, skillCount: item.skillCount })),
-    updates: result.updates ? { title: result.updates.title, summary: result.updates.summary, updatedAt: result.updates.updatedAt } : null,
+    departments: result.departments.map((item) => ({
+      departmentId: item.departmentId,
+      name: item.name,
+      description: item.description,
+      memberCount: item.memberCount,
+      resourceCount: item.applicationCount,
+      logoUrl: null,
+    })),
+    skillPackages: result.skillPackages.map((item) => ({
+      id: item.packageId,
+      slug: item.packageSlug,
+      name: item.name,
+      description: item.summary,
+      skillCount: item.skillCount,
+    })),
+    updates: result.updates
+      ? { title: result.updates.title, summary: result.updates.summary, updatedAt: result.updates.updatedAt }
+      : null,
   };
 }
 
@@ -279,7 +410,7 @@ export async function listResourceComments(
 }
 
 export async function createResourceComment(resourceType: ResourceType, resourceId: string, body: string, parentCommentId: string | null): Promise<ResourceComment> {
-  if (useFixtures) return { commentId: crypto.randomUUID(), body, parentCommentId, createdAt: new Date().toISOString(), author: { employeeId: "DEMO-EMPLOYEE", displayName: "林知行", avatarUrl: null, departmentName: null }, replies: [] };
+  if (useFixtures) return { commentId: crypto.randomUUID(), body, parentCommentId, createdAt: new Date().toISOString(), author: FIXTURE_ACTOR, replies: [] };
   return mapPortalComment(await apiFetch<PortalCommentItemDto>(`/internal/portal/${resourceType}/${resourceId}/comments`, { method: "POST", body: JSON.stringify({ body, parentCommentId }) }));
 }
 

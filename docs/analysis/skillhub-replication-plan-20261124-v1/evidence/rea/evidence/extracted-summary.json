@@ -1,0 +1,5383 @@
+[
+  {
+    "scenario_id": "n0_smoke",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_287f287c78c774c13917398b2e6063af1dca857ceede513d1713d7d852a9994a",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 9964,
+    "final_url": "https://www.skillhub.cn/",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 7187,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 45,
+        "error": null
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 2603,
+        "error": null
+      }
+    ],
+    "screenshot": {
+      "path": "evidence/screenshots/n0_smoke.png",
+      "bytes": 92246,
+      "sha256": "50577b1dd2e04bcf4d673e7474fdf073f3ce995b3ae0e24271560d9ab8460d9c"
+    },
+    "dom": {
+      "path": "evidence/network/dom/n0_smoke.html",
+      "bytes": 109897,
+      "sha256": "78bccd7ce35f2994524331b7670e8c724c39194c6aa3d4c443494d712d384bf7"
+    },
+    "title": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=8&sortBy=stars&order=desc",
+        "resource_type": "fetch",
+        "transaction_id": "request-14",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/showcase/trending",
+        "resource_type": "fetch",
+        "transaction_id": "request-15",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/featured?pageSize=6",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-r64ixwde",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-1p7vfy73",
+        "resource_type": "fetch",
+        "transaction_id": "request-18",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-yvge8exz",
+        "resource_type": "fetch",
+        "transaction_id": "request-19",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-qm8l8iwu",
+        "resource_type": "fetch",
+        "transaction_id": "request-20",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=3&sortBy=downloads&order=desc",
+        "resource_type": "fetch",
+        "transaction_id": "request-21",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=1&source=community",
+        "resource_type": "fetch",
+        "transaction_id": "request-22",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=1&source=enterprise",
+        "resource_type": "fetch",
+        "transaction_id": "request-23",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises?page=1&pageSize=1",
+        "resource_type": "fetch",
+        "transaction_id": "request-24",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/plugins?page=1&page_size=12&sort=stars&scope=verified",
+        "resource_type": "fetch",
+        "transaction_id": "request-25",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-27",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-28",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-29",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=3&sortBy=downloads&order=desc",
+        "path": "evidence/network/bodies/n0_smoke__api_skills_page_pageSize_sortBy_order.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[3]"
+          ],
+          "total": 236301
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=8&sortBy=stars&order=desc",
+        "path": "evidence/network/bodies/n0_smoke__api_skills_page_pageSize_sortBy_order.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[8]"
+          ],
+          "total": 236301
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=1&source=community",
+        "path": "evidence/network/bodies/n0_smoke__api_skills_page_pageSize_source.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[1]"
+          ],
+          "total": 172927
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=1&source=enterprise",
+        "path": "evidence/network/bodies/n0_smoke__api_skills_page_pageSize_source.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[1]"
+          ],
+          "total": 90122
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/plugins?page=1&page_size=12&sort=stars&scope=verified",
+        "path": "evidence/network/bodies/n0_smoke__api_v1_plugins_page_page_size_sort_scope.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total"
+          ],
+          "inner_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total",
+            "items[12]"
+          ],
+          "total": 24768
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n0_smoke__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n0_smoke__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236301
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises?page=1&pageSize=1",
+        "path": "evidence/network/bodies/n0_smoke__api_v1_enterprises_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total"
+          ],
+          "inner_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total",
+            "items[1]"
+          ],
+          "total": 2205
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-r64ixwde",
+        "path": "evidence/network/bodies/n0_smoke__api_v1_enterprises_org_r64ixwde.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "inner_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/featured?pageSize=6",
+        "path": "evidence/network/bodies/n0_smoke__api_v1_enterprises_featured_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total"
+          ],
+          "inner_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total",
+            "items[6]"
+          ],
+          "total": 7
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n0_smoke__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-1p7vfy73",
+        "path": "evidence/network/bodies/n0_smoke__api_v1_enterprises_org_1p7vfy73.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "inner_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-yvge8exz",
+        "path": "evidence/network/bodies/n0_smoke__api_v1_enterprises_org_yvge8exz.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "inner_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-qm8l8iwu",
+        "path": "evidence/network/bodies/n0_smoke__api_v1_enterprises_org_qm8l8iwu.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "inner_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 1,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n10_contest_winners",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_c27a365f290f97f4f5984b8f6e0e07b2f37ac6cf5c81c5891683717d3ea55e9e",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 9911,
+    "final_url": "https://www.skillhub.cn/contest/winners?season=3",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 6616,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 44,
+        "error": null
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 3125,
+        "error": null
+      }
+    ],
+    "screenshot": {
+      "path": "evidence/screenshots/n10_contest_winners.png",
+      "bytes": 151860,
+      "sha256": "e298a97fdfb689eca9fc95c15f4e729400077e52739d4e3f5ed2595649497237"
+    },
+    "dom": {
+      "path": "evidence/network/dom/n10_contest_winners.html",
+      "bytes": 109992,
+      "sha256": "a53ad9e3d33efe4d235f1f90dc176c00088264c761f44acdff56ed2c3991d2fd"
+    },
+    "title": "获奖作品 - SkillHub 线上挑战赛",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/contest/seasons",
+        "resource_type": "fetch",
+        "transaction_id": "request-14",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/contest/seasons",
+        "resource_type": "fetch",
+        "transaction_id": "request-15",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/contest/info",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-18",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-19",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-20",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/contest/2026-s3/final-awards?season=3",
+        "resource_type": "fetch",
+        "transaction_id": "request-28",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/v1/contest/seasons",
+        "path": "evidence/network/bodies/n10_contest_winners__api_v1_contest_seasons.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "items",
+            "items[3]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/contest/info",
+        "path": "evidence/network/bodies/n10_contest_winners__api_v1_contest_info.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "awards",
+            "contestId",
+            "endDate",
+            "name",
+            "nextSeasonStart",
+            "resultDate",
+            "seasonNumber",
+            "sponsors",
+            "startDate",
+            "stats",
+            "status",
+            "submissionEndDate"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n10_contest_winners__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n10_contest_winners__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236303
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n10_contest_winners__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/contest/seasons",
+        "path": "evidence/network/bodies/n10_contest_winners__api_v1_contest_seasons.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "items",
+            "items[3]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/contest/2026-s3/final-awards?season=3",
+        "path": "evidence/network/bodies/n10_contest_winners__api_v1_contest_2026_s3_final_awards_season.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "awardCounts",
+            "awards",
+            "contestId",
+            "seasonNumber"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 1,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n11_hermes",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_5a76f55ff1181d6116cc34d033a01d236f6a2091a012131b743f692a44f541a5",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 10536,
+    "final_url": "https://www.skillhub.cn/hermes",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 7213,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 50,
+        "error": null
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 3137,
+        "error": null
+      }
+    ],
+    "screenshot": {
+      "path": "evidence/screenshots/n11_hermes.png",
+      "bytes": 217188,
+      "sha256": "e49a35f3024aa94b7d29c42f87b1e7cc02a106a83fa0fb4920104a3f00791606"
+    },
+    "dom": {
+      "path": "evidence/network/dom/n11_hermes.html",
+      "bytes": 54153,
+      "sha256": "4922a57623a4ce332cefa1a348d064d3a2f065dcc55425284daa414fd3e5beb7"
+    },
+    "title": "AI 搭子 - SkillHub",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/activity/20260415/combinations?page=1&pageSize=1",
+        "resource_type": "fetch",
+        "transaction_id": "request-14",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-18",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n11_hermes__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n11_hermes__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236303
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/activity/20260415/combinations?page=1&pageSize=1",
+        "path": "evidence/network/bodies/n11_hermes__api_v1_activity_20260415_combinations_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n11_hermes__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 2,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n12_skills_list",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_b4a740d06daa1fed4813c8d0fd7c81a1795a0ea43c998d691da61cfb14e10b6f",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 12129,
+    "final_url": "https://www.skillhub.cn/skills?sortBy=score",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 8785,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 76,
+        "error": null
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 3127,
+        "error": null
+      }
+    ],
+    "screenshot": {
+      "path": "evidence/screenshots/n12_skills_list.png",
+      "bytes": 112266,
+      "sha256": "b3afe03690a9852e1b80578211bef9feaef728c3b90758f20a7abb84a844d7f9"
+    },
+    "dom": {
+      "path": "evidence/network/dom/n12_skills_list.html",
+      "bytes": 147271,
+      "sha256": "4b43126c125923d5f0b9ccf2148f974247707d9f50cf76039ae96edc197f429a"
+    },
+    "title": "全部 AI Skills - SkillHub",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24&sortBy=score&order=desc",
+        "resource_type": "fetch",
+        "transaction_id": "request-15",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-18",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-19",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24&sortBy=score&order=desc",
+        "path": "evidence/network/bodies/n12_skills_list__api_skills_page_pageSize_sortBy_order.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236303
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n12_skills_list__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n12_skills_list__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236303
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n12_skills_list__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 2,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n13_detail_segments",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_89a42c8e7770288d94afb65ca832dac6179b0ba5a8020dc82796cffd7c9cc5c4",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 10250,
+    "final_url": "https://www.skillhub.cn/skills/zcwl/multi-search-engine",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 6897,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 44,
+        "error": null
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 3187,
+        "error": null
+      }
+    ],
+    "screenshot": {
+      "path": "evidence/screenshots/n13_detail_segments.png",
+      "bytes": 130732,
+      "sha256": "4e23aa80711af78309c740f674f017874311d6c14c3cf945150970dc68ab8acf"
+    },
+    "dom": {
+      "path": "evidence/network/dom/n13_detail_segments.html",
+      "bytes": 116234,
+      "sha256": "b162742be54e8a3bf7e600f1a14d02a2e776f332d1d5b0c43041739a1b7d316c"
+    },
+    "title": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/skills/multi-search-engine/evaluation?namespace=zcwl",
+        "resource_type": "fetch",
+        "transaction_id": "request-34",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/contest/info",
+        "resource_type": "fetch",
+        "transaction_id": "request-35",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/contest/skills/multi-search-engine/joined",
+        "resource_type": "fetch",
+        "transaction_id": "request-36",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/skills/multi-search-engine/files?version=3.0.4&namespace=zcwl",
+        "resource_type": "fetch",
+        "transaction_id": "request-37",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/open/skills/multi-search-engine/versions/3.0.4/signature?namespace=zcwl",
+        "resource_type": "fetch",
+        "transaction_id": "request-38",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/skills/multi-search-engine/token-usage?namespace=zcwl",
+        "resource_type": "fetch",
+        "transaction_id": "request-39",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/skills/multi-search-engine/recommendations?pageSize=3&namespace=zcwl",
+        "resource_type": "fetch",
+        "transaction_id": "request-40",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-42",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-43",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-44",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/skills/multi-search-engine/file?path=SKILL.md&version=3.0.4&namespace=zcwl",
+        "resource_type": "fetch",
+        "transaction_id": "request-54",
+        "status": 302
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/v1/skills/multi-search-engine/evaluation?namespace=zcwl",
+        "path": "evidence/network/bodies/n13_detail_segments__api_v1_skills_multi_search_engine_evaluation_namespace.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "createdAt",
+            "dimensions",
+            "skillId",
+            "summary",
+            "updatedAt",
+            "userSummary",
+            "versionId"
+          ],
+          "inner_keys": [
+            "createdAt",
+            "dimensions",
+            "skillId",
+            "summary",
+            "updatedAt",
+            "userSummary",
+            "versionId"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/open/skills/multi-search-engine/versions/3.0.4/signature?namespace=zcwl",
+        "path": "evidence/network/bodies/n13_detail_segments__api_v1_open_skills_multi_search_engine_versions_3_0_4_signat_namespace.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "content_hash",
+            "hash_version",
+            "key_id",
+            "payload",
+            "signature",
+            "signed",
+            "signed_at"
+          ],
+          "inner_keys": [
+            "content_hash",
+            "hash_version",
+            "key_id",
+            "payload",
+            "signature",
+            "signed",
+            "signed_at"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/contest/info",
+        "path": "evidence/network/bodies/n13_detail_segments__api_v1_contest_info.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "awards",
+            "contestId",
+            "endDate",
+            "name",
+            "nextSeasonStart",
+            "resultDate",
+            "seasonNumber",
+            "sponsors",
+            "startDate",
+            "stats",
+            "status",
+            "submissionEndDate"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/contest/skills/multi-search-engine/joined",
+        "path": "evidence/network/bodies/n13_detail_segments__api_v1_contest_skills_multi_search_engine_joined.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "joined",
+            "slug"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/skills/multi-search-engine/token-usage?namespace=zcwl",
+        "path": "evidence/network/bodies/n13_detail_segments__api_v1_skills_multi_search_engine_token_usage_namespace.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "available",
+            "found",
+            "estimated",
+            "model",
+            "requestId",
+            "queryType",
+            "updatedAt",
+            "usage",
+            "referenceNote"
+          ],
+          "inner_keys": [
+            "available",
+            "found",
+            "estimated",
+            "model",
+            "requestId",
+            "queryType",
+            "updatedAt",
+            "usage",
+            "referenceNote"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/skills/multi-search-engine/recommendations?pageSize=3&namespace=zcwl",
+        "path": "evidence/network/bodies/n13_detail_segments__api_v1_skills_multi_search_engine_recommendations_pageSize_namespace.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "hasMore",
+            "items",
+            "namespace",
+            "nextCursor",
+            "slug",
+            "traceId"
+          ],
+          "inner_keys": [
+            "hasMore",
+            "items",
+            "namespace",
+            "nextCursor",
+            "slug",
+            "traceId",
+            "items[3]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n13_detail_segments__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n13_detail_segments__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236303
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/skills/multi-search-engine/files?version=3.0.4&namespace=zcwl",
+        "path": "evidence/network/bodies/n13_detail_segments__api_v1_skills_multi_search_engine_files_version_namespace.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "files",
+            "namespace",
+            "version"
+          ],
+          "inner_keys": [
+            "count",
+            "files",
+            "namespace",
+            "version"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n13_detail_segments__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 1,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n14a_about",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_3429aaff495c8c344782a65db9c7739c9c5ec6559e7308d3d720d790217b816a",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 10209,
+    "final_url": "https://www.skillhub.cn/about",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 7003,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 41,
+        "error": null
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 3029,
+        "error": null
+      }
+    ],
+    "dom": {
+      "path": "evidence/network/dom/n14a_about.html",
+      "bytes": 38191,
+      "sha256": "d11bdcb06bc8ffa85b219712a88b029d64da51849a44e65faa6860bd1a553583"
+    },
+    "title": "关于 SkillHub - AI Skills 社区",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-15",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n14a_about__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n14a_about__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236288
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n14a_about__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 1,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n14b_updates",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_8650af672e61c7720266910240ae5e0dcd759da9620089c9bc6339a4a491d6e3",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 7643,
+    "final_url": "https://www.skillhub.cn/updates",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 4428,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 44,
+        "error": null
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 3030,
+        "error": null
+      }
+    ],
+    "dom": {
+      "path": "evidence/network/dom/n14b_updates.html",
+      "bytes": 38282,
+      "sha256": "2c31908b0dcf39a2f0c675e18f56aea3d37c3641cd4b2b1ece5db4a46583dc3f"
+    },
+    "title": "更新动态 - SkillHub",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-18",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n14b_updates__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n14b_updates__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236288
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n14b_updates__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 6,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n14c_docs_signature",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_af5856b558f2a77871a055e6eaaa7e479f5e7228503634c3a9e4411699a23c17",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 7094,
+    "final_url": "https://www.skillhub.cn/docs/verify-signature",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 3850,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 48,
+        "error": null
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 3041,
+        "error": null
+      }
+    ],
+    "dom": {
+      "path": "evidence/network/dom/n14c_docs_signature.html",
+      "bytes": 49845,
+      "sha256": "8825872862fd01f238bce1d354b024e0c753ca727ff611aab09800593241c470"
+    },
+    "title": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/open/skills/getnote/versions/1.5.7/signature",
+        "resource_type": "fetch",
+        "transaction_id": "request-14",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-18",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/v1/open/skills/getnote/versions/1.5.7/signature",
+        "path": "evidence/network/bodies/n14c_docs_signature__api_v1_open_skills_getnote_versions_1_5_7_signature.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "content_hash",
+            "hash_version",
+            "key_id",
+            "payload",
+            "signature",
+            "signed",
+            "signed_at"
+          ],
+          "inner_keys": [
+            "content_hash",
+            "hash_version",
+            "key_id",
+            "payload",
+            "signature",
+            "signed",
+            "signed_at"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n14c_docs_signature__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n14c_docs_signature__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 1,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n15_area_featured",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_c69330776bb20cfd17790354407305e7f897fe6d20778c70110ebb9f382b765b",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 10767,
+    "final_url": "https://www.skillhub.cn/areas/featured",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 7405,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 79,
+        "error": null
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 3150,
+        "error": null
+      }
+    ],
+    "screenshot": {
+      "path": "evidence/screenshots/n15_area_featured.png",
+      "bytes": 311548,
+      "sha256": "152dd47ae2e93fc9b1fde5efa7d9923c8f399099ba4c03eb7144a396a1cb0002"
+    },
+    "dom": {
+      "path": "evidence/network/dom/n15_area_featured.html",
+      "bytes": 79261,
+      "sha256": "40530bdde351bd19276c760ec52c7f5809aa0af6201e435242127cc574855f1b"
+    },
+    "title": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "requests": [
+      {
+        "method": "POST",
+        "url": "https://api.skillhub.cn/api/v1/skills/batch",
+        "resource_type": "fetch",
+        "transaction_id": "request-14",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-18",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n15_area_featured__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/skills/batch",
+        "path": "evidence/network/bodies/n15_area_featured__api_v1_skills_batch.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items",
+            "missing"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "missing",
+            "items[10]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n15_area_featured__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236303
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n15_area_featured__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 1,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n1_nav_desktop_menus",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_9614fea7f603beab054c5f0707ffffd772aa6d5b30b1904f78ec94cc6f729527",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 9552,
+    "final_url": "https://www.skillhub.cn/",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 5917,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 30,
+        "error": null
+      },
+      {
+        "step_id": "open_more_menu",
+        "action": "click",
+        "status": "completed",
+        "elapsed_ms": 231,
+        "error": null
+      },
+      {
+        "step_id": "wait_more_menu",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 32,
+        "error": null
+      },
+      {
+        "step_id": "settle_more",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 1514,
+        "error": null
+      },
+      {
+        "step_id": "open_source_menu",
+        "action": "click",
+        "status": "completed",
+        "elapsed_ms": 50,
+        "error": null
+      },
+      {
+        "step_id": "settle_source",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 1601,
+        "error": null
+      }
+    ],
+    "screenshot": {
+      "path": "evidence/screenshots/n1_nav_desktop_menus.png",
+      "bytes": 100928,
+      "sha256": "d6e0cd3506100e66d4f13d5da08d7236329996f74678dde7f5846aec10165453"
+    },
+    "dom": {
+      "path": "evidence/network/dom/n1_nav_desktop_menus.html",
+      "bytes": 114734,
+      "sha256": "1bc57768797712ac59795cb3a6912e10ce8709d9095998507b83e68a132c2cb0"
+    },
+    "title": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=8&sortBy=stars&order=desc",
+        "resource_type": "fetch",
+        "transaction_id": "request-14",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/showcase/trending",
+        "resource_type": "fetch",
+        "transaction_id": "request-15",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/featured?pageSize=6",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-r64ixwde",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-1p7vfy73",
+        "resource_type": "fetch",
+        "transaction_id": "request-18",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-yvge8exz",
+        "resource_type": "fetch",
+        "transaction_id": "request-19",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-qm8l8iwu",
+        "resource_type": "fetch",
+        "transaction_id": "request-20",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=3&sortBy=downloads&order=desc",
+        "resource_type": "fetch",
+        "transaction_id": "request-21",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=1&source=community",
+        "resource_type": "fetch",
+        "transaction_id": "request-22",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=1&source=enterprise",
+        "resource_type": "fetch",
+        "transaction_id": "request-23",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises?page=1&pageSize=1",
+        "resource_type": "fetch",
+        "transaction_id": "request-24",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/plugins?page=1&page_size=12&sort=stars&scope=verified",
+        "resource_type": "fetch",
+        "transaction_id": "request-25",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-27",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-28",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-29",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=1&source=community",
+        "path": "evidence/network/bodies/n1_nav_desktop_menus__api_skills_page_pageSize_source.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[1]"
+          ],
+          "total": 172927
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=1&source=enterprise",
+        "path": "evidence/network/bodies/n1_nav_desktop_menus__api_skills_page_pageSize_source.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[1]"
+          ],
+          "total": 90122
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=8&sortBy=stars&order=desc",
+        "path": "evidence/network/bodies/n1_nav_desktop_menus__api_skills_page_pageSize_sortBy_order.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[8]"
+          ],
+          "total": 236301
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/plugins?page=1&page_size=12&sort=stars&scope=verified",
+        "path": "evidence/network/bodies/n1_nav_desktop_menus__api_v1_plugins_page_page_size_sort_scope.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total"
+          ],
+          "inner_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total",
+            "items[12]"
+          ],
+          "total": 24768
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n1_nav_desktop_menus__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n1_nav_desktop_menus__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236301
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises?page=1&pageSize=1",
+        "path": "evidence/network/bodies/n1_nav_desktop_menus__api_v1_enterprises_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total"
+          ],
+          "inner_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total",
+            "items[1]"
+          ],
+          "total": 2205
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n1_nav_desktop_menus__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=3&sortBy=downloads&order=desc",
+        "path": "evidence/network/bodies/n1_nav_desktop_menus__api_skills_page_pageSize_sortBy_order.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[3]"
+          ],
+          "total": 236301
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/featured?pageSize=6",
+        "path": "evidence/network/bodies/n1_nav_desktop_menus__api_v1_enterprises_featured_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total"
+          ],
+          "inner_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total",
+            "items[6]"
+          ],
+          "total": 7
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-r64ixwde",
+        "path": "evidence/network/bodies/n1_nav_desktop_menus__api_v1_enterprises_org_r64ixwde.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "inner_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-1p7vfy73",
+        "path": "evidence/network/bodies/n1_nav_desktop_menus__api_v1_enterprises_org_1p7vfy73.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "inner_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-yvge8exz",
+        "path": "evidence/network/bodies/n1_nav_desktop_menus__api_v1_enterprises_org_yvge8exz.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "inner_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-qm8l8iwu",
+        "path": "evidence/network/bodies/n1_nav_desktop_menus__api_v1_enterprises_org_qm8l8iwu.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "inner_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 1,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n2_nav_mobile_menu",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_40fd1c03512332e4420a03ed062321c81ca615f9c42b88708bafeb23aa76a90f",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 8172,
+    "final_url": "https://www.skillhub.cn/",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 6080,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 66,
+        "error": null
+      },
+      {
+        "step_id": "open_drawer",
+        "action": "click",
+        "status": "completed",
+        "elapsed_ms": 213,
+        "error": null
+      },
+      {
+        "step_id": "wait_drawer",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 1639,
+        "error": null
+      }
+    ],
+    "screenshot": {
+      "path": "evidence/screenshots/n2_nav_mobile_menu.png",
+      "bytes": 94280,
+      "sha256": "4e09fd86aedc4dcc022d66294192129ea5e1b7ad9645d0689cbfc0761ed957f7"
+    },
+    "dom": {
+      "path": "evidence/network/dom/n2_nav_mobile_menu.html",
+      "bytes": 112494,
+      "sha256": "57ab09e62f9bf2565d92b504ec4c110c7e7c753d20339a21d2bf1adec3e8da2a"
+    },
+    "title": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=8&sortBy=stars&order=desc",
+        "resource_type": "fetch",
+        "transaction_id": "request-14",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/showcase/trending",
+        "resource_type": "fetch",
+        "transaction_id": "request-15",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/featured?pageSize=6",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-r64ixwde",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-1p7vfy73",
+        "resource_type": "fetch",
+        "transaction_id": "request-18",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-yvge8exz",
+        "resource_type": "fetch",
+        "transaction_id": "request-19",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-qm8l8iwu",
+        "resource_type": "fetch",
+        "transaction_id": "request-20",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=3&sortBy=downloads&order=desc",
+        "resource_type": "fetch",
+        "transaction_id": "request-21",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=1&source=community",
+        "resource_type": "fetch",
+        "transaction_id": "request-22",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=1&source=enterprise",
+        "resource_type": "fetch",
+        "transaction_id": "request-23",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises?page=1&pageSize=1",
+        "resource_type": "fetch",
+        "transaction_id": "request-24",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/plugins?page=1&page_size=12&sort=stars&scope=verified",
+        "resource_type": "fetch",
+        "transaction_id": "request-25",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-27",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-28",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-29",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=8&sortBy=stars&order=desc",
+        "path": "evidence/network/bodies/n2_nav_mobile_menu__api_skills_page_pageSize_sortBy_order.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[8]"
+          ],
+          "total": 236303
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=3&sortBy=downloads&order=desc",
+        "path": "evidence/network/bodies/n2_nav_mobile_menu__api_skills_page_pageSize_sortBy_order.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[3]"
+          ],
+          "total": 236303
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=1&source=community",
+        "path": "evidence/network/bodies/n2_nav_mobile_menu__api_skills_page_pageSize_source.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[1]"
+          ],
+          "total": 172927
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=1&source=enterprise",
+        "path": "evidence/network/bodies/n2_nav_mobile_menu__api_skills_page_pageSize_source.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[1]"
+          ],
+          "total": 90122
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n2_nav_mobile_menu__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/plugins?page=1&page_size=12&sort=stars&scope=verified",
+        "path": "evidence/network/bodies/n2_nav_mobile_menu__api_v1_plugins_page_page_size_sort_scope.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total"
+          ],
+          "inner_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total",
+            "items[12]"
+          ],
+          "total": 24768
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n2_nav_mobile_menu__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236303
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises?page=1&pageSize=1",
+        "path": "evidence/network/bodies/n2_nav_mobile_menu__api_v1_enterprises_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total"
+          ],
+          "inner_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total",
+            "items[1]"
+          ],
+          "total": 2205
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/featured?pageSize=6",
+        "path": "evidence/network/bodies/n2_nav_mobile_menu__api_v1_enterprises_featured_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total"
+          ],
+          "inner_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total",
+            "items[6]"
+          ],
+          "total": 7
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n2_nav_mobile_menu__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-1p7vfy73",
+        "path": "evidence/network/bodies/n2_nav_mobile_menu__api_v1_enterprises_org_1p7vfy73.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "inner_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-yvge8exz",
+        "path": "evidence/network/bodies/n2_nav_mobile_menu__api_v1_enterprises_org_yvge8exz.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "inner_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-r64ixwde",
+        "path": "evidence/network/bodies/n2_nav_mobile_menu__api_v1_enterprises_org_r64ixwde.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "inner_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-qm8l8iwu",
+        "path": "evidence/network/bodies/n2_nav_mobile_menu__api_v1_enterprises_org_qm8l8iwu.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "inner_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 1,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n4_enterprise_zone",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_36fd94d45d14f6e59a7f19a1c689e4abaaccca19d3f3af8073f367068f1290a3",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 7126,
+    "final_url": "https://www.skillhub.cn/enterprise-zone",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 3772,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 49,
+        "error": null
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 3164,
+        "error": null
+      }
+    ],
+    "screenshot": {
+      "path": "evidence/screenshots/n4_enterprise_zone.png",
+      "bytes": 195865,
+      "sha256": "f2c0534ced44b4211b47e11199051262b37ac1af8f19b461ea7f45a600a04ddf"
+    },
+    "dom": {
+      "path": "evidence/network/dom/n4_enterprise_zone.html",
+      "bytes": 97682,
+      "sha256": "4fd28d30de0a791659ca3fd1c17b89f1c89f312f0d07367500097e7a16f48003"
+    },
+    "title": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/featured?pageSize=5",
+        "resource_type": "fetch",
+        "transaction_id": "request-14",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/latest?pageSize=6",
+        "resource_type": "fetch",
+        "transaction_id": "request-15",
+        "status": null
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/hot-skills?pageSize=6",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/industry-tags",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises?sort=downloads&page=1&pageSize=18",
+        "resource_type": "fetch",
+        "transaction_id": "request-18",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-20",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-21",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-22",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n4_enterprise_zone__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236303
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n4_enterprise_zone__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/featured?pageSize=5",
+        "path": "evidence/network/bodies/n4_enterprise_zone__api_v1_enterprises_featured_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total"
+          ],
+          "inner_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total",
+            "items[5]"
+          ],
+          "total": 7
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/industry-tags",
+        "path": "evidence/network/bodies/n4_enterprise_zone__api_v1_enterprises_industry_tags.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "items"
+          ],
+          "inner_keys": [
+            "items",
+            "items[12]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n4_enterprise_zone__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/hot-skills?pageSize=6",
+        "path": "evidence/network/bodies/n4_enterprise_zone__api_v1_enterprises_hot_skills_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total"
+          ],
+          "inner_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total",
+            "items[6]"
+          ],
+          "total": 89002
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises?sort=downloads&page=1&pageSize=18",
+        "path": "evidence/network/bodies/n4_enterprise_zone__api_v1_enterprises_sort_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total"
+          ],
+          "inner_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total",
+            "items[18]"
+          ],
+          "total": 2205
+        }
+      }
+    ],
+    "console_errors": 1,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n5_enterprise_detail",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_3a0e961003db0b75b12f55db62253d1440c6c98787195246a6d32dfb2efb0a49",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 6963,
+    "final_url": "https://www.skillhub.cn/enterprise/org-2orcbd4z",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 3620,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 78,
+        "error": null
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 3121,
+        "error": null
+      }
+    ],
+    "screenshot": {
+      "path": "evidence/screenshots/n5_enterprise_detail.png",
+      "bytes": 99525,
+      "sha256": "15510807354f97b8777e10d013965e1cb37780cd3e7ccae72627b7345f5cd728"
+    },
+    "dom": {
+      "path": "evidence/network/dom/n5_enterprise_detail.html",
+      "bytes": 81046,
+      "sha256": "61da1cc440e6db9b6d258b17ba03b81841f2a31b4f9026f9c694ee7975b8ad76"
+    },
+    "title": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-2orcbd4z",
+        "resource_type": "fetch",
+        "transaction_id": "request-14",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-2orcbd4z/publisher-profiles",
+        "resource_type": "fetch",
+        "transaction_id": "request-15",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-2orcbd4z/skills?sort=downloads&page=1&pageSize=12",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-18",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-19",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-20",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n5_enterprise_detail__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n5_enterprise_detail__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236303
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n5_enterprise_detail__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-2orcbd4z",
+        "path": "evidence/network/bodies/n5_enterprise_detail__api_v1_enterprises_org_2orcbd4z.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "inner_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-2orcbd4z/skills?sort=downloads&page=1&pageSize=12",
+        "path": "evidence/network/bodies/n5_enterprise_detail__api_v1_enterprises_org_2orcbd4z_skills_sort_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total"
+          ],
+          "inner_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total",
+            "items[12]"
+          ],
+          "total": 843
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-2orcbd4z/publisher-profiles",
+        "path": "evidence/network/bodies/n5_enterprise_detail__api_v1_enterprises_org_2orcbd4z_publisher_profiles.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "items",
+            "total"
+          ],
+          "inner_keys": [
+            "items",
+            "total",
+            "items[1]"
+          ],
+          "total": 1
+        }
+      }
+    ],
+    "console_errors": 1,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n6_skillpay",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_c833c156c64d84260523fe9a56e8dbf438e86c803ea3e95925f12eb19f291ab3",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 10680,
+    "final_url": "https://www.skillhub.cn/skillpay",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 7340,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 84,
+        "error": null
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 3113,
+        "error": null
+      }
+    ],
+    "screenshot": {
+      "path": "evidence/screenshots/n6_skillpay.png",
+      "bytes": 89317,
+      "sha256": "93cc5daeae4e5cd82d83daef03dde65010b116d00ccdf7e572fb8e7597ebdc46"
+    },
+    "dom": {
+      "path": "evidence/network/dom/n6_skillpay.html",
+      "bytes": 143795,
+      "sha256": "3334db8ce3e570668aa672e2bdc041ab42c4709d24c56cb3f44dd8eee0b9119d"
+    },
+    "title": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-15",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n6_skillpay__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n6_skillpay__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236303
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n6_skillpay__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 1,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n7_soul",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_93c438d14619529989dcf42f1b17c4d86abb4b13a94b347354fadddd4b959cd0",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 9230,
+    "final_url": "https://www.skillhub.cn/soul",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 5845,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 55,
+        "error": null
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 3178,
+        "error": null
+      }
+    ],
+    "screenshot": {
+      "path": "evidence/screenshots/n7_soul.png",
+      "bytes": 275330,
+      "sha256": "357748887254713d4551728d00700037fa3ec76cf7683853c4191f387dbb635a"
+    },
+    "dom": {
+      "path": "evidence/network/dom/n7_soul.html",
+      "bytes": 101789,
+      "sha256": "bdfdd223eca2119bf7edb4c5ef7c76a9ed1e32537d699e9066abd5f073a2cadf"
+    },
+    "title": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-15",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n7_soul__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n7_soul__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236303
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n7_soul__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 1,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n7b_soul_test",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_adce31d06cb7a8e8b90e34eaa383fd632212102ba57c4390f80021ece0b7cfc7",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 23581,
+    "final_url": "https://www.skillhub.cn/hermes/soul-test",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 20335,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 57,
+        "error": null
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 3029,
+        "error": null
+      }
+    ],
+    "dom": {
+      "path": "evidence/network/dom/n7b_soul_test.html",
+      "bytes": 43411,
+      "sha256": "0237abcecaa747aebb0f72f3a4a82af97b88e6e32fe5aeaeb5f53779639ca512"
+    },
+    "title": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/activity/20260415/combinations?page=1&pageSize=1",
+        "resource_type": "fetch",
+        "transaction_id": "request-15",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-18",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-19",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/wechat/qrcode",
+        "resource_type": "fetch",
+        "transaction_id": "request-26",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://open.weixin.qq.com/connect/qrconnect?appid=wx15f09c62e99e2b64&scope=snsapi_login&redirect_uri=https://api.skillhub.cn/api/v1/auth/wechat/login/callback&state=<redacted>&login_type=jssdk&self_redirect=false&styletype=&sizetype=&bgcolor=&rst=&ts=<redacted>&style=black&href=https://cloudcache.tencentcs.com/qcloud/tea/app/skillhub/assets/wechat-qrcode.jlriwuj6.css",
+        "resource_type": "document",
+        "transaction_id": "request-30",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n7b_soul_test__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n7b_soul_test__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236290
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n7b_soul_test__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/activity/20260415/combinations?page=1&pageSize=1",
+        "path": "evidence/network/bodies/n7b_soul_test__api_v1_activity_20260415_combinations_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/wechat/qrcode",
+        "path": "evidence/network/bodies/n7b_soul_test__api_v1_auth_wechat_qrcode.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "authUrl",
+            "state"
+          ],
+          "inner_keys": [
+            "authUrl",
+            "state"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 10,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n7c_soul_install",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_a73ac998252c288ee9a911e4626c06882036ce4d16ebf6ae4c3aae77981ce956",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 6816,
+    "final_url": "https://www.skillhub.cn/hermes/soul",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 3613,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 50,
+        "error": null
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 3027,
+        "error": null
+      }
+    ],
+    "dom": {
+      "path": "evidence/network/dom/n7c_soul_install.html",
+      "bytes": 54856,
+      "sha256": "829b51b63312a61f388d86eab26e04bce1869b62276e00049203dfed76e8389f"
+    },
+    "title": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/activity/20260415/combinations?page=1&pageSize=1",
+        "resource_type": "fetch",
+        "transaction_id": "request-14",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-18",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n7c_soul_install__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n7c_soul_install__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236290
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/activity/20260415/combinations?page=1&pageSize=1",
+        "path": "evidence/network/bodies/n7c_soul_install__api_v1_activity_20260415_combinations_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n7c_soul_install__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 2,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n8_contest",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_39ba8f6063d70a70ca358c7ccad8fe624bde660dad7bd61eb2acca10530b45c1",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 7121,
+    "final_url": "https://www.skillhub.cn/contest",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 3694,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 56,
+        "error": null
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 3205,
+        "error": null
+      }
+    ],
+    "screenshot": {
+      "path": "evidence/screenshots/n8_contest.png",
+      "bytes": 446469,
+      "sha256": "ca327019e1d0577a735708d065fd8b2853524a379662c310307d247cdd9d3d68"
+    },
+    "dom": {
+      "path": "evidence/network/dom/n8_contest.html",
+      "bytes": 136775,
+      "sha256": "fc6107c362e8afc3d9442d0f9e54ea5bf3548dfdfa69954bf71dcb0dc8e7649a"
+    },
+    "title": "SkillHub 线上挑战赛",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/contest/info",
+        "resource_type": "fetch",
+        "transaction_id": "request-14",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-18",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/contest/school/heat?limit=1",
+        "resource_type": "fetch",
+        "transaction_id": "request-25",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/contest/skills?sort=trasce&page=1&pageSize=9",
+        "resource_type": "fetch",
+        "transaction_id": "request-26",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/v1/contest/info",
+        "path": "evidence/network/bodies/n8_contest__api_v1_contest_info.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "awards",
+            "contestId",
+            "endDate",
+            "name",
+            "nextSeasonStart",
+            "resultDate",
+            "seasonNumber",
+            "sponsors",
+            "startDate",
+            "stats",
+            "status",
+            "submissionEndDate"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n8_contest__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n8_contest__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236303
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/contest/school/heat?limit=1",
+        "path": "evidence/network/bodies/n8_contest__api_v1_contest_school_heat_limit.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "items",
+            "total",
+            "items[1]"
+          ],
+          "total": 495
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/contest/skills?sort=trasce&page=1&pageSize=9",
+        "path": "evidence/network/bodies/n8_contest__api_v1_contest_skills_sort_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total",
+            "items[9]"
+          ],
+          "total": 1432
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n8_contest__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 1,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n9_contest_skills",
+    "archived": false,
+    "envelope_error": null,
+    "evidence_id": "ev_51c505c7222cd508302ed6837562c18e446e42a637d898803175869519fce97f",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 6887,
+    "final_url": "https://www.skillhub.cn/contest/skills",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "events"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 3656,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 46,
+        "error": null
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "completed",
+        "elapsed_ms": 3035,
+        "error": null
+      }
+    ],
+    "dom": {
+      "path": "evidence/network/dom/n9_contest_skills.html",
+      "bytes": 70191,
+      "sha256": "0024ec90ff76a64b7ea258d0a4caec7fdb616984687eb7eb24a78621295bae2f"
+    },
+    "title": "参赛 AI Skills - SkillHub 线上挑战赛",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/contest/info",
+        "resource_type": "fetch",
+        "transaction_id": "request-14",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-18",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/contest/skills?sort=trasce&page=1&pageSize=5",
+        "resource_type": "fetch",
+        "transaction_id": "request-25",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/v1/contest/info",
+        "path": "evidence/network/bodies/n9_contest_skills__api_v1_contest_info.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "awards",
+            "contestId",
+            "endDate",
+            "name",
+            "nextSeasonStart",
+            "resultDate",
+            "seasonNumber",
+            "sponsors",
+            "startDate",
+            "stats",
+            "status",
+            "submissionEndDate"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n9_contest_skills__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/contest/skills?sort=trasce&page=1&pageSize=5",
+        "path": "evidence/network/bodies/n9_contest_skills__api_v1_contest_skills_sort_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total",
+            "items[5]"
+          ],
+          "total": 1432
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n9_contest_skills__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 1,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n0_smoke_attempt1_strictmode",
+    "archived": true,
+    "envelope_error": null,
+    "evidence_id": "ev_acbc0a471b5f6ce9a57a9629e95c29bc054f40e7d89ffeedafbefd2dcfabc954",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 18941,
+    "final_url": "https://www.skillhub.cn/",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "accessibility",
+        "action",
+        "dom",
+        "events",
+        "url"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 18689,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "failed",
+        "elapsed_ms": 112,
+        "error": "locator.waitFor: Error: strict mode violation: locator('#app main, #app [class*=hero], #app a') resolved to 48 elements:\n    1) <a href=\"/\" aria-label=\"SkillHub 首页\" class=\"group flex items-center gap-2\">…</a> aka getByRole('banner').getByRole('link', { name: 'SkillHub 首页' })\n    2) <a class=\"nav-link\" dt-eid=\"nav-primary-link\" href=\"/skills?sortBy=score\" dt-remark=\"target=/skills?sortBy=score&from"
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "cancelled",
+        "elapsed_ms": 0,
+        "error": "not executed after an earlier action failure"
+      }
+    ],
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=8&sortBy=stars&order=desc",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/showcase/trending",
+        "resource_type": "fetch",
+        "transaction_id": "request-18",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/featured?pageSize=6",
+        "resource_type": "fetch",
+        "transaction_id": "request-19",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-r64ixwde",
+        "resource_type": "fetch",
+        "transaction_id": "request-20",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-1p7vfy73",
+        "resource_type": "fetch",
+        "transaction_id": "request-21",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-yvge8exz",
+        "resource_type": "fetch",
+        "transaction_id": "request-22",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-qm8l8iwu",
+        "resource_type": "fetch",
+        "transaction_id": "request-23",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=3&sortBy=downloads&order=desc",
+        "resource_type": "fetch",
+        "transaction_id": "request-24",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=1&source=community",
+        "resource_type": "fetch",
+        "transaction_id": "request-25",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=1&source=enterprise",
+        "resource_type": "fetch",
+        "transaction_id": "request-26",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/enterprises?page=1&pageSize=1",
+        "resource_type": "fetch",
+        "transaction_id": "request-27",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/plugins?page=1&page_size=12&sort=stars&scope=verified",
+        "resource_type": "fetch",
+        "transaction_id": "request-28",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-30",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-31",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-32",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=3&sortBy=downloads&order=desc",
+        "path": "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_skills_page_pageSize_sortBy_order.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[3]"
+          ],
+          "total": 236251
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=1&source=community",
+        "path": "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_skills_page_pageSize_source.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[1]"
+          ],
+          "total": 172873
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=1&source=enterprise",
+        "path": "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_skills_page_pageSize_source.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[1]"
+          ],
+          "total": 90098
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=8&sortBy=stars&order=desc",
+        "path": "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_skills_page_pageSize_sortBy_order.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[8]"
+          ],
+          "total": 236251
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/plugins?page=1&page_size=12&sort=stars&scope=verified",
+        "path": "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_v1_plugins_page_page_size_sort_scope.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total"
+          ],
+          "inner_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total",
+            "items[12]"
+          ],
+          "total": 24768
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/featured?pageSize=6",
+        "path": "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_v1_enterprises_featured_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total"
+          ],
+          "inner_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total",
+            "items[6]"
+          ],
+          "total": 7
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236251
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-r64ixwde",
+        "path": "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_v1_enterprises_org_r64ixwde.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "inner_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises?page=1&pageSize=1",
+        "path": "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_v1_enterprises_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total"
+          ],
+          "inner_keys": [
+            "items",
+            "page",
+            "pageSize",
+            "total",
+            "items[1]"
+          ],
+          "total": 2205
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-1p7vfy73",
+        "path": "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_v1_enterprises_org_1p7vfy73.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "inner_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-qm8l8iwu",
+        "path": "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_v1_enterprises_org_qm8l8iwu.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "inner_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/enterprises/org-yvge8exz",
+        "path": "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_v1_enterprises_org_yvge8exz.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "inner_keys": [
+            "description",
+            "enterpriseFullName",
+            "enterpriseShortName",
+            "followed",
+            "followersCount",
+            "industryTags",
+            "isFeatured",
+            "logoUrl",
+            "name",
+            "orgId",
+            "publishedSkillCount",
+            "totalDownloads",
+            "totalStars"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 5,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n12b_skills_category_click_timeout",
+    "archived": true,
+    "envelope_error": null,
+    "evidence_id": "ev_5da0491f837b32cd689c0383533358d0699375ed78a0d2c0b85d9f8ab07391f5",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 14029,
+    "final_url": "https://www.skillhub.cn/skills?sortBy=score",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "accessibility",
+        "action",
+        "dom",
+        "events",
+        "url"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 3784,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "completed",
+        "elapsed_ms": 24,
+        "error": null
+      },
+      {
+        "step_id": "open_category",
+        "action": "click",
+        "status": "failed",
+        "elapsed_ms": 10019,
+        "error": "locator.click: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('[aria-label=\\'场景分类\\']')\n    - locator resolved to <button dir=\"ltr\" data-size=\"\" type=\"button\" role=\"combobox\" aria-label=\"场景分类\" data-state=\"closed\" aria-expanded=\"false\" aria-autocomplete=\"none\" aria-controls=\"radix-_r_6_\" class=\"group flex cursor-pointer items-center justify-between gap-2 whitespace-nowrap border outline"
+      },
+      {
+        "step_id": "wait_options",
+        "action": "wait_for_timeout",
+        "status": "cancelled",
+        "elapsed_ms": 0,
+        "error": "not executed after an earlier action failure"
+      }
+    ],
+    "dom": {
+      "path": "evidence/network/dom/n12b_skills_category_click_timeout.html",
+      "bytes": 147218,
+      "sha256": "d24e33d70ee33f313621e09b9a221080604ffc9ee056604b9798331dd531eca9"
+    },
+    "title": "全部 AI Skills - SkillHub",
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24&sortBy=score&order=desc",
+        "resource_type": "fetch",
+        "transaction_id": "request-14",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-18",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n12b_skills_category_click_timeout__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n12b_skills_category_click_timeout__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236290
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24&sortBy=score&order=desc",
+        "path": "evidence/network/bodies/n12b_skills_category_click_timeout__api_skills_page_pageSize_sortBy_order.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236290
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n12b_skills_category_click_timeout__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 1,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n14_static_pages_attempt1_invalid_goto",
+    "archived": true,
+    "envelope_error": {}
+  },
+  {
+    "scenario_id": "n14_static_pages_attempt2_dupe_stepid",
+    "archived": true,
+    "envelope_error": {}
+  },
+  {
+    "scenario_id": "n7_soul_attempt1_strictmode",
+    "archived": true,
+    "envelope_error": null,
+    "evidence_id": "ev_36ebc5dc0739de0b77ae0868c1fccb490b0ba2d875525147c99ca8e916f7a049",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 5607,
+    "final_url": "https://www.skillhub.cn/soul",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "accessibility",
+        "action",
+        "dom",
+        "events",
+        "url"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 5428,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "failed",
+        "elapsed_ms": 55,
+        "error": "locator.waitFor: Error: strict mode violation: locator('#app main') resolved to 2 elements:\n    1) <main class=\"flex-1 flex flex-col\">…</main> aka getByRole('main').filter({ hasText: 'SOUL广场给你的 Agent' })\n    2) <main class=\"mx-auto max-w-[1280px]\">…</main> aka getByText('拿不准谁最合拍？先做个小测试摸摸气场。已经一眼心动的话，点开卡片详情，就能看到人设解读和安装说明。YYDS神人YYDS・神人SOUL')\n\nCall log:\n  - waiting for locator('#app main') to be visib"
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "cancelled",
+        "elapsed_ms": 0,
+        "error": "not executed after an earlier action failure"
+      }
+    ],
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-15",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": 200
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "path": "evidence/network/bodies/n7_soul_attempt1_strictmode__api_v1_categories.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "count",
+            "items"
+          ],
+          "inner_keys": [
+            "count",
+            "items",
+            "items[13]"
+          ],
+          "total": null
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "path": "evidence/network/bodies/n7_soul_attempt1_strictmode__api_skills_page_pageSize.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "code",
+            "data",
+            "message"
+          ],
+          "inner_keys": [
+            "skills",
+            "total",
+            "skills[24]"
+          ],
+          "total": 236261
+        }
+      },
+      {
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "path": "evidence/network/bodies/n7_soul_attempt1_strictmode__api_v1_auth_me.json",
+        "summary": {
+          "kind": "object",
+          "top_keys": [
+            "error"
+          ],
+          "inner_keys": [
+            "error"
+          ],
+          "total": null
+        }
+      }
+    ],
+    "console_errors": 1,
+    "page_errors": []
+  },
+  {
+    "scenario_id": "n8_contest_attempt1_strictmode",
+    "archived": true,
+    "envelope_error": null,
+    "evidence_id": "ev_4eaaf6de71f86adf37c3022c22c4144f7c1b17fe1bca2920bdb08f3048f99f77",
+    "provider_version": "1",
+    "browser": {
+      "mode": "launch",
+      "process_ownership": "provider-owned",
+      "cleanup": "terminated-owned-process",
+      "product": "Chromium",
+      "version": "146.0.7680.31"
+    },
+    "duration_ms": 4031,
+    "final_url": "https://www.skillhub.cn/contest",
+    "completeness": {
+      "status": "incomplete",
+      "equality_eligible": false,
+      "missing_sections": [
+        "accessibility",
+        "action",
+        "dom",
+        "events",
+        "url"
+      ],
+      "truncated_sections": []
+    },
+    "steps": [
+      {
+        "step_id": "scenario_start",
+        "action": "goto_start",
+        "status": "completed",
+        "elapsed_ms": 3842,
+        "error": null
+      },
+      {
+        "step_id": "waitApp",
+        "action": "wait_for",
+        "status": "failed",
+        "elapsed_ms": 51,
+        "error": "locator.waitFor: Error: strict mode violation: locator('#app main') resolved to 2 elements:\n    1) <main class=\"flex-1 flex flex-col\">…</main> aka getByRole('main').first()\n    2) <main aria-busy=\"true\" aria-label=\"加载中\" class=\"relative isolate flex min-h-[calc(100vh-61px)] flex-col items-center justify-center gap-4 overflow-hidden pt-[61px]\">…</main> aka getByRole('main', { name: '加载中' })\n\nCall lo"
+      },
+      {
+        "step_id": "settle",
+        "action": "wait_for_timeout",
+        "status": "cancelled",
+        "elapsed_ms": 0,
+        "error": "not executed after an earlier action failure"
+      }
+    ],
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/contest/info",
+        "resource_type": "fetch",
+        "transaction_id": "request-14",
+        "status": null
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/auth/me",
+        "resource_type": "fetch",
+        "transaction_id": "request-16",
+        "status": null
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/v1/categories",
+        "resource_type": "fetch",
+        "transaction_id": "request-17",
+        "status": null
+      },
+      {
+        "method": "GET",
+        "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24",
+        "resource_type": "fetch",
+        "transaction_id": "request-18",
+        "status": null
+      }
+    ],
+    "bodies": [],
+    "console_errors": 0,
+    "page_errors": []
+  }
+]

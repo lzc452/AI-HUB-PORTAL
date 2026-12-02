@@ -1,0 +1,2158 @@
+[
+  {
+    "name": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "role": "RootWebArea"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "banner"
+  },
+  {
+    "name": "",
+    "role": "main"
+  },
+  {
+    "name": "",
+    "role": "contentinfo"
+  },
+  {
+    "name": "Notifications alt+T",
+    "role": "region"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Plugin 广场",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "精选优质的 DeepSeek Harness Plugins",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "共 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "2.5 万",
+    "role": "StaticText"
+  },
+  {
+    "name": " 个 Plugins",
+    "role": "StaticText"
+  },
+  {
+    "name": "在 DeepSeek Harness 中使用 SkillHub",
+    "role": "region"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "快捷入口",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "服务协议",
+    "role": "link"
+  },
+  {
+    "name": "隐私协议",
+    "role": "link"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "友情链接",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ClawHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方公众号关注二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方交流群入群二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "button"
+  },
+  {
+    "name": "登录",
+    "role": "button"
+  },
+  {
+    "name": "Plugin 广场",
+    "role": "StaticText"
+  },
+  {
+    "name": "精选优质的 DeepSeek Harness Plugins",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "共 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2.5 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " 个 Plugins",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "在 DeepSeek Harness 中使用 SkillHub",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "复制安装提示词",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "LabelText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "搜索 Plugin",
+    "role": "textbox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "列表",
+    "role": "button"
+  },
+  {
+    "name": "卡片",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "StaticText"
+  },
+  {
+    "name": "快捷入口",
+    "role": "StaticText"
+  },
+  {
+    "name": "服务协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "隐私协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": "友情链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "ClawHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "StaticText"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。",
+    "role": "StaticText"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "StaticText"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开发，共建 AI 技能生态。",
+    "role": "StaticText"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。",
+    "role": "StaticText"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "link"
+  },
+  {
+    "name": "，我们将在收到通知后及时核实并予以下架处理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "StaticText"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "StaticText"
+  },
+  {
+    "name": "打开导航菜单",
+    "role": "button"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "登录",
+    "role": "StaticText"
+  },
+  {
+    "name": "Plugin 广场",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "在 DeepSeek Harness 中使用 SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "安装后即可使用插件广场和技能广场，入口位于「设置」上方。",
+    "role": "StaticText"
+  },
+  {
+    "name": "复制安装提示词",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "分类",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Plugin 分类",
+    "role": "combobox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "排序方式：Stars",
+    "role": "button"
+  },
+  {
+    "name": "列表",
+    "role": "StaticText"
+  },
+  {
+    "name": "卡片",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "破能力边界、持续进化。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "快捷入口",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "服务协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "隐私协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "友情链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ClawHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产品",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "更新与官方活动资讯。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开发，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "共建 AI 技能生态。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用户自主发布，使用前请注意识别相关风险，内容版权归原作者",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "所有。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "StaticText"
+  },
+  {
+    "name": "，我们将在收到通知后及时核实并予",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "以下架处理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "登录",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "在 DeepSeek Harness 中使用 SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "安装后即可使用插件广场和技能广场，入口位于「设",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "置」上方。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "复制安装提示词",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "分类",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "MenuListPopup"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Stars 排序",
+    "role": "StaticText"
+  },
+  {
+    "name": "列表",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "卡片",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "dsh-our-free-model 图标 ebony-vinyl/dsh-our-free-model 模型推理 可安装 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "nuwa-skill 图标 alchaincyf/nuwa-skill 趣味换装 可安装 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "huashu-design 图标 alchaincyf/huashu-design 工作流 可安装 Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "dsh-market 图标 dsh-market/dsh-market 客户端 可安装 The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "dsh-purge 图标 kingcharleslzy-ai/dsh-purge 客户端 可安装 dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "dsh-TUI 图标 ccch1mneyyy/dsh-tui 客户端 可安装 DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "dsh-wallpaper-engine 图标 elysia395/dsh-wallpaper-engine 客户端 可安装 把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应 / 鼠标交互），失败自动降级内嵌 MP4 与场景静态帧；Web 壁纸严格沙箱 + WE API；iOS 风格液态玻璃 UI 高度自定义，遮挡暂停省电、ffmpeg 帧率上限转码、系统音频频谱与 Now Playing、自定义上传与自动轮播；设置存宿主端，对 agent 零 token 开销。Windows / macOS / Linux 三平台原生（同一个包、同一条命令）。",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "dsh-purge 图标 yujunzhixue/dsh-purge 模型推理 可安装 DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "DeepSeek-Balance-Whale-Widget 图标 meteornox/deepseek-balance-whale-widget 客户端 可安装 DeepSeek Harness（DSH）一只住在 DSH 界面右下角的小鲸鱼娘，帮你盯着DeepSeek账户余额。QQ弹弹，支持拖拽吸附、左吸附翻转、数字滚动动画，随界面自动启用，建议直接喊来你的dsh安装",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "dsh-routing-suite 图标 yjh051108/dsh-routing-suite 模型推理 可安装 dsh-routing-suite — injector + router-standard kit: install the runtime injector first, then the task-aware reasoning-mode router preset (measured P1-P23).",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "answer-me-with-html 图标 qingyuna/answer-me-with-html 工作流 可安装 Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "dsh-ops 图标 t-auto/dsh-ops 模型推理 可安装 A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "dsh-purge 图标 mmparko/dsh-purge 安全管理 可安装 DeepSeek Harness 破甲 (mirror of YuJunZhiXue/dsh-purge) — 上游即将删库，此为本仓库全量镜像：含全部分支/73 个 tag/完整提交历史。原作者署名与二开要求见 README 署名章节。",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "DSH-better-sidebar 图标 omdsh-dev/dsh-better-sidebar 客户端 可安装 开放的侧边栏底座，支持三方拓展注册新侧边栏页面。内置文件渲染编辑/终端/侧边对话/Git/子代理页面 ｜ Open sidebar foundation, supports third-party extensions to register new sidebar pages. Built-in file rendering/editing, terminal, side chat, Git, and sub-agent pages.",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "modlens 图标 liustack/modlens 模型推理 可安装 The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image, get structured JSON evidence (OCR, layout, semantics). | 全网最强 DeepSeek Harness 外挂视觉插件，为 DeepSeek、GLM 等纯文本模型外挂视觉能力，粘贴图片即得结构化 JSON 证据（OCR、版面、语义）。",
+    "role": "link"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部分类",
+    "role": "option"
+  },
+  {
+    "name": "趣味换装",
+    "role": "option"
+  },
+  {
+    "name": "联网工具",
+    "role": "option"
+  },
+  {
+    "name": "记忆",
+    "role": "option"
+  },
+  {
+    "name": "工作流",
+    "role": "option"
+  },
+  {
+    "name": "模型推理",
+    "role": "option"
+  },
+  {
+    "name": "客户端",
+    "role": "option"
+  },
+  {
+    "name": "安全管理",
+    "role": "option"
+  },
+  {
+    "name": "Stars 排序",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "dsh-our-free-model 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ebony-vinyl/dsh-our-free-model",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "模型推理",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "nuwa-skill 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "alchaincyf/nuwa-skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "趣味换装",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "huashu-design 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "alchaincyf/huashu-design",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "工作流",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "dsh-market 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "dsh-market/dsh-market",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "客户端",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "dsh-purge 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "kingcharleslzy-ai/dsh-purge",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "客户端",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "dsh-TUI 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ccch1mneyyy/dsh-tui",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "客户端",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "dsh-wallpaper-engine 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "elysia395/dsh-wallpaper-engine",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "客户端",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "dsh-purge 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "yujunzhixue/dsh-purge",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "模型推理",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "DeepSeek-Balance-Whale-Widget 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "meteornox/deepseek-balance-whale-widget",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "客户端",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "dsh-routing-suite 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "yjh051108/dsh-routing-suite",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "模型推理",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "answer-me-with-html 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "qingyuna/answer-me-with-html",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "工作流",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "dsh-ops 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "t-auto/dsh-ops",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "模型推理",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "dsh-purge 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "mmparko/dsh-purge",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "安全管理",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "DSH-better-sidebar 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "omdsh-dev/dsh-better-sidebar",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "客户端",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "modlens 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "liustack/modlens",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "模型推理",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "ebony-vinyl/dsh-our-free-model",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "模型推理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+    "role": "StaticText"
+  },
+  {
+    "name": "alchaincyf/nuwa-skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "趣味换装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
+    "role": "StaticText"
+  },
+  {
+    "name": "alchaincyf/huashu-design",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "工作流",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
+    "role": "StaticText"
+  },
+  {
+    "name": "dsh-market/dsh-market",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "客户端",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场",
+    "role": "StaticText"
+  },
+  {
+    "name": "kingcharleslzy-ai/dsh-purge",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "客户端",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
+    "role": "StaticText"
+  },
+  {
+    "name": "ccch1mneyyy/dsh-tui",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "客户端",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "elysia395/dsh-wallpaper-engine",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "客户端",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应 / 鼠标交互），失败自动降级内嵌 MP4 与场景静态帧；Web 壁纸严格沙箱 + WE API；iOS 风格液态玻璃 UI 高度自定义，遮挡暂停省电、ffmpeg 帧率上限转码、系统音频频谱与 Now Playing、自定义上传与自动轮播；设置存宿主端，对 agent 零 token 开销。Windows / macOS / Linux 三平台原生（同一个包、同一条命令）。",
+    "role": "StaticText"
+  },
+  {
+    "name": "yujunzhixue/dsh-purge",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "模型推理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分",
+    "role": "StaticText"
+  },
+  {
+    "name": "meteornox/deepseek-balance-whale-widget",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "meteornox/deepseek-balance-whal",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "客户端",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "DeepSeek Harness（DSH）一只住在 DSH 界面右下角的小鲸鱼娘，帮你盯着DeepSeek账户余额。QQ弹弹，支持拖拽吸附、左吸附翻转、数字滚动动画，随界面自动启用，建议直接喊来你的dsh安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "yjh051108/dsh-routing-suite",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "模型推理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "dsh-routing-suite — injector + router-standard kit: install the runtime injector first, then the task-aware reasoning-mode router preset (measured P1-P23).",
+    "role": "StaticText"
+  },
+  {
+    "name": "qingyuna/answer-me-with-html",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "工作流",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。",
+    "role": "StaticText"
+  },
+  {
+    "name": "t-auto/dsh-ops",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "模型推理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时",
+    "role": "StaticText"
+  },
+  {
+    "name": "mmparko/dsh-purge",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "安全管理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "DeepSeek Harness 破甲 (mirror of YuJunZhiXue/dsh-purge) — 上游即将删库，此为本仓库全量镜像：含全部分支/73 个 tag/完整提交历史。原作者署名与二开要求见 README 署名章节。",
+    "role": "StaticText"
+  },
+  {
+    "name": "omdsh-dev/dsh-better-sidebar",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "客户端",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "开放的侧边栏底座，支持三方拓展注册新侧边栏页面。内置文件渲染编辑/终端/侧边对话/Git/子代理页面 ｜ Open sidebar foundation, supports third-party extensions to register new sidebar pages. Built-in file rendering/editing, terminal, side chat, Git, and sub-agent pages.",
+    "role": "StaticText"
+  },
+  {
+    "name": "liustack/modlens",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "模型推理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image, get structured JSON evidence (OCR, layout, semantics). | 全网最强 DeepSeek Harness 外挂视觉插件，为 DeepSeek、GLM 等纯文本模型外挂视觉能力，粘贴图片即得结构化 JSON 证据（OCR、版面、语义）。",
+    "role": "StaticText"
+  },
+  {
+    "name": "在 dsh 里装上这个插件即可，无需登录、注册",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "在 dsh 里装上这个插件即可，无需登录、注",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "或填 API Key，就能使用包括 DeepSeek V4.1 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Flash、Kimi K3 在内的前沿模型——完全免",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "费，不限量。 All you do is install this plugin ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "in dsh: no login, no sign-up, no API key — the ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "frontier models are just there, DeepSeek V4.1 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Flash and Kimi K3 among them. Completely ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "free, with no usage cap.",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "你想蒸馏的下一个员工，何必是同事。蒸馏任",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "你想蒸馏的下一个员工，何必是同事。蒸馏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "何人的思维方式——心智模型、决策启发式、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "表达DNA。Distill how anyone thinks.",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Huashu Design 3.4 · 在 agent 里打一句话，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Huashu Design 3.4 · 在 agent 里打一句话",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "拿回能交付的设计：网页 / App 原型 / App ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "画 / 信息图 · 六个候选挑三个方向 · 92 种带样",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "张的风格库 · 该是图的地方放真图 · HTML-",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "native design skill for Claude Code, Codex, ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Cursor & any agent",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "The plugin market inside DeepSeek Harness ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "The plugin market inside DeepSeek Harne",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "— browse, search, one-click install · DSH 可",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "视化插件市场",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "dsh-purge Community · DeepSeek Harness ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "dsh-purge Community · DeepSeek Harnes",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "社区维护版：宿主兼容、状态诊断、提示词管",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "理、更新与本机备份回滚。基于小杨 / ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "YuJunZhiXue 的 dsh-purge。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "DSH's officially top-recommended TUI plugin ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "DSH's officially top-recommended TUI plugi",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "— high performance, low overhead, cute ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "pixel whale, smooth mouse interaction. One-",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "command install via npm. / DSH 官方首推的 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "TUI 插件，高性能低占用，可爱像素鲸鱼，流",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "畅鼠标交互，npm 一键安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "把本机 Wallpaper Engine 的壁纸搬进 DSH 网",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "把本机 Wallpaper Engine 的壁纸搬进 DSH ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "页界面：场景壁纸由内置 MIT 开源引擎 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "WebWallGL 实时 WebGL 渲染（粒子 / puppet ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "骨骼 / SceneScript / 音频反应 / 鼠标交互），",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "失败自动降级内嵌 MP4 与场景静态帧；Web ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "壁纸严格沙箱 + WE API；iOS 风格液态玻璃 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "UI 高度自定义，遮挡暂停省电、ffmpeg 帧率",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "上限转码、系统音频频谱与 Now Playing、自",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "定义上传与自动轮播；设置存宿主端，对 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "agent 零 token 开销。Windows / macOS / ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Linux 三平台原生（同一个包、同一条命",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "令）。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "DeepSeek Harness 破甲：让所有模型都能破",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "DeepSeek Harness 破甲：让所有模型都能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "甲，不同模型可换不同提示词；默认提示词面",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "向国模「小码酱」。Jailbreak for every model ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "— swap prompts per model. 求 Star 收藏 ⭐ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "如要二开，请查看署名要求部分",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "DeepSeek Harness（DSH）一只住在 DSH ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "界面右下角的小鲸鱼娘，帮你盯着DeepSeek",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "账户余额。QQ弹弹，支持拖拽吸附、左吸附",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "翻转、数字滚动动画，随界面自动启用，建议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "直接喊来你的dsh安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "dsh-routing-suite — injector + router-standard ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "dsh-routing-suite — injector + router-standa",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "kit: install the runtime injector first, then the ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "task-aware reasoning-mode router preset ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "(measured P1-P23).",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Answer me with HTML — an agent skill that ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Answer me with HTML — an agent skill tha",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "answers hard questions with a one-page ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "HTML you can actually read. 让 AI Agent 用一",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "页 HTML 回答复杂问题。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "A toolkit for low-level operations in DSH, ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "designed to reduce token usage and task ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "execution time / DSH 底层操作工具插件，旨",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "在减少 Token 消耗与任务耗时",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "DeepSeek Harness 破甲 (mirror of ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "YuJunZhiXue/dsh-purge) — 上游即将删库，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "此为本仓库全量镜像：含全部分支/73 个 tag/",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "完整提交历史。原作者署名与二开要求见 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "README 署名章节。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "开放的侧边栏底座，支持三方拓展注册新侧边",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "开放的侧边栏底座，支持三方拓展注册新侧",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "栏页面。内置文件渲染编辑/终端/侧边对",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "话/Git/子代理页面 ｜ Open sidebar ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "foundation, supports third-party extensions to ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "register new sidebar pages. Built-in file ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "rendering/editing, terminal, side chat, Git, and ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "sub-agent pages.",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "The first vision plugin for DeepSeek Harness, ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "The first vision plugin for DeepSeek Harnes",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "and the vision bridge for every text-only ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "coding agent. Paste an image, get structured ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "JSON evidence (OCR, layout, semantics). | ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全网最强 DeepSeek Harness 外挂视觉插件，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "为 DeepSeek、GLM 等纯文本模型外挂视觉",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "能力，粘贴图片即得结构化 JSON 证据",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "（OCR、版面、语义）。",
+    "role": "InlineTextBox"
+  }
+]

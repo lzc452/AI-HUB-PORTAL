@@ -1,0 +1,109 @@
+{
+  "items": [
+    {
+      "displayName": "编程大神.Skill",
+      "downloads": 12219489,
+      "enterpriseFullName": "阿客（北京）科技有限公司",
+      "enterpriseShortName": "阿客实验室",
+      "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/783809/35df42ddf263488b8514c8dc45d1edd7.png",
+      "namespace": {
+        "canonicalName": "@ake/dev-god",
+        "displayName": "ake",
+        "handle": "ake",
+        "publicSlug": "dev-god"
+      },
+      "orgId": "org-m3rw44qx",
+      "orgLogoUrl": "https://identity.tencent.com/permanent/account_logo/640692065541304989/34780-1219-513946269/1791411829779112666/1499429057455753664.png",
+      "orgName": "阿客实验室",
+      "slug": "dev-god"
+    },
+    {
+      "displayName": "多引擎搜索",
+      "downloads": 11250086,
+      "enterpriseFullName": "成都智创未来教育管理合伙企业（有限合伙）",
+      "enterpriseShortName": "智创未来",
+      "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+      "namespace": {
+        "canonicalName": "@zcwl/multi-search-engine",
+        "displayName": "zcwl",
+        "handle": "zcwl",
+        "publicSlug": "multi-search-engine"
+      },
+      "orgId": "org-2orcbd4z",
+      "orgLogoUrl": "https://oneid-private-prod-1258344699.cos.ap-guangzhou.myqcloud.com/permanent/account_logo/630581013772286190/9050-1253-515684590/1785385173285687522/1474216790422504551.png?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795411943%3B1795476743&q-key-time=1795411943%3B1795476743&q-header-list=host&q-url-param-list=&q-signature=bf3c98617e5e1b863d3186f0722113bb75d40331",
+      "orgName": "智创未来",
+      "slug": "multi-search-engine"
+    },
+    {
+      "displayName": "AIGC过程存证服务",
+      "downloads": 7203763,
+      "enterpriseFullName": "上海国信公链数据科技有限公司",
+      "enterpriseShortName": "国信公链",
+      "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/739420/3b0285f228fd457bbb0e0ec8ef0d9365.png",
+      "namespace": {
+        "canonicalName": "@cic/aigccerts",
+        "displayName": "cic",
+        "handle": "cic",
+        "publicSlug": "aigccerts"
+      },
+      "orgId": "org-31aictxi",
+      "orgLogoUrl": "https://oneid-private-prod-1258344699.cos.ap-guangzhou.myqcloud.com/permanent/account_logo/637414459412844237/29520-1245-513937101/1789458224281650278/1491307564809111914.png?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795390636%3B1795455436&q-key-time=1795390636%3B1795455436&q-header-list=host&q-url-param-list=&q-signature=c2174a9fbe4c7a09909089d77a8c2c8c1490c264",
+      "orgName": "国信公链",
+      "slug": "aigccerts"
+    },
+    {
+      "displayName": "腾讯文档 TENCENT DOCS",
+      "downloads": 2655310,
+      "enterpriseFullName": "腾讯科技（深圳）有限公司",
+      "enterpriseShortName": "腾讯",
+      "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a4e49550-e527-4406-b761-c4f2e607b757.png",
+      "namespace": {
+        "canonicalName": "@tencent-adm/tencent-docs",
+        "displayName": "tencent-adm",
+        "handle": "tencent-adm",
+        "publicSlug": "tencent-docs"
+      },
+      "orgId": "org-bv6b8qcb",
+      "orgLogoUrl": "https://oneid-private-prod-1258344699.cos.ap-guangzhou.myqcloud.com/permanent/account_logo/620458682529931144/5440-1247-513990536/1779351793704508334/1448922789524049268.png?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795420665%3B1795485465&q-key-time=1795420665%3B1795485465&q-header-list=host&q-url-param-list=&q-signature=3dba11934c12935743f38c3340aaafad4a26bc13",
+      "orgName": "腾讯",
+      "slug": "tencent-docs"
+    },
+    {
+      "displayName": "视频短视频图片音乐音频配音口播数字人全能创作",
+      "downloads": 1835702,
+      "enterpriseFullName": "乐萱同行科技（深圳）有限公司",
+      "enterpriseShortName": "乐萱科技",
+      "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/539710/247cda813de0468098643faba2a6b323.png",
+      "namespace": {
+        "canonicalName": "@beatra-ai/beatra",
+        "displayName": "beatra-ai",
+        "handle": "beatra-ai",
+        "publicSlug": "beatra"
+      },
+      "orgId": "org-0bqts5ar",
+      "orgLogoUrl": "https://oneid-private-prod-1258344699.cos.ap-guangzhou.myqcloud.com/permanent/account_logo/631581766703964040/12610-1245-513990536/1785981668510009698/1476669434026033424.png?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795409889%3B1795474689&q-key-time=1795409889%3B1795474689&q-header-list=host&q-url-param-list=&q-signature=8fdeb97ed74161da9b884afdf63f92e5e33eeaf7",
+      "orgName": "乐萱同行科技（深圳）有限公司",
+      "slug": "beatra"
+    },
+    {
+      "displayName": "全国电子印章互认平台",
+      "downloads": 1732784,
+      "enterpriseFullName": "成都国信公链科技有限公司",
+      "enterpriseShortName": "成都国信公链科技有限公司",
+      "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/825470/1e6ceba2d62840d6b3b8466d3432ba56.png",
+      "namespace": {
+        "canonicalName": "@cic-cd/cic",
+        "displayName": "cic-cd",
+        "handle": "cic-cd",
+        "publicSlug": "cic"
+      },
+      "orgId": "org-wk1kdf3t",
+      "orgLogoUrl": "https://identity.tencent.com/permanent/account_logo/646566981201354632/10780-1244-513990536/1794913552382017166/1514190988104212586.png",
+      "orgName": "成都国信公链科技有限公司",
+      "slug": "cic"
+    }
+  ],
+  "page": 1,
+  "pageSize": 6,
+  "total": 89002
+}

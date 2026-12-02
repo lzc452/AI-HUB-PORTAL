@@ -11,25 +11,13 @@
 import {
   AppWindow,
   Blocks,
-  Bookmark,
   Bot,
-  Building2,
-  Globe2,
-  KeyRound,
   MessageCircle,
-  Network,
-  PackageOpen,
   PackagePlus,
-  PlugZap,
   Puzzle,
-  ScrollText,
   Settings,
-  ShieldCheck,
   Star,
-  Trophy,
   UserRound,
-  Users,
-  Wand2,
   type LucideIcon,
 } from "lucide-react";
 import type { PublishStatus, ResourceType } from "@/types";
@@ -234,36 +222,8 @@ export const resourceTabs = [
 // ---------------------------------------------------------------------------
 // 7. 首页（Hero / Marquee / Bento / Accordion）
 // ---------------------------------------------------------------------------
-
-export const homeHeroTitle = { first: "把好用的 AI 能力", second: "，带到每个人的工作中" } as const;
-
-export const homeMarqueeItems: ReadonlyArray<{ icon: LucideIcon; label: string }> = [
-  { icon: Star, label: "应用" },
-  { icon: Wand2, label: "技能" },
-  { icon: PlugZap, label: "插件" },
-  { icon: Network, label: "MCP" },
-  { icon: Trophy, label: "App Hunt 每周榜单" },
-  { icon: ShieldCheck, label: "统一安全扫描" },
-  { icon: Globe2, label: "网页端发布" },
-  { icon: KeyRound, label: "企业 SSO 与权限" },
-  { icon: Building2, label: "部门实践" },
-  { icon: Bookmark, label: "收藏复用" },
-  { icon: ScrollText, label: "审计透明" },
-  { icon: Users, label: "团队共享" },
-];
-
-export const homeAccordionSlices: ReadonlyArray<{ icon: LucideIcon; keyword: string; eyebrow: string; title: string; text: string; href: string; action: string }> = [
-  { icon: Trophy, keyword: "hunt", eyebrow: "APP HUNT", title: "发现正在改变工作方式的应用", text: "用员工真实投票形成每周榜单，让优秀实践更快进入团队。", href: "/apps-hunt", action: "查看本周榜单" },
-  { icon: PlugZap, keyword: "circuit", eyebrow: "PLUGIN & MCP", title: "把企业工具带进 AI 工作流", text: "从代码托管、知识库到数据平台，选择经过权限和安全检查的连接能力。", href: "/plugins", action: "浏览连接资源" },
-  { icon: Building2, keyword: "campus", eyebrow: "DEPARTMENT", title: "跟随部门实践复用成熟能力", text: "了解不同团队发布、维护与推荐的 AI 资源，找到最贴近业务的解法。", href: "/department-zone", action: "进入部门中心" },
-];
-
-export const homeTypeCards: ReadonlyArray<{ icon: LucideIcon; tint: string; title: string; text: string; count: (value: number) => string; href: string }> = [
-  { icon: Wand2, tint: "bg-indigo-50 text-indigo-600", title: "技能", text: "可复用的方法与参考资产", count: (value) => `精选 ${value} 项`, href: "/skills" },
-  { icon: PackageOpen, tint: "bg-sky-50 text-sky-600", title: "技能包", text: "按真实任务组织的完整工作流", count: (value) => `精选 ${value} 项`, href: "/skillpackage" },
-  { icon: PlugZap, tint: "bg-emerald-50 text-emerald-600", title: "插件与 MCP", text: "受控、透明、可审计的连接能力", count: (value) => `精选 ${value} 项`, href: "/plugins" },
-  { icon: Building2, tint: "bg-amber-50 text-amber-600", title: "部门实践", text: "来自业务团队的真实使用经验", count: (value) => `精选 ${value} 项`, href: "/department-zone" },
-];
+// 首页展示配置已移至 @/apis/home-content：它只服务于 lazy 路由的 HomePage，
+// 留在本文件会让 eager 模块把首页内容与图标一起打进首屏主包，代码分割失效。
 
 /** 用命名占位符渲染静态文案，如 interpolate("你好，{name}", { name: "林知行" })。 */
 export function interpolate(template: string, values: Record<string, string | number | undefined>): string {

@@ -2,6 +2,15 @@ node_modules
 .npm-cache
 dist
 .git
+.github
+docs
 docs/design-references
 playwright-report
 test-results
+.scratch
+.ai-memory
+.codegraph
+.workbuddy
+.workbuddy-ai
+.playwright-mcp
+.agent-teams

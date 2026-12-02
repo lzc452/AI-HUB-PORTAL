@@ -1,15 +1,10 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { getApp, getAppsHunt, getDepartment, listApps, listDepartments, voteForApp } from "@/apis";
+import { appKeys } from "@/hooks/keys";
 import type { ListQuery } from "@/types";
 
-export const appKeys = {
-  all: ["portal", "app"] as const,
-  list: (query: ListQuery) => ["portal", "app", "list", query] as const,
-  detail: (userId: string, slug: string) => ["portal", "app", "detail", userId, slug] as const,
-  hunt: ["portal", "app", "hunt"] as const,
-  departments: ["portal", "app", "departments"] as const,
-  department: (id: string) => ["portal", "app", "department", id] as const,
-};
+// key 定义集中在零依赖的 @/hooks/keys，这里 re-export 以保持既有导入路径可用。
+export { appKeys } from "@/hooks/keys";
 
 // 公开读端点：401 匿名重试已由 apiFetch 完成，retry:false 避免 React Query 重试叠加（匿名限流敏感）。
 export const useAppsQuery = (query: ListQuery) => useQuery({ queryKey: appKeys.list(query), queryFn: () => listApps(query), retry: false });
@@ -20,5 +15,9 @@ export const useDepartmentQuery = (id: string) => useQuery({ queryKey: appKeys.d
 
 export function useHuntVoteMutation() {
   const client = useQueryClient();
-  return useMutation({ mutationFn: ({ periodId, entryId }: { periodId: string; entryId: string }) => voteForApp(periodId, entryId), onSuccess: () => client.invalidateQueries({ queryKey: appKeys.hunt }) });
+  return useMutation({
+    mutationFn: ({ periodId, entryId }: { periodId: string; entryId: string }) =>
+      voteForApp(periodId, entryId),
+    onSuccess: () => client.invalidateQueries({ queryKey: appKeys.hunt }),
+  });
 }

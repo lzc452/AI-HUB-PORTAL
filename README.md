@@ -13,15 +13,28 @@ AI Hub 员工门户前端，覆盖 App、Skill、Plugin、MCP、应用猎手、�
 ## 本地开发
 
 ```bash
+# 安装依赖（本仓使用 npm 与 package-lock，不迁移 pnpm）
 npm install
+
+# 本地门禁：契约快照、lint、样式架构、类型、测试、构建、产物校验与 Sites worker 测试
+npm run verify:local
+
+# 仅构建（产物输出到 dist/client/）
+npm run build
+
+# 开发服务器（Vite 端口 4173）
 npm run dev
 ```
 
-开发环境默认关闭 fixtures，`/internal/*` 请求通过 Vite 代理直连本地 AI Hub API（`http://127.0.0.1:3000`）。仅当本地无后端、需要完整预览时才启用 fixtures：
+开发环境默认关闭 fixtures，`/internal/*`、`/v1/*` 请求通过 Vite 代理直连本地 AI Hub API（`http://127.0.0.1:3001`）。仅当本地无后端、需要完整预览时才启用 fixtures：
 
 ```bash
 VITE_PORTAL_USE_FIXTURES=true npm run dev
 ```
+
+### 本地统一栈入口
+
+三仓本地联调经 AI-HUB-SERVER 统一网关访问，门户入口为 `http://127.0.0.1:18080`。本机 8080 被既有 `deploy/sso-keycloak` 占用（禁止触碰），**8080 未验收，不得写成 8080 已通过**。统一的安装、初始化、启动、登录、评测与停止步骤见 [AI-HUB-SERVER 本地统一栈运行手册](../AI-HUB-SERVER/docs/runbooks/local-stack-runbook.md)。
 
 生产静态数据与接口缺失时的回退数据统一在 `src/apis/static-data.ts` 管理；联调状态见 `src/apis/API-INTEGRATION-REPORT.md`。
 

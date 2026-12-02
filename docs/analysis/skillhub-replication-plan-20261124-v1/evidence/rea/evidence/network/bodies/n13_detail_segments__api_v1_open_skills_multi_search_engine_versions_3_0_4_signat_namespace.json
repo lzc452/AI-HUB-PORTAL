@@ -1,0 +1,9 @@
+{
+  "content_hash": "93d1c4a647c5bc33596e4ba8f2c6542e9b33156fea00a7580ced340c8794c277",
+  "hash_version": 1,
+  "key_id": "skillhub-platform-v1",
+  "payload": "{\"content_hash\":\"93d1c4a647c5bc33596e4ba8f2c6542e9b33156fea00a7580ced340c8794c277\",\"file_count\":4,\"issued_at\":1794564708493,\"issuer\":\"skillhub.cn\",\"package_md5\":\"154c5268fc932d4fe4350db56a7b900c\",\"publisher_id\":611555,\"publisher_real_name_verified\":true,\"publisher_user_name\":\"u_8ee34d77\",\"skill_slug\":\"multi-search-engine\",\"skill_version\":\"3.0.4\",\"v\":1,\"version_id\":511535}",
+  "signature": "KlwzS2BoHEn7Nnzyt1uguGXBnVSw3LOGLw8n22syMZZMYwdtMqAcosYh2JRUNO1ii3QZVK0f8uvfg6rNn/WmBQ==",
+  "signed": true,
+  "signed_at": 1794564708493
+}

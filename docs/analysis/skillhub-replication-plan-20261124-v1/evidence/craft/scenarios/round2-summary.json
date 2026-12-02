@@ -1,0 +1,86 @@
+[
+  {
+    "name": "enterprise-detail-rwhv0nty",
+    "check_exit": 0,
+    "run_exit": 0,
+    "seconds": 6.43,
+    "started_at": "2026-11-23T16:01:49+0800"
+  },
+  {
+    "name": "contest-home-retry",
+    "check_exit": 0,
+    "run_exit": 0,
+    "seconds": 6.64,
+    "started_at": "2026-11-23T16:01:56+0800"
+  },
+  {
+    "name": "contest-skills-retry",
+    "check_exit": 0,
+    "run_exit": 0,
+    "seconds": 10.96,
+    "started_at": "2026-11-23T16:02:07+0800"
+  },
+  {
+    "name": "areas-featured-retry",
+    "check_exit": 0,
+    "run_exit": 0,
+    "seconds": 6.74,
+    "started_at": "2026-11-23T16:02:13+0800"
+  },
+  {
+    "name": "areas-618",
+    "check_exit": 0,
+    "run_exit": 0,
+    "seconds": 6.44,
+    "started_at": "2026-11-23T16:02:20+0800"
+  },
+  {
+    "name": "areas-gaokao",
+    "check_exit": 0,
+    "run_exit": 0,
+    "seconds": 5.83,
+    "started_at": "2026-11-23T16:02:26+0800"
+  },
+  {
+    "name": "about-page",
+    "check_exit": 0,
+    "run_exit": 0,
+    "seconds": 6.75,
+    "started_at": "2026-11-23T16:02:33+0800"
+  },
+  {
+    "name": "updates-page",
+    "check_exit": 0,
+    "run_exit": 0,
+    "seconds": 6.91,
+    "started_at": "2026-11-23T16:02:40+0800"
+  },
+  {
+    "name": "docs-verify-signature",
+    "check_exit": 0,
+    "run_exit": 0,
+    "seconds": 6.81,
+    "started_at": "2026-11-23T16:02:46+0800"
+  },
+  {
+    "name": "detail-recommendations-refresh",
+    "check_exit": 0,
+    "run_exit": 0,
+    "seconds": 12.25,
+    "started_at": "2026-11-23T16:02:59+0800"
+  },
+  {
+    "name": "skills-filter-category",
+    "check_exit": 0,
+    "run_exit": 0,
+    "seconds": 7.37,
+    "started_at": "2026-11-23T16:03:06+0800"
+  },
+  {
+    "name": "skills-sort-newest",
+    "check_exit": 0,
+    "run_exit": 0,
+    "seconds": 7.91,
+    "started_at": "2026-11-23T16:03:14+0800"
+  }
+]

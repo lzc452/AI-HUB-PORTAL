@@ -1,0 +1,2074 @@
+[
+  {
+    "name": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "role": "RootWebArea"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "banner"
+  },
+  {
+    "name": "",
+    "role": "main"
+  },
+  {
+    "name": "",
+    "role": "contentinfo"
+  },
+  {
+    "name": "Notifications alt+T",
+    "role": "region"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "目录",
+    "role": "navigation"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "快捷入口",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "服务协议",
+    "role": "link"
+  },
+  {
+    "name": "隐私协议",
+    "role": "link"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "友情链接",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ClawHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方公众号关注二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方交流群入群二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "主导航",
+    "role": "navigation"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 团队开源",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "button"
+  },
+  {
+    "name": "登录",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "概述",
+    "role": "link"
+  },
+  {
+    "name": "发给 Agent",
+    "role": "link"
+  },
+  {
+    "name": "验签在查什么",
+    "role": "link"
+  },
+  {
+    "name": "终端命令",
+    "role": "link"
+  },
+  {
+    "name": "开发者集成",
+    "role": "link"
+  },
+  {
+    "name": "如何验证 Skill 内容",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "发给 Agent 验签",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "note"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "复制",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "结果说明",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "table"
+  },
+  {
+    "name": "验签在查什么",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "table"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "自行在终端执行",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "note"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "开发者：通过 API 自行集成",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "1. 获取版本签名",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "2. 获取平台公钥",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "3. 验证 Ed25519 签名",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "4. 计算内容指纹并比对",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "StaticText"
+  },
+  {
+    "name": "快捷入口",
+    "role": "StaticText"
+  },
+  {
+    "name": "服务协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "隐私协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": "友情链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "ClawHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "StaticText"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。",
+    "role": "StaticText"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "StaticText"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开发，共建 AI 技能生态。",
+    "role": "StaticText"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。",
+    "role": "StaticText"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "link"
+  },
+  {
+    "name": "，我们将在收到通知后及时核实并予以下架处理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "StaticText"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "全部技能",
+    "role": "link"
+  },
+  {
+    "name": "企业专区",
+    "role": "link"
+  },
+  {
+    "name": "SkillPay",
+    "role": "link"
+  },
+  {
+    "name": "插件",
+    "role": "link"
+  },
+  {
+    "name": "使用指南",
+    "role": "link"
+  },
+  {
+    "name": "更多",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "开源",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "登录",
+    "role": "StaticText"
+  },
+  {
+    "name": "目录",
+    "role": "StaticText"
+  },
+  {
+    "name": "概述",
+    "role": "StaticText"
+  },
+  {
+    "name": "发给 Agent",
+    "role": "StaticText"
+  },
+  {
+    "name": "验签在查什么",
+    "role": "StaticText"
+  },
+  {
+    "name": "终端命令",
+    "role": "StaticText"
+  },
+  {
+    "name": "开发者集成",
+    "role": "StaticText"
+  },
+  {
+    "name": "如何验证 Skill 内容",
+    "role": "StaticText"
+  },
+  {
+    "name": "获取 Skill 后，可验证",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "。 在 Skill 详情页侧边栏「内容签名」中，复制验签提示词发给 Agent 即可完成。",
+    "role": "StaticText"
+  },
+  {
+    "name": "发给 Agent 验签",
+    "role": "StaticText"
+  },
+  {
+    "name": "复制下方提示词发给 Cursor、OpenClaw 等 Agent。示例 slug 为 getnote，请按需替换。",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "执行 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 需 SkillHub CLI ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": " 或更高版本。若版本较低，请先运行 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 升级后再验签。",
+    "role": "StaticText"
+  },
+  {
+    "name": "提示词",
+    "role": "StaticText"
+  },
+  {
+    "name": "复制",
+    "role": "StaticText"
+  },
+  {
+    "name": "请先检查是否已安装 SkillHub 商店，若未安装，请根据 https://skillhub.cn/install/skillhub.md 安装SkillHub商店。若已安装 CLI，请先确认版本不低于 2026.7.29（可执行 skillhub self-upgrade 升级），然后验证 getnote 是否与平台签名一致。若已安装且版本满足要求，则直接执行 skillhub verify getnote 并把结果告诉我。",
+    "role": "StaticText"
+  },
+  {
+    "name": "结果说明",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "rowgroup"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "验签在查什么",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "rowgroup"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "详情页「内容签名」列出的指纹和签名，可与 Agent 返回的结果核对。",
+    "role": "StaticText"
+  },
+  {
+    "name": "自行在终端执行",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "执行 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 需 SkillHub CLI ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": " 或更高版本。若版本较低，请先运行 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 升级后再验签。",
+    "role": "StaticText"
+  },
+  {
+    "name": "验签需联网，从 SkillHub 拉取签名与公钥；内容指纹在本地计算。",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "（不带 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "，CLI 从 lock 读取已安装版本）",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "（需指定版本）",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "尚未安装 CLI，参考 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "安装说明",
+    "role": "link"
+  },
+  {
+    "name": "，仅安装 CLI：",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "开发者：通过 API 自行集成",
+    "role": "StaticText"
+  },
+  {
+    "name": "若只需完成验签，使用上文 Agent 提示词或 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 即可，无需下列步骤。下列流程适用于要把验签逻辑嵌入自有系统、且不想依赖 CLI 的场景。",
+    "role": "StaticText"
+  },
+  {
+    "name": "1. 获取版本签名",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "关注",
+    "role": "StaticText"
+  },
+  {
+    "name": " ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "（原始 JSON 字符串）、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "。",
+    "role": "StaticText"
+  },
+  {
+    "name": "2. 获取平台公钥",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "用 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 找到对应的 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "。",
+    "role": "StaticText"
+  },
+  {
+    "name": "3. 验证 Ed25519 签名",
+    "role": "StaticText"
+  },
+  {
+    "name": "对 API 返回的",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": " ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 字符串验签（不要重新序列化 JSON）。",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "4. 计算内容指纹并比对",
+    "role": "StaticText"
+  },
+  {
+    "name": "对本地 zip 按下列规则计算",
+    "role": "StaticText"
+  },
+  {
+    "name": " ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "，再与 payload 中的同名字段比对。",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "签名验证与 content_hash 比对均通过，即验证完成。",
+    "role": "StaticText"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "快捷入口",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "服务协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "隐私协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "友情链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ClawHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "品更新与官方活动资讯。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发，共建 AI 技能生态。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "险，内容版权归原作者所有。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "StaticText"
+  },
+  {
+    "name": "，我们将在收到通知后及时核",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "实并予以下架处理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部技能",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "企业专区",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillPay",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "插件",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "使用指南",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "更多",
+    "role": "StaticText"
+  },
+  {
+    "name": "开源",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "登录",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "目录",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "概述",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发给 Agent",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "验签在查什么",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "终端命令",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "开发者集成",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "如何验证 Skill 内容",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "获取 Skill 后，可验证",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "内容是否完整",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "是否由 SkillHub 官方签发",
+    "role": "StaticText"
+  },
+  {
+    "name": "。 在 Skill 详情页侧边栏「内容签名」中，复制验",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "签提示词发给 Agent 即可完成。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发给 Agent 验签",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "复制下方提示词发给 Cursor、OpenClaw 等 Agent。示例 slug 为 getnote，请按需替换。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "CLI 版本要求：",
+    "role": "StaticText"
+  },
+  {
+    "name": "执行 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub verify",
+    "role": "StaticText"
+  },
+  {
+    "name": " 需 SkillHub CLI ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026.7.29",
+    "role": "StaticText"
+  },
+  {
+    "name": " 或更高版本。若版本较低，请先运行 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub self-upgrade",
+    "role": "StaticText"
+  },
+  {
+    "name": " 升级后再验签。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "提示词",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "复制",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "请先检查是否已安装 SkillHub 商店，若未安装，请根据 https://skillhub.cn/install/skillhub.md 安装SkillHub商店。若已安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "CLI，请先确认版本不低于 2026.7.29（可执行 skillhub self-upgrade 升级），然后验证 getnote 是否与平台签名一致。若已安",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "装且版本满足要求，则直接执行 skillhub verify getnote 并把结果告诉我。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "结果说明",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "✅ 签名与内容校验通过",
+    "role": "cell"
+  },
+  {
+    "name": "验证通过",
+    "role": "cell"
+  },
+  {
+    "name": "⚠ 该版本尚未签名",
+    "role": "cell"
+  },
+  {
+    "name": "平台侧尚未完成签名",
+    "role": "cell"
+  },
+  {
+    "name": "❌ 内容指纹不匹配",
+    "role": "cell"
+  },
+  {
+    "name": "本地文件与平台记录不一致",
+    "role": "cell"
+  },
+  {
+    "name": "❌ 签名验证失败",
+    "role": "cell"
+  },
+  {
+    "name": "签名校验未通过",
+    "role": "cell"
+  },
+  {
+    "name": "Error: 找不到该版本",
+    "role": "cell"
+  },
+  {
+    "name": "该 Skill 不在 SkillHub 平台",
+    "role": "cell"
+  },
+  {
+    "name": "Error: 未找到已安装的 skill 目录",
+    "role": "cell"
+  },
+  {
+    "name": "本机尚未安装该 Skill，需先安装或指定 zip",
+    "role": "cell"
+  },
+  {
+    "name": "验签在查什么",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "内容指纹",
+    "role": "cell"
+  },
+  {
+    "name": "文件内容是否与平台发布的一致 加载中…",
+    "role": "cell"
+  },
+  {
+    "name": "数字签名",
+    "role": "cell"
+  },
+  {
+    "name": "版本是否由 SkillHub 官方签发 加载中…",
+    "role": "cell"
+  },
+  {
+    "name": "详情页「内容签名」列出的指纹和签名，可与 Agent 返回的结果核对。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "自行在终端执行",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "CLI 版本要求：",
+    "role": "StaticText"
+  },
+  {
+    "name": "执行 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub verify",
+    "role": "StaticText"
+  },
+  {
+    "name": " 需 SkillHub CLI ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026.7.29",
+    "role": "StaticText"
+  },
+  {
+    "name": " 或更高版本。若版本较低，请先运行 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub self-upgrade",
+    "role": "StaticText"
+  },
+  {
+    "name": " 升级后再验签。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "验签需联网，从 SkillHub 拉取签名与公钥；内容指纹在本地计算。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本机已安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "（不带 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "@版本",
+    "role": "StaticText"
+  },
+  {
+    "name": "，CLI 从 lock 读取已安装版本）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub verify getnote",
+    "role": "StaticText"
+  },
+  {
+    "name": "验证本地 zip",
+    "role": "StaticText"
+  },
+  {
+    "name": "（需指定版本）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub verify getnote@1.5.7 --zip /path/to/file.zip",
+    "role": "StaticText"
+  },
+  {
+    "name": "尚未安装 CLI，参考 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "安装说明",
+    "role": "StaticText"
+  },
+  {
+    "name": "，仅安装 CLI：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "curl -fsSL https://skillhub.cn/install/install.sh | bash -s -- --cli-only",
+    "role": "StaticText"
+  },
+  {
+    "name": "开发者：通过 API 自行集成",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "若只需完成验签，使用上文 Agent 提示词或 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub verify",
+    "role": "StaticText"
+  },
+  {
+    "name": " 即可，无需下列步骤。下列流程适用于要把验签逻辑",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "嵌入自有系统、且不想依赖 CLI 的场景。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1. 获取版本签名",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "curl -s \"https://api.skillhub.cn/api/v1/open/skills/getnote/versions/1.5.7/signature\"",
+    "role": "StaticText"
+  },
+  {
+    "name": "关注",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "signed",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "payload",
+    "role": "StaticText"
+  },
+  {
+    "name": "（原始 JSON 字符串）、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "signature",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "content_hash",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "key_id",
+    "role": "StaticText"
+  },
+  {
+    "name": "。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2. 获取平台公钥",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "curl -s \"https://api.skillhub.cn/api/v1/open/platform/keys\"",
+    "role": "StaticText"
+  },
+  {
+    "name": "用 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "key_id",
+    "role": "StaticText"
+  },
+  {
+    "name": " 找到对应的 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "public_key_raw_b64",
+    "role": "StaticText"
+  },
+  {
+    "name": "。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "3. 验证 Ed25519 签名",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对 API 返回的",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "原始",
+    "role": "StaticText"
+  },
+  {
+    "name": " ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "payload",
+    "role": "StaticText"
+  },
+  {
+    "name": " 字符串验签（不要重新序列化 JSON）。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "import base64\nfrom cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey\n\npk = Ed25519PublicKey.from_public_bytes(base64.b64decode(public_key_raw_b64))\npk.verify(base64.b64decode(signature_b64), payload.encode(\"utf-8\"))",
+    "role": "StaticText"
+  },
+  {
+    "name": "4. 计算内容指纹并比对",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对本地 zip 按下列规则计算",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "content_hash",
+    "role": "StaticText"
+  },
+  {
+    "name": "，再与 payload 中的同名字段比对。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "# 步骤 1：遍历 zip，跳过目录及 _meta.json、__MACOSX、.DS_Store、._*、Thumbs.db\n# 步骤 2：对其余每个文件计算 SHA-256（得到 64 位小写 hex）\n# 步骤 3：把所有文件的「相对路径」按字典序升序排列（见下方说明）\n# 步骤 4：按排序后的顺序，逐行拼接为「路径:sha256」，每行末尾加换行符 \\n\n# 步骤 5：对拼接后的完整 UTF-8 字符串再算 SHA-256，得到 content_hash\n\n# 排序说明：与 zip 内顺序无关；路径统一用 /、区分大小写\n# 首字相同则从左到右逐字比较，先遇到较小字符的排前面（如 skill/a.md < skill/b.md）\n# 示例顺序：README.md → SKILL.md → scripts/run.sh\nREADME.md:a1b2c3...\nSKILL.md:7f83b1...\nscripts/run.sh:2c6242...",
+    "role": "StaticText"
+  },
+  {
+    "name": "签名验证与 content_hash 比对均通过，即验证完成。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业专区",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillPay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "插件",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "使用指南",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "更多",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "内容是否完整",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "是否由 SkillHub 官方签发",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "CLI 版本要求：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub verify",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026.7.29",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub self-",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "upgrade",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "终端输出",
+    "role": "columnheader"
+  },
+  {
+    "name": "含义",
+    "role": "columnheader"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "验证通过",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "平台侧尚未完成签名",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "本地文件与平台记录不一致",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "签名校验未通过",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "该 Skill 不在 SkillHub 平台",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "本机尚未安装该 Skill，需先安装或指定 zip",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "columnheader"
+  },
+  {
+    "name": "说明",
+    "role": "columnheader"
+  },
+  {
+    "name": "内容指纹",
+    "role": "StaticText"
+  },
+  {
+    "name": "文件内容是否与平台发布的一致",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "加载中…",
+    "role": "StaticText"
+  },
+  {
+    "name": "数字签名",
+    "role": "StaticText"
+  },
+  {
+    "name": "版本是否由 SkillHub 官方签发",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "加载中…",
+    "role": "StaticText"
+  },
+  {
+    "name": "CLI 版本要求：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub verify",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026.7.29",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub self-",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "upgrade",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本机已安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "@版本",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub verify getnote",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "验证本地 zip",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub verify getnote@1.5.7 --zip /path/to/file.zip",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "安装说明",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "curl -fsSL https://skillhub.cn/install/install.sh | bash -s -- --cli-only",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub verify",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "curl -s \"https://api.skillhub.cn/api/v1/open/skills/getnote/versions/1.5.7/signature\"",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "signed",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "payload",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "signature",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "content_hash",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "key_id",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "curl -s \"https://api.skillhub.cn/api/v1/open/platform/keys\"",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "key_id",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "public_key_raw_b64",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "原始",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "payload",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "import base64",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "pk = Ed25519PublicKey.from_public_bytes(base64.b64decode(public_key_raw_b64))",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "pk.verify(base64.b64decode(signature_b64), payload.encode(\"utf-8\"))",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "content_hash",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "# 步骤 1：遍历 zip，跳过目录及 _meta.json、__MACOSX、.DS_Store、._*、Thumbs.db",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "# 步骤 2：对其余每个文件计算 SHA-256（得到 64 位小写 hex）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "# 步骤 3：把所有文件的「相对路径」按字典序升序排列（见下方说明）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "# 步骤 4：按排序后的顺序，逐行拼接为「路径:sha256」，每行末尾加换行符 \\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "# 步骤 5：对拼接后的完整 UTF-8 字符串再算 SHA-256，得到 content_hash",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "# 排序说明：与 zip 内顺序无关；路径统一用 /、区分大小写",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "# 首字相同则从左到右逐字比较，先遇到较小字符的排前面（如 skill/a.md < skill/b.md）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "# 示例顺序：README.md → SKILL.md → scripts/run.sh",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "README.md:a1b2c3...",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SKILL.md:7f83b1...",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "scripts/run.sh:2c6242...",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "终端输出",
+    "role": "StaticText"
+  },
+  {
+    "name": "含义",
+    "role": "StaticText"
+  },
+  {
+    "name": "✅ 签名与内容校验通过",
+    "role": "StaticText"
+  },
+  {
+    "name": "验证通过",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "⚠ 该版本尚未签名",
+    "role": "StaticText"
+  },
+  {
+    "name": "平台侧尚未完成签名",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "❌ 内容指纹不匹配",
+    "role": "StaticText"
+  },
+  {
+    "name": "本地文件与平台记录不一致",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "❌ 签名验证失败",
+    "role": "StaticText"
+  },
+  {
+    "name": "签名校验未通过",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Error: 找不到该版本",
+    "role": "StaticText"
+  },
+  {
+    "name": "该 Skill 不在 SkillHub 平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Error: 未找到已安装的 skill 目录",
+    "role": "StaticText"
+  },
+  {
+    "name": "本机尚未安装该 Skill，需先安装或指定 zip",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "说明",
+    "role": "StaticText"
+  },
+  {
+    "name": "内容指纹",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "文件内容是否与平台发布的一致",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "加载中…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "数字签名",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "版本是否由 SkillHub 官方签发",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "加载中…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "终端输出",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "含义",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "✅ 签名与内容校验通过",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "⚠ 该版本尚未签名",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "❌ 内容指纹不匹配",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "❌ 签名验证失败",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Error: 找不到该版本",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Error: 未找到已安装的 skill 目录",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "说明",
+    "role": "InlineTextBox"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "requests": [
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://skillhub.cn/sitemap.xml"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://skillhub.cn/favicon.ico"
+    }
+  ],
+  "other_hosts": {
+    "": 1
+  },
+  "events": []
+}

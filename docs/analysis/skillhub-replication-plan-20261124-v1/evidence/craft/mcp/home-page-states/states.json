@@ -1,0 +1,32 @@
+{
+  "states": [
+    {
+      "changed": [],
+      "file": "state-1.png",
+      "index": 0,
+      "kind": "menu",
+      "label": "更多",
+      "sha256": "0896fbed93876e84a5fe6d06941ca853f35954727680dbdd1e112876154e81cd"
+    },
+    {
+      "changed": [],
+      "file": "state-2.png",
+      "index": 1,
+      "kind": "menu",
+      "label": "开源",
+      "sha256": "2feaa6d22afb5fb6484b844b9a41d7c1767fe725a9875336607958911de8ece8"
+    },
+    {
+      "changed": [
+        "tab selected"
+      ],
+      "file": "state-3.png",
+      "index": 2,
+      "kind": "tab",
+      "label": "人气热榜",
+      "sha256": "85cb7faacab44d4d8db3bd64a7ba4ee478451e59bf75703c2fe92d4312881dd0"
+    }
+  ],
+  "url": "https://www.skillhub.cn/",
+  "width": 1440
+}

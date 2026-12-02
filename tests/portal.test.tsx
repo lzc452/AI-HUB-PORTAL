@@ -50,7 +50,7 @@ import { LoginDialog } from "@/components/auth/LoginDialog";
 import { MarkdownContent } from "@/components/common";
 import { AppsDefaultRedirect, DepartmentRedirect } from "@/router/redirects";
 import { AuthGuard } from "@/router/guards";
-import { dashboardCommentsQuerySchema, publishDraftSchema } from "@/schemas";
+import { dashboardCommentsQuerySchema, listQuerySchema, publishDraftSchema } from "@/schemas";
 import { useDashboardStore, useLoginDialogStore } from "@/store";
 import type { ApplicationDraft, PublishDraft } from "@/types";
 import { server } from "./setup";
@@ -574,6 +574,70 @@ describe("Portal 基础约束", () => {
     });
   });
 
+  it("收藏切换会同时乐观更新详情、列表与首页缓存", async () => {
+    // 回归用例：过去乐观更新只按 `value?.id` 匹配，列表缓存（顶层是 items）
+    // 与首页载荷（apps/skills/...）都不含 id，导致这两处从不乐观更新。
+    server.use(http.post("/internal/portal/app/app-1/favorite", () => HttpResponse.json({ resourceType: "app", resourceId: "app-1", active: true })));
+
+    const listKey = appKeys.list({ sortBy: "score", page: 1, pageSize: 20 });
+    const summary = (id: string, name: string) => ({
+      id, name, slug: id, href: `/apps/E1001/${id}`, description: "", iconUrl: null,
+      owner: { employeeId: "E1001", displayName: "林知行", avatarUrl: null, departmentName: null },
+      tags: [], stars: 3, updatedAt: "2026-01-01T00:00:00.000Z", status: "published" as const, isStarred: false, type: "app" as const,
+    });
+
+    const { client, result } = renderWithQueryClient(() => useFavoriteMutation("app", "app-1"));
+    client.setQueryData(appKeys.detail("E1001", "app-1"), { ...summary("app-1", "应用一"), isStarred: false, stars: 3 });
+    client.setQueryData(listKey, { items: [summary("app-1", "应用一"), summary("app-2", "应用二")], page: 1, pageSize: 20, total: 2 });
+    client.setQueryData(commonKeys.home, { apps: [summary("app-1", "应用一")], skills: [], plugins: [], mcps: [], departments: [], skillPackages: [], updates: null });
+
+    // 请求进行中即可观察到乐观值（无需等待 onSettled 的失效重取）。
+    const pending = result.current.mutateAsync(true);
+    await waitFor(() => {
+      const detail = client.getQueryData<{ isStarred: boolean; stars: number }>(appKeys.detail("E1001", "app-1"));
+      expect(detail).toMatchObject({ isStarred: true, stars: 4 });
+    });
+    const list = client.getQueryData<{ items: Array<{ id: string; isStarred: boolean; stars: number }> }>(listKey);
+    expect(list?.items[0]).toMatchObject({ isStarred: true, stars: 4 });
+    // 同列表内的其他资源不受影响。
+    expect(list?.items[1]).toMatchObject({ isStarred: false, stars: 3 });
+    const home = client.getQueryData<{ apps: Array<{ id: string; isStarred: boolean; stars: number }> }>(commonKeys.home);
+    expect(home?.apps[0]).toMatchObject({ isStarred: true, stars: 4 });
+
+    await pending;
+  });
+
+  it("收藏失败时回滚乐观更新", async () => {
+    server.use(http.post("/internal/portal/app/app-1/favorite", () => HttpResponse.json({ code: "BOOM", detail: "服务端失败" }, { status: 500 })));
+
+    const { client, result } = renderWithQueryClient(() => useFavoriteMutation("app", "app-1"));
+    const detailKey = appKeys.detail("E1001", "app-1");
+    const original = { id: "app-1", isStarred: false, stars: 7 };
+    client.setQueryData(detailKey, original);
+
+    await expect(result.current.mutateAsync(true)).rejects.toBeInstanceOf(ApiError);
+    await waitFor(() => {
+      expect(client.getQueryData(detailKey)).toMatchObject({ isStarred: false, stars: 7 });
+    });
+  });
+
+  it("URL 参数非法时不抛错：分页与枚举回落到默认值", () => {
+    // 回归用例：过去 listQuerySchema.parse 对 ?page=0/abc 抛 ZodError，
+    // 而解析发生在渲染期 → 整个列表页白屏。
+    expect(listQuerySchema.parse({ page: "0" }).page).toBe(1);
+    expect(listQuerySchema.parse({ page: "abc" }).page).toBe(1);
+    expect(listQuerySchema.parse({ page: "-3" }).page).toBe(1);
+    expect(listQuerySchema.parse({ pageSize: "1000" }).pageSize).toBe(24);
+    expect(listQuerySchema.parse({ sortBy: "bogus" }).sortBy).toBe("score");
+    expect(listQuerySchema.parse({ q: "x".repeat(200) }).q).toBeUndefined();
+    // 合法值仍需原样通过。
+    expect(listQuerySchema.parse({ page: "7", sortBy: "updated_at" })).toMatchObject({ page: 7, sortBy: "updated_at" });
+
+    expect(dashboardCommentsQuerySchema.parse({ page: "0" }).page).toBe(1);
+    expect(dashboardCommentsQuerySchema.parse({ view: "bogus" }).view).toBe("replies");
+    expect(dashboardCommentsQuerySchema.parse({ resourceType: "bogus" }).resourceType).toBeUndefined();
+  });
+
   it("收藏切换后失效详情、dashboard 与首页查询", async () => {
     server.use(http.post("/internal/portal/app/app-1/favorite", () => HttpResponse.json({ resourceType: "app", resourceId: "app-1", active: true })));
     const { client, result } = renderWithQueryClient(() => useFavoriteMutation("app", "app-1"));
@@ -614,6 +678,52 @@ describe("Portal 基础约束", () => {
     expect(invalidateQueries).toHaveBeenCalledWith({ queryKey: ["portal", "common", "actor"] });
     expect(useLoginDialogStore.getState().request).toMatchObject({ returnTo: "/" });
     useLoginDialogStore.setState({ request: null });
+  });
+
+  it("queryKey 字面量只在 @/hooks/keys 定义一次（防止跨模块 invalidate 静默失效）", async () => {
+    // 背景：React Query 的 key 一旦在某处改名，跨模块的 invalidateQueries / cancelQueries
+    // 会静默失效——无报错、无警告，只是目标查询再也不刷新。这里从源码层面兜住重复定义。
+    const { readdirSync, readFileSync, statSync } = await import("node:fs");
+    const { join } = await import("node:path");
+    const srcRoot = join(process.cwd(), "src");
+
+    const files: string[] = [];
+    const walk = (dir: string) => {
+      for (const entry of readdirSync(dir)) {
+        const full = join(dir, entry);
+        if (statSync(full).isDirectory()) walk(full);
+        else if (/\.tsx?$/.test(full)) files.push(full);
+      }
+    };
+    walk(srcRoot);
+
+    const offenders: string[] = [];
+    for (const file of files) {
+      const rel = file.slice(srcRoot.length + 1).replace(/\\/g, "/");
+      // keys.ts 是唯一定义处。
+      if (rel === "hooks/keys.ts") continue;
+      const source = readFileSync(file, "utf8");
+      // queryKey 的两种出现形态都必须被覆盖：
+      //   ① 定义：xxxKeys = ["portal", ...] 或 () => ["portal", ...]
+      //   ② 使用：{ queryKey: ["portal", ...] }（前缀失效，如整个 dashboard 命名空间）
+      // 动态前缀（["portal", type]）无法抽成常量，测试只拦静态字面量。
+      const isDefinition = /=\s*\[\s*"portal"/.test(source) || /\(\s*[\w,\s]*\)\s*=>\s*\[\s*"portal"/.test(source);
+      const isStaticUsage = /queryKey:\s*\[\s*"portal"/.test(source);
+      if (isDefinition || isStaticUsage) {
+        offenders.push(rel);
+      }
+    }
+
+    expect(offenders).toEqual([]);
+  });
+
+  it("session 失效路径复用 commonKeys.actor 同一引用而非复制字面量", async () => {
+    const { readFileSync } = await import("node:fs");
+    const { join } = await import("node:path");
+    const source = readFileSync(join(process.cwd(), "src/apis/session.ts"), "utf8");
+    // 断言 apis 层引用 key 工厂，而不是自带一份 ["portal", ...] 字面量。
+    expect(source).toContain('from "@/hooks/keys"');
+    expect(/\[\s*"portal"\s*,\s*"common"\s*,\s*"actor"\s*\]/.test(source)).toBe(false);
   });
 
   it("公开读端点 401 时清除登录态缓存并匿名重试一次，成功后正常返回且不弹窗", async () => {

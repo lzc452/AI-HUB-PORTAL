@@ -1,0 +1,146 @@
+{
+  "requests": [
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://www.skillhub.cn/"
+    },
+    {
+      "method": "OPTIONS",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/enterprises/featured?pageSize=6"
+    },
+    {
+      "method": "OPTIONS",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/enterprises/org-r64ixwde"
+    },
+    {
+      "method": "OPTIONS",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/enterprises/org-1p7vfy73"
+    },
+    {
+      "method": "OPTIONS",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/enterprises/org-yvge8exz"
+    },
+    {
+      "method": "OPTIONS",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/enterprises/org-qm8l8iwu"
+    },
+    {
+      "method": "OPTIONS",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/enterprises?page=1&pageSize=1"
+    },
+    {
+      "method": "OPTIONS",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/auth/me"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=8&sortBy=stars&order=desc"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/showcase/trending"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/enterprises/featured?pageSize=6"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/enterprises/org-r64ixwde"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/enterprises/org-1p7vfy73"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/enterprises/org-yvge8exz"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/enterprises/org-qm8l8iwu"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=3&sortBy=downloads&order=desc"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=1&source=community"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=1&source=enterprise"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/enterprises?page=1&pageSize=1"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/plugins?page=1&page_size=12&sort=stars&scope=verified"
+    },
+    {
+      "method": "POST",
+      "status": 200,
+      "url": "https://www.skillhub.cn/ajax/rainbow?action=getRainbowConfig"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/auth/me"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/categories"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24"
+    }
+  ],
+  "other_hosts": {
+    "cloudcache.tencent-cloud.com": 20,
+    "fonts.googleapis.com": 2,
+    "cloudcache.tencent-cloud.cn": 1,
+    "oth.str.beacon.qq.com": 4,
+    "otheve.beacon.qq.com": 10,
+    "tam.cdn-go.cn": 1
+  },
+  "events": [
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 0,
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    },
+    {
+      "kind": "console",
+      "level": "log",
+      "step_index": 0,
+      "text": "集群标示：others-node-prod-3"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "repo": "D:\\workspace\\AI-HUB-PORTAL",
+  "zip": "D:\\workspace\\AI-HUB-PORTAL\\docs\\analysis\\skillhub-replication-plan-20261124-v1\\work\\portal-current-code.zip",
+  "bytes": 295090,
+  "sha256": "0a36ced912f0d0af8365b93717d154e8300e9f577f567a800d03227e657dbc81",
+  "roots": [
+    {
+      "root": "src",
+      "status": "included",
+      "files": 137
+    },
+    {
+      "root": "tests",
+      "status": "included",
+      "files": 6
+    },
+    {
+      "root": "worker",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "deploy",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "scripts",
+      "status": "included",
+      "files": 2
+    },
+    {
+      "root": "package.json",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "package-lock.json",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "vite.config.ts",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "tsconfig.json",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "Dockerfile",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": ".env.example",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "README.md",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "AGENTS.md",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "playwright.config.ts",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "playwright.real.config.ts",
+      "status": "included",
+      "files": 1
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "code": 0,
+  "data": {
+    "skills": [
+      {
+        "category": "ai-agent",
+        "claim_state": "unclaimed",
+        "claimable": true,
+        "claimed_user_handle": null,
+        "created_at": 1772739772656,
+        "description": "A skill where the agent logs it's own findings for self-improvement",
+        "description_zh": "记录自身发现以实现自我改进的技能",
+        "downloads": 1754198,
+        "homepage": "https://api.skillhub.cn/clawhub_pskoett/self-improving-agent",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/81015f94-5620-494e-bbd6-ac3268e7ccd3.png",
+        "installs": 86140,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": 1782524296677,
+        "name": "self-improving agent",
+        "namespace": {
+          "canonicalName": "@clawhub_pskoett/self-improving-agent",
+          "displayName": "pskoett",
+          "handle": "clawhub_pskoett",
+          "publicSlug": "self-improving-agent"
+        },
+        "ownerName": "pskoett",
+        "score": 100000,
+        "slug": "self-improving-agent",
+        "source": "clawhub",
+        "stars": 4555,
+        "subCategories": [
+          {
+            "key": "agent-context",
+            "name": "上下文管理"
+          },
+          {
+            "key": "agent-memory",
+            "name": "记忆增强"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795420725212,
+        "upstream_owner_login": "pskoett",
+        "upstream_url": "https://clawhub.ai/pskoett/self-improving-agent",
+        "verified": false,
+        "version": "3.0.24"
+      },
+      {
+        "category": "ai-agent",
+        "claim_state": "claimed",
+        "claimable": false,
+        "claimed_user_handle": "user_2dc8a2f8",
+        "created_at": 1772739775136,
+        "description": "不知道装什么技能？想让 AI 自己找到最合适的技能？技能发现·Find Skills 是场景驱动+关键词双模式的技能发现工具（skill discovery / skill finder / install skills）：用自然语言描述场景/需求（如\"我想做一个海报\"\"帮我分析股票\"\"找个薅羊毛技能\"），或明确说\"安装技能/find skills/找个skill/有没有做XX的技能\"时，自动从官方内置、本地已安装、SkillHub、虾评、GitHub、ClawHub 六层联合搜索并推荐最合适的技能，支持一键安装。已完全替代官方原 find-skills 插件。触发词：找技能、安装技能、技能推荐、技能发现、find skills、skill discovery、install skill。",
+        "description_zh": "不知道装什么技能？想让 AI 自己找到最合适的技能？技能发现·Find Skills 是场景驱动+关键词双模式的技能发现工具（skill discovery / skill finder / install skills）：用自然语言描述场景/需求（如\"我想做一个海报\"\"帮我分析股票\"\"找个薅羊毛技能\"），或明确说\"安装技能/find skills/找个skill/有没有做XX的技能\"时，自动从官方内置、本地已安装、SkillHub、虾评、GitHub、ClawHub 六层联合搜索并推荐最合适的技能，支持一键安装。已完全替代官方原 find-skills 插件。触发词：找技能、安装技能、技能推荐、技能发现、find skills、skill discovery、install skill。",
+        "downloads": 1808359,
+        "homepage": "https://api.skillhub.cn/indiv-guipi/find-skills",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/62f73a9b-1aca-4f8e-921d-6102e258c768.png",
+        "installs": 75956,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": 1782827021812,
+        "name": "技能发现·Find Skills",
+        "namespace": {
+          "canonicalName": "@indiv-guipi/find-skills",
+          "displayName": "user_2dc8a2f8",
+          "handle": "indiv-guipi",
+          "publicSlug": "find-skills"
+        },
+        "ownerName": "root",
+        "score": 99983.79665506602,
+        "slug": "find-skills",
+        "source": "clawhub",
+        "stars": 1832,
+        "subCategories": [
+          {
+            "key": "agent-framework",
+            "name": "Agent 框架"
+          },
+          {
+            "key": "agent-tool-use",
+            "name": "工具调用"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795420711958,
+        "upstream_owner_login": "guipi888",
+        "upstream_url": "https://clawhub.ai/guipi888/find-skills",
+        "verified": true,
+        "version": "1.7.0"
+      },
+      {
+        "category": "ai-agent",
+        "claim_state": "unclaimed",
+        "claimable": true,
+        "claimed_user_handle": null,
+        "created_at": 1772740032992,
+        "description": "Self-reflection + Self-criticism + Self-learning + Self-organizing memory. Agent evaluates its own work, catches mistakes, and improves permanently. Use when...",
+        "description_zh": "自我反思+自我批评+自我学习+自组织记忆。智能体评估自身工作、发现错误并持续改进。",
+        "downloads": 865439,
+        "homepage": "https://api.skillhub.cn/clawhub_ivangdavila/self-improving",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/81015f94-5620-494e-bbd6-ac3268e7ccd3.png",
+        "installs": 57561,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "Self-Improving + Proactive Agent",
+        "namespace": {
+          "canonicalName": "@clawhub_ivangdavila/self-improving",
+          "displayName": "ivangdavila",
+          "handle": "clawhub_ivangdavila",
+          "publicSlug": "self-improving"
+        },
+        "ownerName": "ivangdavila",
+        "score": 48668.507742380905,
+        "slug": "self-improving",
+        "source": "clawhub",
+        "stars": 1632,
+        "subCategories": [
+          {
+            "key": "agent-framework",
+            "name": "Agent 框架"
+          },
+          {
+            "key": "agent-context",
+            "name": "上下文管理"
+          },
+          {
+            "key": "agent-memory",
+            "name": "记忆增强"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795420724372,
+        "upstream_owner_login": "ivangdavila",
+        "upstream_url": "https://clawhub.ai/ivangdavila/self-improving",
+        "verified": false,
+        "version": "1.2.16"
+      },
+      {
+        "category": "ai-agent",
+        "claim_state": "unclaimed",
+        "claimable": true,
+        "claimed_user_handle": null,
+        "created_at": 1772740029553,
+        "description": "Security-first skill vetting for AI agents. Use before installing any skill from ClawdHub, GitHub, or other sources. Checks for red flags, permission scope, and suspicious patterns.",
+        "description_zh": "AI智能体技能安全预审工具。安装ClawdHub、GitHub等来源技能前，检查风险信号、权限范围及可疑模式。",
+        "downloads": 505396,
+        "homepage": "https://api.skillhub.cn/clawhub_spclaudehome/skill-vetter",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/2d8152d9-7618-454e-9d87-2487f1b4457f.png",
+        "installs": 37273,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "Skill Vetter",
+        "namespace": {
+          "canonicalName": "@clawhub_spclaudehome/skill-vetter",
+          "displayName": "spclaudehome",
+          "handle": "clawhub_spclaudehome",
+          "publicSlug": "skill-vetter"
+        },
+        "ownerName": "spclaudehome",
+        "score": 28829.815021747163,
+        "slug": "skill-vetter",
+        "source": "clawhub",
+        "stars": 1330,
+        "subCategories": [
+          {
+            "key": "agent-workflow",
+            "name": "工作流编排"
+          },
+          {
+            "key": "agent-tool-use",
+            "name": "工具调用"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795420718656,
+        "upstream_owner_login": "spclaudehome",
+        "upstream_url": "https://clawhub.ai/spclaudehome/skill-vetter",
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "content-creation",
+        "claim_state": "unclaimed",
+        "claimable": true,
+        "claimed_user_handle": null,
+        "created_at": 1772739797003,
+        "description": "Remove signs of AI-generated writing from text. Use when editing or reviewing\ntext to make it sound more natural and human-written. Based on Wikipedia's\ncomprehensive \"Signs of AI writing\" guide. Detects and fixes patterns including:\ninflated symbolism, promotional language, superficial -ing analyses, vague\nattributions, em dash overuse, rule of three, AI vocabulary words, negative\nparallelisms, and excessive conjunctive phrases.",
+        "description_zh": "消除AI写作痕迹，使文本更自然真实。基于维基百科\"AI写作特征\"指南，识别并修正夸张象征、宣传用语、肤浅-ing分析、模糊归因、破折号滥用、三项排比、AI词汇、负面平行结构及冗长连接词等模式。",
+        "downloads": 597496,
+        "homepage": "https://api.skillhub.cn/clawhub_biostartechnology/humanizer",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/34a07e4e-fec8-4ce0-aaf8-a83e46546c2d.png",
+        "installs": 33756,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "Humanizer",
+        "namespace": {
+          "canonicalName": "@clawhub_biostartechnology/humanizer",
+          "displayName": "biostartechnology",
+          "handle": "clawhub_biostartechnology",
+          "publicSlug": "humanizer"
+        },
+        "ownerName": "biostartechnology",
+        "score": 33595.44095316854,
+        "slug": "humanizer",
+        "source": "clawhub",
+        "stars": 1122,
+        "subCategories": [
+          {
+            "key": "content-article",
+            "name": "文章写作"
+          },
+          {
+            "key": "content-rewrite",
+            "name": "内容改写"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795420715541,
+        "upstream_owner_login": "biostartechnology",
+        "upstream_url": "https://clawhub.ai/biostartechnology/humanizer",
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "knowledge-management",
+        "claim_state": "unclaimed",
+        "claimable": true,
+        "claimed_user_handle": null,
+        "created_at": 1772739775824,
+        "description": "智能内容摘要工具，支持长文本、文档、网页内容自动摘要，提取核心要点、关键词，支持自定义摘要长度。",
+        "description_zh": "智能摘要工具，自动为长文本、文档、网页生成摘要，提取要点与关键词，支持自定义摘要长度。",
+        "downloads": 994400,
+        "homepage": "https://api.skillhub.cn/clawhub_paudyyin/summarize",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0c9b068f-f22e-44e2-96fe-d2b6f5b43b07.png",
+        "installs": 45959,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": 1781874430126,
+        "name": "Summarize",
+        "namespace": {
+          "canonicalName": "@clawhub_paudyyin/summarize",
+          "displayName": "paudyyin",
+          "handle": "clawhub_paudyyin",
+          "publicSlug": "summarize"
+        },
+        "ownerName": "paudyyin",
+        "score": 55028.51030023335,
+        "slug": "summarize",
+        "source": "clawhub",
+        "stars": 1052,
+        "subCategories": [
+          {
+            "key": "knowledge-retrieval",
+            "name": "信息检索"
+          },
+          {
+            "key": "knowledge-summary",
+            "name": "摘要总结"
+          },
+          {
+            "key": "knowledge-doc-qa",
+            "name": "文档问答"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795420715976,
+        "upstream_owner_login": "paudyyin",
+        "upstream_url": "https://clawhub.ai/paudyyin/summarize",
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "ai-agent",
+        "claim_state": "unclaimed",
+        "claimable": true,
+        "claimed_user_handle": null,
+        "created_at": 1772739777381,
+        "description": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking...",
+        "description_zh": "用于 AI 代理的浏览器自动化 CLI。当用户需要与网站交互（包括浏览页面、填写表单、点击按钮、截图等）时使用。",
+        "downloads": 1382007,
+        "homepage": "https://api.skillhub.cn/clawhub_rez0/agent-browser",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a00e31c7-8d6a-4e65-84fc-16a177f95674.png",
+        "installs": 36434,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": 1781874009244,
+        "name": "Agent Browser",
+        "namespace": {
+          "canonicalName": "@clawhub_rez0/agent-browser",
+          "displayName": "rez0",
+          "handle": "clawhub_rez0",
+          "publicSlug": "agent-browser"
+        },
+        "ownerName": "rez0",
+        "score": 75983.77064300726,
+        "slug": "agent-browser",
+        "source": "clawhub",
+        "stars": 1006,
+        "subCategories": [
+          {
+            "key": "agent-task-automation",
+            "name": "任务自动化"
+          },
+          {
+            "key": "agent-tool-use",
+            "name": "工具调用"
+          }
+        ],
+        "tags": [
+          "automation",
+          "browser",
+          "headless",
+          "web"
+        ],
+        "updated_at": 1795420719892,
+        "upstream_owner_login": "rez0",
+        "upstream_url": "https://clawhub.ai/rez0/agent-browser",
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "office-efficiency",
+        "claim_state": "unclaimed",
+        "claimable": true,
+        "claimed_user_handle": null,
+        "created_at": 1772739773556,
+        "description": "Google Workspace CLI for Gmail, Calendar, Drive, Contacts, Sheets, and Docs.",
+        "description_zh": "Google Workspace 命令行工具，支持 Gmail、日历、云端硬盘、通讯录、表格和文档。",
+        "downloads": 244921,
+        "homepage": "https://api.skillhub.cn/clawhub_steipete/gog",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/c5e5faab-b8e1-489d-a489-8b56ffc52c07.png",
+        "installs": 14214,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "Gog",
+        "namespace": {
+          "canonicalName": "@clawhub_steipete/gog",
+          "displayName": "steipete",
+          "handle": "clawhub_steipete",
+          "publicSlug": "gog"
+        },
+        "ownerName": "steipete",
+        "score": 14296.931986053201,
+        "slug": "gog",
+        "source": "clawhub",
+        "stars": 945,
+        "subCategories": [
+          {
+            "key": "office-doc",
+            "name": "文档处理"
+          },
+          {
+            "key": "office-email",
+            "name": "邮件处理"
+          },
+          {
+            "key": "office-automation",
+            "name": "流程自动化"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795420665981,
+        "upstream_owner_login": "steipete",
+        "upstream_url": "https://clawhub.ai/steipete/gog",
+        "verified": false,
+        "version": "1.0.0"
+      }
+    ],
+    "total": 236251
+  },
+  "message": "success"
+}

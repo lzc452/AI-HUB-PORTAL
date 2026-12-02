@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "description": "新经济媒体 \"36 氪\" 核心运营主体，纳斯达克上市企业，提供科技创投资讯、产业研究、企业增值服务，连接新经济全产业链。",
+      "enterpriseFullName": "北京多氪信息科技有限公司",
+      "enterpriseShortName": "36氪",
+      "industryTags": [
+        "internet_tech",
+        "enterprise_service",
+        "media_telecom"
+      ],
+      "logoUrl": "https://oneid-private-prod-1258344699.cos.ap-guangzhou.myqcloud.com/permanent/account_logo/623178413644984989/12040-1219-513946269/1780972879778908806/1455690530994029303.png?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795417078%3B1795481878&q-key-time=1795417078%3B1795481878&q-header-list=host&q-url-param-list=&q-signature=cb08a0d4f954d452b384a7442d56b36be13282dc",
+      "name": "36氪",
+      "orgId": "org-dmjyyf9r",
+      "publishedSkillCount": 4,
+      "totalDownloads": 1733
+    }
+  ],
+  "page": 1,
+  "pageSize": 1,
+  "total": 2205
+}

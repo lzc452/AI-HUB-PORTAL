@@ -1,0 +1,178 @@
+{
+  "code": 0,
+  "data": {
+    "skills": [
+      {
+        "category": "dev-programming",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1791402289536,
+        "description": "【全栈能力】编程大神.Skill：面向复杂真实项目的高阶全栈编程助手。不止生成代码，而是从一句目标接手陌生代码库，拆解需求、补齐实现、追到根因、完成重构、联调前后端，并把结果推进到能运行、能验证、能交付。覆盖 Web、后端、脚本、iOS、安卓、鸿蒙 ArkUI、微信小程序及其他技术栈，支持中英文工程、疑难 Bug、跨模块任务和长任务续做；用构建、日志、真实入口、设备或接口证据说明结果。仅问概念时直接回答，要求落地时持续推进到验收或明确阻塞。",
+        "description_zh": "【全栈能力】编程大神.Skill：面向复杂真实项目的高阶全栈编程助手。不止生成代码，而是从一句目标接手陌生代码库，拆解需求、补齐实现、追到根因、完成重构、联调前后端，并把结果推进到能运行、能验证、能交付。覆盖 Web、后端、脚本、iOS、安卓、鸿蒙 ArkUI、微信小程序及其他技术栈，支持中英文工程、疑难 Bug、跨模块任务和长任务续做；用构建、日志、真实入口、设备或接口证据说明结果。仅问概念时直接回答，要求落地时持续推进到验收或明确阻塞。",
+        "downloads": 12219489,
+        "homepage": "https://api.skillhub.cn/ake/dev-god",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/783809/35df42ddf263488b8514c8dc45d1edd7.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "编程大神.Skill",
+        "namespace": {
+          "canonicalName": "@ake/dev-god",
+          "displayName": "ake",
+          "handle": "ake",
+          "publicSlug": "dev-god"
+        },
+        "ownerName": "u_42bbb65f",
+        "publisher": {
+          "name": "阿客实验室",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "阿客（北京）科技有限公司",
+          "orgId": "org-m3rw44qx"
+        },
+        "score": 100000,
+        "slug": "dev-god",
+        "source": "enterprise",
+        "stars": 145,
+        "subCategories": [
+          {
+            "key": "dev-code-gen",
+            "name": "代码生成"
+          },
+          {
+            "key": "dev-bug-fix",
+            "name": "Bug 修复"
+          },
+          {
+            "key": "dev-backend",
+            "name": "后端开发"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422176158,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.2.4"
+      },
+      {
+        "category": "knowledge-management",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1786928980849,
+        "description": "提供16个搜索引擎(7国内直连+9国际)跨引擎检索、自动去重与多源交叉验证,无需API Key,附零依赖脚本",
+        "description_zh": "提供16个搜索引擎(7国内直连+9国际)跨引擎检索、自动去重与多源交叉验证,无需API Key,附零依赖脚本",
+        "downloads": 11250078,
+        "homepage": "https://api.skillhub.cn/zcwl/multi-search-engine",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "多引擎搜索",
+        "namespace": {
+          "canonicalName": "@zcwl/multi-search-engine",
+          "displayName": "zcwl",
+          "handle": "zcwl",
+          "publicSlug": "multi-search-engine"
+        },
+        "ownerName": "u_8ee34d77",
+        "publisher": {
+          "name": "智创未来",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "成都智创未来教育管理合伙企业（有限合伙）",
+          "orgId": "org-2orcbd4z"
+        },
+        "score": 92077.56355979179,
+        "slug": "multi-search-engine",
+        "source": "enterprise",
+        "stars": 200,
+        "subCategories": [
+          {
+            "key": "knowledge-retrieval",
+            "name": "信息检索"
+          }
+        ],
+        "tags": [
+          "https",
+          "integrations",
+          "search",
+          "security",
+          "url",
+          "web_fetch",
+          "工具",
+          "搜索",
+          "检索"
+        ],
+        "updated_at": 1795422175739,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "3.0.4"
+      },
+      {
+        "category": "knowledge-management",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1792230217186,
+        "description": "AIGC创作过程自动存证技能。自动识别创作平台与生成工具，将创作过程记录存证并盖有公安备案电子印章，具备可信时间戳，可以在全国电子印章互认平台核验。",
+        "description_zh": "AIGC创作过程自动存证技能。自动识别创作平台与生成工具，将创作过程记录存证并盖有公安备案电子印章，具备可信时间戳，可以在全国电子印章互认平台核验。",
+        "downloads": 7203763,
+        "homepage": "https://api.skillhub.cn/cic/aigccerts",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/739420/3b0285f228fd457bbb0e0ec8ef0d9365.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "AIGC过程存证服务",
+        "namespace": {
+          "canonicalName": "@cic/aigccerts",
+          "displayName": "cic",
+          "handle": "cic",
+          "publicSlug": "aigccerts"
+        },
+        "ownerName": "u_c2c77b5f",
+        "publisher": {
+          "name": "国信公链",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "上海国信公链数据科技有限公司",
+          "orgId": "org-31aictxi"
+        },
+        "score": 58941.202084142475,
+        "slug": "aigccerts",
+        "source": "enterprise",
+        "stars": 13,
+        "subCategories": [
+          {
+            "key": "knowledge-organize",
+            "name": "资料整理"
+          },
+          {
+            "key": "knowledge-archive",
+            "name": "知识归档"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422168379,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.6"
+      }
+    ],
+    "total": 236301
+  },
+  "message": "success"
+}

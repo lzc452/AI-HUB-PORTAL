@@ -1,0 +1,14 @@
+{
+  "code": 0,
+  "data": {
+    "items": [
+      {
+        "count": 104,
+        "rank": 1,
+        "schoolName": "闽南师范大学"
+      }
+    ],
+    "total": 495
+  },
+  "message": "success"
+}

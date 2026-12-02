@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="UTF-8"?><html xmlns="http://www.w3.org/1999/xhtml"><head><style id="xml-viewer-style">/* Copyright 2014 The Chromium Authors
+ * Use of this source code is governed by a BSD-style license that can be
+ * found in the LICENSE file.
+ */
+
+:root {
+  color-scheme: light dark;
+}
+
+div.header {
+    border-bottom: 2px solid black;
+    padding-bottom: 5px;
+    margin: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+  div.header {
+    border-bottom: 2px solid white;
+  }
+}
+
+div.folder &gt; div.hidden {
+    display:none;
+}
+
+div.folder &gt; span.hidden {
+    display:none;
+}
+
+.pretty-print {
+    margin-top: 1em;
+    margin-left: 20px;
+    font-family: monospace;
+    font-size: 13px;
+}
+
+#webkit-xml-viewer-source-xml {
+    display: none;
+}
+
+.opened {
+    margin-left: 1em;
+}
+
+.comment {
+    white-space: pre;
+}
+
+.folder-button {
+    user-select: none;
+    cursor: pointer;
+    display: inline-block;
+    margin-left: -10px;
+    width: 10px;
+    background-repeat: no-repeat;
+    background-position: left top;
+    vertical-align: bottom;
+}
+
+.fold {
+    background: url("data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' fill='%23909090' width='10' height='10'&gt;&lt;path d='M0 0 L8 0 L4 7 Z'/&gt;&lt;/svg&gt;");
+    height: 10px;
+}
+
+.open {
+    background: url("data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' fill='%23909090' width='10' height='10'&gt;&lt;path d='M0 0 L0 8 L7 4 Z'/&gt;&lt;/svg&gt;");
+    height: 10px;
+}
+</style></head><body><div id="webkit-xml-viewer-source-xml"><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- 首页 - 最高优先级 -->
+  <url>
+    <loc>https://skillhub.cn/</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- 技能列表页 - 内容更新频繁 -->
+  <url>
+    <loc>https://skillhub.cn/skills</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+
+  <!-- Skill Pay（A2A）页面 -->
+  <url>
+    <loc>https://skillhub.cn/skillpay</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+
+  <!-- 专家包列表页 -->
+  <url>
+    <loc>https://skillhub.cn/skillspackage</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Soul 人格广场 -->
+  <url>
+    <loc>https://skillhub.cn/soul</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- MCP 广场列表 -->
+  <url>
+    <loc>https://skillhub.cn/mcp</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- 大赛活动首页 -->
+  <url>
+    <loc>https://skillhub.cn/contest</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- 大赛技能列表 -->
+  <url>
+    <loc>https://skillhub.cn/contest/skills</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- 大赛获奖者展示 -->
+  <url>
+    <loc>https://skillhub.cn/contest/winners</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- 企业专区列表页 -->
+  <url>
+    <loc>https://skillhub.cn/enterprise-zone</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- 教程中心 -->
+  <url>
+    <loc>https://skillhub.cn/tutorials</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- 更新日志 -->
+  <url>
+    <loc>https://skillhub.cn/updates</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- 关于页面 -->
+  <url>
+    <loc>https://skillhub.cn/about</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- 签名验证文档 -->
+  <url>
+    <loc>https://skillhub.cn/docs/verify-signature</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <!-- 运营专区：618 购物节 -->
+  <url>
+    <loc>https://skillhub.cn/areas/618</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- 运营专区：高考查分填报 -->
+  <url>
+    <loc>https://skillhub.cn/areas/gaokao</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- 运营专区：微信小程序 AI 开发 -->
+  <url>
+    <loc>https://skillhub.cn/areas/miniprogram</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- 运营专区：精选榜单 -->
+  <url>
+    <loc>https://skillhub.cn/areas/featured</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Hermes 抽卡页面 -->
+  <url>
+    <loc>https://skillhub.cn/hermes</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+</urlset></div><div class="header"><span>This XML file does not appear to have any style information associated with it. The document tree is shown below.</span><br /></div><div class="pretty-print"><div class="folder" id="folder0"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;urlset<span class="html-attribute"> <span class="html-attribute-name">xmlns</span>="<span class="html-attribute-value">http://www.sitemaps.org/schemas/sitemap/0.9</span>"</span><span class="html-attribute"> <span class="html-attribute-name">xmlns:xsi</span>="<span class="html-attribute-value">http://www.w3.org/2001/XMLSchema-instance</span>"</span><span class="html-attribute"> <span class="html-attribute-name">xsi:schemaLocation</span>="<span class="html-attribute-value">http://www.sitemaps.org/schemas/sitemap/0.9         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd</span>"</span>&gt;</span></div><div class="opened"><span>
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  首页 - 最高优先级  --&gt;</span></div><span>
+  </span><div class="folder" id="folder1"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>weekly</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>1.0</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  技能列表页 - 内容更新频繁  --&gt;</span></div><span>
+  </span><div class="folder" id="folder2"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/skills</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>daily</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>0.9</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  Skill Pay（A2A）页面  --&gt;</span></div><span>
+  </span><div class="folder" id="folder3"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/skillpay</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>daily</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>0.9</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  专家包列表页  --&gt;</span></div><span>
+  </span><div class="folder" id="folder4"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/skillspackage</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>weekly</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>0.8</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  Soul 人格广场  --&gt;</span></div><span>
+  </span><div class="folder" id="folder5"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/soul</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>weekly</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>0.8</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  MCP 广场列表  --&gt;</span></div><span>
+  </span><div class="folder" id="folder6"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/mcp</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>weekly</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>0.8</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  大赛活动首页  --&gt;</span></div><span>
+  </span><div class="folder" id="folder7"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/contest</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>weekly</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>0.8</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  大赛技能列表  --&gt;</span></div><span>
+  </span><div class="folder" id="folder8"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/contest/skills</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>daily</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>0.7</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  大赛获奖者展示  --&gt;</span></div><span>
+  </span><div class="folder" id="folder9"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/contest/winners</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>weekly</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>0.6</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  企业专区列表页  --&gt;</span></div><span>
+  </span><div class="folder" id="folder10"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/enterprise-zone</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>weekly</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>0.7</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  教程中心  --&gt;</span></div><span>
+  </span><div class="folder" id="folder11"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/tutorials</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>monthly</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>0.7</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  更新日志  --&gt;</span></div><span>
+  </span><div class="folder" id="folder12"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/updates</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>monthly</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>0.6</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  关于页面  --&gt;</span></div><span>
+  </span><div class="folder" id="folder13"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/about</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>monthly</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>0.5</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  签名验证文档  --&gt;</span></div><span>
+  </span><div class="folder" id="folder14"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/docs/verify-signature</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>yearly</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>0.4</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  运营专区：618 购物节  --&gt;</span></div><span>
+  </span><div class="folder" id="folder15"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/areas/618</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>weekly</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>0.6</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  运营专区：高考查分填报  --&gt;</span></div><span>
+  </span><div class="folder" id="folder16"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/areas/gaokao</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>weekly</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>0.6</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  运营专区：微信小程序 AI 开发  --&gt;</span></div><span>
+  </span><div class="folder" id="folder17"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/areas/miniprogram</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>weekly</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>0.6</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  运营专区：精选榜单  --&gt;</span></div><span>
+  </span><div class="folder" id="folder18"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/areas/featured</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>weekly</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>0.6</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+  </span><div class="line"><span class="comment html-comment">&lt;!--  Hermes 抽卡页面  --&gt;</span></div><span>
+  </span><div class="folder" id="folder19"><div class="line"><span class="folder-button fold"></span><span class="html-tag">&lt;url&gt;</span></div><div class="opened"><span>
+    </span><div class="line"><span class="html-tag">&lt;loc&gt;</span><span>https://skillhub.cn/hermes</span><span class="html-tag">&lt;/loc&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;lastmod&gt;</span><span>2026-07-17</span><span class="html-tag">&lt;/lastmod&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;changefreq&gt;</span><span>weekly</span><span class="html-tag">&lt;/changefreq&gt;</span></div><span>
+    </span><div class="line"><span class="html-tag">&lt;priority&gt;</span><span>0.6</span><span class="html-tag">&lt;/priority&gt;</span></div><span>
+  </span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/url&gt;</span></div></div><span>
+
+</span></div><span class="folded hidden">...</span><div class="line"><span class="html-tag">&lt;/urlset&gt;</span></div></div></div></body></html>

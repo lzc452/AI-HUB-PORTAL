@@ -1,23 +1,47 @@
-import { apiFetch, mapPortalResource, mapPortalResourceDetail, portalMetadata, queryString, useFixtures } from "@/apis/common";
+import { apiFetch, fetchResourceList, mapPortalResource, mapPortalResourceDetail, portalMetadata, useFixtures } from "@/apis/common";
 import { fixtureAppPage, fixtureDepartment, fixtureDepartments, fixtureDetail, fixtureHunt } from "@/apis/fixtures";
-import type { AppDetail, AppHuntPayload, AppHuntRowDto, AppPage, AppSummary, DepartmentDetail, DepartmentDetailDto, DepartmentDto, DepartmentSummary, ListQuery, PageResult, PortalResourceItemDto } from "@/types";
+import type { AppDetail, AppHuntPayload, AppHuntRowDto, AppPage, AppSummary, DepartmentDetail, DepartmentDetailDto, DepartmentDto, DepartmentSummary, ListQuery, PortalResourceItemDto } from "@/types";
+
+/** 部门成员条目（DepartmentDetail.members 的元素形状）。 */
+type DepartmentMember = { employeeId: string; displayName: string; role: string };
+
+/** metadata.members 是 unknown 数组，需逐项校验三个字段都是字符串才是合法成员。 */
+function isDepartmentMember(value: unknown): value is DepartmentMember {
+  if (value === null || typeof value !== "object") return false;
+  const record = value as Record<string, unknown>;
+  return typeof record.employeeId === "string" && typeof record.displayName === "string" && typeof record.role === "string";
+}
 
 function mapAppSummary(item: PortalResourceItemDto): AppSummary {
   const metadata = portalMetadata(item.metadata);
-  return { ...mapPortalResource(item), type: "app", departmentId: typeof metadata.departmentId === "string" ? metadata.departmentId : null, departmentName: typeof metadata.departmentName === "string" ? metadata.departmentName : null };
+  return {
+    ...mapPortalResource(item),
+    type: "app",
+    departmentId: typeof metadata.departmentId === "string" ? metadata.departmentId : null,
+    departmentName: typeof metadata.departmentName === "string" ? metadata.departmentName : null,
+  };
 }
 
 export async function listApps(query: ListQuery): Promise<AppPage> {
   if (useFixtures) return fixtureAppPage(query);
-  const result = await apiFetch<PageResult<PortalResourceItemDto>>(`/internal/portal/apps${queryString({ q: query.q, category: query.category, sortBy: query.sortBy, page: query.page, pageSize: query.pageSize })}`, {}, { allowAnonymousRetry: true });
-  return { ...result, items: result.items.map(mapAppSummary) };
+  return fetchResourceList("/internal/portal/apps", query, mapAppSummary);
 }
 
 export async function getApp(userId: string, slug: string): Promise<AppDetail> {
   if (useFixtures) return fixtureDetail("app", slug) as AppDetail;
   const item = await apiFetch<PortalResourceItemDto>(`/internal/portal/apps/${encodeURIComponent(userId)}/${encodeURIComponent(slug)}`, {}, { allowAnonymousRetry: true });
   const metadata = portalMetadata(item.metadata);
-  return { ...mapPortalResourceDetail(item), ...mapAppSummary(item), type: "app", deliveryTypes: Array.isArray(metadata.deliveryTypes) ? metadata.deliveryTypes.filter((value): value is string => typeof value === "string") : [], ...(typeof metadata.latestSecurityReport === "string" ? { latestSecurityReport: metadata.latestSecurityReport } : {}) };
+  const deliveryTypes = Array.isArray(metadata.deliveryTypes)
+    ? metadata.deliveryTypes.filter((value): value is string => typeof value === "string")
+    : [];
+  const latestSecurityReport = typeof metadata.latestSecurityReport === "string" ? metadata.latestSecurityReport : undefined;
+  return {
+    ...mapPortalResourceDetail(item),
+    ...mapAppSummary(item),
+    type: "app",
+    deliveryTypes,
+    ...(latestSecurityReport === undefined ? {} : { latestSecurityReport }),
+  };
 }
 
 export async function getAppsHunt(): Promise<AppHuntPayload> {
@@ -67,9 +91,7 @@ export async function getDepartment(departmentId: string): Promise<DepartmentDet
   const item = await apiFetch<DepartmentDetailDto>(`/internal/portal/departments/${encodeURIComponent(departmentId)}`, {}, { allowAnonymousRetry: true });
   const metadata = portalMetadata(item.metadata);
   const applications = item.applications.map(mapAppSummary);
-  const members = Array.isArray(metadata.members)
-    ? metadata.members.filter((member): member is { employeeId: string; displayName: string; role: string } => member !== null && typeof member === "object" && typeof (member as Record<string, unknown>).employeeId === "string" && typeof (member as Record<string, unknown>).displayName === "string" && typeof (member as Record<string, unknown>).role === "string")
-    : undefined;
+  const members = Array.isArray(metadata.members) ? metadata.members.filter(isDepartmentMember) : undefined;
   return {
     departmentId: item.departmentId,
     name: item.name,

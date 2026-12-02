@@ -1,0 +1,97 @@
+{
+  "requests": [
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://www.skillhub.cn/plugins"
+    },
+    {
+      "method": "OPTIONS",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/auth/me"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/plugins/categories"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/plugins?page=1&page_size=24&sort=stars&scope=verified"
+    },
+    {
+      "method": "POST",
+      "status": 200,
+      "url": "https://www.skillhub.cn/ajax/rainbow?action=getRainbowConfig"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/auth/me"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/categories"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24"
+    }
+  ],
+  "other_hosts": {
+    "cloudcache.tencent-cloud.com": 7,
+    "fonts.googleapis.com": 1,
+    "cloudcache.tencent-cloud.cn": 1,
+    "oth.str.beacon.qq.com": 4,
+    "otheve.beacon.qq.com": 10,
+    "tam.cdn-go.cn": 1,
+    "cloudcache.tencentcs.com": 1
+  },
+  "events": [
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 1,
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    },
+    {
+      "kind": "console",
+      "level": "log",
+      "step_index": 1,
+      "text": "集群标示：others-node-prod-gz-3"
+    },
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 1,
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    },
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 1,
+      "text": "Access to fetch at 'api.skillhub.cn' from origin 'www.skillhub.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+    },
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 1,
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 1,
+      "text": "Access to fetch at 'api.skillhub.cn' from origin 'www.skillhub.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+    },
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 1,
+      "text": "Failed to load resource: net::ERR_FAILED"
+    }
+  ]
+}

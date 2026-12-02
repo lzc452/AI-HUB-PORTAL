@@ -1,0 +1,9218 @@
+[
+  {
+    "name": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "role": "RootWebArea"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "banner"
+  },
+  {
+    "name": "",
+    "role": "main"
+  },
+  {
+    "name": "",
+    "role": "contentinfo"
+  },
+  {
+    "name": "Notifications alt+T",
+    "role": "region"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "breadcrumb",
+    "role": "navigation"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "sectionheader"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "多引擎搜索",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": "核心能力",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": "适用场景",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "table"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": "使用流程",
+    "role": "heading"
+  },
+  {
+    "name": "Step 1：判断网络环境与查询语言",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": "Step 2：按意图选 2–4 个引擎",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "table"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "Step 3：构造查询词与搜索 URL",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": "Step 4：执行检索（二选一）",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": "Step 5：失败降级（按顺序尝试，不要死磕一个引擎）",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": "Step 6：去重、交叉验证与输出",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": "执行方式",
+    "role": "heading"
+  },
+  {
+    "name": "方式 A：用 Agent 的网页抓取工具",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "方式 B：内置脚本 scripts/multi_search.py",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "table"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "输出规范",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "创新特色",
+    "role": "heading"
+  },
+  {
+    "name": "效率提升量化分析",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "table"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "差异化对比",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "table"
+  },
+  {
+    "name": "核心痛点解决",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "table"
+  },
+  {
+    "name": "示例",
+    "role": "heading"
+  },
+  {
+    "name": "示例 1：中文热点多源调研",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "示例 2：英文报错排查（大陆网络）",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "示例 3：全部抓取被拦截时的降级",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "示例 4：文件类型定向检索",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "边界条件与异常输入",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "table"
+  },
+  {
+    "name": "错误处理",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "table"
+  },
+  {
+    "name": "安全风险防范",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "table"
+  },
+  {
+    "name": "依赖说明",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "table"
+  },
+  {
+    "name": "常见问题FAQ",
+    "role": "heading"
+  },
+  {
+    "name": "Q1: 为什么不默认一次查全部 16 个引擎？",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "Q2: Google / DuckDuckGo 打不开怎么办？",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "Q3: 脚本抓取和直接问模型有什么区别？",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "Q4: 微信文章为什么有时抓不到？",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "Q5: 百度和搜狗的链接为什么不是目标网站地址？",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "Q6: 脚本能直接抓全文吗？",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "已知限制",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": "参考资料",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "安装说明",
+    "role": "region"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "下载 多引擎搜索 3.0.4 版本 Zip 包",
+    "role": "link"
+  },
+  {
+    "name": "安装到本地 Agent",
+    "role": "button"
+  },
+  {
+    "name": "收藏",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "131.0K",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "tokens 预估消耗",
+    "role": "StaticText"
+  },
+  {
+    "name": "Token 预估说明",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1125.0 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "次下载",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "200",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "次收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "4.7",
+    "role": "StaticText"
+  },
+  {
+    "name": "/",
+    "role": "StaticText"
+  },
+  {
+    "name": "5.0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "AI 评分",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "智创未来 已认证 作者",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "查看报告",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "查看报告",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "内容指纹",
+    "role": "button"
+  },
+  {
+    "name": "查看完整",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "数字签名",
+    "role": "button"
+  },
+  {
+    "name": "查看完整",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "如何验证",
+    "role": "button"
+  },
+  {
+    "name": "使用说明",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "相关推荐",
+    "role": "StaticText"
+  },
+  {
+    "name": "换一换",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Agent Browser 图标 Agent Browser 无头浏览器自动化CLI,为AI Agent优化,支持无障碍树快照与引用提取,精准网页操作 ai-agent 26 52.9 万",
+    "role": "link"
+  },
+  {
+    "name": "ima-skills 图标 ima-skills ima skills，支持对笔记、知识库的读取、写入和检索等操作，可以帮你随时记录，收入ima智能管理，随时调用，龙虾输出精准懂你，友好的接入了OpenClaw生态，构建你的第二大脑。 knowledge-management 583 165.4 万",
+    "role": "link"
+  },
+  {
+    "name": "Summarize 图标 Summarize 智能摘要工具，自动为长文本、文档、网页生成摘要，提取要点与关键词，支持自定义摘要长度。 knowledge-management 1.1 千 99.4 万",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "快捷入口",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "服务协议",
+    "role": "link"
+  },
+  {
+    "name": "隐私协议",
+    "role": "link"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "友情链接",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ClawHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方公众号关注二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方交流群入群二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "主导航",
+    "role": "navigation"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 团队开源",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "button"
+  },
+  {
+    "name": "登录",
+    "role": "button"
+  },
+  {
+    "name": "返回",
+    "role": "button"
+  },
+  {
+    "name": "技能 /",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "multi-search-engine",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "多引擎搜索 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "多引擎搜索",
+    "role": "heading"
+  },
+  {
+    "name": "分享海报",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "4.7 优秀",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "(AI 评分)",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "安全",
+    "role": "StaticText"
+  },
+  {
+    "name": "已认证 智创未来",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "知识管理",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "信息检索",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1周前更新",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "v3.0.4",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "概述",
+    "role": "button"
+  },
+  {
+    "name": "文件",
+    "role": "button"
+  },
+  {
+    "name": "评论",
+    "role": "button"
+  },
+  {
+    "name": "版本历史",
+    "role": "button"
+  },
+  {
+    "name": "评测报告",
+    "role": "button"
+  },
+  {
+    "name": "多引擎搜索",
+    "role": "StaticText"
+  },
+  {
+    "name": "通过公开搜索 URL 聚合 16 个搜索引擎，做跨源检索、去重与交叉验证。",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "。",
+    "role": "StaticText"
+  },
+  {
+    "name": "本技能包包含：",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "核心能力",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "适用场景",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "rowgroup"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "使用流程",
+    "role": "StaticText"
+  },
+  {
+    "name": "Step 1：判断网络环境与查询语言",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "Step 2：按意图选 2–4 个引擎",
+    "role": "StaticText"
+  },
+  {
+    "name": "不要默认查全部 16 个引擎。日常检索选 2–4 个最相关的即可；需要事实核实时再扩到 3–5 个独立索引。",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "rowgroup"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "完整意图矩阵（学术、隐私、计算、视频等）见 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Step 3：构造查询词与搜索 URL",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "Step 4：执行检索（二选一）",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "Step 5：失败降级（按顺序尝试，不要死磕一个引擎）",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "Step 6：去重、交叉验证与输出",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "执行方式",
+    "role": "StaticText"
+  },
+  {
+    "name": "方式 A：用 Agent 的网页抓取工具",
+    "role": "StaticText"
+  },
+  {
+    "name": "直接请求搜索 URL（以下示例均为完整可执行形式）：",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "多个引擎之间留出 1–2 秒间隔，单批 3–4 个引擎顺序执行；请求头按普通浏览器标识自己。",
+    "role": "StaticText"
+  },
+  {
+    "name": "方式 B：内置脚本 scripts/multi_search.py",
+    "role": "StaticText"
+  },
+  {
+    "name": "零第三方依赖，Windows / macOS / Linux 均可运行（Windows 用 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "，macOS/Linux 用 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "）。下述命令与参数均已在 Windows + Python 3 环境实测运行（2026-10），脚本通过 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 编译检查，实测耗时与产出见下文“效率量化分析与差异化对比”。",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "",
+    "role": "rowgroup"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "可运行性验证：下列为 2026-10 真实运行 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 的输出截取（退出码 0，全程约 7 秒）：",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "链接模式实测输出（",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "，约 0.3 秒，零网络请求）为一张 Markdown 表格，逐行列出 3 个引擎各自的可点击搜索链接。",
+    "role": "StaticText"
+  },
+  {
+    "name": "输出规范",
+    "role": "StaticText"
+  },
+  {
+    "name": "抓取模式输出结构（脚本与 Agent 综合时保持一致）：",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "给用户的最终回答应包含：检索结论、编号来源清单（标题 + 可点击链接）、失败引擎与原因、检索日期。",
+    "role": "StaticText"
+  },
+  {
+    "name": "创新特色",
+    "role": "StaticText"
+  },
+  {
+    "name": "效率提升量化分析",
+    "role": "StaticText"
+  },
+  {
+    "name": "脚本耗时为 2026-10 在大陆网络、Windows + Python 3 下实测（查询词「FastAPI 教程」）；手动耗时为完成同等任务的人工估算（按保守值计算倍数）。",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "rowgroup"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "实测产出：3 引擎 24 条原始结果去重为 22 条，覆盖 14 个独立域名；首条结果为 bing-cn 与 so360 双源命中（",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "）。数字随网络状况与引擎实时排序波动，重跑有差异属正常。",
+    "role": "StaticText"
+  },
+  {
+    "name": "差异化对比",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "rowgroup"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "核心痛点解决",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "rowgroup"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "示例",
+    "role": "StaticText"
+  },
+  {
+    "name": "示例 1：中文热点多源调研",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：“帮我搜一下最近一周国内大模型的发布消息，至少三个来源”",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：成功 3 个引擎，去重后 20+ 条结果，多源命中的排前；Agent 据此给出 3 条有 2 个以上独立来源佐证的发布消息，编号附百度/360/搜狗原始链接，单源传闻标注“仅见一处，待核实”。",
+    "role": "StaticText"
+  },
+  {
+    "name": "示例 2：英文报错排查（大陆网络）",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：“Python 报错 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 怎么解决？”",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：先抓 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "，再补一轮不加 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 的必应中国结果。",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：按相关度列出 Stack Overflow 高票答案与官方 issue 链接，概括“Python 3.10+ 在 Windows 上 ProactorEventLoop 的已知行为、两种修复写法”，并给出原文链接。",
+    "role": "StaticText"
+  },
+  {
+    "name": "示例 3：全部抓取被拦截时的降级",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：“搜一下 privacy tools”，但当前网络下国际引擎均不可达，国内引擎返回验证码页。",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：明确告知用户哪些引擎不可用/被限流，改为输出必应中国、360、DuckDuckGo 的可点击搜索链接表格（脚本的链接模式必然可用），建议用户在浏览器中打开，而不是反复请求触发更严限流。",
+    "role": "StaticText"
+  },
+  {
+    "name": "示例 4：文件类型定向检索",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：“找几份关于 RAG 评测的 PDF 报告”",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "，再用百度学术垂直站 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 交叉补充。",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：列出 PDF 直链或下载页标题、来源站点、发布时间线索，并提示用户自行判断报告发布方的权威性。",
+    "role": "StaticText"
+  },
+  {
+    "name": "边界条件与异常输入",
+    "role": "StaticText"
+  },
+  {
+    "name": "以下边界条件均已在脚本中处理，Agent 手工走流程时也应同样对待：",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "rowgroup"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "错误处理",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "rowgroup"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "安全风险防范",
+    "role": "StaticText"
+  },
+  {
+    "name": "合规底线：仅用于合法的公开信息检索，遵守各搜索引擎的服务条款与 robots 规则；不规避验证码、不模拟登录、不做账号操作。",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "rowgroup"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "依赖说明",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "rowgroup"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "常见问题FAQ",
+    "role": "StaticText"
+  },
+  {
+    "name": "Q1: 为什么不默认一次查全部 16 个引擎？",
+    "role": "StaticText"
+  },
+  {
+    "name": "A: 引擎有反爬与频率限制，无差别并发请求既慢又容易被封 IP。绝大多数问题 2–4 个引擎足够，需要交叉核实时再扩展；脚本提供 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 但内置顺序请求与延时。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Q2: Google / DuckDuckGo 打不开怎么办？",
+    "role": "StaticText"
+  },
+  {
+    "name": "A: 大陆网络环境直接使用国内引擎组，英文资料用必应国际入口（",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "，国内可直出国际结果）或 Ecosia；脚本会报告具体失败引擎并继续给出可点击链接。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Q3: 脚本抓取和直接问模型有什么区别？",
+    "role": "StaticText"
+  },
+  {
+    "name": "A: 模型自带知识有截止日期且可能出错；本技能拿到的是带真实 URL 的实时检索结果，可点击核实、可多源交叉验证，回答必须附来源。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Q4: 微信文章为什么有时抓不到？",
+    "role": "StaticText"
+  },
+  {
+    "name": "A: 微信搜索（搜狗入口）风控严格，频繁请求会出验证码。单次检索即可，失败后停止，改用搜狗网页或在链接模式下让用户手动打开。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Q5: 百度和搜狗的链接为什么不是目标网站地址？",
+    "role": "StaticText"
+  },
+  {
+    "name": "A: 这两家的结果链接是引擎中转跳转（形如 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "），点击后正常跳到目标页，属正常现象；360 的真实地址脚本会从 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 自动还原。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Q6: 脚本能直接抓全文吗？",
+    "role": "StaticText"
+  },
+  {
+    "name": "A: 不能，也不应该。脚本只提取搜索结果页上的标题与链接；需要正文时用 Agent 的抓取工具打开具体结果 URL，逐页阅读更可靠，也符合检索礼仪。",
+    "role": "StaticText"
+  },
+  {
+    "name": "已知限制",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "参考资料",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "将提示词发送给你的 AI 安装该 skills",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "复制 prompt",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "下载 Zip 包安装",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "安装到本地 Agent",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "支持 WorkBuddy",
+    "role": "StaticText"
+  },
+  {
+    "name": "收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": "131.0K",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "tokens 预估消耗",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1125.0 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "次下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "200",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "次收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "4.7",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "/",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "5.0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "AI 评分",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "智创未来",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "作者",
+    "role": "StaticText"
+  },
+  {
+    "name": "科恩实验室",
+    "role": "StaticText"
+  },
+  {
+    "name": " ",
+    "role": "StaticText"
+  },
+  {
+    "name": "安全，无风险",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看报告",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "云鼎实验室",
+    "role": "StaticText"
+  },
+  {
+    "name": " ",
+    "role": "StaticText"
+  },
+  {
+    "name": "安全，无风险",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看报告",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "内容指纹",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看完整",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "数字签名",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看完整",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "如何验证",
+    "role": "StaticText"
+  },
+  {
+    "name": "使用说明",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "相关推荐",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "换一换",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Agent Browser 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Agent Browser",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ai-agent",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "26",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "52.9 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ima-skills 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ima-skills",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "knowledge-management",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "583",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "165.4 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Summarize 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Summarize",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "knowledge-management",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1.1 千",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "99.4 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "StaticText"
+  },
+  {
+    "name": "快捷入口",
+    "role": "StaticText"
+  },
+  {
+    "name": "服务协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "隐私协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": "友情链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "ClawHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "StaticText"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。",
+    "role": "StaticText"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "StaticText"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开发，共建 AI 技能生态。",
+    "role": "StaticText"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。",
+    "role": "StaticText"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "link"
+  },
+  {
+    "name": "，我们将在收到通知后及时核实并予以下架处理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "StaticText"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "全部技能",
+    "role": "link"
+  },
+  {
+    "name": "企业专区",
+    "role": "link"
+  },
+  {
+    "name": "SkillPay",
+    "role": "link"
+  },
+  {
+    "name": "插件",
+    "role": "link"
+  },
+  {
+    "name": "使用指南",
+    "role": "link"
+  },
+  {
+    "name": "更多",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "开源",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "登录",
+    "role": "StaticText"
+  },
+  {
+    "name": "技能",
+    "role": "StaticText"
+  },
+  {
+    "name": " /",
+    "role": "StaticText"
+  },
+  {
+    "name": "multi-search-engine",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "多引擎搜索",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "分享海报",
+    "role": "StaticText"
+  },
+  {
+    "name": "@zcwl/multi-search-engine",
+    "role": "StaticText"
+  },
+  {
+    "name": "4.7 优秀",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "(AI 评分)",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "安全",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "智创未来",
+    "role": "StaticText"
+  },
+  {
+    "name": "提供16个搜索引擎(7国内直连+9国际)跨引擎检索、自动去重与多源交叉验证,无需API Key,附零依赖脚本",
+    "role": "StaticText"
+  },
+  {
+    "name": "知识管理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "信息检索",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1周前更新",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "v3.0.4",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "概述",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "文件",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "评论",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "版本历史",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "评测报告",
+    "role": "StaticText"
+  },
+  {
+    "name": "多引擎搜索",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "通过公开搜索 URL 聚合 16 个搜索引擎，做跨源检索、去重与交叉验证。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "不需要任何 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本技能包包含：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "（本文件）：选引擎、构造查询、抓取降级、结果综合的完整流程",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "：零第三方依赖脚本（Python 3.7+ 标准库），链接生成 + 抓取聚合",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "：16 引擎完整目录、可达性标注、10 个垂直站点、意图选型矩阵",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "：搜索操作符、时间过滤、DuckDuckGo Bangs 速查",
+    "role": "StaticText"
+  },
+  {
+    "name": "核心能力",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：7 个国内直连（必应中国/必应国际入口/百度/360/搜狗/微信/神马）+ 9 个国际（Google/Google HK/DuckDuckGo/Ecosia/Yahoo/Startpage/Brave/Qwant/WolframAlpha），每个引擎标注网络要求、反爬强度与适用意图。",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：Agent 直接用网页抓取工具请求搜索 URL；或运行内置脚本（默认“链接模式”任何环境可用，",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 抓取模式自动提取标题和链接）。",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、精确匹配、排除词、时间范围、中英双语改写、DuckDuckGo Bangs。",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：URL 规范化去跟踪参数，还原必应/Google/DDG/360 的中转链接，被多个引擎同时命中的结果自动排前。",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：遇到 403/429/验证码/超时自动换端点、换引擎；全部失败仍输出可点击的搜索链接，保证任务不空手而归。",
+    "role": "StaticText"
+  },
+  {
+    "name": "适用场景",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "“帮我搜一下最近的国产大模型发布消息，多找几个来源”",
+    "role": "cell"
+  },
+  {
+    "name": "国内引擎组 + 时间过滤，聚合去重后按来源数排序",
+    "role": "cell"
+  },
+  {
+    "name": "“这个报错是什么意思：asyncio TimeoutError”",
+    "role": "cell"
+  },
+  {
+    "name": "必应国际入口 + site:stackoverflow.com/github.com 检索排错资料",
+    "role": "cell"
+  },
+  {
+    "name": "“找几篇讲 RAG 评测的公众号文章”",
+    "role": "cell"
+  },
+  {
+    "name": "微信搜索（搜狗微信入口）+ 搜狗网页兜底",
+    "role": "cell"
+  },
+  {
+    "name": "“核实一下这条传言是不是真的”",
+    "role": "cell"
+  },
+  {
+    "name": "3 个以上独立引擎交叉验证，标注一致来源与冲突点",
+    "role": "cell"
+  },
+  {
+    "name": "“找 transformer 相关的开源项目 / 学术论文”",
+    "role": "cell"
+  },
+  {
+    "name": "追加 GitHub、Google/百度学术垂直站点",
+    "role": "cell"
+  },
+  {
+    "name": "不适用于",
+    "role": "StaticText"
+  },
+  {
+    "name": "：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "私有数据、企业内网、个人文件的检索（这些内容不在公开搜索索引中）",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "大规模批量抓取或监控（本技能内置频率约束，不做采集器）",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "需要登录后可见的内容（私域社群、付费数据库、邮箱等）",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "搜索引擎结果页内的信息仅作线索，关键事实必须打开原文核实后再采信",
+    "role": "StaticText"
+  },
+  {
+    "name": "使用流程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Step 1：判断网络环境与查询语言",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "查询以中文为主 → 优先国内引擎组（大陆直连，成功率高）。",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "查询以英文为主、或找官方英文文档 → 优先必应国际入口（",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "，大陆可直出国际结果）；在可访问国际互联网的环境下再用 Google/DDG。",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "中英混合的技术主题 → 双语各搜一轮，例如中文「向量数据库选型」与英文「vector database comparison 2026」。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Step 2：按意图选 2–4 个引擎",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "不要默认查全部 16 个引擎。日常检索选 2–4 个最相关的即可；需要事实核实时再扩到 3–5 个独立索引。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "综合/找官网",
+    "role": "cell"
+  },
+  {
+    "name": "bing-cn、baidu",
+    "role": "cell"
+  },
+  {
+    "name": "google、duckduckgo",
+    "role": "cell"
+  },
+  {
+    "name": "英文技术排错",
+    "role": "cell"
+  },
+  {
+    "name": "bing-int、bing-cn",
+    "role": "cell"
+  },
+  {
+    "name": "google、duckduckgo、stackoverflow",
+    "role": "cell"
+  },
+  {
+    "name": "中文资讯/热点",
+    "role": "cell"
+  },
+  {
+    "name": "baidu、so360、sogou",
+    "role": "cell"
+  },
+  {
+    "name": "google（加时间过滤）",
+    "role": "cell"
+  },
+  {
+    "name": "公众号文章",
+    "role": "cell"
+  },
+  {
+    "name": "weixin、sogou",
+    "role": "cell"
+  },
+  {
+    "name": "—",
+    "role": "cell"
+  },
+  {
+    "name": "完整意图矩阵（学术、隐私、计算、视频等）见 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "references/engines.md",
+    "role": "StaticText"
+  },
+  {
+    "name": "。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Step 3：构造查询词与搜索 URL",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "URL 模板形如 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "，关键词需百分号编码（手工拼接时空格用 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 或 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "，中文直接用脚本编码）。",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "需要收敛结果时加操作符：",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "。",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "需要时效信息时加时间参数（Google ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、搜狗 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、DDG ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "），脚本统一用 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "。",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "操作符兼容性与更多示例见 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Step 4：执行检索（二选一）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "（无需脚本，适合单次查询）：直接抓取拼好的搜索 URL，见下文“执行方式”。",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "（适合多引擎、要 JSON/报告文件、可复现）：运行 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Step 5：失败降级（按顺序尝试，不要死磕一个引擎）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1. ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：首次请求遇 403/418/429/503 时，脚本会先 GET 一次该引擎首页、用内存中的会话 Cookie 等待 2 秒后重试 1 次（Cookie 不落盘、不模拟登录）。",
+    "role": "StaticText"
+  },
+  {
+    "name": "2. ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：仍失败则换端点，如 DuckDuckGo 主端点失败换 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "；Google 失败加 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 基础版。",
+    "role": "StaticText"
+  },
+  {
+    "name": "3. ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：Google 不可达 → 必应国际入口 → Ecosia；百度/搜狗出现验证码 → 必应中国、360。",
+    "role": "StaticText"
+  },
+  {
+    "name": "4. ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：知乎、Stack Overflow 等站点直连抓取常被拒，改用综合引擎加 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "，如在必应搜 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "。",
+    "role": "StaticText"
+  },
+  {
+    "name": "5. ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "：抓取全部失败时，把各引擎搜索链接直接提供给用户点击，并说明哪些引擎不可用。",
+    "role": "StaticText"
+  },
+  {
+    "name": "6. ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "出现验证码或人机校验页面时",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "strong"
+  },
+  {
+    "name": "，不尝试规避、不做反复重试。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Step 6：去重、交叉验证与输出",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "以规范化 URL 去重（自动忽略 utm/spm 等跟踪参数）；保留每条结果的来源引擎。",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "多引擎同时命中的结果排前面；只有单一来源、尤其来自内容农场的结果要降级看待。",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "回答时先给结论，再用编号列出可点击来源；来源之间有冲突时明确写出分歧，不编造统一说法。",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "输出中不复制搜索结果页上的大段原文；需要细节时打开原文链接阅读后再概括。",
+    "role": "StaticText"
+  },
+  {
+    "name": "执行方式",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "方式 A：用 Agent 的网页抓取工具",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "直接请求搜索 URL（以下示例均为完整可执行形式）：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "web_fetch({\"url\": \"https://cn.bing.com/search?q=asyncio+TimeoutError+site:stackoverflow.com&ensearch=1\"})\nweb_fetch({\"url\": \"https://www.baidu.com/s?wd=site:zhihu.com+%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%9D%A2%E8%AF%95\"})\nweb_fetch({\"url\": \"https://weixin.sogou.com/weixin?type=2&query=RAG%E8%AF%84%E6%B5%8B\"})\nweb_fetch({\"url\": \"https://html.duckduckgo.com/html/?q=vector+database+comparison+2026\"})\nweb_fetch({\"url\": \"https://www.google.com/search?q=ai+news&tbs=qdr:w&gbv=1\"})\nweb_fetch({\"url\": \"https://www.wolframalpha.com/input?i=100+USD+to+CNY\"})\n",
+    "role": "StaticText"
+  },
+  {
+    "name": "多个引擎之间留出 1–2 秒间隔，单批 3–4 个引擎顺序执行；请求头按普通浏览器标识自己。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "方式 B：内置脚本 scripts/multi_search.py",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "零第三方依赖，Windows / macOS / Linux 均可运行（Windows 用 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "python",
+    "role": "StaticText"
+  },
+  {
+    "name": "，macOS/Linux 用 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "python3",
+    "role": "StaticText"
+  },
+  {
+    "name": "）。下述命令与参数",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "均已在 Windows + Python 3 环境实测运行（2026-10），脚本通过 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "py_compile",
+    "role": "StaticText"
+  },
+  {
+    "name": " 编译检查，实测耗时与产出见下文“效率量化",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "分析与差异化对比”。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "# 查看全部引擎 id 与适用说明\npython scripts/multi_search.py --list-engines\n\n# 默认：国内 3 引擎链接模式，不发起网络请求，任何环境都能跑\npython scripts/multi_search.py \"FastAPI 教程\"\n\n# 指定引擎抓取聚合，输出 Markdown 报告\npython scripts/multi_search.py \"asyncio TimeoutError\" -e bing-int,bing-cn,baidu --fetch\n\n# 最近一周的新闻，输出 JSON 供后续程序处理\npython scripts/multi_search.py \"AI 发布\" -e sogou --time w --fetch --json\n\n# 国内 7 引擎 + GitHub 垂直站，报告存文件\npython scripts/multi_search.py \"transformer\" --cn --vertical github --fetch --output report.md\n",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "-e, --engines",
+    "role": "cell"
+  },
+  {
+    "name": "引擎 id 逗号分隔；缺省为国内默认组 bing-cn,baidu,sogou",
+    "role": "cell"
+  },
+  {
+    "name": "--cn / --global / --all",
+    "role": "cell"
+  },
+  {
+    "name": "国内 7 个 / 国际 9 个 / 全部 16 个",
+    "role": "cell"
+  },
+  {
+    "name": "--vertical",
+    "role": "cell"
+  },
+  {
+    "name": "追加垂直站点：github、stackoverflow、zhihu、bilibili、juejin、scholar、baiduxs 等",
+    "role": "cell"
+  },
+  {
+    "name": "--time h/d/w/m/y",
+    "role": "cell"
+  },
+  {
+    "name": "时间范围（Google、搜狗、DuckDuckGo 生效）",
+    "role": "cell"
+  },
+  {
+    "name": "--fetch",
+    "role": "cell"
+  },
+  {
+    "name": "实际抓取并提取结果；缺省只生成可点击链接",
+    "role": "cell"
+  },
+  {
+    "name": "--limit / --delay / --timeout",
+    "role": "cell"
+  },
+  {
+    "name": "每引擎条数（默认 8）/ 请求间隔秒（默认 1.5）/ 超时秒（默认 10）",
+    "role": "cell"
+  },
+  {
+    "name": "--json / --output 文件",
+    "role": "cell"
+  },
+  {
+    "name": "JSON 输出 / 报告保存到文件（默认仅打印，不写磁盘）",
+    "role": "cell"
+  },
+  {
+    "name": "可运行性验证：下列为 2026-10 真实运行 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "python scripts/multi_search.py \"FastAPI 教程\" -e bing-cn,baidu,so360 --fetch --delay 1 --json",
+    "role": "StaticText"
+  },
+  {
+    "name": " 的输出截取（退出码 0，全程约 7 秒）：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "{\n  \"query\": \"FastAPI 教程\",\n  \"mode\": \"fetch\",\n  \"engines_ok\": [\"bing-cn\", \"baidu\", \"so360\"],\n  \"engines_failed\": [],\n  \"result_count\": 22,\n  \"results\": [\n    {\"rank\": 1, \"title\": \"FastAPI 教程 | 菜鸟教程\",\n     \"url\": \"https://www.runoob.com/fastapi/fastapi-tutorial.html\",\n     \"engines\": [\"bing-cn\", \"so360\"], \"snippet\": \"\"}\n  ]\n}\n",
+    "role": "StaticText"
+  },
+  {
+    "name": "链接模式实测输出（",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "python scripts/multi_search.py \"FastAPI 教程\"",
+    "role": "StaticText"
+  },
+  {
+    "name": "，约 0.3 秒，零网络请求）为一张 Markdown 表",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "格，逐行列出 3 个引擎各自的可点击搜索链接。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "输出规范",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抓取模式输出结构（脚本与 Agent 综合时保持一致）：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "{\n  \"query\": \"asyncio TimeoutError\",\n  \"mode\": \"fetch\",\n  \"searched_at\": \"2026-10-11T17:00:00\",\n  \"engines_ok\": [\"bing-int\", \"bing-cn\"],\n  \"engines_failed\": [{\"engine\": \"google\", \"reason\": \"网络不可达/超时（该引擎可能需国际网络）\"}],\n  \"result_count\": 14,\n  \"results\": [\n    {\"rank\": 1, \"title\": \"…\", \"url\": \"https://…\", \"engines\": [\"bing-int\", \"bing-cn\"], \"snippet\": \"…\"}\n  ],\n  \"search_links\": {\"bing-int\": \"https://cn.bing.com/search?q=…&ensearch=1\"}\n}\n",
+    "role": "StaticText"
+  },
+  {
+    "name": "给用户的最终回答应包含：检索结论、编号来源清单（标题 + 可点击链接）、失败引擎与原因、检索日期。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "创新特色",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "效率提升量化分析",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "脚本耗时为 2026-10 在大陆网络、Windows + Python 3 下实测（查询词「FastAPI 教程」）；手动耗时为完成同等任务的人工",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "估算（按保守值计算倍数）。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "打开 3 个引擎并各输入一遍查询",
+    "role": "cell"
+  },
+  {
+    "name": "60–120 秒",
+    "role": "cell"
+  },
+  {
+    "name": "0.3 秒（零网络请求）",
+    "role": "cell"
+  },
+  {
+    "name": "约 60–120 秒",
+    "role": "cell"
+  },
+  {
+    "name": "约 200–400 倍",
+    "role": "cell"
+  },
+  {
+    "name": "抓取 3 引擎结果页并提取标题链接",
+    "role": "cell"
+  },
+  {
+    "name": "120–180 秒",
+    "role": "cell"
+  },
+  {
+    "name": "7 秒（含 1 秒引擎间隔）",
+    "role": "cell"
+  },
+  {
+    "name": "约 113–173 秒",
+    "role": "cell"
+  },
+  {
+    "name": "约 17–26 倍",
+    "role": "cell"
+  },
+  {
+    "name": "对 24 条结果跨引擎比对去重",
+    "role": "cell"
+  },
+  {
+    "name": "约 180 秒",
+    "role": "cell"
+  },
+  {
+    "name": "随抓取即时完成",
+    "role": "cell"
+  },
+  {
+    "name": "约 180 秒",
+    "role": "cell"
+  },
+  {
+    "name": "—",
+    "role": "cell"
+  },
+  {
+    "name": "生成 16 引擎的可点击链接清单",
+    "role": "cell"
+  },
+  {
+    "name": "480–600 秒",
+    "role": "cell"
+  },
+  {
+    "name": "0.3 秒（零网络请求）",
+    "role": "cell"
+  },
+  {
+    "name": "约 480–600 秒",
+    "role": "cell"
+  },
+  {
+    "name": "1000 倍以上",
+    "role": "cell"
+  },
+  {
+    "name": "输出 JSON 供其他程序消费",
+    "role": "cell"
+  },
+  {
+    "name": "需手工整理，通常不可行",
+    "role": "cell"
+  },
+  {
+    "name": "即时（--json）",
+    "role": "cell"
+  },
+  {
+    "name": "—",
+    "role": "cell"
+  },
+  {
+    "name": "—",
+    "role": "cell"
+  },
+  {
+    "name": "实测产出：3 引擎 24 条原始结果去重为 22 条，覆盖 14 个独立域名；首条结果为 bing-cn 与 so360 双源命中（",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "FastAPI 教程 | 菜鸟教程",
+    "role": "StaticText"
+  },
+  {
+    "name": "）。数字随网络状况与引擎实时排序波动，重跑有差异属正常。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "差异化对比",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "来源覆盖",
+    "role": "cell"
+  },
+  {
+    "name": "2–16 引擎 + 10 个垂直站点可选",
+    "role": "cell"
+  },
+  {
+    "name": "通常 1–3 个，取决于人工",
+    "role": "cell"
+  },
+  {
+    "name": "1 个索引",
+    "role": "cell"
+  },
+  {
+    "name": "单家结果",
+    "role": "cell"
+  },
+  {
+    "name": "跨源去重",
+    "role": "cell"
+  },
+  {
+    "name": "URL 规范化自动去重，多源命中加权",
+    "role": "cell"
+  },
+  {
+    "name": "人工肉眼比对",
+    "role": "cell"
+  },
+  {
+    "name": "无",
+    "role": "cell"
+  },
+  {
+    "name": "需自行开发",
+    "role": "cell"
+  },
+  {
+    "name": "中转/跟踪链接",
+    "role": "cell"
+  },
+  {
+    "name": "360 真实地址还原，utm 等参数清理",
+    "role": "cell"
+  },
+  {
+    "name": "需手工处理",
+    "role": "cell"
+  },
+  {
+    "name": "无",
+    "role": "cell"
+  },
+  {
+    "name": "API 直出但按量计费",
+    "role": "cell"
+  },
+  {
+    "name": "限流保护",
+    "role": "cell"
+  },
+  {
+    "name": "1.5 秒间隔、验证码即停、端点降级",
+    "role": "cell"
+  },
+  {
+    "name": "无",
+    "role": "cell"
+  },
+  {
+    "name": "无",
+    "role": "cell"
+  },
+  {
+    "name": "受调用配额限制",
+    "role": "cell"
+  },
+  {
+    "name": "失败兜底",
+    "role": "cell"
+  },
+  {
+    "name": "端点→引擎→链接模式三级降级",
+    "role": "cell"
+  },
+  {
+    "name": "无",
+    "role": "cell"
+  },
+  {
+    "name": "无",
+    "role": "cell"
+  },
+  {
+    "name": "报错即中断",
+    "role": "cell"
+  },
+  {
+    "name": "结构化产出",
+    "role": "cell"
+  },
+  {
+    "name": "Markdown / JSON + 退出码",
+    "role": "cell"
+  },
+  {
+    "name": "人工笔记",
+    "role": "cell"
+  },
+  {
+    "name": "页面浏览",
+    "role": "cell"
+  },
+  {
+    "name": "JSON（计费）",
+    "role": "cell"
+  },
+  {
+    "name": "成本与门槛",
+    "role": "cell"
+  },
+  {
+    "name": "无需 API Key，仅 Python 标准库",
+    "role": "cell"
+  },
+  {
+    "name": "免费但费时",
+    "role": "cell"
+  },
+  {
+    "name": "免费",
+    "role": "cell"
+  },
+  {
+    "name": "注册、密钥、按量计费",
+    "role": "cell"
+  },
+  {
+    "name": "核心痛点解决",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "多站查询费时",
+    "role": "cell"
+  },
+  {
+    "name": "同一问题要在多个搜索引擎重复输入、逐个翻页",
+    "role": "cell"
+  },
+  {
+    "name": "资料调研、事实核查",
+    "role": "cell"
+  },
+  {
+    "name": "一条命令聚合多引擎，顺序请求避免封禁",
+    "role": "cell"
+  },
+  {
+    "name": "3 引擎检索约 2–3 分钟 → 约 7 秒（实测）",
+    "role": "cell"
+  },
+  {
+    "name": "重复结果干扰",
+    "role": "cell"
+  },
+  {
+    "name": "同一链接在多引擎重复出现，跟踪参数各异",
+    "role": "cell"
+  },
+  {
+    "name": "结果阅读与来源引用",
+    "role": "cell"
+  },
+  {
+    "name": "URL 规范化 + 跨源去重，多源命中排前",
+    "role": "cell"
+  },
+  {
+    "name": "实测 24 条 → 22 条，覆盖 14 个域名",
+    "role": "cell"
+  },
+  {
+    "name": "跳转链接不透明",
+    "role": "cell"
+  },
+  {
+    "name": "百度/搜狗/360 结果为中转地址",
+    "role": "cell"
+  },
+  {
+    "name": "链接核验与分享",
+    "role": "cell"
+  },
+  {
+    "name": "360 自动还原 data-mdurl；其余保留可跳转地址",
+    "role": "cell"
+  },
+  {
+    "name": "自动完成，无需手工还原",
+    "role": "cell"
+  },
+  {
+    "name": "环境受限中断",
+    "role": "cell"
+  },
+  {
+    "name": "部分引擎在特定网络不可达或弹出验证码",
+    "role": "cell"
+  },
+  {
+    "name": "大陆网络环境",
+    "role": "cell"
+  },
+  {
+    "name": "端点降级、引擎替换、链接模式三级兜底",
+    "role": "cell"
+  },
+  {
+    "name": "任何环境约 0.3 秒产出可点击链接",
+    "role": "cell"
+  },
+  {
+    "name": "使用门槛高",
+    "role": "cell"
+  },
+  {
+    "name": "同类工具常需注册、API Key、安装依赖",
+    "role": "cell"
+  },
+  {
+    "name": "新手与离线环境",
+    "role": "cell"
+  },
+  {
+    "name": "零第三方依赖、无 Key、默认不发网络请求",
+    "role": "cell"
+  },
+  {
+    "name": "pip 安装 0 次",
+    "role": "cell"
+  },
+  {
+    "name": "示例",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "示例 1：中文热点多源调研",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "输入",
+    "role": "StaticText"
+  },
+  {
+    "name": "：“帮我搜一下最近一周国内大模型的发布消息，至少三个来源”",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "执行",
+    "role": "StaticText"
+  },
+  {
+    "name": "：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "python scripts/multi_search.py \"大模型 发布\" -e baidu,so360,sogou --time w --fetch",
+    "role": "StaticText"
+  },
+  {
+    "name": "输出（节选）",
+    "role": "StaticText"
+  },
+  {
+    "name": "：成功 3 个引擎，去重后 20+ 条结果，多源命中的排前；Agent 据此给出 3 条有 2 个以上独立来源佐证的发布消",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "息，编号附百度/360/搜狗原始链接，单源传闻标注“仅见一处，待核实”。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "示例 2：英文报错排查（大陆网络）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "输入",
+    "role": "StaticText"
+  },
+  {
+    "name": "：“Python 报错 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "RuntimeError: Event loop is closed",
+    "role": "StaticText"
+  },
+  {
+    "name": " 怎么解决？”",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "执行",
+    "role": "StaticText"
+  },
+  {
+    "name": "：先抓 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://cn.bing.com/search?q=RuntimeError+%22Event+loop+is+closed%22+site:stackoverflow.com&ensearch=1",
+    "role": "StaticText"
+  },
+  {
+    "name": "，再补一轮不加 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "site:",
+    "role": "StaticText"
+  },
+  {
+    "name": " 的必应中国",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "结果。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "输出",
+    "role": "StaticText"
+  },
+  {
+    "name": "：按相关度列出 Stack Overflow 高票答案与官方 issue 链接，概括“Python 3.10+ 在 Windows 上 ProactorEventLoop 的已",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "知行为、两种修复写法”，并给出原文链接。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "示例 3：全部抓取被拦截时的降级",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "输入",
+    "role": "StaticText"
+  },
+  {
+    "name": "：“搜一下 privacy tools”，但当前网络下国际引擎均不可达，国内引擎返回验证码页。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "输出",
+    "role": "StaticText"
+  },
+  {
+    "name": "：明确告知用户哪些引擎不可用/被限流，改为输出必应中国、360、DuckDuckGo 的可点击搜索链接表格（脚本的链接模",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "式必然可用），建议用户在浏览器中打开，而不是反复请求触发更严限流。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "示例 4：文件类型定向检索",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "输入",
+    "role": "StaticText"
+  },
+  {
+    "name": "：“找几份关于 RAG 评测的 PDF 报告”",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "执行",
+    "role": "StaticText"
+  },
+  {
+    "name": "：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "web_fetch({\"url\": \"https://cn.bing.com/search?q=RAG+%E8%AF%84%E6%B5%8B+filetype%3Apdf&ensearch=0\"})",
+    "role": "StaticText"
+  },
+  {
+    "name": "，再用百度学术垂直站 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "python scripts/multi_search.py \"RAG evaluation\" --vertical baiduxs --fetch",
+    "role": "StaticText"
+  },
+  {
+    "name": " 交叉补充。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "输出",
+    "role": "StaticText"
+  },
+  {
+    "name": "：列出 PDF 直链或下载页标题、来源站点、发布时间线索，并提示用户自行判断报告发布方的权威性。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "边界条件与异常输入",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "以下边界条件均已在脚本中处理，Agent 手工走流程时也应同样对待：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "查询词为空或纯空格（空值输入）",
+    "role": "cell"
+  },
+  {
+    "name": "报错退出，提示提供有效关键词，不发起任何请求",
+    "role": "cell"
+  },
+  {
+    "name": "引擎 id 拼写错误等非法输入",
+    "role": "cell"
+  },
+  {
+    "name": "列出全部未知 id 后退出，不静默忽略",
+    "role": "cell"
+  },
+  {
+    "name": "--limit 0/负数、--timeout 0/负数、负 --delay",
+    "role": "cell"
+  },
+  {
+    "name": "参数校验直接报错退出，不产生无意义请求",
+    "role": "cell"
+  },
+  {
+    "name": "查询词含 &、#、%、引号、空格、中文",
+    "role": "cell"
+  },
+  {
+    "name": "脚本自动百分号编码；手工拼 URL 必须同样编码",
+    "role": "cell"
+  },
+  {
+    "name": "极端超长查询（编码后超过 1800 字符）",
+    "role": "cell"
+  },
+  {
+    "name": "给出拆分建议；搜索引擎自身也可能截断 URL",
+    "role": "cell"
+  },
+  {
+    "name": "冷门词零结果",
+    "role": "cell"
+  },
+  {
+    "name": "正常返回 0 条结果但保留各引擎搜索链接，链接模式退出码为 0",
+    "role": "cell"
+  },
+  {
+    "name": "抓取模式全部引擎失败且零结果",
+    "role": "cell"
+  },
+  {
+    "name": "退出码为 1，仍打印可点击链接与失败原因",
+    "role": "cell"
+  },
+  {
+    "name": "输出目录不存在或无写权限",
+    "role": "cell"
+  },
+  {
+    "name": "明确提示路径/权限问题并退出，不抛堆栈",
+    "role": "cell"
+  },
+  {
+    "name": "同一查询重跑结果不同",
+    "role": "cell"
+  },
+  {
+    "name": "引擎实时排序与地区化结果所致，属正常现象，不是解析失败",
+    "role": "cell"
+  },
+  {
+    "name": "错误处理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "HTTP 403 / 418 / 503",
+    "role": "cell"
+  },
+  {
+    "name": "引擎反爬拦截",
+    "role": "cell"
+  },
+  {
+    "name": "脚本先访问首页建立内存会话、等 2 秒重试 1 次；仍失败再换端点（DDG lite、Google gbv=1）或换必应/Ecosia；最终转链接模式",
+    "role": "cell"
+  },
+  {
+    "name": "HTTP 429",
+    "role": "cell"
+  },
+  {
+    "name": "请求过于频繁",
+    "role": "cell"
+  },
+  {
+    "name": "停止该引擎 30 秒以上，本会话不再连发；把 --delay 调大到 3",
+    "role": "cell"
+  },
+  {
+    "name": "连接超时 / 无法访问",
+    "role": "cell"
+  },
+  {
+    "name": "网络环境不支持该引擎",
+    "role": "cell"
+  },
+  {
+    "name": "国内环境改用 bing-cn/baidu/so360；不要反复重试同一引擎",
+    "role": "cell"
+  },
+  {
+    "name": "验证码/人机校验页",
+    "role": "cell"
+  },
+  {
+    "name": "触发风控",
+    "role": "cell"
+  },
+  {
+    "name": "立即停止，不规避验证码；换引擎或请用户在浏览器打开链接",
+    "role": "cell"
+  },
+  {
+    "name": "HTTP 200 但无结果",
+    "role": "cell"
+  },
+  {
+    "name": "空壳页、地区重定向、页面结构变化",
+    "role": "cell"
+  },
+  {
+    "name": "脚本会如实报“未解析到结果”；换引擎重试，链接模式始终可用",
+    "role": "cell"
+  },
+  {
+    "name": "结果是引擎中转链接",
+    "role": "cell"
+  },
+  {
+    "name": "百度/搜狗等用 /link?url= 跳转",
+    "role": "cell"
+  },
+  {
+    "name": "链接可正常点击，保留即可；360 脚本已自动还原 data-mdurl 真实地址",
+    "role": "cell"
+  },
+  {
+    "name": "中文乱码",
+    "role": "cell"
+  },
+  {
+    "name": "响应编码识别错误",
+    "role": "cell"
+  },
+  {
+    "name": "脚本按响应头编码、UTF-8、GB18030 顺序解码；手工抓取时按 UTF-8 解析",
+    "role": "cell"
+  },
+  {
+    "name": "URL 含空格/中文/&",
+    "role": "cell"
+  },
+  {
+    "name": "未做编码",
+    "role": "cell"
+  },
+  {
+    "name": "用脚本自动编码；手工拼接时用 %20、百分号编码中文，& 写成 %26",
+    "role": "cell"
+  },
+  {
+    "name": "部分结果标题与内容不符",
+    "role": "cell"
+  },
+  {
+    "name": "内容农场/标题党",
+    "role": "cell"
+  },
+  {
+    "name": "以多源命中数和域名可信度加权，打开原文核实，不采信单一来源",
+    "role": "cell"
+  },
+  {
+    "name": "安全风险防范",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "合规底线：仅用于合法的公开信息检索，遵守各搜索引擎的服务条款与 robots 规则；不规避验证码、不模拟登录、不做账号操",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "高频请求触发引擎封禁",
+    "role": "cell"
+  },
+  {
+    "name": "中",
+    "role": "cell"
+  },
+  {
+    "name": "顺序请求、默认 1.5 秒间隔、单引擎最多重试 1 次、遇验证码立即停止",
+    "role": "cell"
+  },
+  {
+    "name": "检索到错误或过时信息",
+    "role": "cell"
+  },
+  {
+    "name": "中",
+    "role": "cell"
+  },
+  {
+    "name": "多源交叉验证、多源命中加权排序、关键事实打开原文二次核实",
+    "role": "cell"
+  },
+  {
+    "name": "个人数据外泄",
+    "role": "cell"
+  },
+  {
+    "name": "低",
+    "role": "cell"
+  },
+  {
+    "name": "无登录态、Cookie 仅单次检索内存暂存且不落盘、不收集个人数据、默认不写文件",
+    "role": "cell"
+  },
+  {
+    "name": "依赖供应链风险",
+    "role": "cell"
+  },
+  {
+    "name": "低",
+    "role": "cell"
+  },
+  {
+    "name": "仅使用 Python 3.7+ 标准库，零 pip 安装，全部请求目标仅限公开搜索 URL",
+    "role": "cell"
+  },
+  {
+    "name": "依赖说明",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "row"
+  },
+  {
+    "name": "具备网页抓取能力的 Agent",
+    "role": "cell"
+  },
+  {
+    "name": "方式 A 必需",
+    "role": "cell"
+  },
+  {
+    "name": "用于请求公开搜索 URL；无此能力时用方式 B",
+    "role": "cell"
+  },
+  {
+    "name": "Python 3.7+",
+    "role": "cell"
+  },
+  {
+    "name": "方式 B 必需",
+    "role": "cell"
+  },
+  {
+    "name": "仅用标准库，无需 pip 安装任何第三方包",
+    "role": "cell"
+  },
+  {
+    "name": "操作系统",
+    "role": "cell"
+  },
+  {
+    "name": "不限",
+    "role": "cell"
+  },
+  {
+    "name": "Windows / macOS / Linux 均已兼容",
+    "role": "cell"
+  },
+  {
+    "name": "API Key",
+    "role": "cell"
+  },
+  {
+    "name": "不需要",
+    "role": "cell"
+  },
+  {
+    "name": "全部使用公开搜索页，无鉴权、无密钥配置",
+    "role": "cell"
+  },
+  {
+    "name": "网络",
+    "role": "cell"
+  },
+  {
+    "name": "按引擎区分",
+    "role": "cell"
+  },
+  {
+    "name": "国内引擎组大陆直连；国际引擎组需可访问国际互联网的环境",
+    "role": "cell"
+  },
+  {
+    "name": "常见问题FAQ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Q1: 为什么不默认一次查全部 16 个引擎？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "A: 引擎有反爬与频率限制，无差别并发请求既慢又容易被封 IP。绝大多数问题 2–4 个引擎足够，需要交叉核实时再扩展；脚本",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "提供 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--all",
+    "role": "StaticText"
+  },
+  {
+    "name": " 但内置顺序请求与延时。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Q2: Google / DuckDuckGo 打不开怎么办？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "A: 大陆网络环境直接使用国内引擎组，英文资料用必应国际入口（",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ensearch=1",
+    "role": "StaticText"
+  },
+  {
+    "name": "，国内可直出国际结果）或 Ecosia；脚本会报",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "告具体失败引擎并继续给出可点击链接。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Q3: 脚本抓取和直接问模型有什么区别？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "A: 模型自带知识有截止日期且可能出错；本技能拿到的是带真实 URL 的实时检索结果，可点击核实、可多源交叉验证，回答必",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "须附来源。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Q4: 微信文章为什么有时抓不到？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "A: 微信搜索（搜狗入口）风控严格，频繁请求会出验证码。单次检索即可，失败后停止，改用搜狗网页或在链接模式下让用户",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "手动打开。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Q5: 百度和搜狗的链接为什么不是目标网站地址？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "A: 这两家的结果链接是引擎中转跳转（形如 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "baidu.com/link?url=…",
+    "role": "StaticText"
+  },
+  {
+    "name": "），点击后正常跳到目标页，属正常现象；360 的真实地",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "址脚本会从 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "data-mdurl",
+    "role": "StaticText"
+  },
+  {
+    "name": " 自动还原。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Q6: 脚本能直接抓全文吗？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "A: 不能，也不应该。脚本只提取搜索结果页上的标题与链接；需要正文时用 Agent 的抓取工具打开具体结果 URL，逐页阅读更",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可靠，也符合检索礼仪。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "已知限制",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "搜索结果页 HTML 结构可能随引擎改版变化；脚本提取失败时会自动退回链接模式，不影响基本可用性。",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "无登录态：公众号历史文章、付费墙内容、私域社群等无法获取。",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "百度/360/搜狗的中转链接无法在不额外发请求的情况下还原真实 URL，报告中保留可点击的中转地址。",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "Startpage、Brave、Qwant 反爬强度高，脚本抓取成功率低，主要适合在浏览器中通过链接模式使用。",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "时间过滤目前对 Google、搜狗、DuckDuckGo 有统一参数；必应、360 无稳定公开短参数，建议用“关键词 + 年份”收窄。",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "本技能只负责“找到线索”，搜索结果可能有误或过时，关键决策信息必须打开原文二次核实。",
+    "role": "StaticText"
+  },
+  {
+    "name": "参考资料",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " — 16 引擎 URL 模板、实测可达性、10 个垂直站点、意图选型矩阵",
+    "role": "StaticText"
+  },
+  {
+    "name": "• ",
+    "role": "ListMarker"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " — 高级操作符、各引擎时间过滤参数、DuckDuckGo Bangs、查询词构造经验",
+    "role": "StaticText"
+  },
+  {
+    "name": "将提示词发送给你的 AI 安装该 skills",
+    "role": "StaticText"
+  },
+  {
+    "name": "请根据 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/install/skillhub.md",
+    "role": "link"
+  },
+  {
+    "name": "，安装 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "。",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "复制 prompt",
+    "role": "StaticText"
+  },
+  {
+    "name": "下载 Zip 包安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "安装到本地 Agent",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "支持 WorkBuddy",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "智创未来",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": "作者",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "科恩实验室",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "安全，无风险",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查看报告",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "云鼎实验室",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "安全，无风险",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查看报告",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "内容指纹",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查看完整",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "数字签名",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查看完整",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "如何验证",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "使用说明",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "换一换",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Agent Browser",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无头浏览器自动化CLI,为AI Agent优化,支持无障碍树快照与引用提取,精准网页操作",
+    "role": "StaticText"
+  },
+  {
+    "name": "ai-agent",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "26",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "52.9 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ima-skills",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ima skills，支持对笔记、知识库的读取、写入和检索等操作，可以帮你随时记录，收入ima智能管理，随时调用，龙虾输出精准懂你，友好的接入了OpenClaw生态，构建你的第二大脑。",
+    "role": "StaticText"
+  },
+  {
+    "name": "knowledge-management",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "583",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "165.4 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Summarize",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "智能摘要工具，自动为长文本、文档、网页生成摘要，提取要点与关键词，支持自定义摘要长度。",
+    "role": "StaticText"
+  },
+  {
+    "name": "knowledge-management",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1.1 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "99.4 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "快捷入口",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "服务协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "隐私协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "友情链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ClawHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "品更新与官方活动资讯。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发，共建 AI 技能生态。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "险，内容版权归原作者所有。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "StaticText"
+  },
+  {
+    "name": "，我们将在收到通知后及时核",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "实并予以下架处理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部技能",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "企业专区",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillPay",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "插件",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "使用指南",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "更多",
+    "role": "StaticText"
+  },
+  {
+    "name": "开源",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "登录",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " /",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "多引擎搜索",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "分享海报",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "@zcwl/multi-search-engine",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": "智创未来",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "提供16个搜索引擎(7国内直连+9国际)跨引擎检索、自动去重与多源交叉验证,无需API Key,附零依赖脚本",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "概述",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "文件",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "评论",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "版本历史",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "评测报告",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "不需要任何 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SKILL.md",
+    "role": "StaticText"
+  },
+  {
+    "name": "（本文件）：选引擎、构造查询、抓取降级、结果综合的完整流程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "scripts/multi_search.py",
+    "role": "StaticText"
+  },
+  {
+    "name": "：零第三方依赖脚本（Python 3.7+ 标准库），链接生成 + 抓取聚合",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "references/engines.md",
+    "role": "StaticText"
+  },
+  {
+    "name": "：16 引擎完整目录、可达性标注、10 个垂直站点、意图选型矩阵",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "references/operators.md",
+    "role": "StaticText"
+  },
+  {
+    "name": "：搜索操作符、时间过滤、DuckDuckGo Bangs 速查",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "16 引擎统一检索",
+    "role": "StaticText"
+  },
+  {
+    "name": "：7 个国内直连（必应中国/必应国际入口/百度/360/搜狗/微信/神马）+ 9 个国际（Google/Google ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "HK/DuckDuckGo/Ecosia/Yahoo/Startpage/Brave/Qwant/WolframAlpha），每个引擎标注网络要求、反爬强度与适用意图。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "两种执行方式",
+    "role": "StaticText"
+  },
+  {
+    "name": "：Agent 直接用网页抓取工具请求搜索 URL；或运行内置脚本（默认“链接模式”任何环境可用，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--fetch",
+    "role": "StaticText"
+  },
+  {
+    "name": " 抓",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "取模式自动提取标题和链接）。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "精准查询构造",
+    "role": "StaticText"
+  },
+  {
+    "name": "：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "site:",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "filetype:",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "intitle:",
+    "role": "StaticText"
+  },
+  {
+    "name": "、精确匹配、排除词、时间范围、中英双语改写、DuckDuckGo ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Bangs。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "多源去重与加权",
+    "role": "StaticText"
+  },
+  {
+    "name": "：URL 规范化去跟踪参数，还原必应/Google/DDG/360 的中转链接，被多个引擎同时命中的结果自动排",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "前。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "失败可降级",
+    "role": "StaticText"
+  },
+  {
+    "name": "：遇到 403/429/验证码/超时自动换端点、换引擎；全部失败仍输出可点击的搜索链接，保证任务不空手而归。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用户怎么说",
+    "role": "columnheader"
+  },
+  {
+    "name": "本技能做什么",
+    "role": "columnheader"
+  },
+  {
+    "name": "“帮我搜一下最近的国产大模型发布消息，多找几个来源”",
+    "role": "StaticText"
+  },
+  {
+    "name": "国内引擎组 + 时间过滤，聚合去重后按来源数排序",
+    "role": "StaticText"
+  },
+  {
+    "name": "“这个报错是什么意思：",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "”",
+    "role": "StaticText"
+  },
+  {
+    "name": "必应国际入口 + ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 检索排错资料",
+    "role": "StaticText"
+  },
+  {
+    "name": "“找几篇讲 RAG 评测的公众号文章”",
+    "role": "StaticText"
+  },
+  {
+    "name": "微信搜索（搜狗微信入口）+ 搜狗网页兜底",
+    "role": "StaticText"
+  },
+  {
+    "name": "“核实一下这条传言是不是真的”",
+    "role": "StaticText"
+  },
+  {
+    "name": "3 个以上独立引擎交叉验证，标注一致来源与冲突点",
+    "role": "StaticText"
+  },
+  {
+    "name": "“找 transformer 相关的开源项目 / 学术论文”",
+    "role": "StaticText"
+  },
+  {
+    "name": "追加 GitHub、Google/百度学术垂直站点",
+    "role": "StaticText"
+  },
+  {
+    "name": "不适用于",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "私有数据、企业内网、个人文件的检索（这些内容不在公开搜索索引中）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "大规模批量抓取或监控（本技能内置频率约束，不做采集器）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需要登录后可见的内容（私域社群、付费数据库、邮箱等）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "搜索引擎结果页内的信息仅作线索，关键事实必须打开原文核实后再采信",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查询以中文为主 → 优先国内引擎组（大陆直连，成功率高）。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查询以英文为主、或找官方英文文档 → 优先必应国际入口（",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ensearch=1",
+    "role": "StaticText"
+  },
+  {
+    "name": "，大陆可直出国际结果）；在可访问国际互联网",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "的环境下再用 Google/DDG。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "中英混合的技术主题 → 双语各搜一轮，例如中文「向量数据库选型」与英文「vector database comparison 2026」。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "场景",
+    "role": "columnheader"
+  },
+  {
+    "name": "国内环境默认组",
+    "role": "columnheader"
+  },
+  {
+    "name": "国际网络环境默认组",
+    "role": "columnheader"
+  },
+  {
+    "name": "综合/找官网",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "英文技术排错",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "中文资讯/热点",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "（加时间过滤）",
+    "role": "StaticText"
+  },
+  {
+    "name": "公众号文章",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "—",
+    "role": "StaticText"
+  },
+  {
+    "name": "references/engines.md",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "URL 模板形如 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://cn.bing.com/search?q={关键词}&ensearch=0",
+    "role": "StaticText"
+  },
+  {
+    "name": "，关键词需百分号编码（手工拼接时空格用 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "+",
+    "role": "StaticText"
+  },
+  {
+    "name": " 或 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "%20",
+    "role": "StaticText"
+  },
+  {
+    "name": "，中文直接用脚本编码）。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需要收敛结果时加操作符：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "site:域名",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "filetype:pdf",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\"精确短语\"",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "-排除词",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "intitle:词",
+    "role": "StaticText"
+  },
+  {
+    "name": "。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需要时效信息时加时间参数（Google ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "tbs=qdr:d/w/m",
+    "role": "StaticText"
+  },
+  {
+    "name": "、搜狗 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "tsn",
+    "role": "StaticText"
+  },
+  {
+    "name": "、DDG ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "df",
+    "role": "StaticText"
+  },
+  {
+    "name": "），脚本统一用 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--time",
+    "role": "StaticText"
+  },
+  {
+    "name": "。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "操作符兼容性与更多示例见 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "references/operators.md",
+    "role": "StaticText"
+  },
+  {
+    "name": "。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "方式 A：Agent 网页抓取",
+    "role": "StaticText"
+  },
+  {
+    "name": "（无需脚本，适合单次查询）：直接抓取拼好的搜索 URL，见下文“执行方式”。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "方式 B：内置脚本",
+    "role": "StaticText"
+  },
+  {
+    "name": "（适合多引擎、要 JSON/报告文件、可复现）：运行 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "scripts/multi_search.py",
+    "role": "StaticText"
+  },
+  {
+    "name": "。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "会话重试",
+    "role": "StaticText"
+  },
+  {
+    "name": "：首次请求遇 403/418/429/503 时，脚本会先 GET 一次该引擎首页、用内存中的会话 Cookie 等待 2 秒后重试 1 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "次（Cookie 不落盘、不模拟登录）。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "端点降级",
+    "role": "StaticText"
+  },
+  {
+    "name": "：仍失败则换端点，如 DuckDuckGo 主端点失败换 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "lite.duckduckgo.com/lite/",
+    "role": "StaticText"
+  },
+  {
+    "name": "；Google 失败加 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "&gbv=1",
+    "role": "StaticText"
+  },
+  {
+    "name": " 基",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "础版。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "引擎降级",
+    "role": "StaticText"
+  },
+  {
+    "name": "：Google 不可达 → 必应国际入口 → Ecosia；百度/搜狗出现验证码 → 必应中国、360。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "垂直绕行",
+    "role": "StaticText"
+  },
+  {
+    "name": "：知乎、Stack Overflow 等站点直连抓取常被拒，改用综合引擎加 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "site:",
+    "role": "StaticText"
+  },
+  {
+    "name": "，如在必应搜 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "site:zhihu.com 大模型面试",
+    "role": "StaticText"
+  },
+  {
+    "name": "。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "链接兜底",
+    "role": "StaticText"
+  },
+  {
+    "name": "：抓取全部失败时，把各引擎搜索链接直接提供给用户点击，并说明哪些引擎不可用。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "出现验证码或人机校验页面时",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "立即停止该引擎请求",
+    "role": "StaticText"
+  },
+  {
+    "name": "，不尝试规避、不做反复重试。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "以规范化 URL 去重（自动忽略 utm/spm 等跟踪参数）；保留每条结果的来源引擎。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "多引擎同时命中的结果排前面；只有单一来源、尤其来自内容农场的结果要降级看待。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "回答时先给结论，再用编号列出可点击来源；来源之间有冲突时明确写出分歧，不编造统一说法。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "输出中不复制搜索结果页上的大段原文；需要细节时打开原文链接阅读后再概括。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "web_fetch({\"url\": \"https://cn.bing.com/search?q=asyncio+TimeoutError+site:stackoverflow.com&ensearch=1\"})",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "web_fetch({\"url\": \"https://www.baidu.com/s?wd=site:zhihu.com+%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%9D%A2%E8%AF%95\"})",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "web_fetch({\"url\": \"https://weixin.sogou.com/weixin?type=2&query=RAG%E8%AF%84%E6%B5%8B\"})",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "web_fetch({\"url\": \"https://html.duckduckgo.com/html/?q=vector+database+comparison+2026\"})",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "web_fetch({\"url\": \"https://www.google.com/search?q=ai+news&tbs=qdr:w&gbv=1\"})",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "web_fetch({\"url\": \"https://www.wolframalpha.com/input?i=100+USD+to+CNY\"})",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "python",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "python3",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "py_compile",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "# 查看全部引擎 id 与适用说明",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "python scripts/multi_search.py --list-engines",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "# 默认：国内 3 引擎链接模式，不发起网络请求，任何环境都能跑",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "python scripts/multi_search.py \"FastAPI 教程\"",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "# 指定引擎抓取聚合，输出 Markdown 报告",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "python scripts/multi_search.py \"asyncio TimeoutError\" -e bing-int,bing-cn,baidu --fetch",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "# 最近一周的新闻，输出 JSON 供后续程序处理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "python scripts/multi_search.py \"AI 发布\" -e sogou --time w --fetch --json",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "# 国内 7 引擎 + GitHub 垂直站，报告存文件",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "python scripts/multi_search.py \"transformer\" --cn --vertical github --fetch --output report.md",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "参数",
+    "role": "columnheader"
+  },
+  {
+    "name": "说明",
+    "role": "columnheader"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "引擎 id 逗号分隔；缺省为国内默认组 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " / ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " / ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "国内 7 个 / 国际 9 个 / 全部 16 个",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "追加垂直站点：github、stackoverflow、zhihu、bilibili、juejin、scholar、baiduxs 等",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "时间范围（Google、搜狗、DuckDuckGo 生效）",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "实际抓取并提取结果；缺省只生成可点击链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " / ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " / ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "每引擎条数（默认 8）/ 请求间隔秒（默认 1.5）/ 超时秒（默认 10）",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " / ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "JSON 输出 / 报告保存到文件（默认仅打印，不写磁盘）",
+    "role": "StaticText"
+  },
+  {
+    "name": "python scripts/multi_search.py \"FastAPI 教程\" -e bing-cn,baidu,so360 -",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "-fetch --delay 1 --json",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "{",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "  \"query\": \"FastAPI 教程\",",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "  \"mode\": \"fetch\",",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "  \"engines_ok\": [\"bing-cn\", \"baidu\", \"so360\"],",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "  \"engines_failed\": [],",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "  \"result_count\": 22,",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "  \"results\": [",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "    {\"rank\": 1, \"title\": \"FastAPI 教程 | 菜鸟教程\",",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "     \"url\": \"https://www.runoob.com/fastapi/fastapi-tutorial.html\",",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "     \"engines\": [\"bing-cn\", \"so360\"], \"snippet\": \"\"}",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "  ]",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "}",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "python scripts/multi_search.py \"FastAPI 教程\"",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "{",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "  \"query\": \"asyncio TimeoutError\",",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "  \"mode\": \"fetch\",",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "  \"searched_at\": \"2026-10-11T17:00:00\",",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "  \"engines_ok\": [\"bing-int\", \"bing-cn\"],",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "  \"engines_failed\": [{\"engine\": \"google\", \"reason\": \"网络不可达/超时（该引擎可能需国际网络）\"}],",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "  \"result_count\": 14,",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "  \"results\": [",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "    {\"rank\": 1, \"title\": \"…\", \"url\": \"https://…\", \"engines\": [\"bing-int\", \"bing-cn\"], \"snippet\": \"…\"}",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "  ],",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "  \"search_links\": {\"bing-int\": \"https://cn.bing.com/search?q=…&ensearch=1\"}",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "}",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "操作步骤",
+    "role": "columnheader"
+  },
+  {
+    "name": "手动耗时（估算）",
+    "role": "columnheader"
+  },
+  {
+    "name": "自动化耗时（实测）",
+    "role": "columnheader"
+  },
+  {
+    "name": "时间节约",
+    "role": "columnheader"
+  },
+  {
+    "name": "效率提升（估算）",
+    "role": "columnheader"
+  },
+  {
+    "name": "打开 3 个引擎并各输入一遍查询",
+    "role": "StaticText"
+  },
+  {
+    "name": "60–120 秒",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.3 秒（零网络请求）",
+    "role": "StaticText"
+  },
+  {
+    "name": "约 60–120 秒",
+    "role": "StaticText"
+  },
+  {
+    "name": "约 200–400 倍",
+    "role": "StaticText"
+  },
+  {
+    "name": "抓取 3 引擎结果页并提取标题链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "120–180 秒",
+    "role": "StaticText"
+  },
+  {
+    "name": "7 秒（含 1 秒引擎间隔）",
+    "role": "StaticText"
+  },
+  {
+    "name": "约 113–173 秒",
+    "role": "StaticText"
+  },
+  {
+    "name": "约 17–26 倍",
+    "role": "StaticText"
+  },
+  {
+    "name": "对 24 条结果跨引擎比对去重",
+    "role": "StaticText"
+  },
+  {
+    "name": "约 180 秒",
+    "role": "StaticText"
+  },
+  {
+    "name": "随抓取即时完成",
+    "role": "StaticText"
+  },
+  {
+    "name": "约 180 秒",
+    "role": "StaticText"
+  },
+  {
+    "name": "—",
+    "role": "StaticText"
+  },
+  {
+    "name": "生成 16 引擎的可点击链接清单",
+    "role": "StaticText"
+  },
+  {
+    "name": "480–600 秒",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.3 秒（零网络请求）",
+    "role": "StaticText"
+  },
+  {
+    "name": "约 480–600 秒",
+    "role": "StaticText"
+  },
+  {
+    "name": "1000 倍以上",
+    "role": "StaticText"
+  },
+  {
+    "name": "输出 JSON 供其他程序消费",
+    "role": "StaticText"
+  },
+  {
+    "name": "需手工整理，通常不可行",
+    "role": "StaticText"
+  },
+  {
+    "name": "即时（",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "）",
+    "role": "StaticText"
+  },
+  {
+    "name": "—",
+    "role": "StaticText"
+  },
+  {
+    "name": "—",
+    "role": "StaticText"
+  },
+  {
+    "name": "FastAPI 教程 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "| 菜鸟教程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对比维度",
+    "role": "columnheader"
+  },
+  {
+    "name": "本技能",
+    "role": "columnheader"
+  },
+  {
+    "name": "手动操作",
+    "role": "columnheader"
+  },
+  {
+    "name": "仅用单一引擎",
+    "role": "columnheader"
+  },
+  {
+    "name": "付费搜索 API",
+    "role": "columnheader"
+  },
+  {
+    "name": "来源覆盖",
+    "role": "StaticText"
+  },
+  {
+    "name": "2–16 引擎 + 10 个垂直站点可选",
+    "role": "StaticText"
+  },
+  {
+    "name": "通常 1–3 个，取决于人工",
+    "role": "StaticText"
+  },
+  {
+    "name": "1 个索引",
+    "role": "StaticText"
+  },
+  {
+    "name": "单家结果",
+    "role": "StaticText"
+  },
+  {
+    "name": "跨源去重",
+    "role": "StaticText"
+  },
+  {
+    "name": "URL 规范化自动去重，多源命中加权",
+    "role": "StaticText"
+  },
+  {
+    "name": "人工肉眼比对",
+    "role": "StaticText"
+  },
+  {
+    "name": "无",
+    "role": "StaticText"
+  },
+  {
+    "name": "需自行开发",
+    "role": "StaticText"
+  },
+  {
+    "name": "中转/跟踪链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "360 真实地址还原，utm 等参数清理",
+    "role": "StaticText"
+  },
+  {
+    "name": "需手工处理",
+    "role": "StaticText"
+  },
+  {
+    "name": "无",
+    "role": "StaticText"
+  },
+  {
+    "name": "API 直出但按量计费",
+    "role": "StaticText"
+  },
+  {
+    "name": "限流保护",
+    "role": "StaticText"
+  },
+  {
+    "name": "1.5 秒间隔、验证码即停、端点降级",
+    "role": "StaticText"
+  },
+  {
+    "name": "无",
+    "role": "StaticText"
+  },
+  {
+    "name": "无",
+    "role": "StaticText"
+  },
+  {
+    "name": "受调用配额限制",
+    "role": "StaticText"
+  },
+  {
+    "name": "失败兜底",
+    "role": "StaticText"
+  },
+  {
+    "name": "端点→引擎→链接模式三级降级",
+    "role": "StaticText"
+  },
+  {
+    "name": "无",
+    "role": "StaticText"
+  },
+  {
+    "name": "无",
+    "role": "StaticText"
+  },
+  {
+    "name": "报错即中断",
+    "role": "StaticText"
+  },
+  {
+    "name": "结构化产出",
+    "role": "StaticText"
+  },
+  {
+    "name": "Markdown / JSON + 退出码",
+    "role": "StaticText"
+  },
+  {
+    "name": "人工笔记",
+    "role": "StaticText"
+  },
+  {
+    "name": "页面浏览",
+    "role": "StaticText"
+  },
+  {
+    "name": "JSON（计费）",
+    "role": "StaticText"
+  },
+  {
+    "name": "成本与门槛",
+    "role": "StaticText"
+  },
+  {
+    "name": "无需 API Key，仅 Python 标准库",
+    "role": "StaticText"
+  },
+  {
+    "name": "免费但费时",
+    "role": "StaticText"
+  },
+  {
+    "name": "免费",
+    "role": "StaticText"
+  },
+  {
+    "name": "注册、密钥、按量计费",
+    "role": "StaticText"
+  },
+  {
+    "name": "痛点",
+    "role": "columnheader"
+  },
+  {
+    "name": "描述",
+    "role": "columnheader"
+  },
+  {
+    "name": "影响范围",
+    "role": "columnheader"
+  },
+  {
+    "name": "解决方案",
+    "role": "columnheader"
+  },
+  {
+    "name": "量化效果",
+    "role": "columnheader"
+  },
+  {
+    "name": "多站查询费时",
+    "role": "StaticText"
+  },
+  {
+    "name": "同一问题要在多个搜索引擎重复输入、逐个翻页",
+    "role": "StaticText"
+  },
+  {
+    "name": "资料调研、事实核查",
+    "role": "StaticText"
+  },
+  {
+    "name": "一条命令聚合多引擎，顺序请求避免封禁",
+    "role": "StaticText"
+  },
+  {
+    "name": "3 引擎检索约 2–3 分钟 → 约 7 秒（实测）",
+    "role": "StaticText"
+  },
+  {
+    "name": "重复结果干扰",
+    "role": "StaticText"
+  },
+  {
+    "name": "同一链接在多引擎重复出现，跟踪参数各异",
+    "role": "StaticText"
+  },
+  {
+    "name": "结果阅读与来源引用",
+    "role": "StaticText"
+  },
+  {
+    "name": "URL 规范化 + 跨源去重，多源命中排前",
+    "role": "StaticText"
+  },
+  {
+    "name": "实测 24 条 → 22 条，覆盖 14 个域名",
+    "role": "StaticText"
+  },
+  {
+    "name": "跳转链接不透明",
+    "role": "StaticText"
+  },
+  {
+    "name": "百度/搜狗/360 结果为中转地址",
+    "role": "StaticText"
+  },
+  {
+    "name": "链接核验与分享",
+    "role": "StaticText"
+  },
+  {
+    "name": "360 自动还原 data-mdurl；其余保留可跳转地址",
+    "role": "StaticText"
+  },
+  {
+    "name": "自动完成，无需手工还原",
+    "role": "StaticText"
+  },
+  {
+    "name": "环境受限中断",
+    "role": "StaticText"
+  },
+  {
+    "name": "部分引擎在特定网络不可达或弹出验证码",
+    "role": "StaticText"
+  },
+  {
+    "name": "大陆网络环境",
+    "role": "StaticText"
+  },
+  {
+    "name": "端点降级、引擎替换、链接模式三级兜底",
+    "role": "StaticText"
+  },
+  {
+    "name": "任何环境约 0.3 秒产出可点击链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "使用门槛高",
+    "role": "StaticText"
+  },
+  {
+    "name": "同类工具常需注册、API Key、安装依赖",
+    "role": "StaticText"
+  },
+  {
+    "name": "新手与离线环境",
+    "role": "StaticText"
+  },
+  {
+    "name": "零第三方依赖、无 Key、默认不发网络请求",
+    "role": "StaticText"
+  },
+  {
+    "name": "pip 安装 0 次",
+    "role": "StaticText"
+  },
+  {
+    "name": "输入",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "执行",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "python scripts/multi_search.py \"大模型 发布\" -e baidu,so360,sogou --time w --fetch",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "输出（节选）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "输入",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "RuntimeError: Event loop is closed",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "执行",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://cn.bing.com/search?",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "q=RuntimeError+%22Event+loop+is+closed%22+site:stackoverflow.com&ensearch=1",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "site:",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "输出",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "输入",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "输出",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "输入",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "执行",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "web_fetch({\"url\": \"https://cn.bing.com/search?",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "q=RAG+%E8%AF%84%E6%B5%8B+filetype%3Apdf&ensearch=0\"})",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "python scripts/multi_search.py ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\"RAG evaluation\" --vertical baiduxs --fetch",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "输出",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "特殊情况",
+    "role": "columnheader"
+  },
+  {
+    "name": "行为与处理",
+    "role": "columnheader"
+  },
+  {
+    "name": "查询词为空或纯空格（空值输入）",
+    "role": "StaticText"
+  },
+  {
+    "name": "报错退出，提示提供有效关键词，不发起任何请求",
+    "role": "StaticText"
+  },
+  {
+    "name": "引擎 id 拼写错误等非法输入",
+    "role": "StaticText"
+  },
+  {
+    "name": "列出全部未知 id 后退出，不静默忽略",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、负 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "参数校验直接报错退出，不产生无意义请求",
+    "role": "StaticText"
+  },
+  {
+    "name": "查询词含 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、引号、空格、中文",
+    "role": "StaticText"
+  },
+  {
+    "name": "脚本自动百分号编码；手工拼 URL 必须同样编码",
+    "role": "StaticText"
+  },
+  {
+    "name": "极端超长查询（编码后超过 1800 字符）",
+    "role": "StaticText"
+  },
+  {
+    "name": "给出拆分建议；搜索引擎自身也可能截断 URL",
+    "role": "StaticText"
+  },
+  {
+    "name": "冷门词零结果",
+    "role": "StaticText"
+  },
+  {
+    "name": "正常返回 0 条结果但保留各引擎搜索链接，链接模式退出码为 0",
+    "role": "StaticText"
+  },
+  {
+    "name": "抓取模式全部引擎失败且零结果",
+    "role": "StaticText"
+  },
+  {
+    "name": "退出码为 1，仍打印可点击链接与失败原因",
+    "role": "StaticText"
+  },
+  {
+    "name": "输出目录不存在或无写权限",
+    "role": "StaticText"
+  },
+  {
+    "name": "明确提示路径/权限问题并退出，不抛堆栈",
+    "role": "StaticText"
+  },
+  {
+    "name": "同一查询重跑结果不同",
+    "role": "StaticText"
+  },
+  {
+    "name": "引擎实时排序与地区化结果所致，属正常现象，不是解析失败",
+    "role": "StaticText"
+  },
+  {
+    "name": "错误场景",
+    "role": "columnheader"
+  },
+  {
+    "name": "原因",
+    "role": "columnheader"
+  },
+  {
+    "name": "处理方式",
+    "role": "columnheader"
+  },
+  {
+    "name": "HTTP 403 / 418 / 503",
+    "role": "StaticText"
+  },
+  {
+    "name": "引擎反爬拦截",
+    "role": "StaticText"
+  },
+  {
+    "name": "脚本先访问首页建立内存会话、等 2 秒重试 1 次；仍失败再换端点（DDG lite、Google ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "）或换必应/Ecosia；最终转链接模式",
+    "role": "StaticText"
+  },
+  {
+    "name": "HTTP 429",
+    "role": "StaticText"
+  },
+  {
+    "name": "请求过于频繁",
+    "role": "StaticText"
+  },
+  {
+    "name": "停止该引擎 30 秒以上，本会话不再连发；把 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 调大到 3",
+    "role": "StaticText"
+  },
+  {
+    "name": "连接超时 / 无法访问",
+    "role": "StaticText"
+  },
+  {
+    "name": "网络环境不支持该引擎",
+    "role": "StaticText"
+  },
+  {
+    "name": "国内环境改用 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "；不要反复重试同一引擎",
+    "role": "StaticText"
+  },
+  {
+    "name": "验证码/人机校验页",
+    "role": "StaticText"
+  },
+  {
+    "name": "触发风控",
+    "role": "StaticText"
+  },
+  {
+    "name": "立即停止，不规避验证码；换引擎或请用户在浏览器打开链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "HTTP 200 但无结果",
+    "role": "StaticText"
+  },
+  {
+    "name": "空壳页、地区重定向、页面结构变化",
+    "role": "StaticText"
+  },
+  {
+    "name": "脚本会如实报“未解析到结果”；换引擎重试，链接模式始终可用",
+    "role": "StaticText"
+  },
+  {
+    "name": "结果是引擎中转链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "百度/搜狗等用 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 跳转",
+    "role": "StaticText"
+  },
+  {
+    "name": "链接可正常点击，保留即可；360 脚本已自动还原 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 真实地址",
+    "role": "StaticText"
+  },
+  {
+    "name": "中文乱码",
+    "role": "StaticText"
+  },
+  {
+    "name": "响应编码识别错误",
+    "role": "StaticText"
+  },
+  {
+    "name": "脚本按响应头编码、UTF-8、GB18030 顺序解码；手工抓取时按 UTF-8 解析",
+    "role": "StaticText"
+  },
+  {
+    "name": "URL 含空格/中文/",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "未做编码",
+    "role": "StaticText"
+  },
+  {
+    "name": "用脚本自动编码；手工拼接时用 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "、百分号编码中文，",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": " 写成 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "code"
+  },
+  {
+    "name": "部分结果标题与内容不符",
+    "role": "StaticText"
+  },
+  {
+    "name": "内容农场/标题党",
+    "role": "StaticText"
+  },
+  {
+    "name": "以多源命中数和域名可信度加权，打开原文核实，不采信单一来源",
+    "role": "StaticText"
+  },
+  {
+    "name": "风险项",
+    "role": "columnheader"
+  },
+  {
+    "name": "等级",
+    "role": "columnheader"
+  },
+  {
+    "name": "防护措施",
+    "role": "columnheader"
+  },
+  {
+    "name": "高频请求触发引擎封禁",
+    "role": "StaticText"
+  },
+  {
+    "name": "中",
+    "role": "StaticText"
+  },
+  {
+    "name": "顺序请求、默认 1.5 秒间隔、单引擎最多重试 1 次、遇验证码立即停止",
+    "role": "StaticText"
+  },
+  {
+    "name": "检索到错误或过时信息",
+    "role": "StaticText"
+  },
+  {
+    "name": "中",
+    "role": "StaticText"
+  },
+  {
+    "name": "多源交叉验证、多源命中加权排序、关键事实打开原文二次核实",
+    "role": "StaticText"
+  },
+  {
+    "name": "个人数据外泄",
+    "role": "StaticText"
+  },
+  {
+    "name": "低",
+    "role": "StaticText"
+  },
+  {
+    "name": "无登录态、Cookie 仅单次检索内存暂存且不落盘、不收集个人数据、默认不写文件",
+    "role": "StaticText"
+  },
+  {
+    "name": "依赖供应链风险",
+    "role": "StaticText"
+  },
+  {
+    "name": "低",
+    "role": "StaticText"
+  },
+  {
+    "name": "仅使用 Python 3.7+ 标准库，零 pip 安装，全部请求目标仅限公开搜索 URL",
+    "role": "StaticText"
+  },
+  {
+    "name": "依赖项",
+    "role": "columnheader"
+  },
+  {
+    "name": "是否必需",
+    "role": "columnheader"
+  },
+  {
+    "name": "说明",
+    "role": "columnheader"
+  },
+  {
+    "name": "具备网页抓取能力的 Agent",
+    "role": "StaticText"
+  },
+  {
+    "name": "方式 A 必需",
+    "role": "StaticText"
+  },
+  {
+    "name": "用于请求公开搜索 URL；无此能力时用方式 B",
+    "role": "StaticText"
+  },
+  {
+    "name": "Python 3.7+",
+    "role": "StaticText"
+  },
+  {
+    "name": "方式 B 必需",
+    "role": "StaticText"
+  },
+  {
+    "name": "仅用标准库，无需 pip 安装任何第三方包",
+    "role": "StaticText"
+  },
+  {
+    "name": "操作系统",
+    "role": "StaticText"
+  },
+  {
+    "name": "不限",
+    "role": "StaticText"
+  },
+  {
+    "name": "Windows / macOS / Linux 均已兼容",
+    "role": "StaticText"
+  },
+  {
+    "name": "API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "不需要",
+    "role": "StaticText"
+  },
+  {
+    "name": "全部使用公开搜索页，无鉴权、无密钥配置",
+    "role": "StaticText"
+  },
+  {
+    "name": "网络",
+    "role": "StaticText"
+  },
+  {
+    "name": "按引擎区分",
+    "role": "StaticText"
+  },
+  {
+    "name": "国内引擎组大陆直连；国际引擎组需可访问国际互联网的环境",
+    "role": "StaticText"
+  },
+  {
+    "name": "--all",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ensearch=1",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "baidu.com/link?url=…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "data-mdurl",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "搜索结果页 HTML 结构可能随引擎改版变化；脚本提取失败时会自动退回链接模式，不影响基本可用性。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "无登录态：公众号历史文章、付费墙内容、私域社群等无法获取。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "百度/360/搜狗的中转链接无法在不额外发请求的情况下还原真实 URL，报告中保留可点击的中转地址。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Startpage、Brave、Qwant 反爬强度高，脚本抓取成功率低，主要适合在浏览器中通过链接模式使用。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "时间过滤目前对 Google、搜狗、DuckDuckGo 有统一参数；必应、360 无稳定公开短参数，建议用“关键词 + 年份”收窄。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "本技能只负责“找到线索”，搜索结果可能有误或过时，关键决策信息必须打开原文二次核实。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "references/engines.md",
+    "role": "StaticText"
+  },
+  {
+    "name": " — 16 引擎 URL 模板、实测可达性、10 个垂直站点、意图选型矩阵",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "references/operators.md",
+    "role": "StaticText"
+  },
+  {
+    "name": " — 高级操作符、各引擎时间过滤参数、DuckDuckGo Bangs、查询词构造经验",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "将提示词发送给你的 AI 安装该 skills",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "请根据 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/install/skillhub.md",
+    "role": "StaticText"
+  },
+  {
+    "name": "，安装 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "@zcwl/multi-search-engine",
+    "role": "StaticText"
+  },
+  {
+    "name": "。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "复制 prompt",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无头浏览器自动化CLI,为AI Agent优化,支持无障碍树快照与引用",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "提取,精准网页操作",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ima skills，支持对笔记、知识库的读取、写入和检索等操作，可",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "以帮你随时记录，收入ima智能管理，随时调用，龙虾输出精准",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "以帮你随时记录，收入ima智能管理，随时调用，龙虾输出精",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "懂你，友好的接入了OpenClaw生态，构建你的第二大脑。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "智能摘要工具，自动为长文本、文档、网页生成摘要，提取要点",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "与关键词，支持自定义摘要长度。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业专区",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillPay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "插件",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "使用指南",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "更多",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SKILL.md",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "scripts/multi_search.py",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "references/engines.md",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "references/operators.md",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "16 引擎统一检索",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "两种执行方式",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--fetch",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "精准查询构造",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "site:",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "filetype:",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "intitle:",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "多源去重与加权",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "失败可降级",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用户怎么说",
+    "role": "StaticText"
+  },
+  {
+    "name": "本技能做什么",
+    "role": "StaticText"
+  },
+  {
+    "name": "“帮我搜一下最近的国产大模型发布消息，多找几个来源”",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "国内引擎组 + 时间过滤，聚合去重后按来源数排序",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "“这个报错是什么意思：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "asyncio TimeoutError",
+    "role": "StaticText"
+  },
+  {
+    "name": "”",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "必应国际入口 + ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "site:stackoverflow.com/github.com",
+    "role": "StaticText"
+  },
+  {
+    "name": " 检索排错资料",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "“找几篇讲 RAG 评测的公众号文章”",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "微信搜索（搜狗微信入口）+ 搜狗网页兜底",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "“核实一下这条传言是不是真的”",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "3 个以上独立引擎交叉验证，标注一致来源与冲突点",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "“找 transformer 相关的开源项目 / 学术论文”",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "追加 GitHub、Google/百度学术垂直站点",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ensearch=1",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "场景",
+    "role": "StaticText"
+  },
+  {
+    "name": "国内环境默认组",
+    "role": "StaticText"
+  },
+  {
+    "name": "国际网络环境默认组",
+    "role": "StaticText"
+  },
+  {
+    "name": "综合/找官网",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "bing-cn",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "baidu",
+    "role": "StaticText"
+  },
+  {
+    "name": "google",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "duckduckgo",
+    "role": "StaticText"
+  },
+  {
+    "name": "英文技术排错",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "bing-int",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "bing-cn",
+    "role": "StaticText"
+  },
+  {
+    "name": "google",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "duckduckgo",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "stackoverflow",
+    "role": "StaticText"
+  },
+  {
+    "name": "中文资讯/热点",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "baidu",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "so360",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "sogou",
+    "role": "StaticText"
+  },
+  {
+    "name": "google",
+    "role": "StaticText"
+  },
+  {
+    "name": "（加时间过滤）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "公众号文章",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "weixin",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "sogou",
+    "role": "StaticText"
+  },
+  {
+    "name": "—",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://cn.bing.com/search?q={关键词}&ensearch=0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "+",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "%20",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "site:域名",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "filetype:pdf",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\"精确短语\"",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "-排除词",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "intitle:词",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "tbs=qdr:d/w/m",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "tsn",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "df",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--time",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "references/operators.md",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "方式 A：Agent 网页抓取",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "方式 B：内置脚本",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "scripts/multi_search.py",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "会话重试",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "端点降级",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "lite.duckduckgo.com/lite/",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "&gbv=1",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "引擎降级",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "垂直绕行",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "site:",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "site:zhihu.com 大模型",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "面试",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "链接兜底",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "立即停止该引擎请求",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "参数",
+    "role": "StaticText"
+  },
+  {
+    "name": "说明",
+    "role": "StaticText"
+  },
+  {
+    "name": "-e, --engines",
+    "role": "StaticText"
+  },
+  {
+    "name": "引擎 id 逗号分隔；缺省为国内默认组 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "bing-cn,baidu,sogou",
+    "role": "StaticText"
+  },
+  {
+    "name": "--cn",
+    "role": "StaticText"
+  },
+  {
+    "name": " / ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--global",
+    "role": "StaticText"
+  },
+  {
+    "name": " / ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--all",
+    "role": "StaticText"
+  },
+  {
+    "name": "国内 7 个 / 国际 9 个 / 全部 16 个",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--vertical",
+    "role": "StaticText"
+  },
+  {
+    "name": "追加垂直站点：github、stackoverflow、zhihu、bilibili、juejin、scholar、baiduxs 等",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--time h/d/w/m/y",
+    "role": "StaticText"
+  },
+  {
+    "name": "时间范围（Google、搜狗、DuckDuckGo 生效）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--fetch",
+    "role": "StaticText"
+  },
+  {
+    "name": "实际抓取并提取结果；缺省只生成可点击链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--limit",
+    "role": "StaticText"
+  },
+  {
+    "name": " / ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--delay",
+    "role": "StaticText"
+  },
+  {
+    "name": " / ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--timeout",
+    "role": "StaticText"
+  },
+  {
+    "name": "每引擎条数（默认 8）/ 请求间隔秒（默认 1.5）/ 超时秒（默认 10）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--json",
+    "role": "StaticText"
+  },
+  {
+    "name": " / ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--output 文件",
+    "role": "StaticText"
+  },
+  {
+    "name": "JSON 输出 / 报告保存到文件（默认仅打印，不写磁盘）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "操作步骤",
+    "role": "StaticText"
+  },
+  {
+    "name": "手动耗时（估算）",
+    "role": "StaticText"
+  },
+  {
+    "name": "自动化耗时（实测）",
+    "role": "StaticText"
+  },
+  {
+    "name": "时间节约",
+    "role": "StaticText"
+  },
+  {
+    "name": "效率提升（估算）",
+    "role": "StaticText"
+  },
+  {
+    "name": "打开 3 个引擎并各输入一遍查询",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "60–120 秒",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.3 秒（零网络请求）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "约 60–120 秒",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "约 200–400 倍",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抓取 3 引擎结果页并提取标题链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "120–180 秒",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "7 秒（含 1 秒引擎间隔）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "约 113–173 秒",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "约 17–26 倍",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对 24 条结果跨引擎比对去重",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "约 180 秒",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "随抓取即时完成",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "约 180 秒",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "—",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "生成 16 引擎的可点击链接清单",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "480–600 秒",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.3 秒（零网络请求）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "约 480–600 秒",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1000 倍以上",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "输出 JSON 供其他程序消费",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需手工整理，通常不可行",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "即时（",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--json",
+    "role": "StaticText"
+  },
+  {
+    "name": "）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "—",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "—",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对比维度",
+    "role": "StaticText"
+  },
+  {
+    "name": "本技能",
+    "role": "StaticText"
+  },
+  {
+    "name": "手动操作",
+    "role": "StaticText"
+  },
+  {
+    "name": "仅用单一引擎",
+    "role": "StaticText"
+  },
+  {
+    "name": "付费搜索 API",
+    "role": "StaticText"
+  },
+  {
+    "name": "来源覆盖",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2–16 引擎 + 10 个垂直站点可选",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "通常 1–3 个，取决于人工",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1 个索引",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "单家结果",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "跨源去重",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "URL 规范化自动去重，多源命中加权",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "人工肉眼比对",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需自行开发",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中转/跟踪链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "360 真实地址还原，utm 等参数清理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需手工处理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "API 直出但按量计费",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "限流保护",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1.5 秒间隔、验证码即停、端点降级",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "受调用配额限制",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "失败兜底",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "端点→引擎→链接模式三级降级",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "报错即中断",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "结构化产出",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Markdown / JSON + 退出码",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "人工笔记",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "页面浏览",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "JSON（计费）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "成本与门槛",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无需 API Key，仅 Python 标准库",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "免费但费时",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "免费",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "注册、密钥、按量计费",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "痛点",
+    "role": "StaticText"
+  },
+  {
+    "name": "描述",
+    "role": "StaticText"
+  },
+  {
+    "name": "影响范围",
+    "role": "StaticText"
+  },
+  {
+    "name": "解决方案",
+    "role": "StaticText"
+  },
+  {
+    "name": "量化效果",
+    "role": "StaticText"
+  },
+  {
+    "name": "多站查询",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "费时",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "同一问题要在多个搜索引擎重复",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "输入、逐个翻页",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "资料调研、事",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "实核查",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "一条命令聚合多引擎，顺序请求",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "避免封禁",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "3 引擎检索约 2–3 分钟 → ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "约 7 秒（实测）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "重复结果",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "干扰",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "同一链接在多引擎重复出现，跟",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "踪参数各异",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "结果阅读与来",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "源引用",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "URL 规范化 + 跨源去重，多源",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "命中排前",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "实测 24 条 → 22 条，覆盖 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "14 个域名",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "跳转链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "不透明",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "百度/搜狗/360 结果为中转地址",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "链接核验与分",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "享",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "360 自动还原 data-mdurl；其余",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "保留可跳转地址",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "自动完成，无需手工还原",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "环境受限",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中断",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "部分引擎在特定网络不可达或弹",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "出验证码",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "大陆网络环境",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "端点降级、引擎替换、链接模式",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "三级兜底",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "任何环境约 0.3 秒产出可点",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "击链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "使用门槛",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "高",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "同类工具常需注册、API Key、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "安装依赖",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新手与离线环",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "境",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "零第三方依赖、无 Key、默认不",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发网络请求",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "pip 安装 0 次",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "特殊情况",
+    "role": "StaticText"
+  },
+  {
+    "name": "行为与处理",
+    "role": "StaticText"
+  },
+  {
+    "name": "查询词为空或纯空格（空值输入）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "报错退出，提示提供有效关键词，不发起任何请求",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "引擎 id 拼写错误等非法输入",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "列出全部未知 id 后退出，不静默忽略",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--limit 0/负数",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--timeout 0/负数",
+    "role": "StaticText"
+  },
+  {
+    "name": "、负 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--delay",
+    "role": "StaticText"
+  },
+  {
+    "name": "参数校验直接报错退出，不产生无意义请求",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查询词含 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "&",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "#",
+    "role": "StaticText"
+  },
+  {
+    "name": "、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "%",
+    "role": "StaticText"
+  },
+  {
+    "name": "、引号、空格、中文",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "脚本自动百分号编码；手工拼 URL 必须同样编码",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "极端超长查询（编码后超过 1800 字符）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "给出拆分建议；搜索引擎自身也可能截断 URL",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "冷门词零结果",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "正常返回 0 条结果但保留各引擎搜索链接，链接模式退出码为 0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抓取模式全部引擎失败且零结果",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "退出码为 1，仍打印可点击链接与失败原因",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "输出目录不存在或无写权限",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "明确提示路径/权限问题并退出，不抛堆栈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "同一查询重跑结果不同",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "引擎实时排序与地区化结果所致，属正常现象，不是解析失败",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "错误场景",
+    "role": "StaticText"
+  },
+  {
+    "name": "原因",
+    "role": "StaticText"
+  },
+  {
+    "name": "处理方式",
+    "role": "StaticText"
+  },
+  {
+    "name": "HTTP 403 / 418 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "/ 503",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "引擎反爬拦截",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "脚本先访问首页建立内存会话、等 2 秒重试 1 次；仍失败再换端点（DDG lite、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Google ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "gbv=1",
+    "role": "StaticText"
+  },
+  {
+    "name": "）或换必应/Ecosia；最终转链接模式",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "HTTP 429",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "请求过于频繁",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "停止该引擎 30 秒以上，本会话不再连发；把 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--delay",
+    "role": "StaticText"
+  },
+  {
+    "name": " 调大到 3",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "连接超时 / 无法",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "访问",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "网络环境不支持该引擎",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "国内环境改用 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "bing-cn/baidu/so360",
+    "role": "StaticText"
+  },
+  {
+    "name": "；不要反复重试同一引擎",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "验证码/人机校验",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "页",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "触发风控",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "立即停止，不规避验证码；换引擎或请用户在浏览器打开链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "HTTP 200 但无",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "结果",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "空壳页、地区重定向、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "页面结构变化",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "脚本会如实报“未解析到结果”；换引擎重试，链接模式始终可用",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "结果是引擎中转",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "百度/搜狗等用 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "/link?url=",
+    "role": "StaticText"
+  },
+  {
+    "name": " 跳转",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "链接可正常点击，保留即可；360 脚本已自动还原 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "data-mdurl",
+    "role": "StaticText"
+  },
+  {
+    "name": " 真实地址",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中文乱码",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "响应编码识别错误",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "脚本按响应头编码、UTF-8、GB18030 顺序解码；手工抓取时按 UTF-8 解析",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "URL 含空格/中",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "文/",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "&",
+    "role": "StaticText"
+  },
+  {
+    "name": "未做编码",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用脚本自动编码；手工拼接时用 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "%20",
+    "role": "StaticText"
+  },
+  {
+    "name": "、百分号编码中文，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "&",
+    "role": "StaticText"
+  },
+  {
+    "name": " 写成 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "%26",
+    "role": "StaticText"
+  },
+  {
+    "name": "部分结果标题与",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "内容不符",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "内容农场/标题党",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "以多源命中数和域名可信度加权，打开原文核实，不采信单一来源",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "风险项",
+    "role": "StaticText"
+  },
+  {
+    "name": "等级",
+    "role": "StaticText"
+  },
+  {
+    "name": "防护措施",
+    "role": "StaticText"
+  },
+  {
+    "name": "高频请求触发引擎封禁",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "顺序请求、默认 1.5 秒间隔、单引擎最多重试 1 次、遇验证码立即停止",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "检索到错误或过时信息",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "多源交叉验证、多源命中加权排序、关键事实打开原文二次核实",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "个人数据外泄",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "低",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无登录态、Cookie 仅单次检索内存暂存且不落盘、不收集个人数据、默认不写文件",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "依赖供应链风险",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "低",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "仅使用 Python 3.7+ 标准库，零 pip 安装，全部请求目标仅限公开搜索 URL",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "依赖项",
+    "role": "StaticText"
+  },
+  {
+    "name": "是否必需",
+    "role": "StaticText"
+  },
+  {
+    "name": "说明",
+    "role": "StaticText"
+  },
+  {
+    "name": "具备网页抓取能力的 Agent",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "方式 A 必需",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用于请求公开搜索 URL；无此能力时用方式 B",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Python 3.7+",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "方式 B 必需",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "仅用标准库，无需 pip 安装任何第三方包",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "操作系统",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "不限",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Windows / macOS / Linux 均已兼容",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "不需要",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部使用公开搜索页，无鉴权、无密钥配置",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "网络",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "按引擎区分",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "国内引擎组大陆直连；国际引擎组需可访问国际互联网的环境",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "references/engines.md",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "references/operators.md",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/install/skillhub.md",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "@zcwl/multi-search-engine",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用户怎么说",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本技能做什么",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "asyncio TimeoutError",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "site:stackoverflow.com/github.com",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "场景",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "国内环境默认组",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "国际网络环境默认组",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "bing-cn",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "baidu",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "google",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "duckduckgo",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "bing-int",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "bing-cn",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "google",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "duckduckgo",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "stackoverflow",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "baidu",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "so360",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "sogou",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "google",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "weixin",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "sogou",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "参数",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "说明",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "-e, --engines",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "bing-cn,baidu,sogou",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--cn",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--global",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--all",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--vertical",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--time h/d/w/m/y",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--fetch",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--limit",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--delay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--timeout",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--json",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--output 文件",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "操作步骤",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "手动耗时（估算）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "自动化耗时（实测）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "时间节约",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "效率提升（估算）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--json",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对比维度",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "手动操作",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "仅用单一引擎",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "付费搜索 API",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "痛点",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "描述",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "影响范围",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "解决方案",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "量化效果",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "特殊情况",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "行为与处理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--limit 0/负数",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--timeout 0/负数",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--delay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "&",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "#",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "%",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "错误场景",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "原因",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "处理方式",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "gbv=1",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "--delay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "bing-cn/baidu/so360",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "/link?",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "url=",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "data-mdurl",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "&",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "%20",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "&",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "%26",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "风险项",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "等级",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "防护措施",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "依赖项",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "是否必需",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "说明",
+    "role": "InlineTextBox"
+  }
+]

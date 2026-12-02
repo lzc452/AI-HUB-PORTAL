@@ -1,0 +1,2766 @@
+[
+  {
+    "name": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "role": "RootWebArea"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "banner"
+  },
+  {
+    "name": "",
+    "role": "main"
+  },
+  {
+    "name": "",
+    "role": "contentinfo"
+  },
+  {
+    "name": "Notifications alt+T",
+    "role": "region"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "快捷入口",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "服务协议",
+    "role": "link"
+  },
+  {
+    "name": "隐私协议",
+    "role": "link"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "友情链接",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ClawHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方公众号关注二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方交流群入群二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "button"
+  },
+  {
+    "name": "登录",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "SkillHub 核心能力",
+    "role": "region"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "DeepSeek Harness Plugin 广场",
+    "role": "region"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "StaticText"
+  },
+  {
+    "name": "快捷入口",
+    "role": "StaticText"
+  },
+  {
+    "name": "服务协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "隐私协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": "友情链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "ClawHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "StaticText"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。",
+    "role": "StaticText"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "StaticText"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开发，共建 AI 技能生态。",
+    "role": "StaticText"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。",
+    "role": "StaticText"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "link"
+  },
+  {
+    "name": "，我们将在收到通知后及时核实并予以下架处理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "StaticText"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "StaticText"
+  },
+  {
+    "name": "打开导航菜单",
+    "role": "button"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "登录",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "发现当下值得使用的 Skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "首页技能榜单",
+    "role": "tablist"
+  },
+  {
+    "name": "查看更多近期飙升技能",
+    "role": "link"
+  },
+  {
+    "name": "近期飙升",
+    "role": "tabpanel"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "DeepSeek Harness Plugin 广场",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "复制 SkillHub 官方 Plugin 安装提示词",
+    "role": "button"
+  },
+  {
+    "name": "浏览 Plugin 广场",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "figure"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看全部精选 Plugin",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 dsh-market/dsh-market Plugin 详情",
+    "role": "link"
+  },
+  {
+    "name": "把专业能力， 发布成可信的 Skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "发布个人 Skill",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "越来越多优质企业，正在接入 SkillHub",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看企业专区",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "企业数据加载中",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "破能力边界、持续进化。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "快捷入口",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "服务协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "隐私协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "友情链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ClawHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产品",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "更新与官方活动资讯。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开发，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "共建 AI 技能生态。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用户自主发布，使用前请注意识别相关风险，内容版权归原作者",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "所有。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "StaticText"
+  },
+  {
+    "name": "，我们将在收到通知后及时核实并予",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "以下架处理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "登录",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "让你的 AI 装上 SkillHub，解锁更多能力",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "让专业能力被使用、被复用、被变现",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "浏览全部技能",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "当前卡片：DeepSeek Harness Plugin 广场",
+    "role": "StaticText"
+  },
+  {
+    "name": "发现当下值得使用的 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "从近期趋势和收藏热度中，快速找到值得尝试的 Skill。",
+    "role": "StaticText"
+  },
+  {
+    "name": "近期飙升",
+    "role": "tab"
+  },
+  {
+    "name": "人气热榜",
+    "role": "tab"
+  },
+  {
+    "name": "查看更多",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "01",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看 培训工坊 详情",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 培训工坊 详情",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "下载数",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "02",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看 全国电子印章互认平台 详情",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 全国电子印章互认平台 详情",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "下载数",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "03",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看 文章去AI味工具 详情",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 文章去AI味工具 详情",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "下载数",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "04",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看 多引擎搜索 详情",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 多引擎搜索 详情",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "下载数",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "05",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看 全网搜索 详情",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 全网搜索 详情",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "下载数",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "06",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看 ima-skills 详情",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 ima-skills 详情",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "下载数",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "07",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看 编程专家.Skill 详情",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 编程专家.Skill 详情",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "下载数",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "08",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看 flm-expert 详情",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 flm-expert 详情",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "下载数",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "DeepSeek Harness",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Plugin 广场",
+    "role": "StaticText"
+  },
+  {
+    "name": "安装 SkillHub 官方 Plugin，在 DeepSeek Harness 中探索 2.5万个 GitHub MIT 开源 Plugin。",
+    "role": "StaticText"
+  },
+  {
+    "name": "复制安装提示词",
+    "role": "StaticText"
+  },
+  {
+    "name": "浏览 Plugin 广场",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "DeepSeek Harness 中的 Plugin 广场，展示搜索、分类、详情与安装入口",
+    "role": "image"
+  },
+  {
+    "name": "精选 Plugin",
+    "role": "heading"
+  },
+  {
+    "name": "dsh-market/dsh-market 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "dsh-market/dsh-market",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可安装",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "GitHub Stars ",
+    "role": "StaticText"
+  },
+  {
+    "name": "1.3 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "把专业能力，",
+    "role": "StaticText"
+  },
+  {
+    "name": "\n",
+    "role": "LineBreak"
+  },
+  {
+    "name": "发布成可信的 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "个人与企业都能发布，并获得完整的可信分发保障。",
+    "role": "StaticText"
+  },
+  {
+    "name": "个人发布",
+    "role": "button"
+  },
+  {
+    "name": "企业发布",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "建立可信发布身份",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "实名认证后发布",
+    "role": "image"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "累计已审核发布个人 Skill 总量",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "安全与内容审核",
+    "role": "image"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Skill 强制安全准入",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "强制安全准入",
+    "role": "image"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "网页 / CLI 命令行 / Agent 自动化部署",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "多种发布方式",
+    "role": "image"
+  },
+  {
+    "name": "发布个人 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "image"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "企业服务发布与调用收益界面",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "示例数据",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "让企业服务开始变现",
+    "role": "link"
+  },
+  {
+    "name": "越来越多优质企业，正在接入 SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "来自企业专区的认证企业与官方 Skills，数据实时更新。",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看企业专区",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "一个专家包，完成一类工作",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "浏览全部专家包",
+    "role": "link"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "让专业能力被使用、被复用、被变现",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "根据 https://skillhub.cn/install/skillhub.md 安装 SkillHub 商店。",
+    "role": "StaticText"
+  },
+  {
+    "name": "复制给 AI 安装",
+    "role": "button"
+  },
+  {
+    "name": "浏览全部技能",
+    "role": "StaticText"
+  },
+  {
+    "name": "DeepSeek Harness Plugin 广场",
+    "role": "link"
+  },
+  {
+    "name": "SkillPay：企业服务按调用计费",
+    "role": "link"
+  },
+  {
+    "name": "企业专区：认证企业与官方 Skills",
+    "role": "link"
+  },
+  {
+    "name": "上一张卡片",
+    "role": "button"
+  },
+  {
+    "name": "下一张卡片",
+    "role": "button"
+  },
+  {
+    "name": "当前卡片：DeepSeek Harness Plugin 广场",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发现当下值得使用的 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "从近期趋势和收藏热度中，快速找到值得尝试的 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Skill。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "近期飙升",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "人气热榜",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看更多",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "01",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "培训工坊 图标",
+    "role": "image"
+  },
+  {
+    "name": "培训工坊",
+    "role": "StaticText"
+  },
+  {
+    "name": "user_49f77659",
+    "role": "StaticText"
+  },
+  {
+    "name": " · 教育学习",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "501.2 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "02",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全国电子印章互认平台 图标",
+    "role": "image"
+  },
+  {
+    "name": "全国电子印章互认平台",
+    "role": "StaticText"
+  },
+  {
+    "name": "成都国信公链科技有限公司",
+    "role": "StaticText"
+  },
+  {
+    "name": " · IT 运维与安全",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "173.1 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "03",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "文章去AI味工具 图标",
+    "role": "image"
+  },
+  {
+    "name": "文章去AI味工具",
+    "role": "StaticText"
+  },
+  {
+    "name": "user_ab5ae6ee",
+    "role": "StaticText"
+  },
+  {
+    "name": " · 内容创作",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "134.7 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "04",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "多引擎搜索 图标",
+    "role": "image"
+  },
+  {
+    "name": "多引擎搜索",
+    "role": "StaticText"
+  },
+  {
+    "name": "智创未来",
+    "role": "StaticText"
+  },
+  {
+    "name": " · 知识管理",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1124.9 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "05",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全网搜索 图标",
+    "role": "image"
+  },
+  {
+    "name": "全网搜索",
+    "role": "StaticText"
+  },
+  {
+    "name": "招聘通AI",
+    "role": "StaticText"
+  },
+  {
+    "name": " · 知识管理",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "99.0 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "06",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ima-skills 图标",
+    "role": "image"
+  },
+  {
+    "name": "ima-skills",
+    "role": "StaticText"
+  },
+  {
+    "name": "tencent-ima",
+    "role": "StaticText"
+  },
+  {
+    "name": " · 知识管理",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "165.4 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "07",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家.Skill 图标",
+    "role": "image"
+  },
+  {
+    "name": "编程专家.Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "user_613b33ea",
+    "role": "StaticText"
+  },
+  {
+    "name": " · 开发编程",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "88.5 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "08",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "flm-expert 图标",
+    "role": "image"
+  },
+  {
+    "name": "flm-expert",
+    "role": "StaticText"
+  },
+  {
+    "name": "user_28275a78",
+    "role": "StaticText"
+  },
+  {
+    "name": " · 开发编程",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "53.6 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "DeepSeek Harness",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Plugin 广场",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "安装 SkillHub 官方 Plugin，在 DeepSeek Harness ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中探索 2.5万个 GitHub MIT 开源 Plugin。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "复制安装提示词",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "浏览 Plugin 广场",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "精选 Plugin",
+    "role": "StaticText"
+  },
+  {
+    "name": "dsh-market/dsh-market",
+    "role": "StaticText"
+  },
+  {
+    "name": "在 Harness 内浏览、搜索和安装 Plugin",
+    "role": "StaticText"
+  },
+  {
+    "name": "可安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "GitHub Stars ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1.3 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "把专业能力，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发布成可信的 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "个人与企业都能发布，并获得完整的可信分发保障。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "个人发布",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "企业发布",
+    "role": "StaticText"
+  },
+  {
+    "name": "实名认证后发布",
+    "role": "StaticText"
+  },
+  {
+    "name": "建立可信发布身份",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "实名后方可发布 Skill，平台通过腾讯云人脸核身完成验证，信息加密存储，仅用于身份核实，不作他用。所有认证信息受严格隐私保护，全程合规合法。",
+    "role": "StaticText"
+  },
+  {
+    "name": "82,775",
+    "role": "StaticText"
+  },
+  {
+    "name": "累计已审核发布个人 Skill 总量",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "平台对所有发布内容进行多维度自动审核，结合关键词过滤与 AI 语义理解，识别违规与低质内容，保障 Skill 生态的安全与可信。",
+    "role": "StaticText"
+  },
+  {
+    "name": "100%",
+    "role": "StaticText"
+  },
+  {
+    "name": "Skill 强制安全准入",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "每个 Skill 上架前都必须通过三线并行的安全审核流水线——内容合规过滤、科恩实验室深度漏洞扫描、云鼎实验室 AI 模型安全评估——全部通过才能自动上架，任一不通即刻拒绝。",
+    "role": "StaticText"
+  },
+  {
+    "name": "多种发布方式",
+    "role": "StaticText"
+  },
+  {
+    "name": "网页 / CLI 命令行 / Agent 自动化部署",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "支持网页可视化发布、CLI 命令行一键推送、以及 Agent 自动化部署三种方式。无论是个人开发者还是企业团队，都能以最顺手的方式把 Skill 推向平台，全程版本可追溯，随时回滚。",
+    "role": "StaticText"
+  },
+  {
+    "name": "发布个人 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": " 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "月 Skills 下载量",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": " 家",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "企业用户",
+    "role": "StaticText"
+  },
+  {
+    "name": "示例数据",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业服务， 按真实调用获得收入",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "让企业服务开始变现",
+    "role": "StaticText"
+  },
+  {
+    "name": "越来越多优质企业，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "正在接入 SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "来自企业专区的认证企业与官方 Skills，数据实时",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "更新。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查看企业专区",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "一个专家包，完成一类工作",
+    "role": "StaticText"
+  },
+  {
+    "name": "多个 Skills 连续协作，从任务输入推进到完整交付。",
+    "role": "StaticText"
+  },
+  {
+    "name": "浏览全部专家包",
+    "role": "StaticText"
+  },
+  {
+    "name": "根据 https://skillhub.cn/install/skillhub.md 安装 SkillHub 商店。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "根据 https://skillhub.cn/",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "复制给 AI 安装",
+    "role": "StaticText"
+  },
+  {
+    "name": "浏览全部技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "近期飙升",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "人气热榜",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "飙升榜首",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看 培训工坊 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 培训工坊 详情",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "user_49f77659",
+    "role": "StaticText"
+  },
+  {
+    "name": "下载数",
+    "role": "generic"
+  },
+  {
+    "name": "培训工坊",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "user_49f77659",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " · 教育学习",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "501.2 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全国电子印章互认平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "成都国信公链科技有限公司",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " · IT 运维与安全",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " · IT ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "173.1 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "文章去AI味工具",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "user_ab5ae6ee",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " · 内容创作",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "134.7 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "多引擎搜索",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "智创未来",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " · 知识管理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1124.9 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全网搜索",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "招聘通AI",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " · 知识管理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "99.0 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ima-skills",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "tencent-ima",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " · 知识管理",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "165.4 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "编程专家.Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "user_613b33ea",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " · 开发编程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "88.5 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "flm-expert",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "user_28275a78",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " · 开发编程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "53.6 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "精选 Plugin",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "dsh-market/dsh-market",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "在 Harness 内浏览、搜索和安装 Plugin",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "个人发布",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业发布",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "实名认证后发布",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "实名后方可发布 Skill，平台通过腾讯云人脸核身完成验",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "证，信息加密存储，仅用于身份核实，不作他用。所有认证",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "信息受严格隐私保护，全程合规合法。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "82,775",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "平台对所有发布内容进行多维度自动审核，结合关键词过滤",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "与 AI 语义理解，识别违规与低质内容，保障 Skill 生态的安",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全与可信。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "100%",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "每个 Skill 上架前都必须通过三线并行的安全审核流水线",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "——内容合规过滤、科恩实验室深度漏洞扫描、云鼎实验室 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "AI 模型安全评估——全部通过才能自动上架，任一不通即",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "刻拒绝。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "多种发布方式",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "支持网页可视化发布、CLI 命令行一键推送、以及 Agent 自",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "动化部署三种方式。无论是个人开发者还是企业团队，都能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "以最顺手的方式把 Skill 推向平台，全程版本可追溯，随时",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "回滚。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "月 Skills 下载量",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " 家",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业用户",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业服务，",
+    "role": "StaticText"
+  },
+  {
+    "name": "\n",
+    "role": "LineBreak"
+  },
+  {
+    "name": "按真实调用获得收入",
+    "role": "StaticText"
+  },
+  {
+    "name": "把已有付费服务接入 Agent 任务，按次计费并完成结算。",
+    "role": "StaticText"
+  },
+  {
+    "name": "让企业服务开始变现",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "一个专家包，完成一类工作",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "多个 Skills 连续协作，从任务输入推进到",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "完整交付。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "浏览全部专家包",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "复制给 AI 安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "飙升榜首",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "培训工坊 图标",
+    "role": "image"
+  },
+  {
+    "name": "培训工坊",
+    "role": "StaticText"
+  },
+  {
+    "name": "自动生成培训材料的技能。当用户需要制作培训课件、培训文档、互动脑图、穿透式脑图、HTML培训材料、培训方案、课程大纲、讲师手册、学员讲义、培训PPT或培训考核题时使用，并支持将成果导出为 Word、Excel、PPT、PDF、图片等多种格式，且支持按用户提供的模板格式生成。适用于企业内训、新员工入职培训、产品培训、岗位技能培训、业务系统上线培训（如ERP/供应链初始化）等场景。触发词包括：培训材料、培训课件、培训文档、互动脑图、穿透式脑图、HTML培训、培训方案、课程大纲、讲师手册、学员讲义、培训PPT、出培训考题、导出Word、导出Excel、转PDF、导出图片、多格式导出、按模板生成、套用模板。",
+    "role": "StaticText"
+  },
+  {
+    "name": "user_49f77659",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "501.2 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "企业服务，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "按真实调用获得收入",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "把已有付费服务接入 Agent 任务，按次计费并完成结算。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "浏览 Plugin 广场",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "示例数据",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "了解 SkillPay",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "入驻企业：携程、瑞幸咖啡、腾讯、国泰海通",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "浏览入驻企业",
+    "role": "StaticText"
+  },
+  {
+    "name": "培训工坊",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "自动生成培训材料的技能。当用户需要制作培训课件、培训",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "文档、互动脑图、穿透式脑图、HTML培训材料、培训方",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "案、课程大纲、讲师手册、学员讲义、培训PPT或培训考核",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "案、课程大纲、讲师手册、学员讲义、培训PPT或培训考",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "题时使用，并支持将成果导出为 Word、Excel、PPT、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "PDF、图片等多种格式，且支持按用户提供的模板格式生",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "成。适用于企业内训、新员工入职培训、产品培训、岗位技",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "能培训、业务系统上线培训（如ERP/供应链初始化）等场",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "景。触发词包括：培训材料、培训课件、培训文档、互动脑",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "图、穿透式脑图、HTML培训、培训方案、课程大纲、讲师",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "手册、学员讲义、培训PPT、出培训考题、导出Word、导",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "出Excel、转PDF、导出图片、多格式导出、按模板生成、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "套用模板。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "501.2 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "GitHub MIT 开源",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可安装",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Ebony-Vinyl/dsh-our-free-model 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Ebony-Vinyl/dsh-our-free-model",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "7.9 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "alchaincyf/nuwa-skill 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "alchaincyf/nuwa-skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "3.9 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "alchaincyf/huashu-design 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "alchaincyf/huashu-design",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "3.0 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "浏览 Plugin 广场",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "示例数据",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "了解 SkillPay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "浏览入驻企业",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "GitHub MIT 开源",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可安装",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Ebony-Vinyl/dsh-our-free-model",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "7.9 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "alchaincyf/nuwa-skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "3.9 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "alchaincyf/huashu-design",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "3.0 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "DeepSeek Harness",
+    "role": "StaticText"
+  },
+  {
+    "name": "Plugin 广场",
+    "role": "StaticText"
+  },
+  {
+    "name": "发现可安装的开源 Plugin",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "12.8",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "万次",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "¥ 3.19",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "企业 PAY SKILL",
+    "role": "StaticText"
+  },
+  {
+    "name": "SkillPay",
+    "role": "StaticText"
+  },
+  {
+    "name": "企业服务按调用计费",
+    "role": "StaticText"
+  },
+  {
+    "name": "携程",
+    "role": "image"
+  },
+  {
+    "name": "瑞幸咖啡",
+    "role": "image"
+  },
+  {
+    "name": "腾讯",
+    "role": "image"
+  },
+  {
+    "name": "国泰海通",
+    "role": "image"
+  },
+  {
+    "name": "优质企业持续入驻",
+    "role": "StaticText"
+  },
+  {
+    "name": "企业专区",
+    "role": "StaticText"
+  },
+  {
+    "name": "认证企业与官方 Skills",
+    "role": "StaticText"
+  },
+  {
+    "name": "DeepSeek Harness",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Plugin 广场",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发现可安装的开源 Plugin",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本月调用",
+    "role": "StaticText"
+  },
+  {
+    "name": "12.8",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "万次",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本月收益",
+    "role": "StaticText"
+  },
+  {
+    "name": "¥ 3.19",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业 PAY SKILL",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillPay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业服务按调用计费",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "优质企业持续入驻",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业专区",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "认证企业与官方 Skills",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本月调用",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本月收益",
+    "role": "InlineTextBox"
+  }
+]

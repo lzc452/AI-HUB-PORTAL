@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "displayNameEn": "Internet & Tech",
+      "displayNameZh": "互联网/科技",
+      "sortOrder": 1,
+      "tagKey": "internet_tech"
+    },
+    {
+      "displayNameEn": "Finance",
+      "displayNameZh": "金融",
+      "sortOrder": 2,
+      "tagKey": "finance"
+    },
+    {
+      "displayNameEn": "Healthcare",
+      "displayNameZh": "医疗健康",
+      "sortOrder": 3,
+      "tagKey": "healthcare"
+    },
+    {
+      "displayNameEn": "Retail & E-commerce",
+      "displayNameZh": "零售/电商",
+      "sortOrder": 4,
+      "tagKey": "retail_ecommerce"
+    },
+    {
+      "displayNameEn": "Education",
+      "displayNameZh": "教育",
+      "sortOrder": 5,
+      "tagKey": "education"
+    },
+    {
+      "displayNameEn": "Enterprise Service",
+      "displayNameZh": "企业服务",
+      "sortOrder": 6,
+      "tagKey": "enterprise_service"
+    },
+    {
+      "displayNameEn": "Industry",
+      "displayNameZh": "工业制造",
+      "sortOrder": 7,
+      "tagKey": "industry"
+    },
+    {
+      "displayNameEn": "Government",
+      "displayNameZh": "政府/公共",
+      "sortOrder": 8,
+      "tagKey": "government"
+    },
+    {
+      "displayNameEn": "Media & Telecom",
+      "displayNameZh": "媒体/通信",
+      "sortOrder": 9,
+      "tagKey": "media_telecom"
+    },
+    {
+      "displayNameEn": "Professional Service",
+      "displayNameZh": "专业服务",
+      "sortOrder": 10,
+      "tagKey": "professional_service"
+    },
+    {
+      "displayNameEn": "Open Source",
+      "displayNameZh": "开源社区",
+      "sortOrder": 11,
+      "tagKey": "open_source"
+    },
+    {
+      "displayNameEn": "Other",
+      "displayNameZh": "其他",
+      "sortOrder": 12,
+      "tagKey": "other"
+    }
+  ]
+}

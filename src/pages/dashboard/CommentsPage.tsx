@@ -19,18 +19,19 @@ import {
 } from "@/components/common";
 import { commentResourceTypeOptions, commentSortOptions, copy } from "@/apis/static-data";
 import { useDashboardCommentsQuery } from "@/hooks";
-import { dashboardCommentsQuerySchema } from "@/schemas";
+import { parseDashboardCommentsParams } from "@/schemas";
 import { formatDate, initials } from "@/utils";
+
+const TAB_TRIGGER_CLASS = [
+  "flex-none rounded-none border-b-2 border-transparent px-3.5 py-2.5 text-sm",
+  "data-[state=active]:border-black data-[state=active]:bg-transparent",
+  "data-[state=active]:text-foreground/60",
+  "group-data-[variant=default]/tabs-list:data-[state=active]:shadow-none",
+].join(" ");
 
 export default function CommentsPage() {
   const [params, setParams] = useSearchParams();
-  const state = dashboardCommentsQuerySchema.parse({
-    view: params.get("view") || undefined,
-    resourceType: params.get("resourceType") || undefined,
-    sort: params.get("sort") || undefined,
-    page: params.get("page") || undefined,
-    pageSize: params.get("pageSize") || undefined,
-  });
+  const state = parseDashboardCommentsParams(params);
   const query = useDashboardCommentsQuery(state);
   const update = (values: Record<string, string | undefined>) =>
     setParams(
@@ -120,14 +121,14 @@ export default function CommentsPage() {
         <TabsList className="w-fit justify-start gap-12 rounded-none border-b border-border bg-transparent">
           <TabsTrigger
             value="replies"
-            className="flex-none rounded-none border-b-2 border-transparent px-3.5 py-2.5 text-sm data-[state=active]:border-black data-[state=active]:bg-transparent data-[state=active]:text-foreground/60 group-data-[variant=default]/tabs-list:data-[state=active]:shadow-none"
+            className={TAB_TRIGGER_CLASS}
           >
             <MessageCircleReply size={17} />
             {copy.comments.repliesTab}
           </TabsTrigger>
           <TabsTrigger
             value="mine"
-            className="flex-none rounded-none border-b-2 border-transparent px-3.5 py-2.5 text-sm data-[state=active]:border-black data-[state=active]:bg-transparent data-[state=active]:text-foreground/60 group-data-[variant=default]/tabs-list:data-[state=active]:shadow-none"
+            className={TAB_TRIGGER_CLASS}
           >
             <MessagesSquare size={17} />
             {copy.comments.mineTab}

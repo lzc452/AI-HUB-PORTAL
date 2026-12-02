@@ -1,0 +1,168 @@
+<doc>
+<title>AI HUB三仓改造实际落盘盘点与逐项任务审计报告</title>
+<callout emoji="📌" background-color="light-blue" border-color="blue">
+<p><b>本报告为只读盘点：</b>审计时间为2026-11-30 19:00（Asia/Shanghai）。结论只依据多维表当前记录、三仓实际文件、最新评测JSON／日志／报告和Git只读检查，不沿用旧进度百分比，不重新执行耗时全量测试，不修改业务代码。最新关键证据为E03 Round A：2026-11-30 18:40落盘，13项full评测全部PASS，退出码0，实际入口为http://127.0.0.1:18080。</p>
+</callout>
+<h1 seq="auto">审计结论与状态口径</h1>
+<p>按任务是否已有完整目标证据、是否仍存在完成标准缺口、是否已有实际落盘产物重新分类，26项任务结果如下。这里的“完成”是任务级判断，不等于整体验收已经全部通过。</p>
+<table>
+<colgroup><col width="1500"/><col width="800"/><col width="5800"/></colgroup>
+<thead><tr><th background-color="light-gray"><p><b>审计分类</b></p></th><th background-color="light-gray"><p><b>数量</b></p></th><th background-color="light-gray"><p><b>任务与含义</b></p></th></tr></thead>
+<tbody>
+<tr><td><p><b>已完成</b></p></td><td><p>19</p></td><td><p>B01—B03、S01—S04、C01—C02、W01—W02、P01—P02、D01—D02、T01—T03、E01。均有任务报告或更新的Round A执行证据。</p></td></tr>
+<tr><td><p><b>进行中（受阻）</b></p></td><td><p>2</p></td><td><p>L01、L02。18080已验证，但计划默认8080被其他项目占用，且L01还缺第二轮重复启动／停止证据。</p></td></tr>
+<tr><td><p><b>进行中</b></p></td><td><p>5</p></td><td><p>E02、E03、R01、R02、R03。均有实际产物，但矩阵刷新、Round B、文档定稿、真实回滚演练或最终复审尚未闭环。</p></td></tr>
+<tr><td><p><b>完全未开始</b></p></td><td><p>0</p></td><td><p>26项任务均已有落盘产物。注意：Round B、真实回滚演练、R03最终复审等子项仍未开始，不能据此宣称整体交付完成。</p></td></tr>
+</tbody>
+</table>
+<p><b>总体验收：</b>ACC-01、ACC-05、ACC-06、ACC-07已有最新通过证据；ACC-03、ACC-04受8080条件阻塞；ACC-02、ACC-08、ACC-09、ACC-10仍未完成验证。</p>
+<h1 seq="auto">26项任务逐项审计</h1>
+<p>以下证据路径除特别说明外，均相对于D:\workspace\AI-HUB-SERVER\artifacts\local-evaluation。</p>
+<h2 seq="auto">阶段0：工作区保护与基线</h2>
+<table>
+<colgroup><col width="650"/><col width="1150"/><col width="4200"/><col width="2100"/></colgroup>
+<thead><tr><th background-color="light-gray"><p><b>ID</b></p></th><th background-color="light-gray"><p><b>状态</b></p></th><th background-color="light-gray"><p><b>实际落盘结果与证据</b></p></th><th background-color="light-gray"><p><b>缺口／说明</b></p></th></tr></thead>
+<tbody>
+<tr><td><p>B01</p></td><td><p>已完成</p></td><td><p>baseline/B01-environment.md、13份env文件、3份source-manifest已归档，记录Node、pnpm、包管理器、Docker与运行时边界。</p></td><td><p>基线任务已完成；后续环境变化由E03重新记录，不回写冒充原基线。</p></td></tr>
+<tr><td><p>B02</p></td><td><p>已完成</p></td><td><p>B02-baseline-manifest.json、依赖契约、路由与迁移基线齐全；保留Controller 21、迁移56、Console 22路由等对照口径。</p></td><td><p>Portal 26条显式／重定向路由的拆分后逐项复核仍未归档，影响ACC-02。</p></td></tr>
+<tr><td><p>B03</p></td><td><p>已完成</p></td><td><p>B03-rollback-anchor.md、两仓工作树快照、PORTAL补丁和未跟踪清单存在。本次Git复核确认两个backup/pre-three-repo-split-20261129分支仍在，PLATFORM stash仍在。</p></td><td><p>这是回滚锚点，不代表R02真实回滚演练已经通过。</p></td></tr>
+</tbody>
+</table>
+<h2 seq="auto">阶段1：SERVER独立化</h2>
+<table>
+<colgroup><col width="650"/><col width="1150"/><col width="4200"/><col width="2100"/></colgroup>
+<thead><tr><th background-color="light-gray"><p><b>ID</b></p></th><th background-color="light-gray"><p><b>状态</b></p></th><th background-color="light-gray"><p><b>实际落盘结果与证据</b></p></th><th background-color="light-gray"><p><b>缺口／说明</b></p></th></tr></thead>
+<tbody>
+<tr><td><p>S01</p></td><td><p>已完成</p></td><td><p>SERVER已存在apps/api、apps/worker及server、database、config、contracts、testing等包；S03报告记录迁入21个Controller、56个迁移。</p></td><td><p>SERVER仍无初始commit，属于R03交付风险，不影响文件迁移事实。</p></td></tr>
+<tr><td><p>S02</p></td><td><p>已完成</p></td><td><p>独立package.json、pnpm-workspace.yaml和pnpm-lock.yaml存在；无web／ui工作区依赖。Round A的SERVER verify:local已通过。</p></td><td><p>无当前任务级阻塞。</p></td></tr>
+<tr><td><p>S03</p></td><td><p>已完成</p></td><td><p>S03/S03-local-evaluation-report.md及完整日志存在；最新E03 Round A的static:server-verify-local为PASS，覆盖三仓静态链中的SERVER部分。</p></td><td><p>E02早期“两个E01文件未格式化”的记录已被后续PASS覆盖，不能继续作为当前阻塞。</p></td></tr>
+<tr><td><p>S04</p></td><td><p>已完成</p></td><td><p>S04报告记录56项迁移及重复迁移幂等、API 3001、Worker 9464、Outbox单Worker处理；Round A中healthz、API live均为200。</p></td><td><p>本地运行采用宿主API／Worker进程与容器依赖的组合，不是全服务容器化。</p></td></tr>
+</tbody>
+</table>
+<h2 seq="auto">阶段2：契约单一事实源</h2>
+<table>
+<colgroup><col width="650"/><col width="1150"/><col width="4200"/><col width="2100"/></colgroup>
+<thead><tr><th background-color="light-gray"><p><b>ID</b></p></th><th background-color="light-gray"><p><b>状态</b></p></th><th background-color="light-gray"><p><b>实际落盘结果与证据</b></p></th><th background-color="light-gray"><p><b>缺口／说明</b></p></th></tr></thead>
+<tbody>
+<tr><td><p>C01</p></td><td><p>已完成</p></td><td><p>C01/C01-report.md及01—08日志证明14个运行时文件快照、篡改检出、恢复与重同步机制已落地。</p></td><td><p>无当前任务级阻塞。</p></td></tr>
+<tr><td><p>C02</p></td><td><p>已完成</p></td><td><p>两个前端均有只读contracts-snapshot；SERVER contracts:verify已接入，最新Round A静态全链通过。</p></td><td><p>支持ACC-06判定为已有通过证据。</p></td></tr>
+</tbody>
+</table>
+<h2 seq="auto">阶段3：Console与Portal</h2>
+<table>
+<colgroup><col width="650"/><col width="1150"/><col width="4200"/><col width="2100"/></colgroup>
+<thead><tr><th background-color="light-gray"><p><b>ID</b></p></th><th background-color="light-gray"><p><b>状态</b></p></th><th background-color="light-gray"><p><b>实际落盘结果与证据</b></p></th><th background-color="light-gray"><p><b>缺口／说明</b></p></th></tr></thead>
+<tbody>
+<tr><td><p>W01</p></td><td><p>已完成</p></td><td><p>W01/W01-report.md及静态核对材料存在；Console提升为根工程，22条路由、11个模块域和11个页面域有核对记录。</p></td><td><p>无当前任务级阻塞。</p></td></tr>
+<tr><td><p>W02</p></td><td><p>已完成</p></td><td><p>W02报告与构建产物存在；更关键的是最新E03 Round A的static:platform-verify-local为PASS。</p></td><td><p>旧摘要中的Modal.confirm超时不是当前阻塞。测试拆卸异常抑制仍是R03观察项。</p></td></tr>
+<tr><td><p>P01</p></td><td><p>已完成</p></td><td><p>P01报告记录开发代理3001、SSO错误保留和登录返回约定；Portal静态与浏览器链在Round A通过。</p></td><td><p>无当前任务级阻塞。</p></td></tr>
+<tr><td><p>P02</p></td><td><p>已完成</p></td><td><p>P02报告和最新static:portal-verify-local PASS证明构建链可用；dist/client、dist/server、dist/.openai/hosting.json交付结构保留。</p></td><td><p>生产部署、GHCR推送仍属排除范围。</p></td></tr>
+</tbody>
+</table>
+<h2 seq="auto">阶段4：本地运行栈与测试替身</h2>
+<table>
+<colgroup><col width="650"/><col width="1150"/><col width="4200"/><col width="2100"/></colgroup>
+<thead><tr><th background-color="light-gray"><p><b>ID</b></p></th><th background-color="light-gray"><p><b>状态</b></p></th><th background-color="light-gray"><p><b>实际落盘结果与证据</b></p></th><th background-color="light-gray"><p><b>缺口／说明</b></p></th></tr></thead>
+<tbody>
+<tr><td><p>L01</p></td><td><p>进行中（受阻）</p></td><td><p>local-stack.ps1、compose-env.sh和E03编排脚本存在；Round A完成56项迁移、seed、API／Worker启动和完整full链。</p></td><td><p>默认8080被deploy/sso-keycloak占用，实测入口18080；Round B重复启动／停止证据缺失。</p></td></tr>
+<tr><td><p>L02</p></td><td><p>进行中（受阻）</p></td><td><p>L02路由矩阵24/24通过，Round A再次通过；Portal、Console、API、/v1分流及SPA回退有证据。</p></td><td><p>通过证据属于18080，不等于计划默认8080已验收。</p></td></tr>
+<tr><td><p>D01</p></td><td><p>已完成</p></td><td><p>D01报告记录A／B／C确定性快照MATCH、reset守卫和负向拒绝；最新Round A seed:local通过，Portal收藏链也通过。</p></td><td><p>旧摘要中的预收藏冲突已被后续证据覆盖；跨干净栈重复性仍由E03 Round B验证。</p></td></tr>
+<tr><td><p>D02</p></td><td><p>已完成</p></td><td><p>D02报告和最新integration:d02-core PASS证明Garage、ClamAV、mock vLLM、Dify降级和探针清理链可用，最新为16/16。</p></td><td><p>真实外部LLM、Dify和生产对象存储不在本地验收范围。</p></td></tr>
+</tbody>
+</table>
+<h2 seq="auto">阶段5：联调与统一评测</h2>
+<table>
+<colgroup><col width="650"/><col width="1150"/><col width="4200"/><col width="2100"/></colgroup>
+<thead><tr><th background-color="light-gray"><p><b>ID</b></p></th><th background-color="light-gray"><p><b>状态</b></p></th><th background-color="light-gray"><p><b>实际落盘结果与证据</b></p></th><th background-color="light-gray"><p><b>缺口／说明</b></p></th></tr></thead>
+<tbody>
+<tr><td><p>T01</p></td><td><p>已完成</p></td><td><p>T01/results.json及截图存在；最新Round A Portal E2E为20/20 PASS，覆盖匿名、登录、收藏、评论、投票、Dashboard和退出。</p></td><td><p>实测入口18080。</p></td></tr>
+<tr><td><p>T02</p></td><td><p>已完成</p></td><td><p>T02/results.json及43张截图存在；最新Round A Console E2E为42/42 PASS，覆盖角色权限、深链和上传预览。</p></td><td><p>员工目录摘要403、无二进制下载样本列为非阻断观察项。</p></td></tr>
+<tr><td><p>T03</p></td><td><p>已完成</p></td><td><p>T03/results.json及最新integration:t03-core PASS证明CSRF、Origin、重放、/v1鉴权和Outbox重试／隔离／单Worker链，最新为14/14。</p></td><td><p>无当前任务级阻塞。</p></td></tr>
+<tr><td><p>E01</p></td><td><p>已完成</p></td><td><p>scripts/evaluate-local.mjs和tests/evaluate-local.test.mjs存在；E01-full与E03 Round A均为13/13 PASS、exit 0，latest/index归档机制可用。</p></td><td><p>实际baseUrl为18080；机器可判定目标已满足。</p></td></tr>
+<tr><td><p>E02</p></td><td><p>进行中</p></td><td><p>E02/acceptance-matrix.json和E02-report.md已落盘，包含77个矩阵条目及缺口登记。</p></td><td><p>矩阵仍写“E01 full未跑完”等旧状态，尚未吸收最新Round A和R03草案，需刷新后再定稿。</p></td></tr>
+<tr><td><p>E03</p></td><td><p>进行中</p></td><td><p>E03/round-A/evaluation-attempt4b/evaluation.json及latest/evaluation.json证明13项全部PASS、exit 0，finishedAt为2026-11-30T10:40:52.825Z。</p></td><td><p>只有Round A；未发现Round B及第二轮工作树、重复性比对证据，因此ACC-08不能通过。</p></td></tr>
+</tbody>
+</table>
+<h2 seq="auto">阶段6：文档、回滚与交付审计</h2>
+<table>
+<colgroup><col width="650"/><col width="1150"/><col width="4200"/><col width="2100"/></colgroup>
+<thead><tr><th background-color="light-gray"><p><b>ID</b></p></th><th background-color="light-gray"><p><b>状态</b></p></th><th background-color="light-gray"><p><b>实际落盘结果与证据</b></p></th><th background-color="light-gray"><p><b>缺口／说明</b></p></th></tr></thead>
+<tbody>
+<tr><td><p>R01</p></td><td><p>进行中</p></td><td><p>R01/R01-draft.md及三仓README、部署／联调／评测文档已存在。</p></td><td><p>草案仍含E01待接入、full未通过等旧表述，需按Round A结果刷新并复核文档链接。</p></td></tr>
+<tr><td><p>R02</p></td><td><p>进行中</p></td><td><p>R02/R02-plan.md和rollback-drill.ps1存在，回滚锚点和隔离演练方案明确。</p></td><td><p>未发现真实隔离回滚演练执行结果；当前只是方案／dry-run口径，ACC-09未通过。</p></td></tr>
+<tr><td><p>R03</p></td><td><p>进行中</p></td><td><p>R03/R03-draft.md、audit-scan.mjs、finalize.mjs和scan-results.json已落盘；已扫描1659个文件并形成变更与敏感信息初审。</p></td><td><p>草案明确不定最终通过结论，需在E03、R01、R02完成后复审。多维表“未开始”与实际不符。</p></td></tr>
+</tbody>
+</table>
+<h1 seq="auto">10项总体验收复核</h1>
+<table>
+<colgroup><col width="850"/><col width="1300"/><col width="4300"/><col width="1650"/></colgroup>
+<thead><tr><th background-color="light-gray"><p><b>验收ID</b></p></th><th background-color="light-gray"><p><b>审计状态</b></p></th><th background-color="light-gray"><p><b>依据</b></p></th><th background-color="light-gray"><p><b>剩余动作</b></p></th></tr></thead>
+<tbody>
+<tr><td><p>ACC-01</p></td><td><p>已有通过证据</p></td><td><p>Round A的SERVER、PORTAL、PLATFORM三个verify:local均PASS。</p></td><td><p>回填多维表。</p></td></tr>
+<tr><td><p>ACC-02</p></td><td><p>未完全验证</p></td><td><p>基线已归档，但E02仍缺Portal 26条显式／重定向路由的拆分后逐项复核。</p></td><td><p>补路由对照并刷新E02。</p></td></tr>
+<tr><td><p>ACC-03</p></td><td><p>受阻</p></td><td><p>18080能够完成Round A，但计划默认8080被其他项目占用。</p></td><td><p>明确保留18080作为验收口径，或释放8080后复测；补重复启动／停止。</p></td></tr>
+<tr><td><p>ACC-04</p></td><td><p>受阻</p></td><td><p>18080下24/24路由矩阵通过，8080无通过证据。</p></td><td><p>与ACC-03统一处理入口口径。</p></td></tr>
+<tr><td><p>ACC-05</p></td><td><p>已有通过证据</p></td><td><p>最新Portal 20/20、Console 42/42、D02 16/16、T03 14/14均PASS。</p></td><td><p>回填多维表。</p></td></tr>
+<tr><td><p>ACC-06</p></td><td><p>已有通过证据</p></td><td><p>SERVER主副本与两个前端快照校验随Round A静态链通过。</p></td><td><p>回填多维表。</p></td></tr>
+<tr><td><p>ACC-07</p></td><td><p>已有通过证据</p></td><td><p>E03 Round A机器可读结果为13/13 PASS、FAIL 0、BLOCKED 0、exitCode 0。</p></td><td><p>回填多维表。</p></td></tr>
+<tr><td><p>ACC-08</p></td><td><p>进行中</p></td><td><p>仅Round A完成，尚无Round B与重复性结果。</p></td><td><p>独立执行Round B并核对非预期差异。</p></td></tr>
+<tr><td><p>ACC-09</p></td><td><p>进行中</p></td><td><p>只有回滚方案和脚本，未见真实演练结果。</p></td><td><p>在隔离目录完成真实回滚演练。</p></td></tr>
+<tr><td><p>ACC-10</p></td><td><p>进行中</p></td><td><p>R03已有扫描与草案，但最终复审未执行。</p></td><td><p>刷新扫描、处理 flags、形成最终审计结论。</p></td></tr>
+</tbody>
+</table>
+<h1 seq="auto">当前阻塞、缺口与风险</h1>
+<h2 seq="auto">真正影响收尾的事项</h2>
+<ol>
+<li><b>入口口径未闭环：</b>所有最新核心链证据均指向18080；8080由其他项目占用。不能一边使用18080证据，一边宣称8080验收完成。</li>
+<li><b>重复性未闭环：</b>Round A已成功，但Round B缺失，E03、ACC-08和L01不能完成。</li>
+<li><b>回滚未实演：</b>锚点和脚本存在不等于回滚成功，R02、ACC-09仍需隔离实演。</li>
+<li><b>最终文件未刷新：</b>E02、R01、R03均含早于最新Round A的旧状态，必须统一时间线和结论。</li>
+<li><b>交付基线未固化：</b>SERVER无初始commit；PLATFORM和PORTAL仍有大量工作树修改。backup分支与stash保留，但最终纳入／排除清单需在R03定稿。</li>
+</ol>
+<h2 seq="auto">E02历史缺口的当前解释</h2>
+<table>
+<colgroup><col width="950"/><col width="1300"/><col width="5850"/></colgroup>
+<thead><tr><th background-color="light-gray"><p><b>缺口</b></p></th><th background-color="light-gray"><p><b>当前状态</b></p></th><th background-color="light-gray"><p><b>审计解释</b></p></th></tr></thead>
+<tbody>
+<tr><td><p>GAP-01</p></td><td><p>开放</p></td><td><p>DEMO_MODE运行时消费点问题仍需保留或接线决策，不因full通过自动消失。</p></td></tr>
+<tr><td><p>GAP-02</p></td><td><p>范围排除</p></td><td><p>真实Dify／钉钉推送未接入；本地只验降级行为。</p></td></tr>
+<tr><td><p>GAP-03</p></td><td><p>开放</p></td><td><p>LOGIN_RATE_LIMITED契约集合问题仍需单独修正或记录为已知差异。</p></td></tr>
+<tr><td><p>GAP-04</p></td><td><p>开放</p></td><td><p>Portal预留草案端点仍非运行时请求，不计入已完成能力。</p></td></tr>
+<tr><td><p>GAP-05</p></td><td><p>阻塞</p></td><td><p>8080未验收，18080已验收。</p></td></tr>
+<tr><td><p>GAP-06</p></td><td><p>未验证</p></td><td><p>无二进制制品，Blob下载链没有可验证样本。</p></td></tr>
+<tr><td><p>GAP-07</p></td><td><p>已被后续证据覆盖</p></td><td><p>早期E01文件格式化阻断已被Round A的SERVER verify:local PASS覆盖，不应继续列为当前失败。</p></td></tr>
+<tr><td><p>GAP-08</p></td><td><p>开放观察项</p></td><td><p>员工目录摘要403门控问题未见单独闭环证据，但Console 42/42仍通过。</p></td></tr>
+<tr><td><p>GAP-09</p></td><td><p>本地链已过／真实项排除</p></td><td><p>mock vLLM授权链已通过；真实内网LLM上游仍属排除范围。</p></td></tr>
+<tr><td><p>GAP-10</p></td><td><p>开放</p></td><td><p>工作树未提交与未跟踪文件仍需最终交付清单，禁止用HEAD覆盖用户工作。</p></td></tr>
+</tbody>
+</table>
+<h1 seq="auto">多维表与实际落盘的不一致</h1>
+<table>
+<colgroup><col width="1800"/><col width="2600"/><col width="3700"/></colgroup>
+<thead><tr><th background-color="light-gray"><p><b>对象</b></p></th><th background-color="light-gray"><p><b>多维表当前记录</b></p></th><th background-color="light-gray"><p><b>落盘审计结果</b></p></th></tr></thead>
+<tbody>
+<tr><td><p>R03任务状态</p></td><td><p>未开始</p></td><td><p>已有审计草案、扫描器和1659个文件的扫描结果，应为进行中。</p></td></tr>
+<tr><td><p>ACC-05、06、07</p></td><td><p>未验证</p></td><td><p>最新Round A已提供通过证据，可回填为已验证，同时注明18080入口。</p></td></tr>
+<tr><td><p>W02、D01后续状态</p></td><td><p>已完成，但缺后续恢复日志</p></td><td><p>旧摘要中的Modal.confirm与预收藏冲突已被后续Round A证据覆盖，不应继续报为当前阻塞。</p></td></tr>
+<tr><td><p>执行记录</p></td><td><p>最新仅到LOG-012，覆盖L01／L02</p></td><td><p>E01-full、E03 Round A成功、R03草案及本次只读盘点均未完整沉淀。</p></td></tr>
+<tr><td><p>E02／R01／R03文档</p></td><td><p>部分任务标记进行中或未开始</p></td><td><p>实际文件存在，但内容时间线滞后，需要统一刷新，而非仅改状态字段。</p></td></tr>
+</tbody>
+</table>
+<h1 seq="auto">Git与敏感信息审计</h1>
+<ul>
+<li><b>SERVER：</b>分支feature-doubao-work-develop，尚无初始commit；本次只读检查显示35个未跟踪条目。所有交付内容仍在工作树中。</li>
+<li><b>PLATFORM：</b>HEAD为8f96736d5f363a165e00075c0dfc9d0a5b4e12b4，backup分支存在；原stash保留。不得直接使用git reset --hard或git clean回滚。</li>
+<li><b>PORTAL：</b>HEAD为0cb83e7b6f3f72c2ef7bbb7bfe538bbf52cb5afb，backup分支存在。报告导出产生的8个临时文件已在审计结束时清理，不计入改造成果。</li>
+<li><b>敏感信息：</b>R03草案报告live source未发现硬编码生产DSN、真实Bearer／API Key或私钥块；但PLATFORM .env、私钥文件和SERVER测试夹具密钥未打开，因此只能表述为“已扫描范围内未发现”，不能宣称绝对无敏感信息。</li>
+<li><b>运行状态：</b>审计时未发现三仓相关评测进程仍在运行。最新PASS是已落盘历史执行结果，不表示本地服务当前仍处于可访问状态。</li>
+</ul>
+<h1 seq="auto">建议的收尾顺序</h1>
+<ol>
+<li>先确定本地验收入口口径：保留18080并修订验收标准，或在不触碰其他项目的前提下释放8080后复测L01／L02。</li>
+<li>独立执行E03 Round B，保留三仓副本、full结果、三份evaluation报告及差异说明，闭合ACC-08。</li>
+<li>在隔离目录执行R02真实回滚演练，不覆盖三仓工作树、backup分支、stash或未跟踪文件。</li>
+<li>刷新E02、R01、R03，统一Round A／B结果、已知缺口、未提交基线和敏感信息边界。</li>
+<li>最后同步多维表任务、10项验收与执行日志；同步完成后再宣称一次性交付完成。</li>
+</ol>
+<p><b>证据根目录：</b>D:\workspace\AI-HUB-SERVER\artifacts\local-evaluation。最新完整结果：E03\round-A\evaluation-attempt4b\evaluation.json；稳定副本：E03\latest\evaluation.json。</p>
+</doc>

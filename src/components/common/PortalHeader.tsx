@@ -35,13 +35,43 @@ import {
 import { useLoginDialogStore } from "@/store";
 import { currentReturnTo } from "@/utils";
 
+/**
+ * 导航相关 class 集中在此：radix NavigationMenu 的data-* 变体组合后单行会超长，
+ * 写在 JSX 里既超行又难比对，抽成常量后便于统一调整。
+ */
+const NAV_VIEWPORT_CLASS = [
+  "mt-0 w-full max-w-none md:w-full",
+  "rounded-b-2xl border-y border-black/5 bg-white/90",
+  "text-zinc-950 shadow-[0_24px_60px_-30px_rgba(28,28,30,0.35)] backdrop-blur-xl",
+  "data-[state=open]:animate-in data-[state=open]:fade-in-0",
+  "data-[state=open]:zoom-in-95 data-[state=open]:slide-in-from-top-2",
+  "data-[state=closed]:animate-out data-[state=closed]:fade-out-0",
+  "data-[state=closed]:zoom-out-95 data-[state=closed]:slide-out-to-top-2",
+].join(" ");
+
+const NAV_TRIGGER_CLASS = [
+  "h-[38px] px-3 text-sm font-normal text-muted-foreground",
+  "hover:bg-transparent hover:text-foreground",
+  "focus:bg-transparent focus:text-foreground",
+  "data-[state=open]:bg-transparent data-[state=open]:text-foreground",
+  "data-[state=open]:hover:bg-transparent data-[state=open]:focus:bg-transparent",
+].join(" ");
+
+const NAV_CONTENT_CLASS = [
+  "w-full p-0 md:w-full",
+  "data-[motion=from-end]:slide-in-from-right-0",
+  "data-[motion=from-start]:slide-in-from-left-0",
+  "data-[motion=to-end]:slide-out-to-right-0",
+  "data-[motion=to-start]:slide-out-to-left-0",
+].join(" ");
+
 /** 头部铃铛下拉：最近 5 条未读 + 查看全部；点击条目标记已读。 */
 function NotificationBell({ requireLogin }: { requireLogin: (onSuccess?: () => void) => boolean }) {
   const actor = useCurrentActor();
   const navigate = useNavigate();
   const [open, setOpen] = useState(false);
   const unreadQuery = usePortalUnreadCount();
-  // 全量列表只在铃铛展开时拉取；未读数由 summary 查询独立常驻轮询。
+  // 全量列表只在铃铛展开时拉取；未读数由独立的 summary 查询常驻轮询。
   const listQuery = usePortalNotificationsList(open);
   const markRead = useMarkPortalNotificationRead();
   const containerRef = useRef<HTMLDivElement>(null);
@@ -190,7 +220,8 @@ export function PortalHeader() {
           viewportProps={{
             ref: attachViewport,
             className:
-              "mt-0 w-full max-w-none md:w-full rounded-b-2xl border-y border-black/5 bg-white/90 text-zinc-950 shadow-[0_24px_60px_-30px_rgba(28,28,30,0.35)] backdrop-blur-xl data-[state=open]:animate-in data-[state=open]:fade-in-0 data-[state=open]:zoom-in-95 data-[state=open]:slide-in-from-top-2 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 data-[state=closed]:slide-out-to-top-2",
+              NAV_VIEWPORT_CLASS,
+
           }}
         >
           <NavigationMenuList className="gap-3">
@@ -200,11 +231,11 @@ export function PortalHeader() {
                   <>
                     <NavigationMenuTrigger
                       onPointerEnter={alignViewportToTrigger}
-                      className="h-[38px] px-3 text-sm font-normal text-muted-foreground hover:bg-transparent hover:text-foreground focus:bg-transparent focus:text-foreground data-[state=open]:bg-transparent data-[state=open]:text-foreground data-[state=open]:hover:bg-transparent data-[state=open]:focus:bg-transparent"
+                      className={NAV_TRIGGER_CLASS}
                     >
                       {item.label}
                     </NavigationMenuTrigger>
-                    <NavigationMenuContent className="w-full p-0 md:w-full data-[motion=from-end]:slide-in-from-right-0 data-[motion=from-start]:slide-in-from-left-0 data-[motion=to-end]:slide-out-to-right-0 data-[motion=to-start]:slide-out-to-left-0">
+                    <NavigationMenuContent className={NAV_CONTENT_CLASS}>
                       <div className="mx-auto w-[min(1180px,calc(100%-48px))] px-4 py-8">
                         <div className="grid grid-cols-2 gap-x-10 gap-y-4 max-[1100px]:gap-x-7">
                           {item.children.map((child) => (

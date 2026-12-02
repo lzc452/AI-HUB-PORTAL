@@ -1,0 +1,12 @@
+{
+  "browser": { "mode": "launch", "executable_path": "/usr/local/bin/browser", "headless": true },
+  "start_url": { "url": "https://www.skillhub.cn/skills" },
+  "environment": { "viewport": { "width": 1280, "height": 720, "device_scale_factor": 1 }, "locale": "zh-CN", "timezone": "Asia/Shanghai", "color_scheme": "light", "reduced_motion": "reduce", "service_workers": "block" },
+  "actions": [
+    { "step_id": "waitApp", "action": "wait_for", "locator": { "kind": "css", "selector": "#app" }, "state": "visible", "timeout_ms": 25000 },
+    { "step_id": "open_category", "action": "click", "locator": { "kind": "css", "selector": "[aria-label='场景分类']" }, "timeout_ms": 10000 },
+    { "step_id": "wait_options", "action": "wait_for_timeout", "duration_ms": 1500 }
+  ],
+  "capture": { "after_each_step": ["url", "dom"], "at_end": ["url", "dom", "accessibility"], "events": ["network", "console", "page-errors"], "network": { "request_body": false, "response_body": true, "header_values": false } },
+  "command_timeout_ms": 90000
+}

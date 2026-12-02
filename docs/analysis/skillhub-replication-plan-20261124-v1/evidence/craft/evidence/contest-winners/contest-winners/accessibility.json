@@ -1,0 +1,2078 @@
+[
+  {
+    "name": "获奖作品 - SkillHub 线上挑战赛",
+    "role": "RootWebArea"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "banner"
+  },
+  {
+    "name": "",
+    "role": "main"
+  },
+  {
+    "name": "",
+    "role": "contentinfo"
+  },
+  {
+    "name": "Notifications alt+T",
+    "role": "region"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "主导航",
+    "role": "navigation"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 团队开源",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "main"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "快捷入口",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "友情链接",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方公众号关注二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方交流群入群二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": "打开导航菜单",
+    "role": "button"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "全部技能",
+    "role": "link"
+  },
+  {
+    "name": "企业专区",
+    "role": "link"
+  },
+  {
+    "name": "SkillPay",
+    "role": "link"
+  },
+  {
+    "name": "插件",
+    "role": "link"
+  },
+  {
+    "name": "使用指南",
+    "role": "link"
+  },
+  {
+    "name": "更多",
+    "role": "button"
+  },
+  {
+    "name": "开源",
+    "role": "StaticText"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "button"
+  },
+  {
+    "name": "登录",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "StaticText"
+  },
+  {
+    "name": "快捷入口",
+    "role": "StaticText"
+  },
+  {
+    "name": "服务协议",
+    "role": "link"
+  },
+  {
+    "name": "隐私协议",
+    "role": "link"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": "友情链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "ClawHub",
+    "role": "link"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "StaticText"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。",
+    "role": "StaticText"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "StaticText"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开发，共建 AI 技能生态。",
+    "role": "StaticText"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。",
+    "role": "StaticText"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "link"
+  },
+  {
+    "name": "，我们将在收到通知后及时核实并予以下架处理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "StaticText"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部技能",
+    "role": "StaticText"
+  },
+  {
+    "name": "企业专区",
+    "role": "StaticText"
+  },
+  {
+    "name": "SkillPay",
+    "role": "StaticText"
+  },
+  {
+    "name": "插件",
+    "role": "StaticText"
+  },
+  {
+    "name": "使用指南",
+    "role": "StaticText"
+  },
+  {
+    "name": "更多",
+    "role": "StaticText"
+  },
+  {
+    "name": "开源",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "登录",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "breadcrumb",
+    "role": "navigation"
+  },
+  {
+    "name": "SkillHub 挑战赛 · 荣誉榜",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "校园创意大师",
+    "role": "region"
+  },
+  {
+    "name": "校园实用大师",
+    "role": "region"
+  },
+  {
+    "name": "校园人气大师",
+    "role": "region"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "快捷入口",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "服务协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "隐私协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": "友情链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ClawHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开发，共建 AI 技能生态。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "StaticText"
+  },
+  {
+    "name": "，我们将在收到通知后及时核实并予以下架处理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业专区",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillPay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "插件",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "使用指南",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "更多",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "登录",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "大赛专区",
+    "role": "link"
+  },
+  {
+    "name": "/",
+    "role": "StaticText"
+  },
+  {
+    "name": "荣誉榜",
+    "role": "StaticText"
+  },
+  {
+    "name": "SkillHub 挑战赛 · ",
+    "role": "StaticText"
+  },
+  {
+    "name": "荣誉榜",
+    "role": "StaticText"
+  },
+  {
+    "name": "汇聚每期挑战赛中脱颖而出的优秀 Skill 作品，向每一位创造者致敬。",
+    "role": "StaticText"
+  },
+  {
+    "name": "切换大赛期次",
+    "role": "combobox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "校园创意大师",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "校园创意大师获奖作品",
+    "role": "region"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "校园实用大师",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "校园实用大师获奖作品",
+    "role": "region"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "校园人气大师",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "校园人气大师获奖作品",
+    "role": "region"
+  },
+  {
+    "name": "服务协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "隐私协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ClawHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "大赛专区",
+    "role": "StaticText"
+  },
+  {
+    "name": "/",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "荣誉榜",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub 挑战赛 · ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "荣誉榜",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "汇聚每期挑战赛中脱颖而出的优秀 Skill 作品，向每一位创造者致敬。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "第",
+    "role": "StaticText"
+  },
+  {
+    "name": "3",
+    "role": "StaticText"
+  },
+  {
+    "name": "期",
+    "role": "StaticText"
+  },
+  {
+    "name": "校园创意大师",
+    "role": "StaticText"
+  },
+  {
+    "name": "共 5 件获奖作品，左右切换查看更多",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "上一张获奖作品",
+    "role": "button"
+  },
+  {
+    "name": "下一张获奖作品",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "校园实用大师",
+    "role": "StaticText"
+  },
+  {
+    "name": "共 5 件获奖作品，左右切换查看更多",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "上一张获奖作品",
+    "role": "button"
+  },
+  {
+    "name": "下一张获奖作品",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "校园人气大师",
+    "role": "StaticText"
+  },
+  {
+    "name": "共 5 件获奖作品，左右切换查看更多",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "上一张获奖作品",
+    "role": "button"
+  },
+  {
+    "name": "下一张获奖作品",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "大赛专区",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "第",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "3",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "期",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "校园创意大师",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "共 5 件获奖作品，左右切换查看更多",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "第 1 张，共 5 张",
+    "role": "group"
+  },
+  {
+    "name": "第 2 张，共 5 张",
+    "role": "group"
+  },
+  {
+    "name": "第 3 张，共 5 张",
+    "role": "group"
+  },
+  {
+    "name": "第 4 张，共 5 张",
+    "role": "group"
+  },
+  {
+    "name": "第 5 张，共 5 张",
+    "role": "group"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "校园实用大师",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "共 5 件获奖作品，左右切换查看更多",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "第 1 张，共 5 张",
+    "role": "group"
+  },
+  {
+    "name": "第 2 张，共 5 张",
+    "role": "group"
+  },
+  {
+    "name": "第 3 张，共 5 张",
+    "role": "group"
+  },
+  {
+    "name": "第 4 张，共 5 张",
+    "role": "group"
+  },
+  {
+    "name": "第 5 张，共 5 张",
+    "role": "group"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "校园人气大师",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "共 5 件获奖作品，左右切换查看更多",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "第 1 张，共 5 张",
+    "role": "group"
+  },
+  {
+    "name": "第 2 张，共 5 张",
+    "role": "group"
+  },
+  {
+    "name": "第 3 张，共 5 张",
+    "role": "group"
+  },
+  {
+    "name": "第 4 张，共 5 张",
+    "role": "group"
+  },
+  {
+    "name": "第 5 张，共 5 张",
+    "role": "group"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "查看获奖作品：天津生物工程职业技术学院—宿舍抽象料理Skill",
+    "role": "link"
+  },
+  {
+    "name": "查看获奖作品：山东大学—今天能晒被吗Skill",
+    "role": "link"
+  },
+  {
+    "name": "查看获奖作品：上海大学—校园抽象养宠Skill",
+    "role": "link"
+  },
+  {
+    "name": "查看获奖作品：中北大学—校园猫咪档案Skill",
+    "role": "link"
+  },
+  {
+    "name": "查看获奖作品：中山大学—如何正确拨穗Skill",
+    "role": "link"
+  },
+  {
+    "name": "01",
+    "role": "StaticText"
+  },
+  {
+    "name": " / ",
+    "role": "StaticText"
+  },
+  {
+    "name": "05",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看获奖作品：上海外国语大学—看病不迷糊Skill",
+    "role": "link"
+  },
+  {
+    "name": "查看获奖作品：宁夏大学—夜晚回校守护路线Skill",
+    "role": "link"
+  },
+  {
+    "name": "查看获奖作品：北京航空航天大学—选课避坑Skill",
+    "role": "link"
+  },
+  {
+    "name": "查看获奖作品：深圳大学—荔园有谱Skill",
+    "role": "link"
+  },
+  {
+    "name": "查看获奖作品：复旦大学—大学生佛系养生Skill",
+    "role": "link"
+  },
+  {
+    "name": "01",
+    "role": "StaticText"
+  },
+  {
+    "name": " / ",
+    "role": "StaticText"
+  },
+  {
+    "name": "05",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看获奖作品：上海海洋大学—横沙岛海岛骑行规划Skill",
+    "role": "link"
+  },
+  {
+    "name": "查看获奖作品：上海海洋大学—候鸟湿地观察Skill",
+    "role": "link"
+  },
+  {
+    "name": "查看获奖作品：江西财经大学—新生通关",
+    "role": "link"
+  },
+  {
+    "name": "查看获奖作品：佛山大学-新生入学指南skill",
+    "role": "link"
+  },
+  {
+    "name": "查看获奖作品：郑州大学—大学通关全攻略Skill",
+    "role": "link"
+  },
+  {
+    "name": "01",
+    "role": "StaticText"
+  },
+  {
+    "name": " / ",
+    "role": "StaticText"
+  },
+  {
+    "name": "05",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "天津生物工程职业技术学院—宿舍抽象料理Skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "山东大学—今天能晒被吗Skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "上海大学—校园抽象养宠Skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "中北大学—校园猫咪档案Skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "中山大学—如何正确拨穗Skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "01",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " / ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "05",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "上海外国语大学—看病不迷糊Skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "宁夏大学—夜晚回校守护路线Skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "北京航空航天大学—选课避坑Skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "深圳大学—荔园有谱Skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "复旦大学—大学生佛系养生Skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "01",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " / ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "05",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "上海海洋大学—横沙岛海岛骑行规划Skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "上海海洋大学—候鸟湿地观察Skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "江西财经大学—新生通关",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "佛山大学-新生入学指南skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "郑州大学—大学通关全攻略Skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "01",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " / ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "05",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "天津生物工程职业技术学院—宿舍抽象料理Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "作者：A～张！！",
+    "role": "StaticText"
+  },
+  {
+    "name": "宿舍无违规电器极限干饭挑战！仅依靠热水壶、保温杯、泡面碗与零食食材，在宿舍规则范围内DIY美食。依托生物院校专业梗制造反差感，把课堂学到的微生物、萃取知识活用在深夜进食，记录熄灯后懒得下楼、门禁锁死时诞生的各类荒诞食谱。",
+    "role": "StaticText"
+  },
+  {
+    "name": "484 次下载",
+    "role": "StaticText"
+  },
+  {
+    "name": "0 次收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": "山东大学—今天能晒被吗Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "作者：user_76d54f01",
+    "role": "StaticText"
+  },
+  {
+    "name": "Skill是一套覆盖八大校区 93 栋宿舍楼的晾晒被子攻略工具，提供交互式页面（6 个 Tab：专属查询、抢手排行、吹跑应急、实时天气、赛博晒被、24 项技能库）、Python 推荐引擎和本地天气代理，解决\"去哪晒、几点去、晒多久、材质怎么选、吹跑了怎么办\"等实际问题，数据驱动、校区专属、实时联动天气。",
+    "role": "StaticText"
+  },
+  {
+    "name": "865 次下载",
+    "role": "StaticText"
+  },
+  {
+    "name": "0 次收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": "上海大学—校园抽象养宠Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "作者：4April-",
+    "role": "StaticText"
+  },
+  {
+    "name": "上海大学—校园抽象养宠Skill：面向大学生宿舍场景的抽象宠物领养与饲养攻略互动工具。提供16只抽象宠物（芒果核毛孩子、气球小狗、纸箱看门猫、奶茶杯桌面水母、袜子长条蛇、牛奶盒小奶牛、橡皮泥独角兽、废旧电池机器人、毛巾卷仓鼠、便利贴蝴蝶、黏菌宝宝、纸箱小狗、宠物石头、水宝宝、宠物酵母、桌面贝壳馆）的完整养成系统。当用户提到抽象宠物、领养抽象宠物、大学抽象宠物、宿舍宠物等关键词时自动触发。",
+    "role": "StaticText"
+  },
+  {
+    "name": "367 次下载",
+    "role": "StaticText"
+  },
+  {
+    "name": "0 次收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": "中北大学—校园猫咪档案Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "作者：天问",
+    "role": "StaticText"
+  },
+  {
+    "name": "把校园流浪猫实地普查数据做成可交互的猫咪星系网页星图：每只猫是一颗星（星色取毛色、星等取实拍数、星位为真实出没区），含军衔编制档案卡、十二星宿星座连线、星尘变身开卡动画、喵星导览自动剧场与纪录片录屏、本命猫测试、表情包工坊、喵星护照集章、猫星主题曲、今日喵签朗读、实地寻猫分区目录与寻猫海报导出、喵图鉴收集、星轨长曝光、极光首页与分享卡。「宝藏母校」参赛作品——开学季新生把它当藏宝图逛校园，军训断网也能离线双击使用。当用户想看中北校园猫档案、漫游喵星图、看导览、按区寻猫、抽喵签、测本命猫、做表情包、集喵星护照，或想为其他学校复刻同类猫咪可视化档案时调用。触发短语：中北喵星图、看看中北的猫、打开喵星图、校园猫档案、中北猫咪档案、喵星导览、实地寻猫、寻猫海报、抽个喵签、喵图鉴、十二星宿、本命猫测试、表情包工坊、喵星护照。",
+    "role": "StaticText"
+  },
+  {
+    "name": "401 次下载",
+    "role": "StaticText"
+  },
+  {
+    "name": "7 次收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": "中山大学—如何正确拨穗Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "作者：user_fc3c0b95",
+    "role": "StaticText"
+  },
+  {
+    "name": "是一款为中山大学毕业生打造的沉浸式毕业典礼模拟互动 H5 小游戏玩家在 8 秒倒计时内完成\"入场→鞠躬→拨穗→握手→离场\"全套拨穗流程，系统从速度、完成度、精准度三个维度实时评分，配合连击加成判定段位（萌新到传说）；游戏内置触屏点击和摄像头体感双模式（基于 MediaPipe Pose 姿态识别，用真实身体动作触发鞠躬、拨穗等操作），四种奇葩挑战玩法（表情锁死、障碍走位 ABC 三选、反向镜像），踢馆 PK 对战，13 枚校园徽章收集，以及 Z 键攻击校长、C 键哈啤酒干杯、V 键校长钦点优秀毕业生三组隐藏彩蛋，最终生成带盾形校徽、序列号和成绩曲线的毕业证书——把毕业典礼的庄重仪式感和年轻人的社交竞技趣味融为一体。",
+    "role": "StaticText"
+  },
+  {
+    "name": "653 次下载",
+    "role": "StaticText"
+  },
+  {
+    "name": "0 次收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": "上海外国语大学—看病不迷糊Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "作者：user_fd4e9024",
+    "role": "StaticText"
+  },
+  {
+    "name": "上海外国语大学—看病不迷糊Skill。该技能为上外学生提供校医院就医指导，包括症状到科室的推荐映射、就诊全流程、医保报销规则、转诊指引、急诊电话和常备非处方药清单。当用户提到上外校医院、上外看病、上外医保、上海外国语大学就医、校医院挂号、校医院报销、上外转诊、松江校区医院、虹口校区医院等关键词，或以上海外国语大学学生身份询问就医、医保、挂号、报销、转诊相关问题时触发此技能。输入症状描述，返回推荐科室、就诊流程、所需证件和挂号方式；输出医保报销规则（门诊和住院报销比例、起付线、所需材料）；附带急诊电话、常用非处方药清单和最近的外部医院转诊指引。",
+    "role": "StaticText"
+  },
+  {
+    "name": "295 次下载",
+    "role": "StaticText"
+  },
+  {
+    "name": "1 次收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": "宁夏大学—夜晚回校守护路线Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "作者：user_0ab7356b",
+    "role": "StaticText"
+  },
+  {
+    "name": "宁夏大学—夜晚回校守护路线Skill，覆盖银川西夏区4个校区的夜间安全路线规划、危险路段避雷、交通方式、紧急联系和学长学姐经验",
+    "role": "StaticText"
+  },
+  {
+    "name": "334 次下载",
+    "role": "StaticText"
+  },
+  {
+    "name": "0 次收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": "北京航空航天大学—选课避坑Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "作者：🥷🏼",
+    "role": "StaticText"
+  },
+  {
+    "name": "面向北京航空航天大学（沙河/学院路校区）本科与研究生新生的选课避坑助手。当北航学生咨询选课、想找给分高不点名的课、想避开作业爆多或考试难的坑课、想弄清预选抽签补退选流程、智慧树 MOOC 规则、转专业绩点门槛、八校联盟跨校课时触发。This skill should be used when a Beihang student asks about course selection, course ratings, add/drop, or transfer-major GPA requirements.",
+    "role": "StaticText"
+  },
+  {
+    "name": "211 次下载",
+    "role": "StaticText"
+  },
+  {
+    "name": "0 次收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": "深圳大学—荔园有谱Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "作者：andy",
+    "role": "StaticText"
+  },
+  {
+    "name": "一个skill，囊括你开学需要知道的一切： 📍 【189个地标定位】：全部校门、食堂、宿舍、快递点、校医院，地图一键定位，内含地点信息。 🔗 【124个官方办事入口】：学费代扣、校园网开通、校园卡挂失、雅思免修大英，直接给官方入口。 📋 【27条开学Todo-list】：报到材料、宿舍申请、迎新系统，每个阶段该干嘛一目了然。 ⏰ 【5个开学关键节点】：9/5报到、9/8英语分级考、9/13统一收档案、9/28正式上课。 📖 【大学课程怎么学】：常见学习场景提示词模板一键复制，借助AI高效学习。 欢迎使用体验",
+    "role": "StaticText"
+  },
+  {
+    "name": "649 次下载",
+    "role": "StaticText"
+  },
+  {
+    "name": "4 次收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": "复旦大学—大学生佛系养生Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "作者：-",
+    "role": "StaticText"
+  },
+  {
+    "name": "复旦大学—大学生佛系养生Skill——专为复旦学生打造的低门槛、不焦虑、随缘佛系养生打卡工具。每日生成轻松养生处方（3项零压力养生任务），随缘打卡积累功德分，佛系进阶解锁段位，自动生成可朋友圈分享的佛系养生周报。当用户提到佛系养生、复旦养生、养生处方、养生周报、养生段位、养生打卡、今日养生等关键词时触发此技能。",
+    "role": "StaticText"
+  },
+  {
+    "name": "439 次下载",
+    "role": "StaticText"
+  },
+  {
+    "name": "0 次收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": "上海海洋大学—横沙岛海岛骑行规划Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "作者：Lvan 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "上海还有座岛：没有网约车、没有红绿灯，只有30公里江堤等你骑完。横沙岛骑行规划Skill，输入需求直接出方案——上海海洋大学校友写给所有想上岛的人。",
+    "role": "StaticText"
+  },
+  {
+    "name": "4.0万 次下载",
+    "role": "StaticText"
+  },
+  {
+    "name": "9 次收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": "上海海洋大学—候鸟湿地观察Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "作者：Lvan 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "面向横沙岛及长江口湿地的候鸟观察助手。当用户提到观鸟、候鸟、湿地观察、鸟类识别、物候记录、自然笔记、生态研学、写生采风、崇明三岛观鸟、横沙东滩等需求时使用。支持季节观鸟日历生成、鸟种识别辅助、物候打卡与观鸟笔记自动产出，贯穿生态保护伦理与观鸟行为规范，服务校内外实践、科普教育与生态旅游场景。",
+    "role": "StaticText"
+  },
+  {
+    "name": "4.8万 次下载",
+    "role": "StaticText"
+  },
+  {
+    "name": "11 次收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": "江西财经大学—新生通关",
+    "role": "StaticText"
+  },
+  {
+    "name": "作者：解放思想",
+    "role": "StaticText"
+  },
+  {
+    "name": "江西财经大学校园生活问答指南——报到认证、选课上课、宿舍生活、南昌出行、食堂快递、空调电费、校园卡、教材、考证、四大就业、就业信息网全量爬虫、辅修、保研、助学贷款、转专业、缴费、奖学金、始业教育、组织申请、学生会与大自委组织架构、青年组织、三校区校园地图、校园脉搏聚合播报、入学必知（入学扫盲/专业学习/商赛实习考证/新生规划），1,700+ 条结构化问答 + 492 条官方文档链接 + IMA 知识库双源互补 + 官网实时爬取兜底（30 站点官网群+招生就业处招生API）+ 毒舌风聚合播报生成，全部标注可信度分级。不触发：其他高校、非江财政策、政治敏感话题、实时动态信息。",
+    "role": "StaticText"
+  },
+  {
+    "name": "1.1万 次下载",
+    "role": "StaticText"
+  },
+  {
+    "name": "6 次收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": "佛山大学-新生入学指南skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "作者：(｢･ω･)｢嘿",
+    "role": "StaticText"
+  },
+  {
+    "name": "佛山大学（佛大 / FOSU / 佛山科学技术学院）新生入学一站式指南。当用户提问涉及「佛山大学入学」「佛大新生」「新生报到」「报到流程」「报到需要带什么」「佛大宿舍」「佛大食堂」「佛大选课」「查课表」「课表查询」「一百网」「教务系统」「校园卡」「校园网」「VPN」「学费」「助学贷款」「绿色通道」「转专业」「军训」「佛山大学怎么去」「仙溪校区」「江湾校区」「河滨校区」「新生攻略」等关键词，或任何佛山大学新生从录取到入学后适应期的问题时，使用本技能。覆盖三大校区（仙溪 / 江湾 / 河滨）、报到前准备、报到当日流程与交通、宿舍食堂图书馆、选课与教务（含一百网查课表 / 选课 / 查成绩）、校园卡与校园网区别、学费资助、军训社团与校园生活。**不回答**：录取分数线 / 投档位次 / 专业排名、考研保研具体名额、课程难度与老师评价、校外租房与非官方中介代办、实时动态（当天食堂 / 校巴状态）、医疗法律等专业判断——此类问题请引导至官网 / 招生办 / 教务处。",
+    "role": "StaticText"
+  },
+  {
+    "name": "2.5万 次下载",
+    "role": "StaticText"
+  },
+  {
+    "name": "4 次收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": "郑州大学—大学通关全攻略Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "作者：XX",
+    "role": "StaticText"
+  },
+  {
+    "name": "大学四年通关攻略：选课、绩点、考试月、防坑避雷、转专业、奖学金实习资源一站讲透。方法论全国通用，实例取自郑州大学官方公开政策（校教务〔2025〕3号）与真实校园信息；内置 AI 学习工作流（口诀背书/自测卡/复习规划/模拟面试）；非郑大学生可按内置模板一键生成本校版。",
+    "role": "StaticText"
+  },
+  {
+    "name": "2.2万 次下载",
+    "role": "StaticText"
+  },
+  {
+    "name": "3 次收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": "天津生物工程职业技术学院—宿舍抽象料理Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作者：A～张！！",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "宿舍无违规电器极限干饭挑战！仅依靠热水壶、保温杯、泡面碗与零食食材，在宿舍规则范围内DIY美食。依托生物院校专业梗制造反差感，把课堂学到的微生物、萃取知识活用在深夜进食，记录熄灯",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "后懒得下楼、门禁锁死时诞生的各类荒诞食谱。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "484 次下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0 次收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "山东大学—今天能晒被吗Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作者：user_76d54f01",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Skill是一套覆盖八大校区 93 栋宿舍楼的晾晒被子攻略工具，提供交互式页面（6 个 Tab：专属查询、抢手排行、吹跑应急、实时天气、赛博晒被、24 项技能库）、Python 推荐引擎和本地天气代理，解",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "决\"去哪晒、几点去、晒多久、材质怎么选、吹跑了怎么办\"等实际问题，数据驱动、校区专属、实时联动天气。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "865 次下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0 次收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "上海大学—校园抽象养宠Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作者：4April-",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "上海大学—校园抽象养宠Skill：面向大学生宿舍场景的抽象宠物领养与饲养攻略互动工具。提供16只抽象宠物（芒果核毛孩子、气球小狗、纸箱看门猫、奶茶杯桌面水母、袜子长条蛇、牛奶盒小奶牛、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "橡皮泥独角兽、废旧电池机器人、毛巾卷仓鼠、便利贴蝴蝶、黏菌宝宝、纸箱小狗、宠物石头、水宝宝、宠物酵母、桌面贝壳馆）的完整养成系统。当用户提到抽象宠物、领养抽象宠物、大学抽象宠",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "物、宿舍宠物等关键词时自动触发。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "367 次下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0 次收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中北大学—校园猫咪档案Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作者：天问",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "把校园流浪猫实地普查数据做成可交互的猫咪星系网页星图：每只猫是一颗星（星色取毛色、星等取实拍数、星位为真实出没区），含军衔编制档案卡、十二星宿星座连线、星尘变身开卡动画、喵星导",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "览自动剧场与纪录片录屏、本命猫测试、表情包工坊、喵星护照集章、猫星主题曲、今日喵签朗读、实地寻猫分区目录与寻猫海报导出、喵图鉴收集、星轨长曝光、极光首页与分享卡。「宝藏母校」参",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "赛作品——开学季新生把它当藏宝图逛校园，军训断网也能离线双击使用。当用户想看中北校园猫档案、漫游喵星图、看导览、按区寻猫、抽喵签、测本命猫、做表情包、集喵星护照，或想为其他学校",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "复刻同类猫咪可视化档案时调用。触发短语：中北喵星图、看看中北的猫、打开喵星图、校园猫档案、中北猫咪档案、喵星导览、实地寻猫、寻猫海报、抽个喵签、喵图鉴、十二星宿、本命猫测试、表",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "情包工坊、喵星护照。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "401 次下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "7 次收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中山大学—如何正确拨穗Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作者：user_fc3c0b95",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "是一款为中山大学毕业生打造的沉浸式毕业典礼模拟互动 H5 小游戏玩家在 8 秒倒计时内完成\"入场→鞠躬→拨穗→握手→离场\"全套拨穗流程，系统从速度、完成度、精准度三个维度实时评分，配合连",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "击加成判定段位（萌新到传说）；游戏内置触屏点击和摄像头体感双模式（基于 MediaPipe Pose 姿态识别，用真实身体动作触发鞠躬、拨穗等操作），四种奇葩挑战玩法（表情锁死、障碍走位 ABC ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "三选、反向镜像），踢馆 PK 对战，13 枚校园徽章收集，以及 Z 键攻击校长、C 键哈啤酒干杯、V 键校长钦点优秀毕业生三组隐藏彩蛋，最终生成带盾形校徽、序列号和成绩曲线的毕业证书——把毕",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "业典礼的庄重仪式感和年轻人的社交竞技趣味融为一体。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "653 次下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0 次收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "上海外国语大学—看病不迷糊Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作者：user_fd4e9024",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "上海外国语大学—看病不迷糊Skill。该技能为上外学生提供校医院就医指导，包括症状到科室的推荐映射、就诊全流程、医保报销规则、转诊指引、急诊电话和常备非处方药清单。当用户提到上外校医",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "院、上外看病、上外医保、上海外国语大学就医、校医院挂号、校医院报销、上外转诊、松江校区医院、虹口校区医院等关键词，或以上海外国语大学学生身份询问就医、医保、挂号、报销、转诊相关",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "问题时触发此技能。输入症状描述，返回推荐科室、就诊流程、所需证件和挂号方式；输出医保报销规则（门诊和住院报销比例、起付线、所需材料）；附带急诊电话、常用非处方药清单和最近的外部",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "医院转诊指引。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "295 次下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1 次收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "宁夏大学—夜晚回校守护路线Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作者：user_0ab7356b",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "宁夏大学—夜晚回校守护路线Skill，覆盖银川西夏区4个校区的夜间安全路线规划、危险路段避雷、交通方式、紧急联系和学长学姐经验",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "334 次下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0 次收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "北京航空航天大学—选课避坑Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作者：🥷🏼",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "面向北京航空航天大学（沙河/学院路校区）本科与研究生新生的选课避坑助手。当北航学生咨询选课、想找给分高不点名的课、想避开作业爆多或考试难的坑课、想弄清预选抽签补退选流程、智慧树 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "MOOC 规则、转专业绩点门槛、八校联盟跨校课时触发。This skill should be used when a Beihang student asks about course selection, course ratings, add/drop, or transfer-major GPA requirements.",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "211 次下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0 次收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "深圳大学—荔园有谱Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作者：andy",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "一个skill，囊括你开学需要知道的一切： 📍 【189个地标定位】：全部校门、食堂、宿舍、快递点、校医院，地图一键定位，内含地点信息。 🔗 【124个官方办事入口】：学费代扣、校园网开通、校",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "园卡挂失、雅思免修大英，直接给官方入口。 📋 【27条开学Todo-list】：报到材料、宿舍申请、迎新系统，每个阶段该干嘛一目了然。 ⏰ 【5个开学关键节点】：9/5报到、9/8英语分级考、9/13统一",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "收档案、9/28正式上课。 📖 【大学课程怎么学】：常见学习场景提示词模板一键复制，借助AI高效学习。 欢迎使用体验",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "649 次下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "4 次收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "复旦大学—大学生佛系养生Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作者：-",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "复旦大学—大学生佛系养生Skill——专为复旦学生打造的低门槛、不焦虑、随缘佛系养生打卡工具。每日生成轻松养生处方（3项零压力养生任务），随缘打卡积累功德分，佛系进阶解锁段位，自动生",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "成可朋友圈分享的佛系养生周报。当用户提到佛系养生、复旦养生、养生处方、养生周报、养生段位、养生打卡、今日养生等关键词时触发此技能。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "439 次下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0 次收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "上海海洋大学—横沙岛海岛骑行规划Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作者：Lvan 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "上海还有座岛：没有网约车、没有红绿灯，只有30公里江堤等你骑完。横沙岛骑行规划Skill，输入需求直接出方案——上海海洋大学校友写给所有想上岛的人。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "4.0万 次下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "9 次收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "上海海洋大学—候鸟湿地观察Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作者：Lvan 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "面向横沙岛及长江口湿地的候鸟观察助手。当用户提到观鸟、候鸟、湿地观察、鸟类识别、物候记录、自然笔记、生态研学、写生采风、崇明三岛观鸟、横沙东滩等需求时使用。支持季节观鸟日历生",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "成、鸟种识别辅助、物候打卡与观鸟笔记自动产出，贯穿生态保护伦理与观鸟行为规范，服务校内外实践、科普教育与生态旅游场景。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "4.8万 次下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "11 次收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "江西财经大学—新生通关",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作者：解放思想",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "江西财经大学校园生活问答指南——报到认证、选课上课、宿舍生活、南昌出行、食堂快递、空调电费、校园卡、教材、考证、四大就业、就业信息网全量爬虫、辅修、保研、助学贷款、转专业、缴",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "费、奖学金、始业教育、组织申请、学生会与大自委组织架构、青年组织、三校区校园地图、校园脉搏聚合播报、入学必知（入学扫盲/专业学习/商赛实习考证/新生规划），1,700+ 条结构化问答 + 492 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "条官方文档链接 + IMA 知识库双源互补 + 官网实时爬取兜底（30 站点官网群+招生就业处招生API）+ 毒舌风聚合播报生成，全部标注可信度分级。不触发：其他高校、非江财政策、政治敏感话题、实",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "时动态信息。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1.1万 次下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "6 次收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "佛山大学-新生入学指南skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作者：(｢･ω･)｢嘿",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "佛山大学（佛大 / FOSU / 佛山科学技术学院）新生入学一站式指南。当用户提问涉及「佛山大学入学」「佛大新生」「新生报到」「报到流程」「报到需要带什么」「佛大宿舍」「佛大食堂」「佛大",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "选课」「查课表」「课表查询」「一百网」「教务系统」「校园卡」「校园网」「VPN」「学费」「助学贷款」「绿色通道」「转专业」「军训」「佛山大学怎么去」「仙溪校区」「江湾校区」「河滨",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "校区」「新生攻略」等关键词，或任何佛山大学新生从录取到入学后适应期的问题时，使用本技能。覆盖三大校区（仙溪 / 江湾 / 河滨）、报到前准备、报到当日流程与交通、宿舍食堂图书馆、选课与",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "教务（含一百网查课表 / 选课 / 查成绩）、校园卡与校园网区别、学费资助、军训社团与校园生活。**不回答**：录取分数线 / 投档位次 / 专业排名、考研保研具体名额、课程难度与老师评价、校外租房",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "与非官方中介代办、实时动态（当天食堂 / 校巴状态）、医疗法律等专业判断——此类问题请引导至官网 / 招生办 / 教务处。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2.5万 次下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "4 次收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "郑州大学—大学通关全攻略Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作者：XX",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "大学四年通关攻略：选课、绩点、考试月、防坑避雷、转专业、奖学金实习资源一站讲透。方法论全国通用，实例取自郑州大学官方公开政策（校教务〔2025〕3号）与真实校园信息；内置 AI 学习工",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作流（口诀背书/自测卡/复习规划/模拟面试）；非郑大学生可按内置模板一键生成本校版。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2.2万 次下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "3 次收藏",
+    "role": "InlineTextBox"
+  }
+]

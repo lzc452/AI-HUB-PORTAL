@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "kind": "supplement scenario index for authorized write-test round",
+    "captured_at": "2026-11-24",
+    "device": "1500-IT-101203",
+    "env_id": "client:1044603:1703556185091284",
+    "parent_index": "scenario-index.json",
+    "preflight_index": "preflight-scenarios.json",
+    "results_file": "write-test-results.json",
+    "excluded_modules": ["SkillPay", "LoopForge"],
+    "note": "Excluded modules remain out of scope; no second account requested; high-risk identity/payment/install branches stopped at boundary."
+  },
+  "scenarios": [
+    {
+      "id": "W01",
+      "module": "测试 Skill 上传与提交审核",
+      "url": "/dashboard/publish",
+      "status": "EXECUTED_PERSISTENT",
+      "action": "upload staged zip copy of the single designated source directory, fill metadata, submit review",
+      "observation": "zip 155 entries / 572,686 B; form filled slug dev-expert-pro, name 编程专家 Pro, version 1.1.0, description from SKILL.md frontmatter, category 开发编程 + 3 secondary tags, changelog 1.1.0 发布流程测试; preset icon after custom crop failed; dashboard card shows V1.1.0, 开发编程; status moved from 安全审核中 to 已发布 on later recheck.",
+      "requests": [{"method": "POST", "path": "/api/v1/.../upload|create", "status": "not captured (buffer drained)"}],
+      "evidence": ["screenshots/S09-submitted-card.png", "dom/S10-write-round.md"],
+      "cleanup": "no revert invoked; visible stop points 更新/下架",
+      "pending": []
+    },
+    {
+      "id": "W02",
+      "module": "收藏往返（公开技能）",
+      "url": "/skills/<REDACTED>/dev-god",
+      "status": "EXECUTED_AND_RESTORED",
+      "action": "star then unstar a public skill",
+      "observation": "POST /api/v1/skills/dev-god/star ok twice; button 收藏 -> 取消收藏 -> 收藏; stars list recheck excludes dev-god.",
+      "requests": [{"method": "POST", "path": "/api/v1/skills/dev-god/star", "status": "ok"}],
+      "evidence": ["dom/S10-write-round.md"],
+      "cleanup": "favorite removed; unrelated pre-existing favorite untouched",
+      "pending": []
+    },
+    {
+      "id": "W03",
+      "module": "关注往返（公开企业）",
+      "url": "/enterprise/org-<REDACTED>",
+      "status": "EXECUTED_AND_RESTORED",
+      "action": "follow then unfollow a public enterprise",
+      "observation": "POST /api/v1/enterprises/org-<REDACTED>/follow ok twice; button + 关注 -> 已关注 -> + 关注; following list empty state restored.",
+      "requests": [{"method": "POST", "path": "/api/v1/enterprises/org-<REDACTED>/follow", "status": "ok"}],
+      "evidence": ["dom/S10-write-round.md"],
+      "cleanup": "follow removed",
+      "pending": []
+    },
+    {
+      "id": "W04",
+      "module": "评论 / 回复",
+      "url": "/skills/<REDACTED>/dev-god (comment tab)",
+      "status": "SKIPPED_UNVERIFIED",
+      "action": "none",
+      "observation": "comment items expose only 点赞/回复; no delete affordance; own skill under review; skip to avoid unrecoverable third-party residue.",
+      "requests": [],
+      "evidence": ["dom/S10-write-round.md"],
+      "cleanup": "N/A",
+      "pending": ["author self-delete capability to be checked from an author-managed console if ever authorized"]
+    },
+    {
+      "id": "W05",
+      "module": "通知已读",
+      "url": "notification panel",
+      "status": "READ_ONLY_NOT_APPLICABLE",
+      "action": "none",
+      "observation": "panel 暂无通知; no unread item; mark-read control not applicable.",
+      "requests": [{"method": "GET", "path": "/api/v1/notifications", "status": "ok"}],
+      "evidence": ["screenshots/S02-notification-panel.png"],
+      "cleanup": "N/A",
+      "pending": []
+    },
+    {
+      "id": "W06",
+      "module": "SOUL 测试提交",
+      "url": "/hermes/soul-test",
+      "status": "EXECUTED_PERSISTENCE_UNVERIFIED",
+      "action": "answer 15 single-choice questions and submit",
+      "observation": "POST /api/v1/activity/20260415/souls/pick ok; result YYDS・神人 rendered; reload resets quiz to 1/15, persistence unconfirmed.",
+      "requests": [{"method": "POST", "path": "/api/v1/activity/20260415/souls/pick", "status": "ok"}],
+      "evidence": ["dom/S10-write-round.md"],
+      "cleanup": "no reset control observed",
+      "pending": ["server-side persistence and profile display"]
+    },
+    {
+      "id": "W07",
+      "module": "Hermes 盲盒抽取",
+      "url": "/hermes/soul",
+      "status": "BLOCKED_NOT_EXECUTED",
+      "action": "draw click raised host confirmation timeout; no draw fired",
+      "observation": "button 抽取Soul卡（1/3）; no POST draw recorded; state unchanged.",
+      "requests": [{"method": "GET", "path": "/api/v1/activity/20260415/draw-state", "status": "ok"}],
+      "evidence": ["dom/S10-write-round.md"],
+      "cleanup": "N/A",
+      "pending": ["draw only with explicit host confirmation"]
+    },
+    {
+      "id": "W08",
+      "module": "Hermes 组合装配",
+      "url": "/hermes/skills?matchedSoul=YYDS",
+      "status": "STOPPED_AT_PROHIBITED_BOUNDARY",
+      "action": "browse package checkboxes; 确定并前往安装 not clicked",
+      "observation": "final confirm leads to local Agent install (prohibited); no combination saved, no install.",
+      "requests": [{"method": "GET", "path": "/api/v1/activity/20260415/combinations", "status": "ok"}],
+      "evidence": ["dom/S10-write-round.md"],
+      "cleanup": "N/A",
+      "pending": ["combination save endpoint behind install boundary"]
+    },
+    {
+      "id": "W09",
+      "module": "API 密钥",
+      "url": "/dashboard/keys",
+      "status": "READ_ONLY_UNVERIFIED",
+      "action": "open create modal, inspect, cancel; no token created",
+      "observation": "empty token list; modal name field + 取消/创建; no delete/revoke affordance visible; kept read-only to avoid residual credential.",
+      "requests": [{"method": "GET", "path": "/api/v1/auth/tokens", "status": "ok"}],
+      "evidence": ["dom/S10-write-round.md"],
+      "cleanup": "N/A",
+      "pending": ["token lifecycle only if a confirmed delete/revoke path exists"]
+    }
+  ]
+}

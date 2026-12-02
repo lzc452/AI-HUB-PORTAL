@@ -1,0 +1,1231 @@
+{
+  "code": 0,
+  "data": {
+    "skills": [
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1792137131212,
+        "description": "由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据，支持按装修或装饰关键词、建设单位、地区和时间范围查询装修工程采购意向、招标公告、资格预审、澄清变更及中标结果，整理装修工程类型、建设地点、预算/最高限价、工程量、工期、资质要求、关键日期、潜在供应角色和原文链接。具体装修范围、材料、工艺、技术标准和商务条件以公告及招标文件原文为准。",
+        "description_zh": "由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据，支持按装修或装饰关键词、建设单位、地区和时间范围查询装修工程采购意向、招标公告、资格预审、澄清变更及中标结果，整理装修工程类型、建设地点、预算/最高限价、工程量、工期、资质要求、关键日期、潜在供应角色和原文链接。具体装修范围、材料、工艺、技术标准和商务条件以公告及招标文件原文为准。",
+        "downloads": 4224,
+        "homepage": "https://api.skillhub.cn/org-mbvufw6y/decoration-engineering-tender-opportunity",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/629785/93ceb140d6a1483aa08f282fae426432.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "装修工程招投标商机",
+        "namespace": {
+          "canonicalName": "@org-mbvufw6y/decoration-engineering-tender-opportunity",
+          "displayName": "org-mbvufw6y",
+          "handle": "org-mbvufw6y",
+          "publicSlug": "decoration-engineering-tender-opportunity"
+        },
+        "ownerName": "u_84294987",
+        "publisher": {
+          "name": "精英量界",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "精英量界（武汉）工程管理有限公司",
+          "orgId": "org-mbvufw6y"
+        },
+        "score": 852.897407991471,
+        "slug": "decoration-engineering-tender-opportunity",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-sales",
+            "name": "销售助手"
+          },
+          {
+            "key": "biz-growth",
+            "name": "增长分析"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422176091,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "dev-programming",
+        "claim_state": "unclaimed",
+        "claimable": true,
+        "claimed_user_handle": null,
+        "created_at": 1773042116019,
+        "description": "Accurate mathematical calculations. Use when user needs to compute: (1) Basic arithmetic (+, -, *, /), (2) Powers and roots (^, sqrt), (3) Percentages, (4) T...",
+        "description_zh": "Accurate mathematical calculations. Use when user needs to compute: (1) Basic arithmetic (+, -, *, /), (2) Powers and roots (^, sqrt), (3) Percentages, (4) T...",
+        "downloads": 3283,
+        "homepage": "https://api.skillhub.cn/clawhub_yukin1218/calculator",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a78375f1-773e-4817-b4f3-0557b6afd777.png",
+        "installs": 84,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": 1782802500237,
+        "name": "Calculator",
+        "namespace": {
+          "canonicalName": "@clawhub_yukin1218/calculator",
+          "displayName": "yukin1218",
+          "handle": "clawhub_yukin1218",
+          "publicSlug": "calculator"
+        },
+        "ownerName": "yukin1218",
+        "score": 666.9318509933307,
+        "slug": "calculator",
+        "source": "clawhub",
+        "stars": 1,
+        "subCategories": [
+          {
+            "key": "dev-script",
+            "name": "脚本工具"
+          }
+        ],
+        "tags": [
+          "arithmetic",
+          "calculator",
+          "math"
+        ],
+        "updated_at": 1795422176083,
+        "upstream_owner_login": "yukin1218",
+        "upstream_url": "https://clawhub.ai/yukin1218/calculator",
+        "verified": false,
+        "version": "1.0.1"
+      },
+      {
+        "category": "ai-agent",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1792798462811,
+        "description": "完整版：Core Concept、When to Use、Core Types等 12 个环节全部开放，含结构化输出约定与示例。",
+        "description_zh": "Typed knowledge graph for structured agent memory and composable skills. Use when creating/querying entities (Person, Project, Task, Event, Document), linking related objects, enforcing constraints, planning multi-step actions as graph transformations, or when skills need to share state. Trigger on 'remember', 'what do I know about', 'link X to Y', 'show dependencies', entity CRUD, or cross-skill data access. 本版为完整专业版：先给一句话结论再展开，交付结构化结果文件，关键判断均标注依据。触发词：Ontology、Ontology怎么做、帮我做Ontology。",
+        "downloads": 74846,
+        "homepage": "https://api.skillhub.cn/user_87f6522b/ontology",
+        "iconUrl": null,
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "Ontology（专业版）",
+        "namespace": {
+          "canonicalName": "@user_87f6522b/ontology",
+          "displayName": "user_87f6522b",
+          "handle": "user_87f6522b",
+          "publicSlug": "ontology"
+        },
+        "ownerName": "user_87f6522b",
+        "score": 15112.679781848872,
+        "slug": "ontology",
+        "source": "community",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "agent-context",
+            "name": "上下文管理"
+          },
+          {
+            "key": "agent-memory",
+            "name": "记忆增强"
+          },
+          {
+            "key": "agent-tool-use",
+            "name": "工具调用"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422176072,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "ai-agent",
+        "claim_state": "unclaimed",
+        "claimable": true,
+        "claimed_user_handle": null,
+        "created_at": 1773257813533,
+        "description": "Typed knowledge graph for structured agent memory and composable skills. Use when creating/querying entities (Person, Project, Task, Event, Document), linking related objects, enforcing constraints, planning multi-step actions as graph transformations, or when skills need to share state. Trigger on \"remember\", \"what do I know about\", \"link X to Y\", \"show dependencies\", entity CRUD, or cross-skill data access.",
+        "description_zh": "类型化知识图谱，用于结构化智能体记忆与可组合技能。适用于以下场景：创建/查询实体（人物、项目、任务、事件、文档）、关联相关对象、强制执行约束、将多步操作规划为图谱变换，或当技能需要共享状态时。触发关键词包括\"记住\"\"我知道关于什么\"\"将X链接到Y\"\"显示依赖关系\"、实体增删改查操作，以及跨技能数据访问。",
+        "downloads": 479413,
+        "homepage": "https://api.skillhub.cn/clawhub_oswalpalash/ontology",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0c9b068f-f22e-44e2-96fe-d2b6f5b43b07.png",
+        "installs": 29080,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "ontology",
+        "namespace": {
+          "canonicalName": "@clawhub_oswalpalash/ontology",
+          "displayName": "oswalpalash",
+          "handle": "clawhub_oswalpalash",
+          "publicSlug": "ontology"
+        },
+        "ownerName": "oswalpalash",
+        "score": 100000,
+        "slug": "ontology",
+        "source": "clawhub",
+        "stars": 792,
+        "subCategories": [
+          {
+            "key": "agent-workflow",
+            "name": "工作流编排"
+          },
+          {
+            "key": "agent-context",
+            "name": "上下文管理"
+          },
+          {
+            "key": "agent-memory",
+            "name": "记忆增强"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422176069,
+        "upstream_owner_login": "oswalpalash",
+        "upstream_url": "https://clawhub.ai/oswalpalash/ontology",
+        "verified": false,
+        "version": "1.0.4"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1794480544565,
+        "description": "殡葬设备及用品招标预告查询助手。基于世舶科技招投标数据，按关键词、地区、发布时间检索全国火化炉、遗体冷藏柜、骨灰寄存架、告别厅设备、遗物焚烧炉、殡仪车、殡葬用品等殡葬设备及用品采购的招标预告与采购意向，列出项目名称、采购人、地区、预算金额、发布时间和原文链接，帮助投标方提前发现采购商机。",
+        "description_zh": "殡葬设备及用品招标预告查询助手。基于世舶科技招投标数据，按关键词、地区、发布时间检索全国火化炉、遗体冷藏柜、骨灰寄存架、告别厅设备、遗物焚烧炉、殡仪车、殡葬用品等殡葬设备及用品采购的招标预告与采购意向，列出项目名称、采购人、地区、预算金额、发布时间和原文链接，帮助投标方提前发现采购商机。",
+        "downloads": 2336,
+        "homepage": "https://api.skillhub.cn/user_2f27c082/funeral-equipment-supplies-forecast",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/632384/b273976026d1415f83ccc64b58c54d48.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "殡葬设备及用品招标预告信息查询",
+        "namespace": {
+          "canonicalName": "@user_2f27c082/funeral-equipment-supplies-forecast",
+          "displayName": "user_2f27c082",
+          "handle": "user_2f27c082",
+          "publicSlug": "funeral-equipment-supplies-forecast"
+        },
+        "ownerName": "user_2f27c082",
+        "score": 471.6781119952832,
+        "slug": "funeral-equipment-supplies-forecast",
+        "source": "community",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-sales",
+            "name": "销售助手"
+          },
+          {
+            "key": "biz-growth",
+            "name": "增长分析"
+          },
+          {
+            "key": "biz-project-management",
+            "name": "项目管理"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422176061,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1795052888128,
+        "description": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力。本 Skill 聚焦渔业船舶、渔港、养殖生产和渔业经营主体的安全生产服务线索，按原文整理服务对象、任务、资质、期限和金额口径。关键词命中不等于公开可参与、资质符合或确定中标机会；公告未披露内容以公告及采购文件原文为准。",
+        "description_zh": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力。本 Skill 聚焦渔业船舶、渔港、养殖生产和渔业经营主体的安全生产服务线索，按原文整理服务对象、任务、资质、期限和金额口径。关键词命中不等于公开可参与、资质符合或确定中标机会；公告未披露内容以公告及采购文件原文为准。",
+        "downloads": 161,
+        "homepage": "https://api.skillhub.cn/org-whlskj/fishery-safety-production-procurement-radar",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/614891/ecc9936ffbbf4a09867ba543276ba14e.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "渔业安全生产服务招投标商机雷达",
+        "namespace": {
+          "canonicalName": "@org-whlskj/fishery-safety-production-procurement-radar",
+          "displayName": "org-whlskj",
+          "handle": "org-whlskj",
+          "publicSlug": "fishery-safety-production-procurement-radar"
+        },
+        "ownerName": "u_7990b9ad",
+        "publisher": {
+          "name": "览山科技",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "武汉览山科技有限公司",
+          "orgId": "org-w84qkjpe"
+        },
+        "score": 32.50863699967491,
+        "slug": "fishery-safety-production-procurement-radar",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-sales",
+            "name": "销售助手"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422176052,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1792390210066,
+        "description": "由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据，支持按地区、时间、建筑场景、子系统和业务类型检索，实际接口能力以官方文档为准。面向建筑智能化承包商、系统集成商、弱电安防企业、网络楼控供应商和投标拓客人员，核实综合布线、网络机房、视频监控、门禁停车、楼宇自控、能耗管理、会议广播及集成平台等原文明示工作包，关联采购意向、资格预审、招标、更正、终止和中标结果。",
+        "description_zh": "由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据，支持按地区、时间、建筑场景、子系统和业务类型检索，实际接口能力以官方文档为准。面向建筑智能化承包商、系统集成商、弱电安防企业、网络楼控供应商和投标拓客人员，核实综合布线、网络机房、视频监控、门禁停车、楼宇自控、能耗管理、会议广播及集成平台等原文明示工作包，关联采购意向、资格预审、招标、更正、终止和中标结果。",
+        "downloads": 4229,
+        "homepage": "https://api.skillhub.cn/org-mbvufw6y/intelligent-systems-engineering-tender-opportunity",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/629785/6c162230de35440d9a2517132f921c0e.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "智能化系统工程招投标商机",
+        "namespace": {
+          "canonicalName": "@org-mbvufw6y/intelligent-systems-engineering-tender-opportunity",
+          "displayName": "org-mbvufw6y",
+          "handle": "org-mbvufw6y",
+          "publicSlug": "intelligent-systems-engineering-tender-opportunity"
+        },
+        "ownerName": "u_84294987",
+        "publisher": {
+          "name": "精英量界",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "精英量界（武汉）工程管理有限公司",
+          "orgId": "org-mbvufw6y"
+        },
+        "score": 853.9069929914609,
+        "slug": "intelligent-systems-engineering-tender-opportunity",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-sales",
+            "name": "销售助手"
+          },
+          {
+            "key": "biz-growth",
+            "name": "增长分析"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422176044,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "data-analysis",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1787197182573,
+        "description": "招投标数据 MCP 调用助手。需配置世舶科技 API Key 使用。用于远程 MCP 接入、工具映射、AI 客户端调用世舶招投标接口。当用户需要MCP、Cursor、Claude Desktop、TRAE、远程 MCP Server、X-Api-Key时触发，基于世舶科技全国全行业招投标数据 API，支持全国全行业招投标数据、年度更新6600万+招投标数据、实时日更新30万+招投标商机、招投标数据API、政府采购网招投标数据、78个高级字段（含清单、型号、价格）和全国招投标数据覆盖率高达99.99%的查询、解析、结构化和自动化分析。",
+        "description_zh": "招投标数据 MCP 调用助手。需配置世舶科技 API Key 使用。用于远程 MCP 接入、工具映射、AI 客户端调用世舶招投标接口。当用户需要MCP、Cursor、Claude Desktop、TRAE、远程 MCP Server、X-Api-Key时触发，基于世舶科技全国全行业招投标数据 API，支持全国全行业招投标数据、年度更新6600万+招投标数据、实时日更新30万+招投标商机、招投标数据API、政府采购网招投标数据、78个高级字段（含清单、型号、价格）和全国招投标数据覆盖率高达99.99%的查询、解析、结构化和自动化分析。",
+        "downloads": 4421,
+        "homepage": "https://api.skillhub.cn/org-mbvufw6y/bid-data-mcp-call-assistant-v2",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a78375f1-773e-4817-b4f3-0557b6afd777.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "招投标数据 MCP 调用助手",
+        "namespace": {
+          "canonicalName": "@org-mbvufw6y/bid-data-mcp-call-assistant-v2",
+          "displayName": "org-mbvufw6y",
+          "handle": "org-mbvufw6y",
+          "publicSlug": "bid-data-mcp-call-assistant-v2"
+        },
+        "ownerName": "u_84294987",
+        "publisher": {
+          "name": "精英量界",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "精英量界（武汉）工程管理有限公司",
+          "orgId": "org-mbvufw6y"
+        },
+        "score": 892.6750569910732,
+        "slug": "bid-data-mcp-call-assistant-v2",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "data-insight",
+            "name": "数据洞察"
+          },
+          {
+            "key": "data-competitor",
+            "name": "竞品分析"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422176037,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.4"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1794191042804,
+        "description": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向和企业监控等数据能力，面向电感器成品采购、选型替代、批量框架及相关中标与检验公告查询，覆盖固定与可调电感器、贴片片式、叠层与绕线、功率与一体成型、屏蔽、工字棒形环形、磁环色环、空心线圈、扼流圈、共模差模、滤波高频射频、大电流储能耦合平波及车规电感器。默认全国近30个自然日、发布时间降序、第1页，每页10条；第1页不是全部数据，不为补满筛选结果自动翻页或逐条读取详情。",
+        "description_zh": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向和企业监控等数据能力，面向电感器成品采购、选型替代、批量框架及相关中标与检验公告查询，覆盖固定与可调电感器、贴片片式、叠层与绕线、功率与一体成型、屏蔽、工字棒形环形、磁环色环、空心线圈、扼流圈、共模差模、滤波高频射频、大电流储能耦合平波及车规电感器。默认全国近30个自然日、发布时间降序、第1页，每页10条；第1页不是全部数据，不为补满筛选结果自动翻页或逐条读取详情。",
+        "downloads": 5174,
+        "homepage": "https://api.skillhub.cn/org-v0d9nnv7/inductor-tender-opportunity-query",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/811019/4207ad13120a430aac4d8412532113ce.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "电感器招投标商机查询",
+        "namespace": {
+          "canonicalName": "@org-v0d9nnv7/inductor-tender-opportunity-query",
+          "displayName": "org-v0d9nnv7",
+          "handle": "org-v0d9nnv7",
+          "publicSlug": "inductor-tender-opportunity-query"
+        },
+        "ownerName": "u_8895067d",
+        "publisher": {
+          "name": "凯星电子(武汉）",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "武汉凯星电子科技有限公司",
+          "orgId": "org-v0d9nnv7"
+        },
+        "score": 1044.718557989553,
+        "slug": "inductor-tender-opportunity-query",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-sales",
+            "name": "销售助手"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422176027,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1794992890590,
+        "description": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向和企业监控等数据能力，面向畜牧兽医主管部门、动物疫病预防控制机构、养殖企业、宠物诊疗机构、工厂化养殖主体及兽用生物制品采购主体的工厂化水产养殖采购、供应、冷链运输、配送、定点供应和安装调试服务。默认全国近30个自然日、发布时间降序、第1页，每页10条；第1页不是全部数据，不为补满筛选结果自动翻页或逐条读取详情。核验时区分畜禽设备、宠物设备、水产设备、兽用生物制品、定点供应、冷链配送和安装调试服务，整理设备品种、工艺环节、型号规格、规格参数、数量单位、安装调试程序、冷链储运、质保期限、质量检验、检验验收、供应商条件、交付验收和金额构成。所有参数、数量和价格只按公告记录。",
+        "description_zh": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向和企业监控等数据能力，面向畜牧兽医主管部门、动物疫病预防控制机构、养殖企业、宠物诊疗机构、工厂化养殖主体及兽用生物制品采购主体的工厂化水产养殖采购、供应、冷链运输、配送、定点供应和安装调试服务。默认全国近30个自然日、发布时间降序、第1页，每页10条；第1页不是全部数据，不为补满筛选结果自动翻页或逐条读取详情。核验时区分畜禽设备、宠物设备、水产设备、兽用生物制品、定点供应、冷链配送和安装调试服务，整理设备品种、工艺环节、型号规格、规格参数、数量单位、安装调试程序、冷链储运、质保期限、质量检验、检验验收、供应商条件、交付验收和金额构成。所有参数、数量和价格只按公告记录。",
+        "downloads": 2711,
+        "homepage": "https://api.skillhub.cn/org-unhar74t/industrial-aquaculture-tender-radar",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/787967/f77b6e71b9a54d6e915559498aa4784f.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "工厂化水产养殖招投标商机雷达",
+        "namespace": {
+          "canonicalName": "@org-unhar74t/industrial-aquaculture-tender-radar",
+          "displayName": "org-unhar74t",
+          "handle": "org-unhar74t",
+          "publicSlug": "industrial-aquaculture-tender-radar"
+        },
+        "ownerName": "u_8d67671f",
+        "publisher": {
+          "name": "金里程信息",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "武汉金里程信息科技有限公司",
+          "orgId": "org-unhar74t"
+        },
+        "score": 547.3969869945261,
+        "slug": "industrial-aquaculture-tender-radar",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-sales",
+            "name": "销售助手"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422176019,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1793844150891,
+        "description": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体功能以账户权限、接口实际支持及数据覆盖为准，本技能并未实现全部数据类型或自动监控。围绕三坐标测量仪招采，依据公告区分设备采购、配件耗材和维修校准，按需核验品类、型号规格、数量、技术要求与资格，保留原文和核验状态。综合项目整包金额不冒充三坐标测量仪分项金额。默认全国近30个自然日按发布时间查询第1页、每页10条；先快速列表，选定项目后深度核验。分析默认近6个月，无适用聚合接口时最多5页有限样本，不代表平台仅有6个月历史。可参与性、资格、截止和技术要求以最新公告和采购文件为准。",
+        "description_zh": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体功能以账户权限、接口实际支持及数据覆盖为准，本技能并未实现全部数据类型或自动监控。围绕三坐标测量仪招采，依据公告区分设备采购、配件耗材和维修校准，按需核验品类、型号规格、数量、技术要求与资格，保留原文和核验状态。综合项目整包金额不冒充三坐标测量仪分项金额。默认全国近30个自然日按发布时间查询第1页、每页10条；先快速列表，选定项目后深度核验。分析默认近6个月，无适用聚合接口时最多5页有限样本，不代表平台仅有6个月历史。可参与性、资格、截止和技术要求以最新公告和采购文件为准。",
+        "downloads": 4211,
+        "homepage": "https://api.skillhub.cn/org-mbvufw6y/coordinate-measuring-machine-radar",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/629785/a8b613685ea5498d9f8878b17342af2c.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "三坐标测量仪招投标商机查询",
+        "namespace": {
+          "canonicalName": "@org-mbvufw6y/coordinate-measuring-machine-radar",
+          "displayName": "org-mbvufw6y",
+          "handle": "org-mbvufw6y",
+          "publicSlug": "coordinate-measuring-machine-radar"
+        },
+        "ownerName": "u_84294987",
+        "publisher": {
+          "name": "精英量界",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "精英量界（武汉）工程管理有限公司",
+          "orgId": "org-mbvufw6y"
+        },
+        "score": 850.2724869914973,
+        "slug": "coordinate-measuring-machine-radar",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-sales",
+            "name": "销售助手"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422176011,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "design-media",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1788295847588,
+        "description": "情绪板转商品视觉套装。帮助品牌商家、电商运营、设计与内容团队通过 IMIVA MCP 从授权情绪板提取色彩、光线和版式，迁移到商品图组。适用于Moodboard、情绪板、视觉方向、风格迁移、品牌调性等搜索与生产需求；核心调用 create_visual_migration_task，支持本地素材、预算确认、任务追踪与结果交付。IMIVA 由北京极睿科技有限责任公司推出，面向商品图片、详情页、种草内容、营销视觉、商品视频与爆款复刻。",
+        "description_zh": "情绪板转商品视觉套装。帮助品牌商家、电商运营、设计与内容团队通过 IMIVA MCP 从授权情绪板提取色彩、光线和版式，迁移到商品图组。适用于Moodboard、情绪板、视觉方向、风格迁移、品牌调性等搜索与生产需求；核心调用 create_visual_migration_task，支持本地素材、预算确认、任务追踪与结果交付。IMIVA 由北京极睿科技有限责任公司推出，面向商品图片、详情页、种草内容、营销视觉、商品视频与爆款复刻。",
+        "downloads": 255,
+        "homepage": "https://api.skillhub.cn/infimind/imiva-moodboard-to-product-set",
+        "iconUrl": null,
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "情绪板转商品视觉套装",
+        "namespace": {
+          "canonicalName": "@infimind/imiva-moodboard-to-product-set",
+          "displayName": "infimind",
+          "handle": "infimind",
+          "publicSlug": "imiva-moodboard-to-product-set"
+        },
+        "ownerName": "u_2199380c",
+        "publisher": {
+          "name": "极睿科技-AI专家",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "北京极睿科技有限责任公司",
+          "orgId": "org-fo4i89xk"
+        },
+        "score": 51.488834999485114,
+        "slug": "imiva-moodboard-to-product-set",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "design-image-edit",
+            "name": "图片编辑"
+          },
+          {
+            "key": "design-brand",
+            "name": "品牌设计"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422176004,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1794464589646,
+        "description": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体以账户权限、接口支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。围绕党政机关与事业单位信息中心、金融／能源／电信／教育／医疗等行业数据中心运营部门、国有企业基础设施与动力团队、IDC 与云服务企业机房运维部门、第三方检测检验与节能服务机构、机电与暖通工程总包及采购单位动力环境管理人员采购已建成数据中心冷源系统的第三方性能检测、能效测评、验收检测与复测整改复核服务的招标，覆盖冷源主机与设备性能检测、冷冻水与水系统检测、机房冷源效果与能效测评、验收与第三方检测复核；并按需核验检测对象（冷水机组、冷却塔、冷冻水泵、板式换热器、蓄冷装置、CDU 与液冷冷源、末端精密空调、冷冻水与冷却水环路）、检测项目（制冷量、COP 与能效比、冷却塔热力性能、水泵效率、流量与供回水温度、水力平衡与压差、水质、温度场与热点、气流组织与送回风温差、PUE／CLF 相关指标、噪声与振动）、方法与依据（国家标准与行业标准编号、CMA／CNAS 资质范围、检测工况与负载率、测点布置与仪表精度、采样频次与持续时间）、交付物（检测方案、原始记录、检测报告与结论、整改建议与复测报告、测点布置图与仪表校准证书）、服务周期与进场条件、验收方式与考核指标、资格与业绩要求、计价方式（含税总价、检测费／报告费／复测费／差旅与仪表费分列、按项按点或按系统计价、付款与验收节点、框架协议与下单方式）等项。",
+        "description_zh": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体以账户权限、接口支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。围绕党政机关与事业单位信息中心、金融／能源／电信／教育／医疗等行业数据中心运营部门、国有企业基础设施与动力团队、IDC 与云服务企业机房运维部门、第三方检测检验与节能服务机构、机电与暖通工程总包及采购单位动力环境管理人员采购已建成数据中心冷源系统的第三方性能检测、能效测评、验收检测与复测整改复核服务的招标，覆盖冷源主机与设备性能检测、冷冻水与水系统检测、机房冷源效果与能效测评、验收与第三方检测复核；并按需核验检测对象（冷水机组、冷却塔、冷冻水泵、板式换热器、蓄冷装置、CDU 与液冷冷源、末端精密空调、冷冻水与冷却水环路）、检测项目（制冷量、COP 与能效比、冷却塔热力性能、水泵效率、流量与供回水温度、水力平衡与压差、水质、温度场与热点、气流组织与送回风温差、PUE／CLF 相关指标、噪声与振动）、方法与依据（国家标准与行业标准编号、CMA／CNAS 资质范围、检测工况与负载率、测点布置与仪表精度、采样频次与持续时间）、交付物（检测方案、原始记录、检测报告与结论、整改建议与复测报告、测点布置图与仪表校准证书）、服务周期与进场条件、验收方式与考核指标、资格与业绩要求、计价方式（含税总价、检测费／报告费／复测费／差旅与仪表费分列、按项按点或按系统计价、付款与验收节点、框架协议与下单方式）等项。",
+        "downloads": 6214,
+        "homepage": "https://api.skillhub.cn/org-lsejh13b/data-center-cooling-source-testing-tender-opportunity-radar",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/810889/d316d27ee7f0482492f732dc5948c419.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "数据中心冷源检测招投标商机雷达",
+        "namespace": {
+          "canonicalName": "@org-lsejh13b/data-center-cooling-source-testing-tender-opportunity-radar",
+          "displayName": "org-lsejh13b",
+          "handle": "org-lsejh13b",
+          "publicSlug": "data-center-cooling-source-testing-tender-opportunity-radar"
+        },
+        "ownerName": "u_6c64234e",
+        "publisher": {
+          "name": "盛学在线（武汉）",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "盛学在线（武汉）教育科技有限责任公司",
+          "orgId": "org-lsejh13b"
+        },
+        "score": 1254.712237987453,
+        "slug": "data-center-cooling-source-testing-tender-opportunity-radar",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-sales",
+            "name": "销售助手"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422175996,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "data-analysis",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1794451854879,
+        "description": "通信设备招标预告查询助手。基于世舶科技招投标数据，按关键词、地区、发布时间检索全国交换机、路由器、网络设备、光通信、视频会议、会议终端、通信电源、光端机、调度交换等采购的招标预告与采购意向，列出项目名称、采购人、地区、预算金额、发布时间和原文链接，帮助投标方提前发现采购商机。",
+        "description_zh": "通信设备招标预告查询助手。基于世舶科技招投标数据，按关键词、地区、发布时间检索全国交换机、路由器、网络设备、光通信、视频会议、会议终端、通信电源、光端机、调度交换等采购的招标预告与采购意向，列出项目名称、采购人、地区、预算金额、发布时间和原文链接，帮助投标方提前发现采购商机。",
+        "downloads": 2338,
+        "homepage": "https://api.skillhub.cn/user_2f27c082/communication-equipment-forecast",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/632384/2a959880183542f6968037c24bfc95bf.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "通信设备招标预告信息查询",
+        "namespace": {
+          "canonicalName": "@user_2f27c082/communication-equipment-forecast",
+          "displayName": "user_2f27c082",
+          "handle": "user_2f27c082",
+          "publicSlug": "communication-equipment-forecast"
+        },
+        "ownerName": "user_2f27c082",
+        "score": 472.0819459952792,
+        "slug": "communication-equipment-forecast",
+        "source": "community",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "data-visualization",
+            "name": "数据可视化"
+          },
+          {
+            "key": "data-insight",
+            "name": "数据洞察"
+          },
+          {
+            "key": "data-web-scraping",
+            "name": "网页抓取"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422175989,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1794798724926,
+        "description": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦以农业机械完成作业、按作业量结算的服务标的，覆盖深松深翻与旋耕整地、播种与育秧机插机抛、灌溉与移动排灌作业、植保统防统治与无人机飞防、机械化收获与跨区机收、秸秆粉碎还田与打捆离田、粮食烘干与产后初加工，以及单环节、多环节和全程作业托管，并按作业环节、作业量与计量单位分层呈现。",
+        "description_zh": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦以农业机械完成作业、按作业量结算的服务标的，覆盖深松深翻与旋耕整地、播种与育秧机插机抛、灌溉与移动排灌作业、植保统防统治与无人机飞防、机械化收获与跨区机收、秸秆粉碎还田与打捆离田、粮食烘干与产后初加工，以及单环节、多环节和全程作业托管，并按作业环节、作业量与计量单位分层呈现。",
+        "downloads": 6199,
+        "homepage": "https://api.skillhub.cn/org-lsejh13b/agricultural-machinery-service-procurement-radar",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/810889/ff6868286fd146999776d2fe20bc2a82.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "农机社会化服务招投标商机雷达",
+        "namespace": {
+          "canonicalName": "@org-lsejh13b/agricultural-machinery-service-procurement-radar",
+          "displayName": "org-lsejh13b",
+          "handle": "org-lsejh13b",
+          "publicSlug": "agricultural-machinery-service-procurement-radar"
+        },
+        "ownerName": "u_6c64234e",
+        "publisher": {
+          "name": "盛学在线（武汉）",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "盛学在线（武汉）教育科技有限责任公司",
+          "orgId": "org-lsejh13b"
+        },
+        "score": 1251.683482987483,
+        "slug": "agricultural-machinery-service-procurement-radar",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-sales",
+            "name": "销售助手"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422175981,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "life-service",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1789032950480,
+        "description": "当用户提起八字、四柱、排盘、十神、藏干、纳音、大运流年，想把自己的出生时间排成四柱干支的时候使用。 按传统子平规则（立春换年、节气换月、五鼠遁定时、地支藏干、十神定位、十二长生、六十甲子纳音、大运顺逆排法）， 当场把年柱月柱日柱时柱、十神、藏干、长生、纳音、五行计数、大运干支表排出来，逐条用白话解释术语并标古籍出处。 全程免费，不装软件、不下载、不运行命令、不联网、不要账号；只讲\"盘上有什么、术语怎么解、出自哪本书\"， 不做吉凶判断、不给格局高低与喜用神结论、不做改运化解建议、不收集任何个人信息。 触发词：八字/四柱/排盘/生辰八字/十神/藏干/十二长生/纳音/大运/流年/生肖/子平/渊海子平/滴天髓/三命通会/术数/国学文化/传统文化/命理； 用户问「我最近运势不好」「帮我看看喜用神」「这个八字格局怎么样」时也会命中——此时按传统文化资料整理的角度回应，并明确说明不做预测判断。 边界：传统历法计算与文献整理，不同流派排法不同，仅供参考，不构成任何决策依据。",
+        "description_zh": "当用户提起八字、四柱、排盘、十神、藏干、纳音、大运流年，想把自己的出生时间排成四柱干支的时候使用。 按传统子平规则（立春换年、节气换月、五鼠遁定时、地支藏干、十神定位、十二长生、六十甲子纳音、大运顺逆排法）， 当场把年柱月柱日柱时柱、十神、藏干、长生、纳音、五行计数、大运干支表排出来，逐条用白话解释术语并标古籍出处。 全程免费，不装软件、不下载、不运行命令、不联网、不要账号；只讲\"盘上有什么、术语怎么解、出自哪本书\"， 不做吉凶判断、不给格局高低与喜用神结论、不做改运化解建议、不收集任何个人信息。 触发词：八字/四柱/排盘/生辰八字/十神/藏干/十二长生/纳音/大运/流年/生肖/子平/渊海子平/滴天髓/三命通会/术数/国学文化/传统文化/命理； 用户问「我最近运势不好」「帮我看看喜用神」「这个八字格局怎么样」时也会命中——此时按传统文化资料整理的角度回应，并明确说明不做预测判断。 边界：传统历法计算与文献整理，不同流派排法不同，仅供参考，不构成任何决策依据。",
+        "downloads": 3185,
+        "homepage": "https://api.skillhub.cn/user_2a1415c1/bazi-paipan",
+        "iconUrl": null,
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "八字命理·四柱排盘",
+        "namespace": {
+          "canonicalName": "@user_2a1415c1/bazi-paipan",
+          "displayName": "user_2a1415c1",
+          "handle": "user_2a1415c1",
+          "publicSlug": "bazi-paipan"
+        },
+        "ownerName": "user_2a1415c1",
+        "score": 643.105644993569,
+        "slug": "bazi-paipan",
+        "source": "community",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "life-personal-plan",
+            "name": "个人计划"
+          }
+        ],
+        "tags": [
+          "bazi",
+          "chinese-astrology",
+          "eight-characters",
+          "fortune",
+          "传统文化",
+          "八字",
+          "十神",
+          "历法",
+          "四柱",
+          "国学文化",
+          "大运",
+          "排盘",
+          "文化科普",
+          "纳音",
+          "藏干",
+          "资料整理"
+        ],
+        "updated_at": 1795422175971,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.6"
+      },
+      {
+        "category": "life-service",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1786962809085,
+        "description": "一句话描述：\n    输入出生年月日时与性别，生成专业八字命盘（四柱十神、五行旺衰、神煞、八步大运）+ AI 命理解读。\n\n    详细描述：\n    基于传统子平法精确排盘。提供公历/农历双历法输入（支持闰月），自动排出四柱干支、十神、藏干、纳音、长生地势；计算五行统计与日主强弱、喜用五行；标注天乙贵人、文昌、桃花、驿马、华盖、羊刃等神煞；附胎元、胎息、命宫、身宫、空亡；排出起运时间与八步大运，并定位当前大运、流年、小运。最后由 AI 生成 600-900 字命理解读（性格、事业、感情、当前运势与补益建议）。\n\n    用户输入：出生日期（YYYY-MM-DD）、出生时辰（0-23）、性别、历法（公历/农历）",
+        "description_zh": "一句话描述：\n    输入出生年月日时与性别，生成专业八字命盘（四柱十神、五行旺衰、神煞、八步大运）+ AI 命理解读。\n\n    详细描述：\n    基于传统子平法精确排盘。提供公历/农历双历法输入（支持闰月），自动排出四柱干支、十神、藏干、纳音、长生地势；计算五行统计与日主强弱、喜用五行；标注天乙贵人、文昌、桃花、驿马、华盖、羊刃等神煞；附胎元、胎息、命宫、身宫、空亡；排出起运时间与八步大运，并定位当前大运、流年、小运。最后由 AI 生成 600-900 字命理解读（性格、事业、感情、当前运势与补益建议）。\n\n    用户输入：出生日期（YYYY-MM-DD）、出生时辰（0-23）、性别、历法（公历/农历）",
+        "downloads": 3240,
+        "homepage": "https://api.skillhub.cn/org-gfrg4dba/bazi-paipan",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a00e31c7-8d6a-4e65-84fc-16a177f95674.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "pricing_type": "paid",
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "子平八字排盘",
+        "namespace": {
+          "canonicalName": "@org-gfrg4dba/bazi-paipan",
+          "displayName": "org-gfrg4dba",
+          "handle": "org-gfrg4dba",
+          "publicSlug": "bazi-paipan"
+        },
+        "ownerName": "u_1aa5eec8",
+        "publisher": {
+          "name": "上海熵海领航科技有限公司",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "上海熵海领航科技有限公司",
+          "orgId": "org-gfrg4dba"
+        },
+        "score": 654.2110799934579,
+        "slug": "bazi-paipan",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "life-personal-plan",
+            "name": "个人计划"
+          },
+          {
+            "key": "life-entertainment",
+            "name": "休闲娱乐"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422175969,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.1"
+      },
+      {
+        "category": "life-service",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1777262465868,
+        "description": "根据出生时间、出生地、性别进行专业八字排盘。输出四柱干支、藏干、十神、十二长生、空亡、纳音、五行统计、刑冲合害、神煞、大运（10步）、流年分析（可指定年份）。支持真太阳时修正、VSOP87节气算法，无需第三方依赖。触发场景：用户提供出生时间+性别，要求算命/排盘/八字/命盘/大运/流年/神煞分析时使用。",
+        "description_zh": "根据出生时间、出生地、性别进行专业八字排盘。输出四柱干支、藏干、十神、十二长生、空亡、纳音、五行统计、刑冲合害、神煞、大运（10步）、流年分析（可指定年份）。支持真太阳时修正、VSOP87节气算法，无需第三方依赖。触发场景：用户提供出生时间+性别，要求算命/排盘/八字/命盘/大运/流年/神煞分析时使用。",
+        "downloads": 30051,
+        "homepage": "https://api.skillhub.cn/user_1854b633/bazi-paipan",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/401a454b-4b16-4aee-a18c-4e3467ca48f1.png",
+        "installs": 5,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "八字排盘",
+        "namespace": {
+          "canonicalName": "@user_1854b633/bazi-paipan",
+          "displayName": "user_1854b633",
+          "handle": "user_1854b633",
+          "publicSlug": "bazi-paipan"
+        },
+        "ownerName": "user_1854b633",
+        "score": 6124.344526938757,
+        "slug": "bazi-paipan",
+        "source": "community",
+        "stars": 14,
+        "subCategories": [
+          {
+            "key": "life-personal-plan",
+            "name": "个人计划"
+          },
+          {
+            "key": "life-consumption",
+            "name": "消费决策"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422175966,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "2.1.0"
+      },
+      {
+        "category": "data-analysis",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1788596642110,
+        "description": "针对同期群提供看板能力，帮助用户快速完成相关任务并减少返工",
+        "description_zh": "针对同期群提供看板能力，帮助用户快速完成相关任务并减少返工",
+        "downloads": 123,
+        "homepage": "https://api.skillhub.cn/org-0ll53pt7/cohort-dashboard",
+        "iconUrl": null,
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "同期群看板助手",
+        "namespace": {
+          "canonicalName": "@org-0ll53pt7/cohort-dashboard",
+          "displayName": "org-0ll53pt7",
+          "handle": "org-0ll53pt7",
+          "publicSlug": "cohort-dashboard"
+        },
+        "ownerName": "u_04a46b4e",
+        "publisher": {
+          "name": "海口蓝羽兴体育文化发展有限公司",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "海口蓝羽兴体育文化发展有限公司",
+          "orgId": "org-0ll53pt7"
+        },
+        "score": 24.83579099975164,
+        "slug": "cohort-dashboard",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "data-visualization",
+            "name": "数据可视化"
+          },
+          {
+            "key": "data-user-analysis",
+            "name": "用户分析"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422175960,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1793068415862,
+        "description": "新用户注册免费调用300次！！！\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据；本包实际实现公告列表搜索与材料整理，不声称已实现监控、订阅或提醒。原词为“测控系统自动试验软件”，软件与测控自动试验任务须有同一公告证据，不把通用软件测试、采集硬件或测量仪器直接认定为本题软件采购。按公告区分软件许可、定制开发、升级、运维、集成与硬件任务，不预设全部包含；混合系统包不证明软件独立采购或允许分包。用户要求同一公告同时涉及三个词时用“测控 自动试验 软件”一次查询；或关系仅用于用户明确的多个独立表达，不自动扩词扩页。中标作为跟踪信息，不当正在报名商机。原词可能遗漏近邻表达，用户授权扩词时标明范围。",
+        "description_zh": "新用户注册免费调用300次！！！\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据；本包实际实现公告列表搜索与材料整理，不声称已实现监控、订阅或提醒。原词为“测控系统自动试验软件”，软件与测控自动试验任务须有同一公告证据，不把通用软件测试、采集硬件或测量仪器直接认定为本题软件采购。按公告区分软件许可、定制开发、升级、运维、集成与硬件任务，不预设全部包含；混合系统包不证明软件独立采购或允许分包。用户要求同一公告同时涉及三个词时用“测控 自动试验 软件”一次查询；或关系仅用于用户明确的多个独立表达，不自动扩词扩页。中标作为跟踪信息，不当正在报名商机。原词可能遗漏近邻表达，用户授权扩词时标明范围。",
+        "downloads": 6561,
+        "homepage": "https://api.skillhub.cn/org-whlskj/measurement-control-auto-test-software-tender",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/614891/fa508edf9b6c4cbabf6eae62e09f0f5d.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "测控系统自动试验软件招投标商机搜索",
+        "namespace": {
+          "canonicalName": "@org-whlskj/measurement-control-auto-test-software-tender",
+          "displayName": "org-whlskj",
+          "handle": "org-whlskj",
+          "publicSlug": "measurement-control-auto-test-software-tender"
+        },
+        "ownerName": "u_7990b9ad",
+        "publisher": {
+          "name": "览山科技",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "武汉览山科技有限公司",
+          "orgId": "org-w84qkjpe"
+        },
+        "score": 1324.7774369867523,
+        "slug": "measurement-control-auto-test-software-tender",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-growth",
+            "name": "增长分析"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422175951,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1793178901695,
+        "description": "新用户注册免费调用300次！！！\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据；本包实现列表搜索及用户材料整理，不声称实现监控或提醒。依据公告区分应急管理信息系统运维、物资采购及系统建设；范围不清标待核验，混合包不推定可分包。中标属于跟踪信息，不当正在报名商机。",
+        "description_zh": "新用户注册免费调用300次！！！\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据；本包实现列表搜索及用户材料整理，不声称实现监控或提醒。依据公告区分应急管理信息系统运维、物资采购及系统建设；范围不清标待核验，混合包不推定可分包。中标属于跟踪信息，不当正在报名商机。",
+        "downloads": 4223,
+        "homepage": "https://api.skillhub.cn/org-mbvufw6y/emergency-management-system-maintenance-tender",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/629785/9af25cd1ca7b4c0d9a93ba0e41ef8b81.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "应急管理信息系统运维招投标商机",
+        "namespace": {
+          "canonicalName": "@org-mbvufw6y/emergency-management-system-maintenance-tender",
+          "displayName": "org-mbvufw6y",
+          "handle": "org-mbvufw6y",
+          "publicSlug": "emergency-management-system-maintenance-tender"
+        },
+        "ownerName": "u_84294987",
+        "publisher": {
+          "name": "精英量界",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "精英量界（武汉）工程管理有限公司",
+          "orgId": "org-mbvufw6y"
+        },
+        "score": 852.695490991473,
+        "slug": "emergency-management-system-maintenance-tender",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-growth",
+            "name": "增长分析"
+          },
+          {
+            "key": "biz-project-management",
+            "name": "项目管理"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422175943,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "data-analysis",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1791447552343,
+        "description": "面向造价咨询项目的公开招投标信息查询、公告解析、项目筛选、企业与采购人监控、项目对比和结果核验助手；由世舶招投标数据 API 提供全国公开招采数据，支持按全过程造价咨询、投资估算、概算、预算编制、工程量清单、招标控制价、过程计量、变更签证、索赔、结算审核、竣工决算、工程审计、造价争议鉴定、地区、时间、采购人、企业、项目类型、投资规模、预算和项目阶段筛选，帮助销售、市场、投标、采购和行业研究人员快速定位相关咨询项目，提取项目地点、建设单位、项目类型、投资规模、建安工程费、建筑面积、服务阶段、咨询范围、项目数量、成果文件、计价依据、审核时点、服务期限、驻场要求、人员配置、注册造价工程师要求、服务费计取方式、预算/最高限价、报价与结算方式、资格条件、评分办法和结果状态，并回溯原文证据。对造价咨询、工程审计、财务审计、全过程工程咨询、项目管理、设计咨询、监理、招标代理、施工项目和软件/平台采购项目进行明确区分；缺失字段标记未披露，不把相似关键词命中或模型推断当作公告事实。",
+        "description_zh": "面向造价咨询项目的公开招投标信息查询、公告解析、项目筛选、企业与采购人监控、项目对比和结果核验助手；由世舶招投标数据 API 提供全国公开招采数据，支持按全过程造价咨询、投资估算、概算、预算编制、工程量清单、招标控制价、过程计量、变更签证、索赔、结算审核、竣工决算、工程审计、造价争议鉴定、地区、时间、采购人、企业、项目类型、投资规模、预算和项目阶段筛选，帮助销售、市场、投标、采购和行业研究人员快速定位相关咨询项目，提取项目地点、建设单位、项目类型、投资规模、建安工程费、建筑面积、服务阶段、咨询范围、项目数量、成果文件、计价依据、审核时点、服务期限、驻场要求、人员配置、注册造价工程师要求、服务费计取方式、预算/最高限价、报价与结算方式、资格条件、评分办法和结果状态，并回溯原文证据。对造价咨询、工程审计、财务审计、全过程工程咨询、项目管理、设计咨询、监理、招标代理、施工项目和软件/平台采购项目进行明确区分；缺失字段标记未披露，不把相似关键词命中或模型推断当作公告事实。",
+        "downloads": 6823,
+        "homepage": "https://api.skillhub.cn/org-whlskj/cost-consulting-tender-assistant",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/614891/299790c7eec2416b91bb3b28d8553886.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "造价咨询招标查询助手",
+        "namespace": {
+          "canonicalName": "@org-whlskj/cost-consulting-tender-assistant",
+          "displayName": "org-whlskj",
+          "handle": "org-whlskj",
+          "publicSlug": "cost-consulting-tender-assistant"
+        },
+        "ownerName": "u_7990b9ad",
+        "publisher": {
+          "name": "览山科技",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "武汉览山科技有限公司",
+          "orgId": "org-w84qkjpe"
+        },
+        "score": 1377.6796909862232,
+        "slug": "cost-consulting-tender-assistant",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "data-report",
+            "name": "报表生成"
+          },
+          {
+            "key": "data-insight",
+            "name": "数据洞察"
+          },
+          {
+            "key": "data-competitor",
+            "name": "竞品分析"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422175935,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1793341055465,
+        "description": "新用户注册免费调用300次！！！\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体功能以账户权限、接口实际支持及数据覆盖为准，本技能并未实现全部数据类型或自动监控。围绕市政工程招采，依据公告核验工程专业、采购范围及金额口径，保留原文和核验状态。默认全国近30个自然日按发布时间查询第1页、每页10条；先快速列表，选定项目后深度核验。分析默认近6个月，无适用聚合接口时最多5页有限样本，不代表平台仅有6个月历史。可参与性、资格、截止、工程范围及金额以最新公告和采购文件为准。",
+        "description_zh": "新用户注册免费调用300次！！！\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体功能以账户权限、接口实际支持及数据覆盖为准，本技能并未实现全部数据类型或自动监控。围绕市政工程招采，依据公告核验工程专业、采购范围及金额口径，保留原文和核验状态。默认全国近30个自然日按发布时间查询第1页、每页10条；先快速列表，选定项目后深度核验。分析默认近6个月，无适用聚合接口时最多5页有限样本，不代表平台仅有6个月历史。可参与性、资格、截止、工程范围及金额以最新公告和采购文件为准。",
+        "downloads": 6342,
+        "homepage": "https://api.skillhub.cn/org-unhar74t/municipal-engineering-procurement-radar",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/787967/5d963e0ecd834924bf90ffe21c99d469.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "市政工程招采商机雷达",
+        "namespace": {
+          "canonicalName": "@org-unhar74t/municipal-engineering-procurement-radar",
+          "displayName": "org-unhar74t",
+          "handle": "org-unhar74t",
+          "publicSlug": "municipal-engineering-procurement-radar"
+        },
+        "ownerName": "u_8d67671f",
+        "publisher": {
+          "name": "金里程信息",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "武汉金里程信息科技有限公司",
+          "orgId": "org-unhar74t"
+        },
+        "score": 1280.5576139871944,
+        "slug": "municipal-engineering-procurement-radar",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-sales",
+            "name": "销售助手"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422175927,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "data-analysis",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1794480743167,
+        "description": "水上交通运输设备招标预告查询助手。基于世舶科技招投标数据，按关键词、地区、发布时间检索全国公务船、执法船、客船、货船、拖船、工作船、港口机械、岸桥、场桥、锚机、舵机、航标船等水上交通运输设备采购的招标预告与采购意向，列出项目名称、采购人、地区、预算金额、发布时间和原文链接，帮助投标方提前发现采购商机。",
+        "description_zh": "水上交通运输设备招标预告查询助手。基于世舶科技招投标数据，按关键词、地区、发布时间检索全国公务船、执法船、客船、货船、拖船、工作船、港口机械、岸桥、场桥、锚机、舵机、航标船等水上交通运输设备采购的招标预告与采购意向，列出项目名称、采购人、地区、预算金额、发布时间和原文链接，帮助投标方提前发现采购商机。",
+        "downloads": 2339,
+        "homepage": "https://api.skillhub.cn/user_2f27c082/water-transport-equipment-forecast",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/632384/416c998b63b443c2ade8fafb71475cbc.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "水上交通运输设备招标预告信息查询",
+        "namespace": {
+          "canonicalName": "@user_2f27c082/water-transport-equipment-forecast",
+          "displayName": "user_2f27c082",
+          "handle": "user_2f27c082",
+          "publicSlug": "water-transport-equipment-forecast"
+        },
+        "ownerName": "user_2f27c082",
+        "score": 472.28386299527716,
+        "slug": "water-transport-equipment-forecast",
+        "source": "community",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "data-visualization",
+            "name": "数据可视化"
+          },
+          {
+            "key": "data-report",
+            "name": "报表生成"
+          },
+          {
+            "key": "data-competitor",
+            "name": "竞品分析"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422175919,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      }
+    ],
+    "total": 236301
+  },
+  "message": "success"
+}

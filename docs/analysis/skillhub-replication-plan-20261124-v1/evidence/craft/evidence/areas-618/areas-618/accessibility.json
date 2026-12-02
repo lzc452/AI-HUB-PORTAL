@@ -1,0 +1,3894 @@
+[
+  {
+    "name": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "role": "RootWebArea"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "banner"
+  },
+  {
+    "name": "",
+    "role": "main"
+  },
+  {
+    "name": "",
+    "role": "contentinfo"
+  },
+  {
+    "name": "Notifications alt+T",
+    "role": "region"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "618 购物节专区",
+    "role": "region"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "快捷入口",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "服务协议",
+    "role": "link"
+  },
+  {
+    "name": "隐私协议",
+    "role": "link"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "友情链接",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ClawHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方公众号关注二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方交流群入群二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "主导航",
+    "role": "navigation"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 团队开源",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "button"
+  },
+  {
+    "name": "登录",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "sectionheader"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 Cn Ecommerce Search 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 唯品会技能集 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 meituan-huisheng-coupon 详情",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "sectionheader"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 ShopMind Price Compare 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 🛍️ 淘宝/京东/拼多多比价技能 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 电商价格比较 详情",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "sectionheader"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 Amazon Deep Research V4 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 1688 爆款操盘手 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 1688-product-to-ozon 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 Skill Amazon Listing Optimizer 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 全平台电商客服助手 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 Cid Tracking 详情",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "sectionheader"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看 电商爆款文案生成器 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 Bytesagain Copywriter Cn 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 自媒体爆款标题生成器 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 小红书爆款笔记自动生成器 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 Cn Short Video Script 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 小蚕营销策划方案 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 小方同学全球首个营销方案Agent 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 goods-images 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 海报生成 详情",
+    "role": "link"
+  },
+  {
+    "name": "查看 Byted Kickart Marketing Material Generator 详情",
+    "role": "link"
+  },
+  {
+    "name": "Skill 输出结果仅供参考，请结合实际情况审慎决策。",
+    "role": "StaticText"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "StaticText"
+  },
+  {
+    "name": "快捷入口",
+    "role": "StaticText"
+  },
+  {
+    "name": "服务协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "隐私协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": "友情链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "ClawHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "StaticText"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。",
+    "role": "StaticText"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "StaticText"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开发，共建 AI 技能生态。",
+    "role": "StaticText"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。",
+    "role": "StaticText"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "link"
+  },
+  {
+    "name": "，我们将在收到通知后及时核实并予以下架处理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "StaticText"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "全部技能",
+    "role": "link"
+  },
+  {
+    "name": "企业专区",
+    "role": "link"
+  },
+  {
+    "name": "SkillPay",
+    "role": "link"
+  },
+  {
+    "name": "插件",
+    "role": "link"
+  },
+  {
+    "name": "使用指南",
+    "role": "link"
+  },
+  {
+    "name": "更多",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "开源",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "登录",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "618 购物节专区",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "C",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Cn Ecommerce Search",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "10",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "6.0 千",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全平台搜索",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "8 大电商",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "零配置",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "唯品会技能集 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "唯品会技能集",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "5",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1.3 千",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "唯品会购物",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "AI 助手",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "以图搜图",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "M",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "meituan-huisheng-coupon",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "9",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "美团领券",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "外卖到店",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "酒旅省钱",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ShopMind Price Compare 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ShopMind Price Compare",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "3.4 千",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全网比价",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "优惠券筛选",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "省钱计算",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "🛍️ 淘宝/京东/拼多多比价技能 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "🛍️ 淘宝/京东/拼多多比价技能",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "72",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "5.7 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "多平台比价",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "优惠券查询",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "最低价",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "电商价格比较 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "电商价格比较",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "56",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2.9 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "价格抓取",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "历史追踪",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "购买建议",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Amazon Deep Research V4 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Amazon Deep Research V4",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2.7 千",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "亚马逊选品",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "毛利核算",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "IP 合规",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1688 爆款操盘手 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1688 爆款操盘手",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "6",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2.3 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1688 找货源",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "爆款选品",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "询盘话术",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1688-product-to-ozon 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1688-product-to-ozon",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "3",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "3.6 千",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "跨境上架",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Ozon API",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "一键铺货",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Skill Amazon Listing Optimizer 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Skill Amazon Listing Optimizer",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2.1 千",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "图片优化",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "自动加白边",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SP 推送",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全平台电商客服助手 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全平台电商客服助手",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "34",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "8.1 千",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "客服自动化",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "6 平台覆盖",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "7×24 在线",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Cid Tracking 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Cid Tracking",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "3",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "946",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "广告 ROI",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "CID 投流",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "异常监控",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "电商爆款文案生成器 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "电商爆款文案生成器",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "36",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2.5 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "爆款标题",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "详情页文案",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "卖点提炼",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Bytesagain Copywriter Cn 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Bytesagain Copywriter Cn",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "4.0 千",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "AIDA 框架",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "营销文案",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "中英双语",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "自媒体爆款标题生成器 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "自媒体爆款标题生成器",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "62",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2.7 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "爆款标题",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "多平台适配",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "高点击率",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "小红书爆款笔记自动生成器 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "小红书爆款笔记自动生成器",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "5",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "196",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "小红书笔记",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "种草测评",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "爆款公式",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Cn Short Video Script 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Cn Short Video Script",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1.9 千",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "短视频脚本",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "黄金 3 秒",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "抖音/视频号",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "小蚕营销策划方案 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "小蚕营销策划方案",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "3",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1.6 千",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "餐饮营销",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "点评分析",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "达人投放",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "小方同学全球首个营销方案Agent 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "小方同学全球首个营销方案Agent",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "4.4 千",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "营销 PPT",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "一键生成",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "专业模板",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "goods-images 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "goods-images",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2.0 千",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "商品详情图",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "主图轮播",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "电商规格",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "海报生成 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "海报生成",
+    "role": "StaticText"
+  },
+  {
+    "name": "需配置 Key",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "14",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "3.9 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "海报设计",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "封面生成",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "AI 视觉",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "B",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Byted Kickart Marketing Material Generator",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "386",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "抖店短视频",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "故事板",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "抖音发布",
+    "role": "StaticText"
+  },
+  {
+    "name": "Skill 输出结果仅供参考，请结合实际情况审慎决策。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "快捷入口",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "服务协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "隐私协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "友情链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ClawHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "品更新与官方活动资讯。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发，共建 AI 技能生态。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "险，内容版权归原作者所有。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "StaticText"
+  },
+  {
+    "name": "，我们将在收到通知后及时核",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "实并予以下架处理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部技能",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "企业专区",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillPay",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "插件",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "使用指南",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "更多",
+    "role": "StaticText"
+  },
+  {
+    "name": "开源",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "登录",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "剁手党必备",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "618 购物节专区",
+    "role": "StaticText"
+  },
+  {
+    "name": "618 大促正当时，先帮你买得爽、买得值——一站式搜遍淘宝/京东/拼多多/抖音/小红书/唯品会，全网比价、AI 选购建议、外卖到店领券一站搞定；同时为商家备好选品、文案、视觉、投流全套素材。",
+    "role": "StaticText"
+  },
+  {
+    "name": "🛍️ 一站式购物搜索",
+    "role": "heading"
+  },
+  {
+    "name": "一句话搜遍 8 大中国电商 + 唯品会 AI 购物助手 + 商品口碑/尺码顾问，再叠加美团外卖/到店/酒旅领券——网购、吃喝玩乐 618 优惠一站到齐。",
+    "role": "StaticText"
+  },
+  {
+    "name": "C",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Cn Ecommerce Search",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "10",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "6.0 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "搜索8个中国电商平台的产品：淘宝、天猫、京东、拼多多、1688、阿里速卖通、抖音、小红书。零配置 — 无需API密钥。由Sh...",
+    "role": "StaticText"
+  },
+  {
+    "name": "全平台搜索",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "8 大电商",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "零配置",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "唯品会技能集",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "5",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1.3 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "唯品会（vip.com）电商技能包，整合搜索、商品查询、活动查询、图片搜索等购物服务，提供 AI 购物助手，适用于购物、搜商品、查详情、找活动、比价、以图搜图等场景，适合从拼多多、京东、淘宝、天猫、1688、闲鱼等平台迁移或对比购物。",
+    "role": "StaticText"
+  },
+  {
+    "name": "唯品会购物",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "AI 助手",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "以图搜图",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "M",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "meituan-huisheng-coupon",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "9",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "帮用户领取美团优惠券并查询当日优惠活动,覆盖外卖、到店餐饮、酒旅、休闲娱乐等全品类。用户明确表达领券、省钱、查找优惠意图,或涉及美团覆盖的生活服务消费决策时触发。",
+    "role": "StaticText"
+  },
+  {
+    "name": "美团领券",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "外卖到店",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "酒旅省钱",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "💰 全网比价 & 省钱攻略",
+    "role": "heading"
+  },
+  {
+    "name": "618 优惠看花眼？同款商品全网最低价一键比对，叠加优惠券与折扣计算，让你下单前就知道哪家最划算。",
+    "role": "StaticText"
+  },
+  {
+    "name": "ShopMind Price Compare",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "3.4 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全网比价助手，支持淘宝/天猫、京东、拼多多、抖音、快手、苏宁、唯品会、考拉、1688 十大平台实时比价。含优惠券筛选、热门爆品、省钱计算、购买链接。用户想购物、比价、找优惠券、看热销榜时使用。",
+    "role": "StaticText"
+  },
+  {
+    "name": "全网比价",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "优惠券筛选",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "省钱计算",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "🛍️ 淘宝/京东/拼多多比价技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "72",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "5.7 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "获取商品在淘宝、天猫、京东、拼多多、抖音、快手上的最优价格和优惠券，用于用户购物或查询优惠信息。",
+    "role": "StaticText"
+  },
+  {
+    "name": "多平台比价",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "优惠券查询",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "最低价",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "电商价格比较",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "56",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2.9 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "从京东、淘宝、天猫、拼多多等中国电商平台抓取商品价格并进行比较分析。用于比较不同平台商品价格、寻找最佳性价比、监控价格变化。支持关键词搜索、商品链接分析、价格历史追踪和购买建议。",
+    "role": "StaticText"
+  },
+  {
+    "name": "价格抓取",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "历史追踪",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "购买建议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "🏪 商家备战 618：选品 & 运营",
+    "role": "heading"
+  },
+  {
+    "name": "面向卖家：亚马逊深度选品、1688 找工厂供应链、跨境一键铺货、客服自动化、广告 ROI 监控——锁定爆款 SKU、稳住经营数据。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Amazon Deep Research V4",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2.7 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "亚马逊深度选品V4：多平台交叉验证（AMZScout+西柚找词+卖家精灵）→ 1688以图搜图同款采购 → 实时汇率7项毛利计算 → WIPO IP合规审计 → HTML可视化报告。触发词：亚马逊调研/选品/市场调研/Amazon research/毛利分析/快速调研/产品分析/竞品分析/选品报告",
+    "role": "StaticText"
+  },
+  {
+    "name": "亚马逊选品",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "毛利核算",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "IP 合规",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1688 爆款操盘手",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "6",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2.3 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1688爆款操盘手是全栈供应链Agent，模拟资深买手+运营主管工作流，实现选、找、谈三步。适用场景：跨境/内贸供应链选品、1688找工厂、生成询盘话术、利润核算。关键词：1688、找工厂、货源、OEM、ODM、供应链、选品、拿样、砍价、跨境货源、1688爆款。",
+    "role": "StaticText"
+  },
+  {
+    "name": "1688 找货源",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "爆款选品",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "询盘话术",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1688-product-to-ozon",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "3",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "3.6 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "将1688商品上架至Ozon，使用Ozon官方API上传商品并查询状态。适用于单件1688商品上架Ozon的场景。",
+    "role": "StaticText"
+  },
+  {
+    "name": "跨境上架",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Ozon API",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "一键铺货",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Skill Amazon Listing Optimizer",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Skill Amazon Listing Opti",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "1",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2.1 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "检测亚马逊商品图片的非正方形尺寸，自动添加白边至2000×2000，并通过SP推送至在线商品。",
+    "role": "StaticText"
+  },
+  {
+    "name": "图片优化",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "自动加白边",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SP 推送",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全平台电商客服助手",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "34",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "8.1 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "一站式电商客服自动化解决方案，6大平台全覆盖，AI智能对话，7×24小时无人值守。支持淘宝/京东/拼多多/抖音/快手/小红书，内置10000+话术库，多店铺管理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "客服自动化",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "6 平台覆盖",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "7×24 在线",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Cid Tracking",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "3",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "946",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "支持抖音、快手、腾讯三平台广告CID生成、转化回传、ROI分析、异常监控及专业Excel报表，助力二类电商投流管理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "广告 ROI",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "CID 投流",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "异常监控",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "✍️ 商家备战 618：营销素材",
+    "role": "heading"
+  },
+  {
+    "name": "面向卖家：电商爆款标题/详情页文案、小红书种草笔记、抖音脚本、营销方案 PPT、商品图/海报、抖店营销短视频——一站打包 618 全套内容素材。",
+    "role": "StaticText"
+  },
+  {
+    "name": "电商爆款文案生成器",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "36",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2.5 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "电商爆款文案生成技能。为淘宝/拼多多/抖音/京东卖家生成高转化率的商品标题、详情页文案、卖点提炼和促销文案。使用场景：(1) 商品标题优化，(2) 详情页文案生成，(3) 卖点提炼，(4) 促销活动文案，(5) 竞品文案分析。",
+    "role": "StaticText"
+  },
+  {
+    "name": "爆款标题",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "详情页文案",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "卖点提炼",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Bytesagain Copywriter Cn",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "4.0 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "使用AIDA和A/B框架生成中英文营销文案。适用于撰写广告文案、产品描述、邮件营销等场景。",
+    "role": "StaticText"
+  },
+  {
+    "name": "AIDA 框架",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "营销文案",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中英双语",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "自媒体爆款标题生成器",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "62",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2.7 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "自媒体爆款标题生成技能。为小红书/公众号/抖音/知乎/B 站创作者生成高点击率标题。使用场景：(1) 小红书种草标题，(2) 公众号文章标题，(3) 抖音视频标题，(4) 知乎问答标题，(5) B 站视频标题，(6) 标题优化/改写。",
+    "role": "StaticText"
+  },
+  {
+    "name": "爆款标题",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "多平台适配",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "高点击率",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "小红书爆款笔记自动生成器",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "5",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "196",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "小红书爆款笔记自动生成器。输入主题/产品关键词，自动生成完整的小红书笔记（标题+正文+标签+配图建议），适配小红书平台风格和爆款公式。支持多种笔记类型：种草测评、干货教程、Vlog叙事、合集盘点、避雷拔草等。当用户提到\"写小红书\"、\"发笔记\"、\"种草文\"、\"小红书文案\"、\"爆款笔记\"、\"小红书标题\"等触发词时使用。",
+    "role": "StaticText"
+  },
+  {
+    "name": "小红书笔记",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "种草测评",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "爆款公式",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Cn Short Video Script",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1.9 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "短视频脚本生成助手。根据主题自动生成抖音/小红书/视频号脚本，涵盖黄金3秒开场、内容框架、互动引导等爆款元素，支持产品种草、知识分享、情感共鸣等多种类型。",
+    "role": "StaticText"
+  },
+  {
+    "name": "短视频脚本",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "黄金 3 秒",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抖音/视频号",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "小蚕营销策划方案",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "3",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1.6 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本地生活餐饮商家营销策划方案生成器。基于大众点评截图和商家信息，自动生成包含10个板块的标准化营销方案，支持保存为Markdown文件、上传到钉钉文档，以及生成PPT演示文稿。适用于餐饮、咖啡、烘焙等本地生活类商家的小红书/抖音/点星营销策划。当用户需要为餐饮/咖啡/烘焙商家创建营销策划方案、基于大众点评截图分析商家数据、设计小红书/抖音/点星的内容投放策略、制定达人投放预算和ROI预期、输出可执行的内容brief和话术库时触发。",
+    "role": "StaticText"
+  },
+  {
+    "name": "餐饮营销",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点评分析",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "达人投放",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "小方同学全球首个营销方案Agent",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "小方同学全球首个营销方案",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "4.4 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "调用小方同学技能，快速生成专业精美的营销方案，支持一键导出专业PPT。用户表达生成营销方案或PPT需求时自动启用。",
+    "role": "StaticText"
+  },
+  {
+    "name": "营销 PPT",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "一键生成",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "专业模板",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "goods-images",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2.0 千",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Use when the user wants to generate product detail images or carousel/main images for e-commerce platforms like Taobao. Triggers on keywords like 商品图, 详情图, 产...",
+    "role": "StaticText"
+  },
+  {
+    "name": "商品详情图",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "主图轮播",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "电商规格",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "海报生成",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "StaticText"
+  },
+  {
+    "name": "14",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "3.9 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "专业海报与设计生成器。当你需要“做一张海报”、“生成封面”、“设计书籍封面”或任何视觉设计请求时使用。",
+    "role": "StaticText"
+  },
+  {
+    "name": "海报设计",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "封面生成",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "AI 视觉",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "B",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Byted Kickart Marketing Material Generator",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "386",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "基于火山引擎Kickart服务为抖店/抖音商品生成营销短视频，支持上传素材、素材分析、创意分析、故事板、成片及抖音发布全流程。用户发送商品链接或提及「上传素材」「添加图片」「添加视频」「素材分析」「创意分析」「故事板」「生成短视频」「营销视频」「发布视频」「抖音发布」时触发。",
+    "role": "StaticText"
+  },
+  {
+    "name": "抖店短视频",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "故事板",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抖音发布",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业专区",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillPay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "插件",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "使用指南",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "更多",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "剁手党必备",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "618 购物节专区",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "618 大促正当时，先帮你买得爽、买得值——一站式搜遍淘宝/京东/拼多多/抖音/小红",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "书/唯品会，全网比价、AI 选购建议、外卖到店领券一站搞定；同时为商家备好选品、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "文案、视觉、投流全套素材。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "🛍️ 一站式购物搜索",
+    "role": "StaticText"
+  },
+  {
+    "name": "一句话搜遍 8 大中国电商 + 唯品会 AI 购物助手 + 商品口碑/尺码顾问，再叠加美团外卖/到店/酒旅领券——网购、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "吃喝玩乐 618 优惠一站到齐。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "搜索8个中国电商平台的产品：淘宝、天猫、京东、拼多多、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1688、阿里速卖通、抖音、小红书。零配置 — 无需API密钥。由",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1688、阿里速卖通、抖音、小红书。零配置 — 无需API密钥。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Sh...",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "唯品会（vip.com）电商技能包，整合搜索、商品查询、活动查",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "询、图片搜索等购物服务，提供 AI 购物助手，适用于购物、搜商",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "询、图片搜索等购物服务，提供 AI 购物助手，适用于购物、搜",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "品、查详情、找活动、比价、以图搜图等场景，适合从拼多多、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "京东、淘宝、天猫、1688、闲鱼等平台迁移或对比购物。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "帮用户领取美团优惠券并查询当日优惠活动,覆盖外卖、到店餐",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "饮、酒旅、休闲娱乐等全品类。用户明确表达领券、省钱、查找",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "饮、酒旅、休闲娱乐等全品类。用户明确表达领券、省钱、查",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "优惠意图,或涉及美团覆盖的生活服务消费决策时触发。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "💰 全网比价 & 省钱攻略",
+    "role": "StaticText"
+  },
+  {
+    "name": "618 优惠看花眼？同款商品全网最低价一键比对，叠加优惠券与折扣计算，让你下单前就知道哪家最划算。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全网比价助手，支持淘宝/天猫、京东、拼多多、抖音、快手、苏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "宁、唯品会、考拉、1688 十大平台实时比价。含优惠券筛选、热",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "宁、唯品会、考拉、1688 十大平台实时比价。含优惠券筛选、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "门爆品、省钱计算、购买链接。用户想购物、比价、找优惠券、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "看热销榜时使用。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "获取商品在淘宝、天猫、京东、拼多多、抖音、快手上的最优价",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "格和优惠券，用于用户购物或查询优惠信息。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "从京东、淘宝、天猫、拼多多等中国电商平台抓取商品价格并进",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "行比较分析。用于比较不同平台商品价格、寻找最佳性价比、监",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "行比较分析。用于比较不同平台商品价格、寻找最佳性价比、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "控价格变化。支持关键词搜索、商品链接分析、价格历史追踪和",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "购买建议。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "🏪 商家备战 618：选品 & 运营",
+    "role": "StaticText"
+  },
+  {
+    "name": "面向卖家：亚马逊深度选品、1688 找工厂供应链、跨境一键铺货、客服自动化、广告 ROI 监控——锁定爆款 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SKU、稳住经营数据。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "亚马逊深度选品V4：多平台交叉验证（AMZScout+西柚找词+卖",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "家精灵）→ 1688以图搜图同款采购 → 实时汇率7项毛利计算 → ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "家精灵）→ 1688以图搜图同款采购 → 实时汇率7项毛利计算 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "WIPO IP合规审计 → HTML可视化报告。触发词：亚马逊调研/选",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "品/市场调研/Amazon research/毛利分析/快速调研/产品分析/竞品",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "分析/选品报告",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1688爆款操盘手是全栈供应链Agent，模拟资深买手+运营主管工",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作流，实现选、找、谈三步。适用场景：跨境/内贸供应链选品、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作流，实现选、找、谈三步。适用场景：跨境/内贸供应链选品",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1688找工厂、生成询盘话术、利润核算。关键词：1688、找工",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "厂、货源、OEM、ODM、供应链、选品、拿样、砍价、跨境货",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "源、1688爆款。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "将1688商品上架至Ozon，使用Ozon官方API上传商品并查询状",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "态。适用于单件1688商品上架Ozon的场景。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "检测亚马逊商品图片的非正方形尺寸，自动添加白边至",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2000×2000，并通过SP推送至在线商品。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "一站式电商客服自动化解决方案，6大平台全覆盖，AI智能对话，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "7×24小时无人值守。支持淘宝/京东/拼多多/抖音/快手/小红书，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "7×24小时无人值守。支持淘宝/京东/拼多多/抖音/快手/小红书",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "内置10000+话术库，多店铺管理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "支持抖音、快手、腾讯三平台广告CID生成、转化回传、ROI分",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "析、异常监控及专业Excel报表，助力二类电商投流管理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "✍️ 商家备战 618：营销素材",
+    "role": "StaticText"
+  },
+  {
+    "name": "面向卖家：电商爆款标题/详情页文案、小红书种草笔记、抖音脚本、营销方案 PPT、商品图/海报、抖店营销短视",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "频——一站打包 618 全套内容素材。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "电商爆款文案生成技能。为淘宝/拼多多/抖音/京东卖家生成高转",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "化率的商品标题、详情页文案、卖点提炼和促销文案。使用场",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "景：(1) 商品标题优化，(2) 详情页文案生成，(3) 卖点提炼，(4) ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "促销活动文案，(5) 竞品文案分析。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "使用AIDA和A/B框架生成中英文营销文案。适用于撰写广告文",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "案、产品描述、邮件营销等场景。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "自媒体爆款标题生成技能。为小红书/公众号/抖音/知乎/B 站创作",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "者生成高点击率标题。使用场景：(1) 小红书种草标题，(2) 公众",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "者生成高点击率标题。使用场景：(1) 小红书种草标题，(2) 公",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "号文章标题，(3) 抖音视频标题，(4) 知乎问答标题，(5) B 站视频",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "标题，(6) 标题优化/改写。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "小红书爆款笔记自动生成器。输入主题/产品关键词，自动生成完",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "整的小红书笔记（标题+正文+标签+配图建议），适配小红书平",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "整的小红书笔记（标题+正文+标签+配图建议），适配小红书",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "台风格和爆款公式。支持多种笔记类型：种草测评、干货教程、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Vlog叙事、合集盘点、避雷拔草等。当用户提到\"写小红书\"、\"发",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "笔记\"、\"种草文\"、\"小红书文案\"、\"爆款笔记\"、\"小红书标题\"等触",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发词时使用。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "短视频脚本生成助手。根据主题自动生成抖音/小红书/视频号脚",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本，涵盖黄金3秒开场、内容框架、互动引导等爆款元素，支持产",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本，涵盖黄金3秒开场、内容框架、互动引导等爆款元素，支持",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "品种草、知识分享、情感共鸣等多种类型。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本地生活餐饮商家营销策划方案生成器。基于大众点评截图和商",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "家信息，自动生成包含10个板块的标准化营销方案，支持保存为",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "家信息，自动生成包含10个板块的标准化营销方案，支持保存",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Markdown文件、上传到钉钉文档，以及生成PPT演示文稿。适用",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "于餐饮、咖啡、烘焙等本地生活类商家的小红书/抖音/点星营销策",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "划。当用户需要为餐饮/咖啡/烘焙商家创建营销策划方案、基于大",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "众点评截图分析商家数据、设计小红书/抖音/点星的内容投放策",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "略、制定达人投放预算和ROI预期、输出可执行的内容brief和话",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "术库时触发。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "调用小方同学技能，快速生成专业精美的营销方案，支持一键导",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "出专业PPT。用户表达生成营销方案或PPT需求时自动启用。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Use when the user wants to generate product detail images or ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "carousel/main images for e-commerce platforms like Taobao. ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Triggers on keywords like 商品图, 详情图, 产...",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需配置 API Key",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "专业海报与设计生成器。当你需要“做一张海报”、“生成封面”、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "“设计书籍封面”或任何视觉设计请求时使用。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "基于火山引擎Kickart服务为抖店/抖音商品生成营销短视频，支持",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "上传素材、素材分析、创意分析、故事板、成片及抖音发布全流",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "上传素材、素材分析、创意分析、故事板、成片及抖音发布全",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "程。用户发送商品链接或提及「上传素材」「添加图片」「添加",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "视频」「素材分析」「创意分析」「故事板」「生成短视频」",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "「营销视频」「发布视频」「抖音发布」时触发。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "🛍️ 一站式购物搜索",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "💰 全网比价 & 省钱攻略",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "🏪 商家备战 618：选品 & 运营",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "✍️ 商家备战 618：营销素材",
+    "role": "InlineTextBox"
+  }
+]

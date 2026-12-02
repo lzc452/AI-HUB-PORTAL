@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "task": "read-only preflight of the single designated local Skill source before any publish action",
+    "captured_at": "2026-11-24",
+    "device": "1500-IT-101203",
+    "env_id": "client:1044603:1703556185091284",
+    "read_only": true,
+    "writes_performed": false,
+    "source_root": "E:\\Workspace\\skills\\dev-expert-pro-test",
+    "credentials_exported": false,
+    "desensitization": "ownerId, namespace, local install path, install/publish timestamps, account handle and GitHub binding name are masked; no secret values copied"
+  },
+  "source_tree": {
+    "exists": true,
+    "file_count": 155,
+    "dir_count": 11,
+    "total_bytes": 1305028,
+    "total_mb": 1.24,
+    "symlinks_or_junctions": false,
+    "by_extension": {
+      ".md": { "files": 112, "bytes": 902043 },
+      ".py": { "files": 33, "bytes": 316600 },
+      ".json": { "files": 6, "bytes": 27184 },
+      ".yaml": { "files": 2, "bytes": 55441 },
+      ".txt": { "files": 1, "bytes": 1392 },
+      ".png": { "files": 1, "bytes": 2368 }
+    },
+    "by_top_dir": {
+      "root": { "files": 6 },
+      "agents": { "files": 1, "bytes": 243 },
+      "hooks": { "files": 29, "bytes": 183670 },
+      "licenses": { "files": 1, "bytes": 1392 },
+      "references": { "files": 111, "bytes": 950915 },
+      "scripts": { "files": 7, "bytes": 154466 }
+    },
+    "top_level_entries": [
+      "agents/", "hooks/", "licenses/", "references/", "scripts/",
+      "LICENSE.md", "SKILL.md", "THIRD_PARTY_NOTICES.md", "_icon.png", "_meta.json", "_skillhub_meta.json"
+    ],
+    "hash_list_file": "preflight-hashes.txt"
+  },
+  "metadata": {
+    "slug": "dev-expert-pro",
+    "slug_sources_consistent": ["SKILL.md:metadata.slug", "_meta.json:slug", "_skillhub_meta.json:slug"],
+    "name_variants": {
+      "skillmd_displayName": "编程专家 Pro",
+      "skillhub_meta_name": "编程专家Pro.Skill",
+      "openai_yaml_display_name": "编程专家 Pro",
+      "note": "three display-name spellings differ; confirm final name before publish"
+    },
+    "version": "1.1.0",
+    "version_sources_consistent": ["SKILL.md:metadata.version", "_meta.json:version", "_skillhub_meta.json:version"],
+    "summary": "工程专题、鸿蒙与微信小程序开发的集成派生版",
+    "description_short": "编程专家 Pro：融合编程专家 2.0.3 工程专题与鸿蒙 ArkTS/ArkUI、微信小程序/小游戏资料；用于项目实现、根因调试、审查、重构、测试、架构性能分析及多端开发验证。",
+    "openai_short_description": "工程专题与鸿蒙、微信小程序开发的集成助手",
+    "source": "skillhub",
+    "requires_api_key": "false",
+    "icon": { "local_file": "_icon.png", "remote_icon_host": "cloudcache.tencent-cloud.com", "remote_icon_path_redacted": true },
+    "masked_fields": {
+      "ownerId": "<ownerId_redacted>",
+      "namespace": "<namespace_redacted>",
+      "canonicalName": "@<namespace_redacted>/dev-expert-pro",
+      "installedAt": "<epoch_ms_redacted>",
+      "publishedAt": "<epoch_ms_redacted>",
+      "iconLocalPath": "<local_path_redacted>"
+    }
+  },
+  "constraint_check": [
+    { "check": "SKILL.md present at package root", "rule": "folder/zip must contain SKILL.md", "observed": "SKILL.md at root, 7646 bytes", "result": "PASS" },
+    { "check": "file count", "rule": "≤ 200 files", "observed": "155 files", "result": "PASS" },
+    { "check": "total size", "rule": "≤ 10.00 MB", "observed": "1,305,028 bytes ≈ 1.24 MB", "result": "PASS" },
+    { "check": "slug format", "rule": "lowercase letters, digits, hyphens", "observed": "dev-expert-pro", "result": "PASS" },
+    { "check": "version format", "rule": "semver", "observed": "1.1.0", "result": "PASS" },
+    { "check": "display name", "rule": "required by form", "observed": "present in three variants", "result": "PASS_WITH_NOTE" },
+    { "check": "description", "rule": "present in SKILL.md frontmatter", "observed": "present", "result": "PASS" },
+    { "check": "API key requirement", "rule": "metadata label", "observed": "requires_api_key=false", "result": "INFO" }
+  ],
+  "risk_flags": [
+    { "item": "local install metadata inside package", "files": ["_meta.json", "_skillhub_meta.json"], "severity": "medium", "note": "Contain owner id, namespace, timestamps, local icon path and remote icon URL. Whether the publisher accepts these files is unverified; consider excluding them before upload if packaging the whole folder.", "action": "flag only; no file copied or changed" },
+    { "item": "helper script named secret_scan.py", "files": ["hooks/secret_scan.py"], "severity": "low", "note": "Name matches secret-scan keyword; it is a scanning helper, not a secret file. No hardcoded key found in regex scan.", "action": "review script source before bundling" },
+    { "item": "embedded python scripts and hooks", "files": ["hooks/*.py", "scripts/*.py"], "severity": "medium", "note": "33 Python files incl. install/deploy/build/probe scripts. SKILL.md itself states scripts must not run without authorization; server-side execution policy is unknown.", "action": "review side effects before publish; do not execute locally during preflight" },
+    { "item": "derivative attribution", "files": ["LICENSE.md", "THIRD_PARTY_NOTICES.md", "licenses/dev-expert-MIT.txt"], "severity": "info", "note": "Upstream MIT attribution retained; SKILL.md states name does not imply endorsement by original author, Tencent, or Huawei.", "action": "keep attribution files in package" },
+    { "item": "secret/personal-data scan", "files": ["all text files"], "severity": "info", "note": "Regex scan for cloud keys, private keys, bearer tokens, passwords, API keys, emails, phone numbers: no real matches. Two phone-regex hits are epoch-millisecond timestamps; one email-like hit is the SSH host ssh.github.com.", "action": "none" }
+  ],
+  "browser_session": {
+    "attached": true,
+    "restarted_or_new_session": false,
+    "login_state": "logged in",
+    "realname_status": "verified (实名认证已通过)",
+    "github_binding": "bound (name masked)",
+    "published_skill_count": 0,
+    "publish_form_url": "/dashboard/publish?from=home",
+    "form_prefill": "none; version defaults to 1.0.0; slug/name/description/changelog empty; file inputs empty",
+    "exposed_endpoints_observed": [
+      "GET /api/v1/auth/me",
+      "GET /api/v1/auth/realname/status",
+      "GET /api/v1/auth/github/status",
+      "GET /api/v1/notifications",
+      "GET /api/v1/notifications/unread-count",
+      "GET /api/v1/categories",
+      "GET /api/v1/aipay/status (excluded module, presence only)"
+    ]
+  },
+  "unverified": [
+    "Server-side file validation (type, size, secret scan, duplicate slug) not exercised",
+    "Category-tag mapping for this skill not selected; option list not enumerated",
+    "Icon upload behavior for local _icon.png not tested",
+    "Review queue duration, approval/rejection criteria, reviewer console not visible to single account",
+    "Cross-user notification and other-role perspectives not verifiable with one account; no second account requested",
+    "GitHub-import branch not tested (source is a local folder)",
+    "Whether local _meta.json / _skillhub_meta.json are accepted or stripped by the publisher",
+    "Final display-name spelling to use"
+  ],
+  "excluded_modules": ["SkillPay", "LoopForge"],
+  "write_action_confirmation_card": "write-action-confirmation-card.md"
+}

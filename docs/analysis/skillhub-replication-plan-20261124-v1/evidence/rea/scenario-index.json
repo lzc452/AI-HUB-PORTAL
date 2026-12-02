@@ -1,0 +1,5724 @@
+{
+  "tool": "rea-agents",
+  "tool_version": "6.10.1",
+  "target": "https://www.skillhub.cn/",
+  "run_date": "2026-11-23",
+  "boundary": "Tourist public read-only; no login, no write, no payment, no publish, no auth bypass; login-boundary branches stopped and recorded.",
+  "totals": {
+    "scenarios": 20,
+    "by_status": {
+      "success": 15,
+      "failed": 1,
+      "not_found": 2,
+      "login_blocked": 2
+    },
+    "archived_attempts": 6
+  },
+  "scenarios": [
+    {
+      "scenario_id": "n0_smoke",
+      "module": "首页基线",
+      "page_url": "https://www.skillhub.cn/",
+      "public_entry_evidence": "直开公开首页 https://www.skillhub.cn/；旧 REA s0 同址可复用对照。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app main"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 2500
+        }
+      ],
+      "started_at": "2026-11-23T08:22:22.000Z",
+      "status": "success",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n0_smoke.json",
+        "result": "evidence/results/n0_smoke_result.json",
+        "stderr": "evidence/results/n0_smoke_stderr.txt",
+        "screenshot": "evidence/screenshots/n0_smoke.png",
+        "dom": "evidence/network/dom/n0_smoke.html",
+        "bodies": [
+          "evidence/network/bodies/n0_smoke__api_skills_page_pageSize_sortBy_order.json",
+          "evidence/network/bodies/n0_smoke__api_skills_page_pageSize_sortBy_order.json",
+          "evidence/network/bodies/n0_smoke__api_skills_page_pageSize_source.json",
+          "evidence/network/bodies/n0_smoke__api_skills_page_pageSize_source.json",
+          "evidence/network/bodies/n0_smoke__api_v1_plugins_page_page_size_sort_scope.json",
+          "evidence/network/bodies/n0_smoke__api_v1_categories.json",
+          "evidence/network/bodies/n0_smoke__api_skills_page_pageSize.json",
+          "evidence/network/bodies/n0_smoke__api_v1_enterprises_page_pageSize.json",
+          "evidence/network/bodies/n0_smoke__api_v1_enterprises_org_r64ixwde.json",
+          "evidence/network/bodies/n0_smoke__api_v1_enterprises_featured_pageSize.json",
+          "evidence/network/bodies/n0_smoke__api_v1_auth_me.json",
+          "evidence/network/bodies/n0_smoke__api_v1_enterprises_org_1p7vfy73.json",
+          "evidence/network/bodies/n0_smoke__api_v1_enterprises_org_yvge8exz.json",
+          "evidence/network/bodies/n0_smoke__api_v1_enterprises_org_qm8l8iwu.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=8&sortBy=stars&order=desc",
+          "query_parameter_names": [
+            "page",
+            "pageSize",
+            "sortBy",
+            "order"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/showcase/trending",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/featured?pageSize=6",
+          "query_parameter_names": [
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/org-r64ixwde",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/org-1p7vfy73",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/org-yvge8exz",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/org-qm8l8iwu",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=3&sortBy=downloads&order=desc",
+          "query_parameter_names": [
+            "page",
+            "pageSize",
+            "sortBy",
+            "order"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=1&source=community",
+          "query_parameter_names": [
+            "page",
+            "pageSize",
+            "source"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=1&source=enterprise",
+          "query_parameter_names": [
+            "page",
+            "pageSize",
+            "source"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises?page=1&pageSize=1",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/plugins?page=1&page_size=12&sort=stars&scope=verified",
+          "query_parameter_names": [
+            "page",
+            "page_size",
+            "sort",
+            "scope"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/skills?page=1&pageSize=3&sortBy=downloads&order=desc",
+          "body_path": "evidence/network/bodies/n0_smoke__api_skills_page_pageSize_sortBy_order.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[3]"
+            ],
+            "total": 236301
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=8&sortBy=stars&order=desc",
+          "body_path": "evidence/network/bodies/n0_smoke__api_skills_page_pageSize_sortBy_order.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[8]"
+            ],
+            "total": 236301
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=1&source=community",
+          "body_path": "evidence/network/bodies/n0_smoke__api_skills_page_pageSize_source.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[1]"
+            ],
+            "total": 172927
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=1&source=enterprise",
+          "body_path": "evidence/network/bodies/n0_smoke__api_skills_page_pageSize_source.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[1]"
+            ],
+            "total": 90122
+          }
+        },
+        {
+          "url": "/api/v1/plugins?page=1&page_size=12&sort=stars&scope=verified",
+          "body_path": "evidence/network/bodies/n0_smoke__api_v1_plugins_page_page_size_sort_scope.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total"
+            ],
+            "inner_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total",
+              "items[12]"
+            ],
+            "total": 24768
+          }
+        },
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n0_smoke__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=24",
+          "body_path": "evidence/network/bodies/n0_smoke__api_skills_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236301
+          }
+        },
+        {
+          "url": "/api/v1/enterprises?page=1&pageSize=1",
+          "body_path": "evidence/network/bodies/n0_smoke__api_v1_enterprises_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total"
+            ],
+            "inner_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total",
+              "items[1]"
+            ],
+            "total": 2205
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/org-r64ixwde",
+          "body_path": "evidence/network/bodies/n0_smoke__api_v1_enterprises_org_r64ixwde.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "inner_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/featured?pageSize=6",
+          "body_path": "evidence/network/bodies/n0_smoke__api_v1_enterprises_featured_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total"
+            ],
+            "inner_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total",
+              "items[6]"
+            ],
+            "total": 7
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n0_smoke__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/org-1p7vfy73",
+          "body_path": "evidence/network/bodies/n0_smoke__api_v1_enterprises_org_1p7vfy73.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "inner_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/org-yvge8exz",
+          "body_path": "evidence/network/bodies/n0_smoke__api_v1_enterprises_org_yvge8exz.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "inner_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/org-qm8l8iwu",
+          "body_path": "evidence/network/bodies/n0_smoke__api_v1_enterprises_org_qm8l8iwu.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "inner_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "total": null
+          }
+        }
+      ],
+      "conclusion": "游客态首页 CSR 壳运行时渲染；导航 Hero、轮播、榜单、Plugin、企业、专家包横幅与页脚可见；首屏并发公开读取接口与旧基线一致。",
+      "anomalies": "showcase/trending 本轮响应体未被 Playwright 保留（旧 p1_rerun/showcase_trending.json 可复用）。",
+      "limitations": "仅观察首屏 3 秒窗口；未滚动加载更多榜单；响应体以 Playwright Response.body() 为准，不保证等于线路字节。",
+      "pending": "首页懒加载榜单后续分页、轮播自动切换时序未验证。",
+      "login_boundary": "无；游客 GET /api/v1/auth/me 返回 401 {error:unauthorized}，属正常未登录态。",
+      "evidence_id": "ev_287f287c78c774c13917398b2e6063af1dca857ceede513d1713d7d852a9994a",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/",
+      "duration_ms": 9964,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    },
+    {
+      "scenario_id": "n10_contest_winners",
+      "module": "大赛-获奖榜",
+      "page_url": "https://www.skillhub.cn/contest/winners",
+      "public_entry_evidence": "sitemap /contest/winners；赛季切换默认 season=3。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 3000
+        }
+      ],
+      "started_at": "2026-11-23T08:24:59.000Z",
+      "status": "success",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n10_contest_winners.json",
+        "result": "evidence/results/n10_contest_winners_result.json",
+        "stderr": "evidence/results/n10_contest_winners_stderr.txt",
+        "screenshot": "evidence/screenshots/n10_contest_winners.png",
+        "dom": "evidence/network/dom/n10_contest_winners.html",
+        "bodies": [
+          "evidence/network/bodies/n10_contest_winners__api_v1_contest_seasons.json",
+          "evidence/network/bodies/n10_contest_winners__api_v1_contest_info.json",
+          "evidence/network/bodies/n10_contest_winners__api_v1_categories.json",
+          "evidence/network/bodies/n10_contest_winners__api_skills_page_pageSize.json",
+          "evidence/network/bodies/n10_contest_winners__api_v1_auth_me.json",
+          "evidence/network/bodies/n10_contest_winners__api_v1_contest_seasons.json",
+          "evidence/network/bodies/n10_contest_winners__api_v1_contest_2026_s3_final_awards_season.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/v1/contest/seasons",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/contest/seasons",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/contest/info",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/contest/2026-s3/final-awards?season=3",
+          "query_parameter_names": [
+            "season"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/v1/contest/seasons",
+          "body_path": "evidence/network/bodies/n10_contest_winners__api_v1_contest_seasons.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "items",
+              "items[3]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/contest/info",
+          "body_path": "evidence/network/bodies/n10_contest_winners__api_v1_contest_info.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "awards",
+              "contestId",
+              "endDate",
+              "name",
+              "nextSeasonStart",
+              "resultDate",
+              "seasonNumber",
+              "sponsors",
+              "startDate",
+              "stats",
+              "status",
+              "submissionEndDate"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n10_contest_winners__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=24",
+          "body_path": "evidence/network/bodies/n10_contest_winners__api_skills_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236303
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n10_contest_winners__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/contest/seasons",
+          "body_path": "evidence/network/bodies/n10_contest_winners__api_v1_contest_seasons.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "items",
+              "items[3]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/contest/2026-s3/final-awards?season=3",
+          "body_path": "evidence/network/bodies/n10_contest_winners__api_v1_contest_2026_s3_final_awards_season.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "awardCounts",
+              "awards",
+              "contestId",
+              "seasonNumber"
+            ],
+            "total": null
+          }
+        }
+      ],
+      "conclusion": "荣誉榜公开：GET /api/v1/contest/seasons（s1/s2/s3 均 result）、/contest/info、/api/v1/contest/2026-s3/final-awards?season=3；awardCounts gold/silver/bronze/sparkle，awards 条目含 awardName、awardTier、awardedAt、category、contestId、displayName、downloads、iconUrl、namespace、ownerHandle；榜单分组：校园创意大师/校园实用大师/校园人气大师。",
+      "anomalies": "seasons 接口在本页被请求两次。",
+      "limitations": "未切换历史赛季；获奖作品外链到普通技能详情。",
+      "pending": "历史赛季获奖数据、奖项图标与名次字段待确认。",
+      "login_boundary": "无。",
+      "evidence_id": "ev_c27a365f290f97f4f5984b8f6e0e07b2f37ac6cf5c81c5891683717d3ea55e9e",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/contest/winners?season=3",
+      "duration_ms": 9911,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    },
+    {
+      "scenario_id": "n11_hermes",
+      "module": "AI 搭子（/hermes）",
+      "page_url": "https://www.skillhub.cn/hermes",
+      "public_entry_evidence": "sitemap /hermes；SOUL 子路由挂在 /hermes 下；页面自述适配 Hermes、OpenClaw 等智能体平台。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 3000
+        }
+      ],
+      "started_at": "2026-11-23T08:25:18.000Z",
+      "status": "success",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n11_hermes.json",
+        "result": "evidence/results/n11_hermes_result.json",
+        "stderr": "evidence/results/n11_hermes_stderr.txt",
+        "screenshot": "evidence/screenshots/n11_hermes.png",
+        "dom": "evidence/network/dom/n11_hermes.html",
+        "bodies": [
+          "evidence/network/bodies/n11_hermes__api_v1_categories.json",
+          "evidence/network/bodies/n11_hermes__api_skills_page_pageSize.json",
+          "evidence/network/bodies/n11_hermes__api_v1_activity_20260415_combinations_page_pageSize.json",
+          "evidence/network/bodies/n11_hermes__api_v1_auth_me.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/v1/activity/20260415/combinations?page=1&pageSize=1",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n11_hermes__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=24",
+          "body_path": "evidence/network/bodies/n11_hermes__api_skills_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236303
+          }
+        },
+        {
+          "url": "/api/v1/activity/20260415/combinations?page=1&pageSize=1",
+          "body_path": "evidence/network/bodies/n11_hermes__api_v1_activity_20260415_combinations_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n11_hermes__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        }
+      ],
+      "conclusion": "/hermes 为『AI 搭子』装配落地页：步骤 1 选择 Soul、步骤 2 选择技能包；公开展示速查人格卡；GET /api/v1/activity/20260415/combinations?page=1&pageSize=1 返回 401（组合推荐需登录）。",
+      "anomalies": "活动路径含日期段 20260415，可能随活动轮换。",
+      "limitations": "组合推荐、盲盒抽取（0/3）未登录不可见；页面未提供独立 Soul 列表接口证据。",
+      "pending": "登录后验证组合推荐、盲盒抽取、技能包搭配；活动路径有效期待观察。",
+      "login_boundary": "入口 URL https://www.skillhub.cn/hermes；被拦截功能：combinations 组合推荐；401 {error:unauthorized}。",
+      "evidence_id": "ev_5a76f55ff1181d6116cc34d033a01d236f6a2091a012131b743f692a44f541a5",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/hermes",
+      "duration_ms": 10536,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    },
+    {
+      "scenario_id": "n12_skills_list",
+      "module": "全部技能（保留模块缺口）",
+      "page_url": "https://www.skillhub.cn/skills",
+      "public_entry_evidence": "导航 /skills?sortBy=score；旧 REA s2 同址。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 3000
+        }
+      ],
+      "started_at": "2026-11-23T08:25:37.000Z",
+      "status": "success",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n12_skills_list.json",
+        "result": "evidence/results/n12_skills_list_result.json",
+        "stderr": "evidence/results/n12_skills_list_stderr.txt",
+        "screenshot": "evidence/screenshots/n12_skills_list.png",
+        "dom": "evidence/network/dom/n12_skills_list.html",
+        "bodies": [
+          "evidence/network/bodies/n12_skills_list__api_skills_page_pageSize_sortBy_order.json",
+          "evidence/network/bodies/n12_skills_list__api_v1_categories.json",
+          "evidence/network/bodies/n12_skills_list__api_skills_page_pageSize.json",
+          "evidence/network/bodies/n12_skills_list__api_v1_auth_me.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24&sortBy=score&order=desc",
+          "query_parameter_names": [
+            "page",
+            "pageSize",
+            "sortBy",
+            "order"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/skills?page=1&pageSize=24&sortBy=score&order=desc",
+          "body_path": "evidence/network/bodies/n12_skills_list__api_skills_page_pageSize_sortBy_order.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236303
+          }
+        },
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n12_skills_list__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=24",
+          "body_path": "evidence/network/bodies/n12_skills_list__api_skills_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236303
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n12_skills_list__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        }
+      ],
+      "conclusion": "默认列表 GET /api/skills?page=1&pageSize=24&sortBy=score&order=desc；页内排序 Tab（全部/近期飙升/收藏量/最近上新）、搜索框、列表/卡片切换、场景分类控件可见；卡片含分类标签与下载/配置标记。",
+      "anomalies": "无。",
+      "limitations": "本轮未重复排序/搜索点击（旧 s2/s2b/s2c/s2d 已覆盖）；首屏未见分页控件，疑似懒加载。",
+      "pending": "场景分类下拉选项与筛选请求、滚动加载下一页的请求参数待确认（见 n12b 失败记录）。",
+      "login_boundary": "无。",
+      "evidence_id": "ev_b4a740d06daa1fed4813c8d0fd7c81a1795a0ea43c998d691da61cfb14e10b6f",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/skills?sortBy=score",
+      "duration_ms": 12129,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    },
+    {
+      "scenario_id": "n12b_skills_category",
+      "module": "全部技能-分类筛选交互（失败保留）",
+      "page_url": "https://www.skillhub.cn/skills",
+      "public_entry_evidence": "n12 页内 aria-label=场景分类 控件。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "open_category",
+          "action": "click",
+          "locator": {
+            "kind": "css",
+            "selector": "[aria-label='场景分类']"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "wait_options",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 1500
+        }
+      ],
+      "started_at": "2026-11-23T08:19:49.000Z",
+      "status": "failed",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n12b_skills_category.json",
+        "result": "evidence/results/failures/n12b_skills_category_click_timeout.json",
+        "stderr": "evidence/results/failures/n12b_skills_category_stderr.txt",
+        "screenshot": null,
+        "dom": "evidence/network/dom/n12b_skills_category_click_timeout.html",
+        "bodies": [
+          "evidence/network/bodies/n12b_skills_category_click_timeout__api_v1_categories.json",
+          "evidence/network/bodies/n12b_skills_category_click_timeout__api_skills_page_pageSize.json",
+          "evidence/network/bodies/n12b_skills_category_click_timeout__api_skills_page_pageSize_sortBy_order.json",
+          "evidence/network/bodies/n12b_skills_category_click_timeout__api_v1_auth_me.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24&sortBy=score&order=desc",
+          "query_parameter_names": [
+            "page",
+            "pageSize",
+            "sortBy",
+            "order"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n12b_skills_category_click_timeout__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=24",
+          "body_path": "evidence/network/bodies/n12b_skills_category_click_timeout__api_skills_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236290
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=24&sortBy=score&order=desc",
+          "body_path": "evidence/network/bodies/n12b_skills_category_click_timeout__api_skills_page_pageSize_sortBy_order.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236290
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n12b_skills_category_click_timeout__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        }
+      ],
+      "conclusion": "点击 [aria-label='场景分类'] 10000ms 超时，下拉选项未展开；未产生筛选请求。失败为定位/可操作性问题，不作为分类功能不存在的证据。",
+      "anomalies": "控件为自定义 Radix/Select 触发层，aria-label 节点可能非可点击目标；存在移动端/桌面双控件严格模式风险（旧 F11 同类陷阱）。",
+      "limitations": "未改用 role=combobox 或父级 trigger 重试；选项清单与 category 参数未取得。",
+      "pending": "后续需用可点击 trigger 定位重试点开分类下拉，记录选项与 /api/skills?category= 请求。",
+      "login_boundary": "无。",
+      "evidence_id": "ev_5da0491f837b32cd689c0383533358d0699375ed78a0d2c0b85d9f8ab07391f5",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/skills?sortBy=score",
+      "duration_ms": 14029,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "accessibility",
+          "action",
+          "dom",
+          "events",
+          "url"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "open_category",
+          "action": "click",
+          "status": "failed",
+          "error": "locator.click: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('[aria-label=\\'场景分类\\']')\n    - locator resolved to <button dir=\"ltr\" data-size=\"\" type=\"button\" role=\"combobox\" aria-label=\"场景分类\" data-state=\"closed\" aria-expanded=\"false\" aria-autocomplete=\"none\" aria-controls=\"radix-_r_6_\" class=\"group flex cursor-pointer items-center justify-between gap-2 whitespace-nowrap border outline"
+        },
+        {
+          "step_id": "wait_options",
+          "action": "wait_for_timeout",
+          "status": "cancelled",
+          "error": "not executed after an earlier action failure"
+        }
+      ]
+    },
+    {
+      "scenario_id": "n13_detail_segments",
+      "module": "技能详情公开段（保留模块缺口）",
+      "page_url": "https://www.skillhub.cn/skills/zcwl/multi-search-engine",
+      "public_entry_evidence": "旧预研定位详情 /skills/zcwl/multi-search-engine；旧 s3/s3b 同址。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 3000
+        }
+      ],
+      "started_at": "2026-11-23T08:25:59.000Z",
+      "status": "success",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n13_detail_segments.json",
+        "result": "evidence/results/n13_detail_segments_result.json",
+        "stderr": "evidence/results/n13_detail_segments_stderr.txt",
+        "screenshot": "evidence/screenshots/n13_detail_segments.png",
+        "dom": "evidence/network/dom/n13_detail_segments.html",
+        "bodies": [
+          "evidence/network/bodies/n13_detail_segments__api_v1_skills_multi_search_engine_evaluation_namespace.json",
+          "evidence/network/bodies/n13_detail_segments__api_v1_open_skills_multi_search_engine_versions_3_0_4_signat_namespace.json",
+          "evidence/network/bodies/n13_detail_segments__api_v1_contest_info.json",
+          "evidence/network/bodies/n13_detail_segments__api_v1_contest_skills_multi_search_engine_joined.json",
+          "evidence/network/bodies/n13_detail_segments__api_v1_skills_multi_search_engine_token_usage_namespace.json",
+          "evidence/network/bodies/n13_detail_segments__api_v1_skills_multi_search_engine_recommendations_pageSize_namespace.json",
+          "evidence/network/bodies/n13_detail_segments__api_v1_categories.json",
+          "evidence/network/bodies/n13_detail_segments__api_skills_page_pageSize.json",
+          "evidence/network/bodies/n13_detail_segments__api_v1_skills_multi_search_engine_files_version_namespace.json",
+          "evidence/network/bodies/n13_detail_segments__api_v1_auth_me.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/v1/skills/multi-search-engine/evaluation?namespace=zcwl",
+          "query_parameter_names": [
+            "namespace"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/contest/info",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/contest/skills/multi-search-engine/joined",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/skills/multi-search-engine/files?version=3.0.4&namespace=zcwl",
+          "query_parameter_names": [
+            "version",
+            "namespace"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/open/skills/multi-search-engine/versions/3.0.4/signature?namespace=zcwl",
+          "query_parameter_names": [
+            "namespace"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/skills/multi-search-engine/token-usage?namespace=zcwl",
+          "query_parameter_names": [
+            "namespace"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/skills/multi-search-engine/recommendations?pageSize=3&namespace=zcwl",
+          "query_parameter_names": [
+            "pageSize",
+            "namespace"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/skills/multi-search-engine/file?path=SKILL.md&version=3.0.4&namespace=zcwl",
+          "query_parameter_names": [
+            "path",
+            "version",
+            "namespace"
+          ],
+          "http_status": 302,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/v1/skills/multi-search-engine/evaluation?namespace=zcwl",
+          "body_path": "evidence/network/bodies/n13_detail_segments__api_v1_skills_multi_search_engine_evaluation_namespace.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "createdAt",
+              "dimensions",
+              "skillId",
+              "summary",
+              "updatedAt",
+              "userSummary",
+              "versionId"
+            ],
+            "inner_keys": [
+              "createdAt",
+              "dimensions",
+              "skillId",
+              "summary",
+              "updatedAt",
+              "userSummary",
+              "versionId"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/open/skills/multi-search-engine/versions/3.0.4/signature?namespace=zcwl",
+          "body_path": "evidence/network/bodies/n13_detail_segments__api_v1_open_skills_multi_search_engine_versions_3_0_4_signat_namespace.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "content_hash",
+              "hash_version",
+              "key_id",
+              "payload",
+              "signature",
+              "signed",
+              "signed_at"
+            ],
+            "inner_keys": [
+              "content_hash",
+              "hash_version",
+              "key_id",
+              "payload",
+              "signature",
+              "signed",
+              "signed_at"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/contest/info",
+          "body_path": "evidence/network/bodies/n13_detail_segments__api_v1_contest_info.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "awards",
+              "contestId",
+              "endDate",
+              "name",
+              "nextSeasonStart",
+              "resultDate",
+              "seasonNumber",
+              "sponsors",
+              "startDate",
+              "stats",
+              "status",
+              "submissionEndDate"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/contest/skills/multi-search-engine/joined",
+          "body_path": "evidence/network/bodies/n13_detail_segments__api_v1_contest_skills_multi_search_engine_joined.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "joined",
+              "slug"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/skills/multi-search-engine/token-usage?namespace=zcwl",
+          "body_path": "evidence/network/bodies/n13_detail_segments__api_v1_skills_multi_search_engine_token_usage_namespace.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "available",
+              "found",
+              "estimated",
+              "model",
+              "requestId",
+              "queryType",
+              "updatedAt",
+              "usage",
+              "referenceNote"
+            ],
+            "inner_keys": [
+              "available",
+              "found",
+              "estimated",
+              "model",
+              "requestId",
+              "queryType",
+              "updatedAt",
+              "usage",
+              "referenceNote"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/skills/multi-search-engine/recommendations?pageSize=3&namespace=zcwl",
+          "body_path": "evidence/network/bodies/n13_detail_segments__api_v1_skills_multi_search_engine_recommendations_pageSize_namespace.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "hasMore",
+              "items",
+              "namespace",
+              "nextCursor",
+              "slug",
+              "traceId"
+            ],
+            "inner_keys": [
+              "hasMore",
+              "items",
+              "namespace",
+              "nextCursor",
+              "slug",
+              "traceId",
+              "items[3]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n13_detail_segments__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=24",
+          "body_path": "evidence/network/bodies/n13_detail_segments__api_skills_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236303
+          }
+        },
+        {
+          "url": "/api/v1/skills/multi-search-engine/files?version=3.0.4&namespace=zcwl",
+          "body_path": "evidence/network/bodies/n13_detail_segments__api_v1_skills_multi_search_engine_files_version_namespace.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "files",
+              "namespace",
+              "version"
+            ],
+            "inner_keys": [
+              "count",
+              "files",
+              "namespace",
+              "version"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n13_detail_segments__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        }
+      ],
+      "conclusion": "详情公开段本轮重跑确认：evaluation、files、open signature、token-usage、recommendations 均 200；另观察到 contest/skills/{slug}/joined 参赛状态、file 正文 302 跳转；推荐接口 hasMore/items/nextCursor/slug/traceId，token-usage 含 available/found/estimated/model/requestId/queryType/usage/referenceNote，签名含 content_hash/hash_version/key_id/payload/signature/signed/signed_at。",
+      "anomalies": "file?path=SKILL.md 返回 302（跳转 COS/正文），与旧 p1 file_skill_md_followed 一致。",
+      "limitations": "未逐 Tab 切换评论/版本/评测（旧证据 p1 可复用）；雷达图数值未与接口逐项对齐。",
+      "pending": "版本历史点选联动、评论最新排序复用旧结论；详情推荐翻页待确认。",
+      "login_boundary": "收藏/评论写操作未执行；游客 auth/me 401。",
+      "evidence_id": "ev_89a42c8e7770288d94afb65ca832dac6179b0ba5a8020dc82796cffd7c9cc5c4",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/skills/zcwl/multi-search-engine",
+      "duration_ms": 10250,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    },
+    {
+      "scenario_id": "n14a_about",
+      "module": "关于（占位路由）",
+      "page_url": "https://www.skillhub.cn/about",
+      "public_entry_evidence": "sitemap /about。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 3000
+        }
+      ],
+      "started_at": "2026-11-23T08:16:10.000Z",
+      "status": "not_found",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n14a_about.json",
+        "result": "evidence/results/n14a_about_result.json",
+        "stderr": "evidence/results/n14a_about_stderr.txt",
+        "screenshot": null,
+        "dom": "evidence/network/dom/n14a_about.html",
+        "bodies": [
+          "evidence/network/bodies/n14a_about__api_v1_categories.json",
+          "evidence/network/bodies/n14a_about__api_skills_page_pageSize.json",
+          "evidence/network/bodies/n14a_about__api_v1_auth_me.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n14a_about__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=24",
+          "body_path": "evidence/network/bodies/n14a_about__api_skills_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236288
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n14a_about__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        }
+      ],
+      "conclusion": "SEO title 为『关于 SkillHub - AI Skills 社区』，但正文渲染站内『? page not found 你访问的页面已不存在或已下线～返回首页』占位；无独立业务接口（仅导航级 auth/me、categories、/api/skills）。",
+      "anomalies": "sitemap 收录但内容页下线/空壳。",
+      "limitations": "未发现其他关于页入口。",
+      "pending": "若后台上线关于内容，需重测正文与接口。",
+      "login_boundary": "无。",
+      "evidence_id": "ev_3429aaff495c8c344782a65db9c7739c9c5ec6559e7308d3d720d790217b816a",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/about",
+      "duration_ms": 10209,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    },
+    {
+      "scenario_id": "n14b_updates",
+      "module": "更新动态（占位路由）",
+      "page_url": "https://www.skillhub.cn/updates",
+      "public_entry_evidence": "sitemap /updates。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 3000
+        }
+      ],
+      "started_at": "2026-11-23T08:16:30.000Z",
+      "status": "not_found",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n14b_updates.json",
+        "result": "evidence/results/n14b_updates_result.json",
+        "stderr": "evidence/results/n14b_updates_stderr.txt",
+        "screenshot": null,
+        "dom": "evidence/network/dom/n14b_updates.html",
+        "bodies": [
+          "evidence/network/bodies/n14b_updates__api_v1_categories.json",
+          "evidence/network/bodies/n14b_updates__api_skills_page_pageSize.json",
+          "evidence/network/bodies/n14b_updates__api_v1_auth_me.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n14b_updates__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=24",
+          "body_path": "evidence/network/bodies/n14b_updates__api_skills_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236288
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n14b_updates__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        }
+      ],
+      "conclusion": "SEO title 为『更新动态 - SkillHub』，正文同样为 page not found 占位；无独立更新动态接口。",
+      "anomalies": "sitemap 收录但内容页下线/空壳。",
+      "limitations": "未发现动态列表其他入口。",
+      "pending": "更新动态列表上线后重测。",
+      "login_boundary": "无。",
+      "evidence_id": "ev_8650af672e61c7720266910240ae5e0dcd759da9620089c9bc6339a4a491d6e3",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/updates",
+      "duration_ms": 7643,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    },
+    {
+      "scenario_id": "n14c_docs_signature",
+      "module": "验签文档",
+      "page_url": "https://www.skillhub.cn/docs/verify-signature",
+      "public_entry_evidence": "详情页『使用说明』链接 /docs/verify-signature?slug=...；sitemap 收录。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 3000
+        }
+      ],
+      "started_at": "2026-11-23T08:16:46.000Z",
+      "status": "success",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n14c_docs_signature.json",
+        "result": "evidence/results/n14c_docs_signature_result.json",
+        "stderr": "evidence/results/n14c_docs_signature_stderr.txt",
+        "screenshot": null,
+        "dom": "evidence/network/dom/n14c_docs_signature.html",
+        "bodies": [
+          "evidence/network/bodies/n14c_docs_signature__api_v1_open_skills_getnote_versions_1_5_7_signature.json",
+          "evidence/network/bodies/n14c_docs_signature__api_v1_categories.json",
+          "evidence/network/bodies/n14c_docs_signature__api_v1_auth_me.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/v1/open/skills/getnote/versions/1.5.7/signature",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/v1/open/skills/getnote/versions/1.5.7/signature",
+          "body_path": "evidence/network/bodies/n14c_docs_signature__api_v1_open_skills_getnote_versions_1_5_7_signature.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "content_hash",
+              "hash_version",
+              "key_id",
+              "payload",
+              "signature",
+              "signed",
+              "signed_at"
+            ],
+            "inner_keys": [
+              "content_hash",
+              "hash_version",
+              "key_id",
+              "payload",
+              "signature",
+              "signed",
+              "signed_at"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n14c_docs_signature__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n14c_docs_signature__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        }
+      ],
+      "conclusion": "公开文档页：如何验证 Skill 内容、发给 Agent 验签、结果说明、验签在查什么、终端自检、开发者 API 集成四步（获取版本签名/平台公钥/Ed25519 验签/内容指纹比对）；示例 GET /api/v1/open/skills/getnote/versions/1.5.7/signature 200。",
+      "anomalies": "文档示例签名取自固定示例技能 getnote@1.5.7。",
+      "limitations": "未在终端实际执行验签命令；公钥获取入口未单独核验。",
+      "pending": "公钥接口路径与文档命令可执行性待受控环境验证。",
+      "login_boundary": "无。",
+      "evidence_id": "ev_af5856b558f2a77871a055e6eaaa7e479f5e7228503634c3a9e4411699a23c17",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/docs/verify-signature",
+      "duration_ms": 7094,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    },
+    {
+      "scenario_id": "n15_area_featured",
+      "module": "精选榜单专区",
+      "page_url": "https://www.skillhub.cn/areas/featured",
+      "public_entry_evidence": "sitemap /areas/featured。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 3000
+        }
+      ],
+      "started_at": "2026-11-23T08:26:18.000Z",
+      "status": "success",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n15_area_featured.json",
+        "result": "evidence/results/n15_area_featured_result.json",
+        "stderr": "evidence/results/n15_area_featured_stderr.txt",
+        "screenshot": "evidence/screenshots/n15_area_featured.png",
+        "dom": "evidence/network/dom/n15_area_featured.html",
+        "bodies": [
+          "evidence/network/bodies/n15_area_featured__api_v1_categories.json",
+          "evidence/network/bodies/n15_area_featured__api_v1_skills_batch.json",
+          "evidence/network/bodies/n15_area_featured__api_skills_page_pageSize.json",
+          "evidence/network/bodies/n15_area_featured__api_v1_auth_me.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "POST",
+          "path": "/api/v1/skills/batch",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n15_area_featured__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/skills/batch",
+          "body_path": "evidence/network/bodies/n15_area_featured__api_v1_skills_batch.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items",
+              "missing"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "missing",
+              "items[10]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=24",
+          "body_path": "evidence/network/bodies/n15_area_featured__api_skills_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236303
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n15_area_featured__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        }
+      ],
+      "conclusion": "专区公开渲染精选榜单；成员技能经 POST /api/v1/skills/batch 批量公开读取（count=10），条目含 latestVersion、owner、securityReports 等；与旧专家包 batch 行为同类，非业务写入。",
+      "anomalies": "batch 为 POST 但语义为公开批量读取，本轮未扩大 POST 使用。",
+      "limitations": "其余 areas 子路由（618/gaokao/miniprogram）仅取得 CSR 壳，未在浏览器渲染验证。",
+      "pending": "其他活动专区内容与数据来源待确认。",
+      "login_boundary": "无。",
+      "evidence_id": "ev_c69330776bb20cfd17790354407305e7f897fe6d20778c70110ebb9f382b765b",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/areas/featured",
+      "duration_ms": 10767,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    },
+    {
+      "scenario_id": "n1_nav_desktop_menus",
+      "module": "整站导航-桌面端",
+      "page_url": "https://www.skillhub.cn/",
+      "public_entry_evidence": "首页顶部导航真实控件：[dt-eid='nav-primary-group']（更多）、[dt-eid='nav-open-source-trigger']（开源）。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "open_more_menu",
+          "action": "click",
+          "locator": {
+            "kind": "css",
+            "selector": "[dt-eid='nav-primary-group']"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "wait_more_menu",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "[role='menu']"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle_more",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 1500
+        },
+        {
+          "step_id": "open_source_menu",
+          "action": "click",
+          "locator": {
+            "kind": "css",
+            "selector": "[dt-eid='nav-open-source-trigger']"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle_source",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 1500
+        }
+      ],
+      "started_at": "2026-11-23T08:22:41.000Z",
+      "status": "success",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n1_nav_desktop_menus.json",
+        "result": "evidence/results/n1_nav_desktop_menus_result.json",
+        "stderr": "evidence/results/n1_nav_desktop_menus_stderr.txt",
+        "screenshot": "evidence/screenshots/n1_nav_desktop_menus.png",
+        "dom": "evidence/network/dom/n1_nav_desktop_menus.html",
+        "bodies": [
+          "evidence/network/bodies/n1_nav_desktop_menus__api_skills_page_pageSize_source.json",
+          "evidence/network/bodies/n1_nav_desktop_menus__api_skills_page_pageSize_source.json",
+          "evidence/network/bodies/n1_nav_desktop_menus__api_skills_page_pageSize_sortBy_order.json",
+          "evidence/network/bodies/n1_nav_desktop_menus__api_v1_plugins_page_page_size_sort_scope.json",
+          "evidence/network/bodies/n1_nav_desktop_menus__api_v1_categories.json",
+          "evidence/network/bodies/n1_nav_desktop_menus__api_skills_page_pageSize.json",
+          "evidence/network/bodies/n1_nav_desktop_menus__api_v1_enterprises_page_pageSize.json",
+          "evidence/network/bodies/n1_nav_desktop_menus__api_v1_auth_me.json",
+          "evidence/network/bodies/n1_nav_desktop_menus__api_skills_page_pageSize_sortBy_order.json",
+          "evidence/network/bodies/n1_nav_desktop_menus__api_v1_enterprises_featured_pageSize.json",
+          "evidence/network/bodies/n1_nav_desktop_menus__api_v1_enterprises_org_r64ixwde.json",
+          "evidence/network/bodies/n1_nav_desktop_menus__api_v1_enterprises_org_1p7vfy73.json",
+          "evidence/network/bodies/n1_nav_desktop_menus__api_v1_enterprises_org_yvge8exz.json",
+          "evidence/network/bodies/n1_nav_desktop_menus__api_v1_enterprises_org_qm8l8iwu.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=8&sortBy=stars&order=desc",
+          "query_parameter_names": [
+            "page",
+            "pageSize",
+            "sortBy",
+            "order"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/showcase/trending",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/featured?pageSize=6",
+          "query_parameter_names": [
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/org-r64ixwde",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/org-1p7vfy73",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/org-yvge8exz",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/org-qm8l8iwu",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=3&sortBy=downloads&order=desc",
+          "query_parameter_names": [
+            "page",
+            "pageSize",
+            "sortBy",
+            "order"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=1&source=community",
+          "query_parameter_names": [
+            "page",
+            "pageSize",
+            "source"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=1&source=enterprise",
+          "query_parameter_names": [
+            "page",
+            "pageSize",
+            "source"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises?page=1&pageSize=1",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/plugins?page=1&page_size=12&sort=stars&scope=verified",
+          "query_parameter_names": [
+            "page",
+            "page_size",
+            "sort",
+            "scope"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/skills?page=1&pageSize=1&source=community",
+          "body_path": "evidence/network/bodies/n1_nav_desktop_menus__api_skills_page_pageSize_source.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[1]"
+            ],
+            "total": 172927
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=1&source=enterprise",
+          "body_path": "evidence/network/bodies/n1_nav_desktop_menus__api_skills_page_pageSize_source.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[1]"
+            ],
+            "total": 90122
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=8&sortBy=stars&order=desc",
+          "body_path": "evidence/network/bodies/n1_nav_desktop_menus__api_skills_page_pageSize_sortBy_order.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[8]"
+            ],
+            "total": 236301
+          }
+        },
+        {
+          "url": "/api/v1/plugins?page=1&page_size=12&sort=stars&scope=verified",
+          "body_path": "evidence/network/bodies/n1_nav_desktop_menus__api_v1_plugins_page_page_size_sort_scope.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total"
+            ],
+            "inner_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total",
+              "items[12]"
+            ],
+            "total": 24768
+          }
+        },
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n1_nav_desktop_menus__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=24",
+          "body_path": "evidence/network/bodies/n1_nav_desktop_menus__api_skills_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236301
+          }
+        },
+        {
+          "url": "/api/v1/enterprises?page=1&pageSize=1",
+          "body_path": "evidence/network/bodies/n1_nav_desktop_menus__api_v1_enterprises_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total"
+            ],
+            "inner_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total",
+              "items[1]"
+            ],
+            "total": 2205
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n1_nav_desktop_menus__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=3&sortBy=downloads&order=desc",
+          "body_path": "evidence/network/bodies/n1_nav_desktop_menus__api_skills_page_pageSize_sortBy_order.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[3]"
+            ],
+            "total": 236301
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/featured?pageSize=6",
+          "body_path": "evidence/network/bodies/n1_nav_desktop_menus__api_v1_enterprises_featured_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total"
+            ],
+            "inner_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total",
+              "items[6]"
+            ],
+            "total": 7
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/org-r64ixwde",
+          "body_path": "evidence/network/bodies/n1_nav_desktop_menus__api_v1_enterprises_org_r64ixwde.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "inner_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/org-1p7vfy73",
+          "body_path": "evidence/network/bodies/n1_nav_desktop_menus__api_v1_enterprises_org_1p7vfy73.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "inner_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/org-yvge8exz",
+          "body_path": "evidence/network/bodies/n1_nav_desktop_menus__api_v1_enterprises_org_yvge8exz.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "inner_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/org-qm8l8iwu",
+          "body_path": "evidence/network/bodies/n1_nav_desktop_menus__api_v1_enterprises_org_qm8l8iwu.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "inner_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "total": null
+          }
+        }
+      ],
+      "conclusion": "桌面常驻导航：全部技能 /skills?sortBy=score、企业专区 /enterprise-zone、SkillPay /skillpay、插件 /plugins、使用指南 /tutorials；『更多』下拉公开项：专家包 /skillspackage、SOUL 广场 /soul、大赛 /contest；『开源』下拉为两个外链：GitHub Tencent/LoopForge、https://loopforge.cn/。",
+      "anomalies": "下拉为 Radix 菜单，菜单项是运行时渲染的 button/anchor，静态壳 HTML 不含这些链接。",
+      "limitations": "未点击菜单内外链跳转（避免离开目标站）；开源菜单其余条目未逐项展开。",
+      "pending": "开源下拉是否还有其他外链，需登录态或更长观察窗口确认。",
+      "login_boundary": "无；导航『发布 Skill』『登录』按钮未点击。",
+      "evidence_id": "ev_9614fea7f603beab054c5f0707ffffd772aa6d5b30b1904f78ec94cc6f729527",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/",
+      "duration_ms": 9552,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "open_more_menu",
+          "action": "click",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "wait_more_menu",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle_more",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "open_source_menu",
+          "action": "click",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle_source",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    },
+    {
+      "scenario_id": "n2_nav_mobile_menu",
+      "module": "整站导航-移动端",
+      "page_url": "https://www.skillhub.cn/",
+      "public_entry_evidence": "390×844 DP2 视口；汉堡按钮 aria-label=打开导航菜单，点击后变为『关闭导航菜单』。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "open_drawer",
+          "action": "click",
+          "locator": {
+            "kind": "css",
+            "selector": "[aria-label='打开导航菜单']"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "wait_drawer",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 1500
+        }
+      ],
+      "started_at": "2026-11-23T08:22:59.000Z",
+      "status": "success",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n2_nav_mobile_menu.json",
+        "result": "evidence/results/n2_nav_mobile_menu_result.json",
+        "stderr": "evidence/results/n2_nav_mobile_menu_stderr.txt",
+        "screenshot": "evidence/screenshots/n2_nav_mobile_menu.png",
+        "dom": "evidence/network/dom/n2_nav_mobile_menu.html",
+        "bodies": [
+          "evidence/network/bodies/n2_nav_mobile_menu__api_skills_page_pageSize_sortBy_order.json",
+          "evidence/network/bodies/n2_nav_mobile_menu__api_skills_page_pageSize_sortBy_order.json",
+          "evidence/network/bodies/n2_nav_mobile_menu__api_skills_page_pageSize_source.json",
+          "evidence/network/bodies/n2_nav_mobile_menu__api_skills_page_pageSize_source.json",
+          "evidence/network/bodies/n2_nav_mobile_menu__api_v1_categories.json",
+          "evidence/network/bodies/n2_nav_mobile_menu__api_v1_plugins_page_page_size_sort_scope.json",
+          "evidence/network/bodies/n2_nav_mobile_menu__api_skills_page_pageSize.json",
+          "evidence/network/bodies/n2_nav_mobile_menu__api_v1_enterprises_page_pageSize.json",
+          "evidence/network/bodies/n2_nav_mobile_menu__api_v1_enterprises_featured_pageSize.json",
+          "evidence/network/bodies/n2_nav_mobile_menu__api_v1_auth_me.json",
+          "evidence/network/bodies/n2_nav_mobile_menu__api_v1_enterprises_org_1p7vfy73.json",
+          "evidence/network/bodies/n2_nav_mobile_menu__api_v1_enterprises_org_yvge8exz.json",
+          "evidence/network/bodies/n2_nav_mobile_menu__api_v1_enterprises_org_r64ixwde.json",
+          "evidence/network/bodies/n2_nav_mobile_menu__api_v1_enterprises_org_qm8l8iwu.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=8&sortBy=stars&order=desc",
+          "query_parameter_names": [
+            "page",
+            "pageSize",
+            "sortBy",
+            "order"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/showcase/trending",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/featured?pageSize=6",
+          "query_parameter_names": [
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/org-r64ixwde",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/org-1p7vfy73",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/org-yvge8exz",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/org-qm8l8iwu",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=3&sortBy=downloads&order=desc",
+          "query_parameter_names": [
+            "page",
+            "pageSize",
+            "sortBy",
+            "order"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=1&source=community",
+          "query_parameter_names": [
+            "page",
+            "pageSize",
+            "source"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=1&source=enterprise",
+          "query_parameter_names": [
+            "page",
+            "pageSize",
+            "source"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises?page=1&pageSize=1",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/plugins?page=1&page_size=12&sort=stars&scope=verified",
+          "query_parameter_names": [
+            "page",
+            "page_size",
+            "sort",
+            "scope"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/skills?page=1&pageSize=8&sortBy=stars&order=desc",
+          "body_path": "evidence/network/bodies/n2_nav_mobile_menu__api_skills_page_pageSize_sortBy_order.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[8]"
+            ],
+            "total": 236303
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=3&sortBy=downloads&order=desc",
+          "body_path": "evidence/network/bodies/n2_nav_mobile_menu__api_skills_page_pageSize_sortBy_order.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[3]"
+            ],
+            "total": 236303
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=1&source=community",
+          "body_path": "evidence/network/bodies/n2_nav_mobile_menu__api_skills_page_pageSize_source.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[1]"
+            ],
+            "total": 172927
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=1&source=enterprise",
+          "body_path": "evidence/network/bodies/n2_nav_mobile_menu__api_skills_page_pageSize_source.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[1]"
+            ],
+            "total": 90122
+          }
+        },
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n2_nav_mobile_menu__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/plugins?page=1&page_size=12&sort=stars&scope=verified",
+          "body_path": "evidence/network/bodies/n2_nav_mobile_menu__api_v1_plugins_page_page_size_sort_scope.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total"
+            ],
+            "inner_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total",
+              "items[12]"
+            ],
+            "total": 24768
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=24",
+          "body_path": "evidence/network/bodies/n2_nav_mobile_menu__api_skills_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236303
+          }
+        },
+        {
+          "url": "/api/v1/enterprises?page=1&pageSize=1",
+          "body_path": "evidence/network/bodies/n2_nav_mobile_menu__api_v1_enterprises_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total"
+            ],
+            "inner_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total",
+              "items[1]"
+            ],
+            "total": 2205
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/featured?pageSize=6",
+          "body_path": "evidence/network/bodies/n2_nav_mobile_menu__api_v1_enterprises_featured_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total"
+            ],
+            "inner_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total",
+              "items[6]"
+            ],
+            "total": 7
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n2_nav_mobile_menu__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/org-1p7vfy73",
+          "body_path": "evidence/network/bodies/n2_nav_mobile_menu__api_v1_enterprises_org_1p7vfy73.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "inner_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/org-yvge8exz",
+          "body_path": "evidence/network/bodies/n2_nav_mobile_menu__api_v1_enterprises_org_yvge8exz.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "inner_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/org-r64ixwde",
+          "body_path": "evidence/network/bodies/n2_nav_mobile_menu__api_v1_enterprises_org_r64ixwde.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "inner_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/org-qm8l8iwu",
+          "body_path": "evidence/network/bodies/n2_nav_mobile_menu__api_v1_enterprises_org_qm8l8iwu.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "inner_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "total": null
+          }
+        }
+      ],
+      "conclusion": "移动抽屉展开后可见常驻主链接：全部技能、企业专区、SkillPay、插件、使用指南；抽屉内未展开『更多』子菜单，未见 SOUL/大赛/专家包二级入口。",
+      "anomalies": "抽屉 DOM 与首页同树，菜单项与首屏卡片链接混在一起，需按导航区区分。",
+      "limitations": "未展开抽屉内的二级/更多菜单；移动端触控时序未深入。",
+      "pending": "移动端『更多』二级菜单内容、抽屉内登录/发布入口行为待确认。",
+      "login_boundary": "无。",
+      "evidence_id": "ev_40fd1c03512332e4420a03ed062321c81ca615f9c42b88708bafeb23aa76a90f",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/",
+      "duration_ms": 8172,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "open_drawer",
+          "action": "click",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "wait_drawer",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    },
+    {
+      "scenario_id": "n4_enterprise_zone",
+      "module": "企业专区-列表",
+      "page_url": "https://www.skillhub.cn/enterprise-zone",
+      "public_entry_evidence": "导航『企业专区』/enterprise-zone；sitemap 收录；旧首页企业卡片区可对照。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 3000
+        }
+      ],
+      "started_at": "2026-11-23T08:23:17.000Z",
+      "status": "success",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n4_enterprise_zone.json",
+        "result": "evidence/results/n4_enterprise_zone_result.json",
+        "stderr": "evidence/results/n4_enterprise_zone_stderr.txt",
+        "screenshot": "evidence/screenshots/n4_enterprise_zone.png",
+        "dom": "evidence/network/dom/n4_enterprise_zone.html",
+        "bodies": [
+          "evidence/network/bodies/n4_enterprise_zone__api_skills_page_pageSize.json",
+          "evidence/network/bodies/n4_enterprise_zone__api_v1_categories.json",
+          "evidence/network/bodies/n4_enterprise_zone__api_v1_enterprises_featured_pageSize.json",
+          "evidence/network/bodies/n4_enterprise_zone__api_v1_enterprises_industry_tags.json",
+          "evidence/network/bodies/n4_enterprise_zone__api_v1_auth_me.json",
+          "evidence/network/bodies/n4_enterprise_zone__api_v1_enterprises_hot_skills_pageSize.json",
+          "evidence/network/bodies/n4_enterprise_zone__api_v1_enterprises_sort_page_pageSize.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/featured?pageSize=5",
+          "query_parameter_names": [
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/latest?pageSize=6",
+          "query_parameter_names": [
+            "pageSize"
+          ],
+          "http_status": null,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/hot-skills?pageSize=6",
+          "query_parameter_names": [
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/industry-tags",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises?sort=downloads&page=1&pageSize=18",
+          "query_parameter_names": [
+            "sort",
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/skills?page=1&pageSize=24",
+          "body_path": "evidence/network/bodies/n4_enterprise_zone__api_skills_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236303
+          }
+        },
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n4_enterprise_zone__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/featured?pageSize=5",
+          "body_path": "evidence/network/bodies/n4_enterprise_zone__api_v1_enterprises_featured_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total"
+            ],
+            "inner_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total",
+              "items[5]"
+            ],
+            "total": 7
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/industry-tags",
+          "body_path": "evidence/network/bodies/n4_enterprise_zone__api_v1_enterprises_industry_tags.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "items"
+            ],
+            "inner_keys": [
+              "items",
+              "items[12]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n4_enterprise_zone__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/hot-skills?pageSize=6",
+          "body_path": "evidence/network/bodies/n4_enterprise_zone__api_v1_enterprises_hot_skills_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total"
+            ],
+            "inner_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total",
+              "items[6]"
+            ],
+            "total": 89002
+          }
+        },
+        {
+          "url": "/api/v1/enterprises?sort=downloads&page=1&pageSize=18",
+          "body_path": "evidence/network/bodies/n4_enterprise_zone__api_v1_enterprises_sort_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total"
+            ],
+            "inner_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total",
+              "items[18]"
+            ],
+            "total": 2205
+          }
+        }
+      ],
+      "conclusion": "公开企业专区落地：精选企业、最新入驻、热门技能、行业标签、企业列表四段；列表 GET /api/v1/enterprises?sort=downloads&page=1&pageSize=18，total=2205；企业详情路由 /enterprise/:orgId。",
+      "anomalies": "/api/v1/enterprises/latest?pageSize=6 在观察窗口内 request-unfinished，响应状态与正文未保留。",
+      "limitations": "未翻页、未切换行业标签或排序；企业卡片外链跳转未逐一点击。",
+      "pending": "latest 接口重跑、行业标签筛选与列表分页/排序交互待确认。",
+      "login_boundary": "无写入；followed 类字段仅在详情接口只读出现，未执行关注。",
+      "evidence_id": "ev_36fd94d45d14f6e59a7f19a1c689e4abaaccca19d3f3af8073f367068f1290a3",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/enterprise-zone",
+      "duration_ms": 7126,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    },
+    {
+      "scenario_id": "n5_enterprise_detail",
+      "module": "企业专区-详情",
+      "page_url": "https://www.skillhub.cn/enterprise/org-2orcbd4z",
+      "public_entry_evidence": "由 n4 列表公开卡片链接 /enterprise/org-2orcbd4z（智创未来）进入。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 3000
+        }
+      ],
+      "started_at": "2026-11-23T08:23:33.000Z",
+      "status": "success",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n5_enterprise_detail.json",
+        "result": "evidence/results/n5_enterprise_detail_result.json",
+        "stderr": "evidence/results/n5_enterprise_detail_stderr.txt",
+        "screenshot": "evidence/screenshots/n5_enterprise_detail.png",
+        "dom": "evidence/network/dom/n5_enterprise_detail.html",
+        "bodies": [
+          "evidence/network/bodies/n5_enterprise_detail__api_v1_categories.json",
+          "evidence/network/bodies/n5_enterprise_detail__api_skills_page_pageSize.json",
+          "evidence/network/bodies/n5_enterprise_detail__api_v1_auth_me.json",
+          "evidence/network/bodies/n5_enterprise_detail__api_v1_enterprises_org_2orcbd4z.json",
+          "evidence/network/bodies/n5_enterprise_detail__api_v1_enterprises_org_2orcbd4z_skills_sort_page_pageSize.json",
+          "evidence/network/bodies/n5_enterprise_detail__api_v1_enterprises_org_2orcbd4z_publisher_profiles.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/org-2orcbd4z",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/org-2orcbd4z/publisher-profiles",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/enterprises/org-2orcbd4z/skills?sort=downloads&page=1&pageSize=12",
+          "query_parameter_names": [
+            "sort",
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n5_enterprise_detail__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=24",
+          "body_path": "evidence/network/bodies/n5_enterprise_detail__api_skills_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236303
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n5_enterprise_detail__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/org-2orcbd4z",
+          "body_path": "evidence/network/bodies/n5_enterprise_detail__api_v1_enterprises_org_2orcbd4z.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "inner_keys": [
+              "description",
+              "enterpriseFullName",
+              "enterpriseShortName",
+              "followed",
+              "followersCount",
+              "industryTags",
+              "isFeatured",
+              "logoUrl",
+              "name",
+              "orgId",
+              "publishedSkillCount",
+              "totalDownloads",
+              "totalStars"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/org-2orcbd4z/skills?sort=downloads&page=1&pageSize=12",
+          "body_path": "evidence/network/bodies/n5_enterprise_detail__api_v1_enterprises_org_2orcbd4z_skills_sort_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total"
+            ],
+            "inner_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total",
+              "items[12]"
+            ],
+            "total": 843
+          }
+        },
+        {
+          "url": "/api/v1/enterprises/org-2orcbd4z/publisher-profiles",
+          "body_path": "evidence/network/bodies/n5_enterprise_detail__api_v1_enterprises_org_2orcbd4z_publisher_profiles.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "items",
+              "total"
+            ],
+            "inner_keys": [
+              "items",
+              "total",
+              "items[1]"
+            ],
+            "total": 1
+          }
+        }
+      ],
+      "conclusion": "企业详情公开可读：企业资料、发布者档案、成员技能三段；详情接口返回资料字段，成员技能 GET .../skills?sort=downloads&page=1&pageSize=12；页内有排序方式与业务大类控件。",
+      "anomalies": "无。",
+      "limitations": "仅取一个企业样本；详情内排序/业务大类筛选未操作。",
+      "pending": "其他企业详情字段差异、成员技能翻页与筛选待确认。",
+      "login_boundary": "关注企业（followed 写操作）未执行；游客 auth/me 401。",
+      "evidence_id": "ev_3a0e961003db0b75b12f55db62253d1440c6c98787195246a6d32dfb2efb0a49",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/enterprise/org-2orcbd4z",
+      "duration_ms": 6963,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    },
+    {
+      "scenario_id": "n6_skillpay",
+      "module": "SkillPay",
+      "page_url": "https://www.skillhub.cn/skillpay",
+      "public_entry_evidence": "导航『SkillPay』/skillpay；sitemap 收录；首页 SkillPay 特性卡。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 3000
+        }
+      ],
+      "started_at": "2026-11-23T08:23:49.000Z",
+      "status": "success",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n6_skillpay.json",
+        "result": "evidence/results/n6_skillpay_result.json",
+        "stderr": "evidence/results/n6_skillpay_stderr.txt",
+        "screenshot": "evidence/screenshots/n6_skillpay.png",
+        "dom": "evidence/network/dom/n6_skillpay.html",
+        "bodies": [
+          "evidence/network/bodies/n6_skillpay__api_v1_categories.json",
+          "evidence/network/bodies/n6_skillpay__api_skills_page_pageSize.json",
+          "evidence/network/bodies/n6_skillpay__api_v1_auth_me.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n6_skillpay__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=24",
+          "body_path": "evidence/network/bodies/n6_skillpay__api_skills_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236303
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n6_skillpay__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        }
+      ],
+      "conclusion": "SkillPay 为公开招商/说明落地页：变现能力、双渠道接入、已入驻企业、接入步骤等说明；公开链接含 /tutorials#skillpay-overview、/skills?category=pay-skill&sortBy=score、外链合作方站、/dashboard/publish?from=skillpay_cta；页面未加载独立 SkillPay 业务列表接口。",
+      "anomalies": "页面未见支付/商户态接口；pay-skill 分类来自全局 /api/v1/categories。",
+      "limitations": "未进入支付/商户入驻流程；合作方外链未访问。",
+      "pending": "Pay Skill 列表筛选、商户号绑定与成交链路属登录/业务写范围，本轮未验证。",
+      "login_boundary": "『上架 Pay Skill』指向 /dashboard/publish?from=skillpay_cta，发布提交受登录与发布权限拦截（旧 s5 已验证发布路由拦截）。",
+      "evidence_id": "ev_c833c156c64d84260523fe9a56e8dbf438e86c803ea3e95925f12eb19f291ab3",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/skillpay",
+      "duration_ms": 10680,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    },
+    {
+      "scenario_id": "n7_soul",
+      "module": "SOUL 广场",
+      "page_url": "https://www.skillhub.cn/soul",
+      "public_entry_evidence": "『更多』下拉 /soul；sitemap 收录。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 3000
+        }
+      ],
+      "started_at": "2026-11-23T08:24:24.000Z",
+      "status": "success",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n7_soul.json",
+        "result": "evidence/results/n7_soul_result.json",
+        "stderr": "evidence/results/n7_soul_stderr.txt",
+        "screenshot": "evidence/screenshots/n7_soul.png",
+        "dom": "evidence/network/dom/n7_soul.html",
+        "bodies": [
+          "evidence/network/bodies/n7_soul__api_v1_categories.json",
+          "evidence/network/bodies/n7_soul__api_skills_page_pageSize.json",
+          "evidence/network/bodies/n7_soul__api_v1_auth_me.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n7_soul__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=24",
+          "body_path": "evidence/network/bodies/n7_soul__api_skills_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236303
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n7_soul__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        }
+      ],
+      "conclusion": "SOUL 广场公开展示人格卡片网格（YYDS 神人、HHHH 幽默者、MIAO 喵之人、OH-NO 哦不人、WHY 疑问者、GRASS 草人、MONK 僧侣、MUM 妈妈、SOLO 独行者、GOOD 好人、MALO 吗喽、FAKE 假面人等）；公开链接 /hermes/soul-test（测试我的 SOUL）、/hermes/soul（搭配专家包安装）；本页未加载独立 SOUL 列表接口。",
+      "anomalies": "人格卡片为 button 形态，详情链接在卡片交互后才出现。",
+      "limitations": "未点开单张卡片人设解读；卡片数据来源（内联或技能接口）本轮未定位到独立 API。",
+      "pending": "单卡片详情、人设解读文案来源待确认。",
+      "login_boundary": "测试与搭配入口在子路由触发登录（见 n7b/n7c），本列表页本身公开。",
+      "evidence_id": "ev_93c438d14619529989dcf42f1b17c4d86abb4b13a94b347354fadddd4b959cd0",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/soul",
+      "duration_ms": 9230,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    },
+    {
+      "scenario_id": "n7b_soul_test",
+      "module": "SOUL 性格测试-登录边界",
+      "page_url": "https://www.skillhub.cn/hermes/soul-test",
+      "public_entry_evidence": "n7 页面公开按钮链接 /hermes/soul-test。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 3000
+        }
+      ],
+      "started_at": "2026-11-23T08:18:22.000Z",
+      "status": "login_blocked",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n7b_soul_test.json",
+        "result": "evidence/results/n7b_soul_test_result.json",
+        "stderr": "evidence/results/n7b_soul_test_stderr.txt",
+        "screenshot": null,
+        "dom": "evidence/network/dom/n7b_soul_test.html",
+        "bodies": [
+          "evidence/network/bodies/n7b_soul_test__api_v1_categories.json",
+          "evidence/network/bodies/n7b_soul_test__api_skills_page_pageSize.json",
+          "evidence/network/bodies/n7b_soul_test__api_v1_auth_me.json",
+          "evidence/network/bodies/n7b_soul_test__api_v1_activity_20260415_combinations_page_pageSize.json",
+          "evidence/network/bodies/n7b_soul_test__api_v1_auth_wechat_qrcode.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/v1/activity/20260415/combinations?page=1&pageSize=1",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/wechat/qrcode",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/connect/qrconnect?appid=wx15f09c62e99e2b64&scope=snsapi_login&redirect_uri=https%3A%2F%2Fapi.skillhub.cn%2Fapi%2Fv1%2Fauth%2Fwechat%2Flogin%2Fcallback&state=%3Credacted%3E&login_type=jssdk&self_redirect=false&styletype=&sizetype=&bgcolor=&rst=&ts=%3Credacted%3E&style=black&href=https%3A%2F%2Fcloudcache.tencentcs.com%2Fqcloud%2Ftea%2Fapp%2Fskillhub%2Fassets%2Fwechat-qrcode.jlriwuj6.css",
+          "query_parameter_names": [
+            "appid",
+            "scope",
+            "redirect_uri",
+            "state",
+            "login_type",
+            "self_redirect",
+            "styletype",
+            "sizetype",
+            "bgcolor",
+            "rst",
+            "ts",
+            "style",
+            "href"
+          ],
+          "http_status": 200,
+          "resource_type": "document"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n7b_soul_test__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=24",
+          "body_path": "evidence/network/bodies/n7b_soul_test__api_skills_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236290
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n7b_soul_test__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/activity/20260415/combinations?page=1&pageSize=1",
+          "body_path": "evidence/network/bodies/n7b_soul_test__api_v1_activity_20260415_combinations_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/auth/wechat/qrcode",
+          "body_path": "evidence/network/bodies/n7b_soul_test__api_v1_auth_wechat_qrcode.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "authUrl",
+              "state"
+            ],
+            "inner_keys": [
+              "authUrl",
+              "state"
+            ],
+            "total": null
+          }
+        }
+      ],
+      "conclusion": "直开 /hermes/soul-test 渲染拦截文案『请先登录后再进行 Soul 性格测试』；触发 GET /api/v1/auth/wechat/qrcode 并内嵌微信扫码 iframe（个人登录/团队登录）；/api/v1/activity/20260415/combinations 返回 401；全程无测试提交写请求。",
+      "anomalies": "无。",
+      "limitations": "未扫码、未完成测试；二维码 state 等一次性参数不记录。",
+      "pending": "用户手动登录并确认后拟验证：性格测试答题提交、SOUL 匹配结果、盲盒抽取次数（0/3）与结果回写。",
+      "login_boundary": "入口 URL https://www.skillhub.cn/hermes/soul-test；被拦截功能：Soul 性格测试、盲盒抽取、匹配结果；拟验证范围见 pending。",
+      "evidence_id": "ev_adce31d06cb7a8e8b90e34eaa383fd632212102ba57c4390f80021ece0b7cfc7",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/hermes/soul-test",
+      "duration_ms": 23581,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    },
+    {
+      "scenario_id": "n7c_soul_install",
+      "module": "AI 搭子搭配-登录边界",
+      "page_url": "https://www.skillhub.cn/hermes/soul",
+      "public_entry_evidence": "n7 页面公开按钮链接 /hermes/soul。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 3000
+        }
+      ],
+      "started_at": "2026-11-23T08:18:56.000Z",
+      "status": "login_blocked",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n7c_soul_install.json",
+        "result": "evidence/results/n7c_soul_install_result.json",
+        "stderr": "evidence/results/n7c_soul_install_stderr.txt",
+        "screenshot": null,
+        "dom": "evidence/network/dom/n7c_soul_install.html",
+        "bodies": [
+          "evidence/network/bodies/n7c_soul_install__api_v1_categories.json",
+          "evidence/network/bodies/n7c_soul_install__api_skills_page_pageSize.json",
+          "evidence/network/bodies/n7c_soul_install__api_v1_activity_20260415_combinations_page_pageSize.json",
+          "evidence/network/bodies/n7c_soul_install__api_v1_auth_me.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/v1/activity/20260415/combinations?page=1&pageSize=1",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n7c_soul_install__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=24",
+          "body_path": "evidence/network/bodies/n7c_soul_install__api_skills_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236290
+          }
+        },
+        {
+          "url": "/api/v1/activity/20260415/combinations?page=1&pageSize=1",
+          "body_path": "evidence/network/bodies/n7c_soul_install__api_v1_activity_20260415_combinations_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n7c_soul_install__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        }
+      ],
+      "conclusion": "直开 /hermes/soul 停留『组装你的』搭子装配页；/api/v1/activity/20260415/combinations?page=1&pageSize=1 返回 401 {error:unauthorized}；未出现扫码弹窗；搭配/安装动作未执行。",
+      "anomalies": "无。",
+      "limitations": "未登录，组合推荐与专家包搭配不可见。",
+      "pending": "登录后拟验证：可选 Soul、可选技能包列表、组合推荐结果、安装到 Agent 的链路。",
+      "login_boundary": "入口 URL https://www.skillhub.cn/hermes/soul；被拦截功能：技能包组合推荐与搭配安装；拟验证范围见 pending。",
+      "evidence_id": "ev_a73ac998252c288ee9a911e4626c06882036ce4d16ebf6ae4c3aae77981ce956",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/hermes/soul",
+      "duration_ms": 6816,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    },
+    {
+      "scenario_id": "n8_contest",
+      "module": "大赛-落地页",
+      "page_url": "https://www.skillhub.cn/contest",
+      "public_entry_evidence": "『更多』下拉 /contest；sitemap 收录。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 3000
+        }
+      ],
+      "started_at": "2026-11-23T08:24:43.000Z",
+      "status": "success",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n8_contest.json",
+        "result": "evidence/results/n8_contest_result.json",
+        "stderr": "evidence/results/n8_contest_stderr.txt",
+        "screenshot": "evidence/screenshots/n8_contest.png",
+        "dom": "evidence/network/dom/n8_contest.html",
+        "bodies": [
+          "evidence/network/bodies/n8_contest__api_v1_contest_info.json",
+          "evidence/network/bodies/n8_contest__api_v1_categories.json",
+          "evidence/network/bodies/n8_contest__api_skills_page_pageSize.json",
+          "evidence/network/bodies/n8_contest__api_v1_contest_school_heat_limit.json",
+          "evidence/network/bodies/n8_contest__api_v1_contest_skills_sort_page_pageSize.json",
+          "evidence/network/bodies/n8_contest__api_v1_auth_me.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/v1/contest/info",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/contest/school/heat?limit=1",
+          "query_parameter_names": [
+            "limit"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/contest/skills?sort=trasce&page=1&pageSize=9",
+          "query_parameter_names": [
+            "sort",
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/v1/contest/info",
+          "body_path": "evidence/network/bodies/n8_contest__api_v1_contest_info.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "awards",
+              "contestId",
+              "endDate",
+              "name",
+              "nextSeasonStart",
+              "resultDate",
+              "seasonNumber",
+              "sponsors",
+              "startDate",
+              "stats",
+              "status",
+              "submissionEndDate"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n8_contest__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/skills?page=1&pageSize=24",
+          "body_path": "evidence/network/bodies/n8_contest__api_skills_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "skills",
+              "total",
+              "skills[24]"
+            ],
+            "total": 236303
+          }
+        },
+        {
+          "url": "/api/v1/contest/school/heat?limit=1",
+          "body_path": "evidence/network/bodies/n8_contest__api_v1_contest_school_heat_limit.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "items",
+              "total",
+              "items[1]"
+            ],
+            "total": 495
+          }
+        },
+        {
+          "url": "/api/v1/contest/skills?sort=trasce&page=1&pageSize=9",
+          "body_path": "evidence/network/bodies/n8_contest__api_v1_contest_skills_sort_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total",
+              "items[9]"
+            ],
+            "total": 1432
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n8_contest__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        }
+      ],
+      "conclusion": "大赛落地页公开：赛程/奖项/赞助/统计、参赛技能榜、校园热度；GET /api/v1/contest/info、/contest/school/heat?limit=1、/contest/skills?sort=trasce&page=1&pageSize=9；info 返回赛季 2026-s3『母校宝藏skill大赛』，status=result，stats entryCount=1432 totalAuthors=1052，sponsors 与 awards top10/top30。",
+      "anomalies": "排序参数字面量为 sort=trasce（前端拼写，疑似 trace 笔误），接口仍 200。",
+      "limitations": "未点击『发布参赛 Skill』『登录后查看我的参赛作品』；FAQ 折叠区未展开。",
+      "pending": "参赛报名/提交、我的参赛作品、投票与点赞属登录/写范围，待确认。",
+      "login_boundary": "『登录后查看我的参赛作品』对应 /api/v1/contest/my-entries（bundle 路径），游客未访问；『发布参赛 Skill』跳发布流程，未执行。",
+      "evidence_id": "ev_39ba8f6063d70a70ca358c7ccad8fe624bde660dad7bd61eb2acca10530b45c1",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/contest",
+      "duration_ms": 7121,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    },
+    {
+      "scenario_id": "n9_contest_skills",
+      "module": "大赛-参赛作品",
+      "page_url": "https://www.skillhub.cn/contest/skills",
+      "public_entry_evidence": "n8『查看全部参赛作品』与 sitemap /contest/skills。",
+      "tool_version": "rea-agents@6.10.1",
+      "run_mode": "capture-browser-scenario; headless Chromium; ephemeral tourist browser profile; public read-only; no write/payment/publish/login credentials",
+      "input_actions": [
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "locator": {
+            "kind": "css",
+            "selector": "#app"
+          },
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "locator": null,
+          "destination": null,
+          "wait_until": null,
+          "duration_ms": 3000
+        }
+      ],
+      "started_at": "2026-11-23T08:08:29.000Z",
+      "status": "success",
+      "raw_evidence_paths": {
+        "scenario_input": "evidence/scenarios/n9_contest_skills.json",
+        "result": "evidence/results/n9_contest_skills_result.json",
+        "stderr": "evidence/results/n9_contest_skills_stderr.txt",
+        "screenshot": null,
+        "dom": "evidence/network/dom/n9_contest_skills.html",
+        "bodies": [
+          "evidence/network/bodies/n9_contest_skills__api_v1_contest_info.json",
+          "evidence/network/bodies/n9_contest_skills__api_v1_categories.json",
+          "evidence/network/bodies/n9_contest_skills__api_v1_contest_skills_sort_page_pageSize.json",
+          "evidence/network/bodies/n9_contest_skills__api_v1_auth_me.json"
+        ]
+      },
+      "observed_requests": [
+        {
+          "method": "GET",
+          "path": "/api/v1/contest/info",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/auth/me",
+          "query_parameter_names": [],
+          "http_status": 401,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/categories",
+          "query_parameter_names": [],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/skills?page=1&pageSize=24",
+          "query_parameter_names": [
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/contest/skills?sort=trasce&page=1&pageSize=5",
+          "query_parameter_names": [
+            "sort",
+            "page",
+            "pageSize"
+          ],
+          "http_status": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "observed_response_fields": [
+        {
+          "url": "/api/v1/contest/info",
+          "body_path": "evidence/network/bodies/n9_contest_skills__api_v1_contest_info.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "awards",
+              "contestId",
+              "endDate",
+              "name",
+              "nextSeasonStart",
+              "resultDate",
+              "seasonNumber",
+              "sponsors",
+              "startDate",
+              "stats",
+              "status",
+              "submissionEndDate"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/categories",
+          "body_path": "evidence/network/bodies/n9_contest_skills__api_v1_categories.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "count",
+              "items"
+            ],
+            "inner_keys": [
+              "count",
+              "items",
+              "items[13]"
+            ],
+            "total": null
+          }
+        },
+        {
+          "url": "/api/v1/contest/skills?sort=trasce&page=1&pageSize=5",
+          "body_path": "evidence/network/bodies/n9_contest_skills__api_v1_contest_skills_sort_page_pageSize.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "code",
+              "data",
+              "message"
+            ],
+            "inner_keys": [
+              "items",
+              "page",
+              "pageSize",
+              "total",
+              "items[5]"
+            ],
+            "total": 1432
+          }
+        },
+        {
+          "url": "/api/v1/auth/me",
+          "body_path": "evidence/network/bodies/n9_contest_skills__api_v1_auth_me.json",
+          "summary": {
+            "kind": "object",
+            "top_keys": [
+              "error"
+            ],
+            "inner_keys": [
+              "error"
+            ],
+            "total": null
+          }
+        }
+      ],
+      "conclusion": "参赛作品列表公开：GET /api/v1/contest/skills?sort=trasce&page=1&pageSize=5，data.items/page/pageSize/total=1432；条目含 category、downloads、iconUrl、joinedAt、name、namespace{canonicalName,displayName,handle,publicSlug}。",
+      "anomalies": "无。",
+      "limitations": "未翻页、未切换排序；作品点击跳转普通技能详情（保留模块）。",
+      "pending": "参赛作品翻页与排序枚举、票数/状态字段待确认。",
+      "login_boundary": "无只读边界；投票/提交未触发。",
+      "evidence_id": "ev_51c505c7222cd508302ed6837562c18e446e42a637d898803175869519fce97f",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "146.0.7680.31"
+      },
+      "final_url": "https://www.skillhub.cn/contest/skills",
+      "duration_ms": 6887,
+      "completeness": {
+        "status": "incomplete",
+        "equality_eligible": false,
+        "missing_sections": [
+          "events"
+        ],
+        "truncated_sections": []
+      },
+      "step_summary": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed",
+          "error": null
+        }
+      ]
+    }
+  ],
+  "archived_attempts": [
+    {
+      "scenario_id": "n0_smoke_attempt1_strictmode",
+      "envelope_error": null,
+      "steps": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "failed",
+          "error": "locator.waitFor: Error: strict mode violation: locator('#app main, #app [class*=hero], #app a') resolved to 48 elements:\n    1) <a href=\"/\" aria-label=\"SkillHub 首页\" class=\"group flex items-center gap-2\">…</a> aka getByRole('banner').getByRole('link', { name: 'SkillHub 首页' })\n    2) <a class=\"nav-link\" dt-eid=\"nav-primary-link\" href=\"/skills?sortBy=score\" dt-remark=\"target=/skills?sortBy=score&from"
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "cancelled",
+          "error": "not executed after an earlier action failure"
+        }
+      ],
+      "bodies": [
+        "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_skills_page_pageSize_sortBy_order.json",
+        "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_skills_page_pageSize_source.json",
+        "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_skills_page_pageSize_source.json",
+        "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_skills_page_pageSize_sortBy_order.json",
+        "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_v1_plugins_page_page_size_sort_scope.json",
+        "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_v1_enterprises_featured_pageSize.json",
+        "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_skills_page_pageSize.json",
+        "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_v1_enterprises_org_r64ixwde.json",
+        "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_v1_enterprises_page_pageSize.json",
+        "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_v1_enterprises_org_1p7vfy73.json",
+        "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_v1_enterprises_org_qm8l8iwu.json",
+        "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_v1_categories.json",
+        "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_v1_enterprises_org_yvge8exz.json",
+        "evidence/network/bodies/n0_smoke_attempt1_strictmode__api_v1_auth_me.json"
+      ],
+      "archived_result": "evidence/results/failures/n0_smoke_attempt1_strictmode.json"
+    },
+    {
+      "scenario_id": "n12b_skills_category_click_timeout",
+      "envelope_error": null,
+      "steps": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "open_category",
+          "action": "click",
+          "status": "failed",
+          "error": "locator.click: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('[aria-label=\\'场景分类\\']')\n    - locator resolved to <button dir=\"ltr\" data-size=\"\" type=\"button\" role=\"combobox\" aria-label=\"场景分类\" data-state=\"closed\" aria-expanded=\"false\" aria-autocomplete=\"none\" aria-controls=\"radix-_r_6_\" class=\"group flex cursor-pointer items-center justify-between gap-2 whitespace-nowrap border outline"
+        },
+        {
+          "step_id": "wait_options",
+          "action": "wait_for_timeout",
+          "status": "cancelled",
+          "error": "not executed after an earlier action failure"
+        }
+      ],
+      "bodies": [
+        "evidence/network/bodies/n12b_skills_category_click_timeout__api_v1_categories.json",
+        "evidence/network/bodies/n12b_skills_category_click_timeout__api_skills_page_pageSize.json",
+        "evidence/network/bodies/n12b_skills_category_click_timeout__api_skills_page_pageSize_sortBy_order.json",
+        "evidence/network/bodies/n12b_skills_category_click_timeout__api_v1_auth_me.json"
+      ],
+      "archived_result": "evidence/results/failures/n12b_skills_category_click_timeout.json"
+    },
+    {
+      "scenario_id": "n14_static_pages_attempt1_invalid_goto",
+      "envelope_error": {},
+      "steps": [],
+      "bodies": [],
+      "archived_result": "evidence/results/failures/n14_static_pages_attempt1_invalid_goto.json"
+    },
+    {
+      "scenario_id": "n14_static_pages_attempt2_dupe_stepid",
+      "envelope_error": {},
+      "steps": [],
+      "bodies": [],
+      "archived_result": "evidence/results/failures/n14_static_pages_attempt2_dupe_stepid.json"
+    },
+    {
+      "scenario_id": "n7_soul_attempt1_strictmode",
+      "envelope_error": null,
+      "steps": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "failed",
+          "error": "locator.waitFor: Error: strict mode violation: locator('#app main') resolved to 2 elements:\n    1) <main class=\"flex-1 flex flex-col\">…</main> aka getByRole('main').filter({ hasText: 'SOUL广场给你的 Agent' })\n    2) <main class=\"mx-auto max-w-[1280px]\">…</main> aka getByText('拿不准谁最合拍？先做个小测试摸摸气场。已经一眼心动的话，点开卡片详情，就能看到人设解读和安装说明。YYDS神人YYDS・神人SOUL')\n\nCall log:\n  - waiting for locator('#app main') to be visib"
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "cancelled",
+          "error": "not executed after an earlier action failure"
+        }
+      ],
+      "bodies": [
+        "evidence/network/bodies/n7_soul_attempt1_strictmode__api_v1_categories.json",
+        "evidence/network/bodies/n7_soul_attempt1_strictmode__api_skills_page_pageSize.json",
+        "evidence/network/bodies/n7_soul_attempt1_strictmode__api_v1_auth_me.json"
+      ],
+      "archived_result": "evidence/results/failures/n7_soul_attempt1_strictmode.json"
+    },
+    {
+      "scenario_id": "n8_contest_attempt1_strictmode",
+      "envelope_error": null,
+      "steps": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null
+        },
+        {
+          "step_id": "waitApp",
+          "action": "wait_for",
+          "status": "failed",
+          "error": "locator.waitFor: Error: strict mode violation: locator('#app main') resolved to 2 elements:\n    1) <main class=\"flex-1 flex flex-col\">…</main> aka getByRole('main').first()\n    2) <main aria-busy=\"true\" aria-label=\"加载中\" class=\"relative isolate flex min-h-[calc(100vh-61px)] flex-col items-center justify-center gap-4 overflow-hidden pt-[61px]\">…</main> aka getByRole('main', { name: '加载中' })\n\nCall lo"
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "cancelled",
+          "error": "not executed after an earlier action failure"
+        }
+      ],
+      "bodies": [],
+      "archived_result": "evidence/results/failures/n8_contest_attempt1_strictmode.json"
+    }
+  ]
+}

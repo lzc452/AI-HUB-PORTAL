@@ -1,0 +1,58 @@
+{
+  "code": 0,
+  "data": {
+    "skills": [
+      {
+        "category": "data-analysis",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1794033664779,
+        "description": "OnerosterCSV校验器：沿用上游「OneRoster CSV Validator」骨架，补中文执行步骤与验收口径，交付执行方案。",
+        "description_zh": "OnerosterCSV校验器：沿用上游「OneRoster CSV Validator」骨架，补中文执行步骤与验收口径，交付执行方案。",
+        "downloads": 35,
+        "homepage": "https://api.skillhub.cn/kunlungrowth/growth-flywheel-oneroster-csv-validator",
+        "iconUrl": null,
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "增长飞轮AI-OnerosterCSV校验器",
+        "namespace": {
+          "canonicalName": "@kunlungrowth/growth-flywheel-oneroster-csv-validator",
+          "displayName": "kunlungrowth",
+          "handle": "kunlungrowth",
+          "publicSlug": "growth-flywheel-oneroster-csv-validator"
+        },
+        "ownerName": "u_441b0ae9",
+        "publisher": {
+          "name": "昆仑增长",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "昆仑增长（深圳）技术有限公司",
+          "orgId": "org-zbk7xk96"
+        },
+        "score": 100000,
+        "slug": "growth-flywheel-oneroster-csv-validator",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "data-cleaning",
+            "name": "数据清洗"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422189373,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.1"
+      }
+    ],
+    "total": 90122
+  },
+  "message": "success"
+}

@@ -1,0 +1,108 @@
+{
+  "repo": "D:\\workspace\\AI-HUB-PLATFORM",
+  "zip": "D:\\workspace\\AI-HUB-PORTAL\\docs\\analysis\\skillhub-replication-plan-20261124-v1\\work\\platform-current-code.zip",
+  "bytes": 1165729,
+  "sha256": "7ecc21e6c75ad01c2769f56bbf01dc7ccb3a9c0f9fb8305fbf2ea15c472040a2",
+  "roots": [
+    {
+      "root": "apps/api",
+      "status": "included",
+      "files": 49
+    },
+    {
+      "root": "apps/worker",
+      "status": "included",
+      "files": 10
+    },
+    {
+      "root": "packages",
+      "status": "included",
+      "files": 406
+    },
+    {
+      "root": "infra",
+      "status": "included",
+      "files": 29
+    },
+    {
+      "root": ".github",
+      "status": "included",
+      "files": 4
+    },
+    {
+      "root": "scripts",
+      "status": "included",
+      "files": 40
+    },
+    {
+      "root": "compose.yaml",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "compose.dev.yaml",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "compose.test.yaml",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "compose.production.yaml",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "package.json",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "pnpm-workspace.yaml",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "pnpm-lock.yaml",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "turbo.json",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": ".env.example",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "README.md",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "AGENTS.md",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "vitest.workspace.ts",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "tsconfig.base.json",
+      "status": "included",
+      "files": 1
+    },
+    {
+      "root": "tsconfig.runtime.json",
+      "status": "included",
+      "files": 1
+    }
+  ]
+}

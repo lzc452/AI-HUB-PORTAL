@@ -1,0 +1,339 @@
+{
+  "meta": {
+    "target": "https://www.skillhub.cn/",
+    "device": "1500-IT-101203",
+    "env_id": "client:1044603:1703556185091284",
+    "captured_at": "2026-11-24",
+    "session": "single attached tab; no restart, no session/credential export",
+    "auth": "logged-in state confirmed via /api/v1/auth/me rendering; cookies/token/localStorage not read or exported",
+    "desensitization": "account handle user_<REDACTED>, github binding gh_<REDACTED>, other user/org ids masked; PII values on verify/settings pages not recorded; notification private body not captured",
+    "excluded_modules": ["SkillPay", "LoopForge"],
+    "exclusion_note": "SkillPay and LoopForge are excluded by user scope change. They are not counted in coverage, gaps, pending items, or recommendations; any prior read-only touches are isolated under excluded/."
+  },
+  "scenarios": [
+    {
+      "id": "S01",
+      "module": "首页与导航",
+      "url": "https://www.skillhub.cn/",
+      "action": "observe homepage header, nav, dropdown menus, public cards",
+      "observation": "Logged-in header shows 通知 bell and 用户菜单; nav anchors: /skills, /enterprise-zone, /plugins, /tutorials; 更多 dropdown -> /soul, /contest; 开源 dropdown -> LoopForge github link (excluded). Public sections: install prompt, plugin plaza, enterprise, trending skills, publish guidance.",
+      "requests": [{"method": "GET", "path": "/api/v1/showcase/trending", "status": "ok"}],
+      "evidence": ["screenshots/S01-homepage.png", "dom/S01-homepage.md"],
+      "anomaly": "none",
+      "limitation": "dropdowns require hover; nested items captured after hover",
+      "pending": []
+    },
+    {
+      "id": "S02a",
+      "module": "通知面板",
+      "url": "https://www.skillhub.cn/ (bell entry)",
+      "action": "open notification panel; read body only",
+      "observation": "Panel title 通知; buttons 通知设置, 关闭通知面板; body 暂无通知. No detail opened, no read-state mutation.",
+      "requests": [{"method": "GET", "path": "/api/v1/notifications?limit=20", "status": "ok"}, {"method": "GET", "path": "/api/v1/notifications/unread-count", "status": "ok"}],
+      "evidence": ["screenshots/S02-notification-panel.png"],
+      "anomaly": "none",
+      "limitation": "notification settings page not opened",
+      "pending": []
+    },
+    {
+      "id": "S02b",
+      "module": "用户菜单 / 个人中心",
+      "url": "/dashboard",
+      "action": "open user menu, read dashboard profile and sidebar; logout not clicked",
+      "observation": "Menu shows masked display name/handle; entries 个人中心, 账号设置, 退出登录 (untouched). Dashboard sidebar: profile card with masked name/handle/intro, github bound (masked), 解绑 button untouched; my skills empty; sidebar links to stars, following, verify, keys, settings.",
+      "requests": [{"method": "GET", "path": "/api/v1/dashboard/skills?page=1&pageSize=10&sortBy=updated_at", "status": "ok"}, {"method": "GET", "path": "/api/v1/categories", "status": "ok"}, {"method": "GET", "path": "/api/v1/auth/me", "status": "ok"}, {"method": "GET", "path": "/api/v1/auth/github/status", "status": "ok"}],
+      "evidence": ["dom/S02-account.md"],
+      "anomaly": "profile screenshot removed because it exposed handle/gh name",
+      "limitation": "profile PII/handle not retained; logout and unbind not tested",
+      "pending": []
+    },
+    {
+      "id": "S02c",
+      "module": "我的收藏",
+      "url": "/dashboard/stars",
+      "action": "read starred list; batch download and unfavorite not clicked",
+      "observation": "Subtitle 管理你收藏的 Skills，支持批量下载; search, sort 最近收藏, category filter, 全选, 下载 button; 1 starred public skill; item action 取消收藏 untouched.",
+      "requests": [{"method": "GET", "path": "/dashboard/stars list endpoint rendered in browser", "status": "ok"}],
+      "evidence": ["dom/S02-account.md"],
+      "anomaly": "none",
+      "limitation": "collection/uncollect write action not performed",
+      "pending": []
+    },
+    {
+      "id": "S02d",
+      "module": "我的关注",
+      "url": "/dashboard/following",
+      "action": "read followed list",
+      "observation": "Subtitle 管理你关注的用户与企业; empty state 还没有关注任何人; CTA 浏览 Skills -> /skills. Followed types: users + enterprises.",
+      "requests": [],
+      "evidence": ["dom/S02-account.md"],
+      "anomaly": "none",
+      "limitation": "follow/unfollow write action not performed",
+      "pending": []
+    },
+    {
+      "id": "S02e",
+      "module": "实名认证状态",
+      "url": "/dashboard/verify",
+      "action": "read realname status page only",
+      "observation": "Status 已通过; fields: 证件类型, 姓名(masked in UI), 身份证号(masked in UI), 认证时间; 修改姓名 button untouched. PII values not recorded.",
+      "requests": [{"method": "GET", "path": "/api/v1/auth/realname/status", "status": "ok"}],
+      "evidence": ["dom/S02-account.md"],
+      "anomaly": "page screenshot deleted to avoid PII retention",
+      "limitation": "certificate values not captured by design",
+      "pending": []
+    },
+    {
+      "id": "S02f",
+      "module": "API 密钥",
+      "url": "/dashboard/keys",
+      "action": "read key list; create button not clicked",
+      "observation": "Columns 名称/Key/创建日期/最新使用日期; empty state 还没有任何 API Token; 创建 API key button untouched; CLI publish guide link /tutorials#publish-via-cli.",
+      "requests": [],
+      "evidence": ["dom/S02-account.md"],
+      "anomaly": "none",
+      "limitation": "no key viewed/created/copied",
+      "pending": []
+    },
+    {
+      "id": "S02g",
+      "module": "账号设置",
+      "url": "/dashboard/settings",
+      "action": "read form fields; save/rebind/namespace/delete account not clicked",
+      "observation": "Avatar upload; nickname field (masked); bio 0/60; 保存设置 untouched; phone masked + 换绑 untouched; wechat bound + 换绑 untouched; namespace indiv- prefix rule, 7-day rename, current none; 注销账号 untouched.",
+      "requests": [],
+      "evidence": ["dom/S02-account.md"],
+      "anomaly": "page screenshot deleted to avoid masked phone/handle retention",
+      "limitation": "no profile mutation, rebind, namespace change, or account deletion",
+      "pending": []
+    },
+    {
+      "id": "S03a",
+      "module": "发布类型选择",
+      "url": "/dashboard/publish?from=home",
+      "action": "read type cards and guide link",
+      "observation": "Cards 发布 Skill · 最快上架 and 发布 Pay Skill · 需支付改造; CLI guide link /tutorials#publish-via-cli. Pay Skill path leads to SkillPay exclusion dialog.",
+      "requests": [],
+      "evidence": ["dom/S03-publish.md"],
+      "anomaly": "none",
+      "limitation": "Pay Skill branch stopped at dialog; SkillPay excluded",
+      "pending": []
+    },
+    {
+      "id": "S03b",
+      "module": "发布 Skill 表单",
+      "url": "/dashboard/publish",
+      "action": "read upload/metadata form; no file, no submit",
+      "observation": "Tabs 本地上传 / GitHub 导入. Fields: Skill file* (folder or zip, must contain SKILL.md, max 200 files, <=10.00MB), Slug*, 显示名称*, 图标(preset/custom), Skill 概述(optional, editable), 分类标签(1 primary + up to 3 secondary), 描述, 版本号* default 1.0.0, 变更说明; 提交审核 button untouched.",
+      "requests": [],
+      "evidence": ["dom/S03-publish.md"],
+      "anomaly": "none",
+      "limitation": "no validation errors observed because nothing filled; audit-status states for pending/approved not visible on this empty account",
+      "pending": ["audit statuses in a non-empty account would need a second account or Main-provided evidence"]
+    },
+    {
+      "id": "S04a",
+      "module": "技能列表筛选分页",
+      "url": "/skills?sortBy=score",
+      "action": "read sort tabs, filters, search, view toggle; scroll-load page 2",
+      "observation": "23.7万 skills; sort tabs 全部/近期飙升/收藏量/最近上新; filters source(ClawHub/SkillHub), 13 scene categories + Pay Skill, API Key(需要/无需); search; list/card toggle; scroll pagination page=1 pageSize=24, page=2 loaded.",
+      "requests": [{"method": "GET", "path": "/api/skills?page=&pageSize=24&sortBy=&order=&keyword=&source=", "status": "ok"}],
+      "evidence": ["dom/S04-skill-detail.md", "api-network-summary.md"],
+      "anomaly": "no explicit pager; infinite scroll",
+      "limitation": "deep filter combinations not exercised",
+      "pending": []
+    },
+    {
+      "id": "S04b",
+      "module": "技能详情",
+      "url": "/skills/<ns>/<slug>",
+      "action": "read overview, files, comments, versions, evaluation tabs; no comment/like/reply/star/download",
+      "observation": "Header: rating 4.6 优秀, safety, verified author/enterprise, tags, updated time, version v1.2.4. Tabs: 概述, 文件(72 files tree), 评论(500 chars, emoji, images 0/9, 热门/最新, like/reply/load-more replies), 版本历史(v1.2.4/v1.2.3/v1.2.2 with dates/changelog), 评测报告(TRACE Trust/Reliability/Adaptability/Convention/Effectiveness, composite 4.6/5, AI comment). Sidebar: token estimate, downloads, stars, AI score, author, install to local agent.",
+      "requests": [
+        {"method": "GET", "path": "/api/v1/skills/<slug>/evaluation?namespace=", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/skills/<slug>/versions?namespace=", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/skills/<slug>/recommendations?pageSize=3&namespace=", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/skills/<slug>/token-usage?namespace=", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/skills/<slug>/starred?namespace=", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/skills/<slug>/files?version=&namespace=", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/skills/<slug>/comments?sort=hot&offset=0&limit=20&namespace=", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/open/skills/<slug>/versions/<ver>/signature?namespace=", "status": "ok"}
+      ],
+      "evidence": ["screenshots/S04-skill-detail-overview.png", "dom/S04-skill-detail.md"],
+      "anomaly": "none",
+      "limitation": "comment author handle/body not retained; star/like/reply/download are write actions not triggered",
+      "pending": []
+    },
+    {
+      "id": "S05a",
+      "module": "企业专区",
+      "url": "/enterprise-zone",
+      "action": "read featured/latest/hot sections, industry filters, search",
+      "observation": "Groups 精选企业/最新入驻/热门技能 HOT; 12 industry tabs; enterprise name search; onboarding guide; team-register-manage doc anchor /tutorials#team-register-manage.",
+      "requests": [
+        {"method": "GET", "path": "/api/v1/enterprises?sort=downloads&page=1&pageSize=18", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/enterprises/featured?pageSize=5|6", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/enterprises/latest?pageSize=6", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/enterprises/hot-skills?pageSize=6", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/enterprises/industry-tags", "status": "ok"}
+      ],
+      "evidence": ["dom/S05-enterprise.md"],
+      "anomaly": "none",
+      "limitation": "pagination beyond first screen not exercised",
+      "pending": []
+    },
+    {
+      "id": "S05b",
+      "module": "企业主页 / 关注入口",
+      "url": "/enterprise/org-<ID>",
+      "action": "read profile, stats, sort, category, skill list; follow not clicked",
+      "observation": "Logo, name, verified badge, intro; + 关注 button untouched; stats Skills/粉丝/下载/收藏; sort downloads/stars/recent; business category filter; skill search; list/card view; skill cards link to detail.",
+      "requests": [
+        {"method": "GET", "path": "/api/v1/enterprises/org-<ID>", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/enterprises/org-<ID>/skills?sort=downloads&page=1&pageSize=12", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/enterprises/org-<ID>/publisher-profiles", "status": "ok"}
+      ],
+      "evidence": ["screenshots/S05-enterprise-org.png", "dom/S05-enterprise.md"],
+      "anomaly": "none",
+      "limitation": "follow is a write action; not performed",
+      "pending": []
+    },
+    {
+      "id": "S06a",
+      "module": "Plugin 广场",
+      "url": "/plugins",
+      "action": "read plugin list, categories, sort/scope filters",
+      "observation": "Plugin 广场 2.5 万 plugins; 8 categories; sort stars; scope=verified; list cards with title, summary, stats.",
+      "requests": [
+        {"method": "GET", "path": "/api/v1/plugins?page=1&page_size=24&sort=stars&scope=verified", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/plugins/categories", "status": "ok"}
+      ],
+      "evidence": ["api-network-summary.md"],
+      "anomaly": "none",
+      "limitation": "detail/installation flows not opened",
+      "pending": []
+    },
+    {
+      "id": "S06b",
+      "module": "专家包列表",
+      "url": "/skillspackage",
+      "action": "read expert-package list and categories",
+      "observation": "53 packages; 12 categories; cards link to /hermes/skill/<slug>.",
+      "requests": [{"method": "GET", "path": "/api/v1/skillsets?page=1&pageSize=200", "status": "ok"}],
+      "evidence": ["dom/S07-contest-soul-hermes.md"],
+      "anomaly": "none",
+      "limitation": "only one package detail opened",
+      "pending": ["remaining 52 package details not enumerated"]
+    },
+    {
+      "id": "S07a",
+      "module": "大赛主页",
+      "url": "/contest",
+      "action": "read hero, rules, tracks, my entries, submissions list; no entry/vote",
+      "observation": "第3期 赛果已揭晓, status=result; stats 1432 submissions / 1052 creators; 发布参赛 Skill button disabled; rules: max 5 skills per account per season, no duplicate; my entries 暂无参赛作品; tabs 综合/下载/收藏/最新; tracks 创意脑洞/实用刚需; compliance warnings.",
+      "requests": [
+        {"method": "GET", "path": "/api/v1/contest/info", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/contest/seasons", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/contest/my-entries", "status": "browser ok; http_get 401"},
+        {"method": "GET", "path": "/api/v1/contest/skills?sort=trasce&page=1&pageSize=9", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/contest/school/heat?limit=1", "status": "ok"},
+        {"method": "GET", "path": "/api/v1/contest/skills/<slug>/joined", "status": "ok"}
+      ],
+      "evidence": ["screenshots/S07-contest-hero.png", "dom/S07-contest-soul-hermes.md"],
+      "anomaly": "http_get lacks session and returns 401 on authed endpoints",
+      "limitation": "no submission, vote, or external mini-program entry",
+      "pending": []
+    },
+    {
+      "id": "S07b",
+      "module": "大赛荣誉榜",
+      "url": "/contest/winners?season=3",
+      "action": "read awards and season switch",
+      "observation": "Season 3 switcher; awards: 校园创意大师 gold 5, 校园实用大师 silver 5, 校园人气大师 bronze 5, sparkle 0; award cards link to skill detail; no vote widget visible in result phase.",
+      "requests": [{"method": "GET", "path": "/api/v1/contest/<contestId>/final-awards?season=3", "status": "ok"}],
+      "evidence": ["dom/S07-contest-soul-hermes.md"],
+      "anomaly": "none",
+      "limitation": "winner names/handles masked in evidence",
+      "pending": []
+    },
+    {
+      "id": "S07c",
+      "module": "SOUL 广场",
+      "url": "/soul",
+      "action": "read persona library and entry links",
+      "observation": "16 persona cards (YYDS神人, HHHH幽默者, MIAO喵之人, OH-NO哦不人, WHY疑问者, GRASS草人, MONK僧侣, MUM妈妈, SOLO独行者, GOOD好人, MALO吗喽, FAKE假面人, LOVE-R情种, ZZZZ装睡者, WORK-er工作者, GOGO行人); card fields code/name, SOUL tag, short review, 查看详情; links to /hermes/soul-test and /hermes/soul.",
+      "requests": [{"method": "GET", "path": "/api/v1/activity/20260415/souls", "status": "browser ok; http_get 401"}],
+      "evidence": ["screenshots/S07-soul-plaza.png", "dom/S07-contest-soul-hermes.md"],
+      "anomaly": "card detail button obscured by inner span (BU_TARGET_OBSCURED); drawer not opened",
+      "limitation": "persona interpretation and install-notes detail not read from drawer",
+      "pending": ["persona detail drawer content"]
+    },
+    {
+      "id": "S07d",
+      "module": "SOUL 人格测试",
+      "url": "/hermes/soul-test",
+      "action": "read quiz structure; no answer selected, no submit",
+      "observation": "AI 搭子 Soul 人格测试; progress 1/15; 上一题 disabled; single choice A/B/C; feedback external link.",
+      "requests": [
+        {"method": "GET", "path": "/api/v1/activity/20260415/combinations?page=1&pageSize=1", "status": "browser ok; http_get 401"},
+        {"method": "GET", "path": "/api/v1/activity/20260415/draw-state", "status": "browser ok; http_get 401"}
+      ],
+      "evidence": ["dom/S07-contest-soul-hermes.md"],
+      "anomaly": "none",
+      "limitation": "answer/submit/result flow not exercised by scope",
+      "pending": ["question bank and result mapping only visible after completing quiz"]
+    },
+    {
+      "id": "S07e",
+      "module": "Hermes 组合（Soul + 技能包）",
+      "url": "/hermes/soul; /hermes/skills?matchedSoul=<SOUL>",
+      "action": "read two-step assembly flow, soul carousel, package selection; no install/draw",
+      "observation": "Step 1 choose Soul, step 2 choose skill package; 16 personas, daily 3 blind-box draws (draw state untouched); soul carousel with 人设解读; package page: 11 industry filters + search; combo cards with checkbox, package link, member skill links, +N overflow.",
+      "requests": [
+        {"method": "GET", "path": "/api/v1/activity/20260415/combinations?page=1&pageSize=1", "status": "browser ok; http_get 401"},
+        {"method": "GET", "path": "/api/v1/activity/20260415/draw-state", "status": "browser ok; http_get 401"},
+        {"method": "GET", "path": "/api/v1/skillsets?page=1&pageSize=200", "status": "ok"}
+      ],
+      "evidence": ["dom/S07-contest-soul-hermes.md"],
+      "anomaly": "none",
+      "limitation": "blind-box draw and install are write actions; not performed",
+      "pending": []
+    },
+    {
+      "id": "S07f",
+      "module": "专家包详情",
+      "url": "/hermes/skill/<slug>",
+      "action": "read overview and module tabs",
+      "observation": "Sample package: role, safety, source SkillHub, industry, N skill modules, badge; tabs 概述 (workflow steps referencing member skills) and 技能模块 (member skill list with links); install prompt references skillhub-pack-install.md.",
+      "requests": [{"method": "GET", "path": "/api/v1/skillsets/<slug>", "status": "ok"}],
+      "evidence": ["dom/S07-contest-soul-hermes.md"],
+      "anomaly": "none",
+      "limitation": "one package inspected; member-skill detail opened only via listed links",
+      "pending": []
+    },
+    {
+      "id": "X01",
+      "module": "SkillPay",
+      "url": "/dashboard/merchant; /skillpay",
+      "action": "EXCLUDED BY USER — no further access, observation, or pending work",
+      "observation": "Scope change mid-run: SkillPay fully excluded. Pre-exclusion read-only touches are recorded as a text-only trace in excluded/EXCLUDED.md: merchant onboarding page (支付宝未绑定, 立即入驻 untouched), Pay Skill onboarding dialog, passive nav/home card. The one pre-exclusion dashboard screenshot was deleted on privacy grounds and is not retained. Merchant list, pricing, orders, settlement, payment: not touched.",
+      "requests": [],
+      "evidence": ["excluded/EXCLUDED.md"],
+      "anomaly": "excluded from coverage metrics",
+      "limitation": "excluded module; isolated evidence not merged into main package",
+      "pending": []
+    },
+    {
+      "id": "X02",
+      "module": "LoopForge",
+      "url": "https://github.com/Tencent/LoopForge (only link visible)",
+      "action": "EXCLUDED BY USER — zero access this round",
+      "observation": "Scope change mid-run: LoopForge fully excluded. No page visit, no API observation, no screenshot; GitHub link appeared only in the 开源 dropdown and was not opened.",
+      "requests": [],
+      "evidence": ["excluded/EXCLUDED.md"],
+      "anomaly": "excluded from coverage metrics",
+      "limitation": "excluded module",
+      "pending": []
+    }
+  ]
+}

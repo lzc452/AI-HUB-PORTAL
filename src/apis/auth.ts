@@ -42,7 +42,18 @@ export async function buildLoginEnvelope(employeeId: string, password: string, c
 }
 
 export async function loginWithPassword(employeeId: string, password: string): Promise<LoginResponse> {
-  if (useFixtures) return { actor: await getCurrentActor(), session: { sessionId: "fixture-session", employeeId, deviceLabel: "browser", expiresAt: new Date(Date.now() + 86_400_000).toISOString(), revokedAt: null } };
+  if (useFixtures) {
+    return {
+      actor: await getCurrentActor(),
+      session: {
+        sessionId: "fixture-session",
+        employeeId,
+        deviceLabel: "browser",
+        expiresAt: new Date(Date.now() + 86_400_000).toISOString(),
+        revokedAt: null,
+      },
+    };
+  }
   const challenge = await getLoginChallenge();
   const envelope = await buildLoginEnvelope(employeeId, password, challenge);
   // 登录 401=凭证错误，由弹窗表单错误提示呈现；派发“会话失效”事件会覆盖弹窗的

@@ -1,0 +1,166 @@
+{
+  "validatedAt": "2026-11-24 17:25:12",
+  "environment": "vm linux；openpyxl 3.1.5；CSV utf-8-sig",
+  "checks": [
+    {
+      "check": "任务 28 字段完整",
+      "pass": true,
+      "detail": "55 条任务均含全部 28 字段"
+    },
+    {
+      "check": "任务必填字段无未解释留空",
+      "pass": true,
+      "detail": "空单元格 []"
+    },
+    {
+      "check": "任务编号唯一闭环",
+      "pass": true,
+      "detail": "唯一编号 55 / 任务 55"
+    },
+    {
+      "check": "任务状态仅未开始/阻塞/待确认",
+      "pass": true,
+      "detail": "非法状态 []"
+    },
+    {
+      "check": "跨表任务引用闭环",
+      "pass": true,
+      "detail": "断链 []"
+    },
+    {
+      "check": "单元格无换行/公式",
+      "pass": true,
+      "detail": "问题 []"
+    },
+    {
+      "check": "排除模块不进入任务/差距/排障/待补",
+      "pass": true,
+      "detail": "命中 []"
+    },
+    {
+      "check": "W01–W09 结论编号保留",
+      "pass": true,
+      "detail": "缺失 []"
+    },
+    {
+      "check": "XLSX 可打开且 9 个 Sheet",
+      "pass": true,
+      "detail": "Sheets: ['00总任务表', '01总体路线', '02阶段计划', '03详细任务', '04模块文件映射', '05差异改造', '06问题排障', '07验收回归', '08待补充资料']"
+    },
+    {
+      "check": "XLSX 各表行数与计划一致",
+      "pass": true,
+      "detail": "[{'sheet': '00总任务表', 'rows': 55, 'cols': 28, 'expectedRows': 55}, {'sheet': '01总体路线', 'rows': 9, 'cols': 10, 'expectedRows': 9}, {'sheet': '02阶段计划', 'rows': 9, 'cols': 13, 'expectedRows': 9}, {'sheet': '03详细任务', 'rows': 55, 'cols': 28, 'expectedRows': 55}, {'sheet': '04模块文件映射', 'rows': 23, 'cols': 13, 'expectedRows': 23}, {'sheet': '05差异改造', 'rows': 28, 'cols': 11, 'expectedRows': 28}, {'sheet': '06问题排障', 'rows': 18, 'cols': 12, 'expectedRows': 18}, {'sheet': '07验收回归', 'rows': 35, 'cols': 18, 'expectedRows': 35}, {'sheet': '08待补充资料', 'rows': 28, 'cols': 11, 'expectedRows': 28}]"
+    },
+    {
+      "check": "CSV 表头与 28 字段一致",
+      "pass": true,
+      "detail": "CSV 列数 28"
+    },
+    {
+      "check": "CSV 数据行与 00/03 一致",
+      "pass": true,
+      "detail": "CSV 行 55 / 任务 55"
+    },
+    {
+      "check": "MD 任务编号与总任务表一致",
+      "pass": true,
+      "detail": "MD 55 / 任务 55"
+    }
+  ],
+  "allPassed": true,
+  "statistics": {
+    "taskCount": 55,
+    "routeCount": 9,
+    "phasePlanCount": 9,
+    "mappingCount": 23,
+    "diffCount": 28,
+    "troubleCount": 18,
+    "acceptanceCount": 35,
+    "pendingCount": 28,
+    "byStatus": {
+      "待确认": 8,
+      "阻塞": 1,
+      "未开始": 46
+    },
+    "byPhase": {
+      "P0 基线与保护": 4,
+      "P1 契约与数据": 4,
+      "P2 认证权限": 6,
+      "P3 公共目录与详情": 15,
+      "P4 发布审核": 4,
+      "P5 协作与密钥": 7,
+      "P6 企业扩展与大赛": 5,
+      "P7 SOUL/Hermes": 6,
+      "P8 测试部署回归": 4
+    }
+  },
+  "sheets": [
+    {
+      "sheet": "00总任务表",
+      "rows": 55,
+      "cols": 28,
+      "expectedRows": 55
+    },
+    {
+      "sheet": "01总体路线",
+      "rows": 9,
+      "cols": 10,
+      "expectedRows": 9
+    },
+    {
+      "sheet": "02阶段计划",
+      "rows": 9,
+      "cols": 13,
+      "expectedRows": 9
+    },
+    {
+      "sheet": "03详细任务",
+      "rows": 55,
+      "cols": 28,
+      "expectedRows": 55
+    },
+    {
+      "sheet": "04模块文件映射",
+      "rows": 23,
+      "cols": 13,
+      "expectedRows": 23
+    },
+    {
+      "sheet": "05差异改造",
+      "rows": 28,
+      "cols": 11,
+      "expectedRows": 28
+    },
+    {
+      "sheet": "06问题排障",
+      "rows": 18,
+      "cols": 12,
+      "expectedRows": 18
+    },
+    {
+      "sheet": "07验收回归",
+      "rows": 35,
+      "cols": 18,
+      "expectedRows": 35
+    },
+    {
+      "sheet": "08待补充资料",
+      "rows": 28,
+      "cols": 11,
+      "expectedRows": 28
+    }
+  ],
+  "artifacts": {
+    "md": "/home/user/.doubao/agent_mode/workspace/.sessions/38455844138396418/agents/s_0007B7QLZvg/artifacts/SkillHub复刻总体计划与八类台账.md",
+    "xlsx": "/home/user/.doubao/agent_mode/workspace/.sessions/38455844138396418/agents/s_0007B7QLZvg/artifacts/SkillHub复刻计划与台账.xlsx",
+    "csv": "/home/user/.doubao/agent_mode/workspace/.sessions/38455844138396418/agents/s_0007B7QLZvg/artifacts/SkillHub复刻总任务表.csv",
+    "planData": "/home/user/.doubao/agent_mode/workspace/.sessions/38455844138396418/agents/s_0007B7QLZvg/artifacts/plan-data.json"
+  },
+  "sha256": {
+    "plan-data.json": "c3d2cd3e437c72ae68ed755c233795bf732aadbb87dce873b7ae039c60e7da43",
+    "xlsx": "316d5ddc961efc34456b432ea0a992a60aba20f04e3b7cbad1254ebe5ba54dd5",
+    "csv": "cc7131b19caf14bc4b26c95b1c91c0c565efd3f44ce60838d828d7c1e908af02",
+    "md": "3ad32f62e64b58eb43ba3535c5e3b91755f243600b6cdba849eadd06f0cf04b9"
+  }
+}

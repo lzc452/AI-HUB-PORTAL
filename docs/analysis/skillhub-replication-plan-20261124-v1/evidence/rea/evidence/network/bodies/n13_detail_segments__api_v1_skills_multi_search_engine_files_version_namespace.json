@@ -1,0 +1,32 @@
+{
+  "count": 4,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "dc9811c521041658efff95cd4fa06b2db07b8e7759f2a915e3ef908812127d6f",
+      "size": 22864
+    },
+    {
+      "path": "references/engines.md",
+      "sha256": "6b66cc97f160890b63c3ad752ebca01aeaf6fe2a16c2a5975c6a1efa9023a4a3",
+      "size": 6717
+    },
+    {
+      "path": "references/operators.md",
+      "sha256": "780d3286fb01b6287da44383fc4ce14b4fafa878336e3d4562e4b52f9fc7cc14",
+      "size": 3804
+    },
+    {
+      "path": "scripts/multi_search.py",
+      "sha256": "d7f91d66657741affc48910cbcccb9921d0ff30042b83846e6f32c1e8ffd3e83",
+      "size": 35694
+    }
+  ],
+  "namespace": {
+    "canonicalName": "@zcwl/multi-search-engine",
+    "displayName": "zcwl",
+    "handle": "zcwl",
+    "publicSlug": "multi-search-engine"
+  },
+  "version": "3.0.4"
+}

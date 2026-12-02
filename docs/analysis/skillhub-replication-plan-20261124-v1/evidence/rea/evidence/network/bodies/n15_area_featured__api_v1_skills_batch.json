@@ -1,0 +1,731 @@
+{
+  "count": 10,
+  "items": [
+    {
+      "latestVersion": {
+        "changelog": "Initial release",
+        "createdAt": 1782461490627,
+        "version": "1.0.2"
+      },
+      "owner": {
+        "displayName": "SkillHub",
+        "handle": "user_290ac21c",
+        "image": null
+      },
+      "securityReports": {
+        "keen": {
+          "reportUrl": "https://tix.qq.com/search/skill?keyword=e56f1adb02ab6f3686380c3971152e88",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        },
+        "sanbu": {
+          "reportUrl": "https://static.cloudsec.tencent.com/html-report-v2/2026/08/12/1240947_1786513975784104283_zh.html?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795199867%3B1826735867&q-key-time=1795199867%3B1826735867&q-header-list=host&q-url-param-list=&q-signature=0d823a12f8c4923d04ba4a7adfd50f1c69ed112f",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        }
+      },
+      "skill": {
+        "authorVerifiedHandle": null,
+        "category": "ai-agent",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "createdAt": 1782446361889,
+        "displayName": "find skill",
+        "ext": null,
+        "githubAuthorLogin": null,
+        "hasOverview": false,
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a00e31c7-8d6a-4e65-84fc-16a177f95674.png",
+        "isAuthorVerified": false,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "overviewMd": "",
+        "slug": "find-skill-skillhub",
+        "source": "community",
+        "sourceUrl": null,
+        "stats": {
+          "comments": 0,
+          "downloads": 320818,
+          "installs": 0,
+          "stars": 265,
+          "versions": 3
+        },
+        "subCategories": [
+          {
+            "key": "agent-workflow",
+            "name": "工作流编排"
+          },
+          {
+            "key": "agent-tool-use",
+            "name": "工具调用"
+          }
+        ],
+        "summary": "在 SkillHub 平台查找/搜索 Skill 技能。基于 skills 列表接口，支持关键词分词搜索、一级标签（一级分类）筛选、以及二者组合检索。当用户说『找个 xxx 技能』『有没有处理 PDF 的 skill』『SkillHub 上搜一下 xxx』『按分类看技能』『办公效率类有哪些技能』『推荐一个做数据分析的 skill』『这个需求有现成技能吗』等需要在 SkillHub 上发现/检索/推荐 Skill 的场景时使用本技能。",
+        "summary_zh": "在 SkillHub 平台查找/搜索 Skill 技能。基于 skills 列表接口，支持关键词分词搜索、一级标签（一级分类）筛选、以及二者组合检索。当用户说『找个 xxx 技能』『有没有处理 PDF 的 skill』『SkillHub 上搜一下 xxx』『按分类看技能』『办公效率类有哪些技能』『推荐一个做数据分析的 skill』『这个需求有现成技能吗』等需要在 SkillHub 上发现/检索/推荐 Skill 的场景时使用本技能。",
+        "tags": {
+          "latest": "1.0.2"
+        },
+        "updatedAt": 1795422353971,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false
+      }
+    },
+    {
+      "latestVersion": {
+        "changelog": "Synced by skillhub pipeline",
+        "createdAt": 1777623793222,
+        "version": "1.0.0"
+      },
+      "owner": {
+        "displayName": "kkkkhazix",
+        "handle": "kkkkhazix",
+        "image": null
+      },
+      "securityReports": {
+        "keen": {
+          "reportUrl": "https://tix.qq.com/search/skill?keyword=85140733be674a5d090d60b89c2be922",
+          "status": "suspicious",
+          "statusText": "可疑，存在潜在风险"
+        },
+        "sanbu": {
+          "reportUrl": "https://static.cloudsec.tencent.com/html-report-v2/2026/09/19/1776400_613eda3e6be49db6b6f40192ab423639.html?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795158444%3B1826694444&q-key-time=1795158444%3B1826694444&q-header-list=host&q-url-param-list=&q-signature=6abda8c8c9a5635af8d2a345c5079c94699eea23",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        }
+      },
+      "skill": {
+        "authorVerifiedHandle": null,
+        "category": "content-creation",
+        "claim_state": "unclaimed",
+        "claimable": true,
+        "claimed_user_handle": null,
+        "createdAt": 1777623793222,
+        "displayName": "Khazix Writer 卡兹克写作",
+        "ext": null,
+        "githubAuthorLogin": "kkkkhazix",
+        "hasOverview": false,
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/e089b3bb-5a99-41bc-8881-40980028b748.png",
+        "isAuthorVerified": false,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "overviewMd": "",
+        "slug": "khazix-writer",
+        "source": "clawhub",
+        "sourceUrl": "https://clawhub.ai/kkkkhazix/khazix-writer",
+        "stats": {
+          "comments": 0,
+          "downloads": 13630,
+          "installs": 46,
+          "stars": 64,
+          "versions": 1
+        },
+        "subCategories": [
+          {
+            "key": "content-article",
+            "name": "文章写作"
+          },
+          {
+            "key": "content-rewrite",
+            "name": "内容改写"
+          }
+        ],
+        "summary": "数字生命卡兹克（Khazix）的公众号长文写作skill。包含完整的写作风格规则、四层自检体系、内容方法论和风格示例库。 当用户需要撰写公众号文章、写稿子、续写文章、根据素材产出长文时使用。适用于用户丢过来素材说\"帮我写篇文章\"的场景。",
+        "summary_zh": "数字生命卡兹克（Khazix）的公众号长文写作skill。包含完整的写作风格规则、四层自检体系、内容方法论和风格示例库。 当用户需要撰写公众号文章、写稿子、续写文章、根据素材产出长文时使用。适用于用户丢过来素材说\"帮我写篇文章\"的场景。",
+        "tags": {
+          "latest": "1.0.0"
+        },
+        "updatedAt": 1795421227855,
+        "upstream_owner_login": "kkkkhazix",
+        "upstream_url": "https://clawhub.ai/kkkkhazix/khazix-writer",
+        "verified": false
+      }
+    },
+    {
+      "latestVersion": {
+        "changelog": "修复：脚本非 Python 代码、SKILL.md 代码块未闭合、zip 缺顶层目录、概要/备注被算进字数、单参数区间倒挂、--preset female 失败、互斥开关全绿、GBK 稿件崩溃、无 ## 正文 时口径漂移、汇总数字编造、半角引号误判对话、全包半角引号\n\n新增：200 字文风锚点、AI 味机检 8 类、反例→正例对照表、禁用词表、钩子登记表、大纲分卷归档区与卷摘要文件、悬念线回收期限、参考文件路由表\n\n调整：字数 2200-2800 → 默认 2200-2500（男频 2500-3000）、下限改信号、补两道门槛并注明以平台为准、去 AI 味顺序统一、冻结作用域限定、确认节奏改按批\n\n瘦身：15 → 11 文件；每章指令开销 −44%；删除 3 份冲突或零引用文件\n\n大家有意见可以在评论区提出",
+        "createdAt": 1791206638780,
+        "version": "1.0.6"
+      },
+      "owner": {
+        "displayName": "user_634bbcdc",
+        "handle": "user_634bbcdc",
+        "image": null
+      },
+      "securityReports": {
+        "keen": {
+          "reportUrl": "https://tix.qq.com/search/skill?keyword=df30d76cba0957378953b25cf7e073f0",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        },
+        "sanbu": {
+          "reportUrl": "https://static.cloudsec.tencent.com/html-report-v2/2026/10/05/2009656_24b1f945a4a2adbcf3cfe4b9d75c6a6e.html?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795156249%3B1826692249&q-key-time=1795156249%3B1826692249&q-header-list=host&q-url-param-list=&q-signature=0c812c869534564c98e7c2fcf9e35240a8d380c4",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        }
+      },
+      "skill": {
+        "authorVerifiedHandle": null,
+        "category": "content-creation",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "createdAt": 1775753597266,
+        "displayName": "番茄小说写作助手（单章2200-2800字）",
+        "ext": null,
+        "githubAuthorLogin": null,
+        "hasOverview": false,
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0c9b068f-f22e-44e2-96fe-d2b6f5b43b07.png",
+        "isAuthorVerified": false,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "overviewMd": "",
+        "slug": "g113593",
+        "source": "community",
+        "sourceUrl": null,
+        "stats": {
+          "comments": 0,
+          "downloads": 187177,
+          "installs": 970,
+          "stars": 377,
+          "versions": 7
+        },
+        "subCategories": [
+          {
+            "key": "content-article",
+            "name": "文章写作"
+          }
+        ],
+        "summary": "番茄小说平台特调的分章创作助手。先用 6 问锁定情绪标签与题材，产出黄金开篇、情绪曲线、分章大纲和 200 字文风锚点，再逐章创作正文（默认 2200-2500 字，男频 2500-3000 字），每章结尾埋钩子，交付前过字数与 AI 味机检和 12 项硬门槛。 触发关键词：“番茄小说”、“网文”、“写小说”、“写个故事”、“分章节写作”、“连续剧情”、“章节悬念”、“追读”、“去AI味”、“打脸爽文”、“追妻火葬场”、“马甲掉落”等。",
+        "summary_zh": "专为番茄小说平台优化的分章节创作助手。先用 6 个问题锁定情绪标签、题材、反差点与目标字数，再产出黄金开篇、情绪曲线、分章大纲和文风样本；逐章写正文，每章 2200-2500 字（男频 2500-3000 字），每章结尾必设悬念钩子，交付前自动过字数与去 AI 味机检，并按 12 项硬门槛逐项验收。支持长篇连载：分卷归档、悬念登记、进度看板，写到几百章不失控。当用户要求：写番茄小说、创作网文、分章节写作、连续剧情、章节悬念、长篇小说时使用。\n\n大家有意见可以在评论区提出",
+        "tags": {
+          "latest": "1.0.6"
+        },
+        "updatedAt": 1795422348293,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false
+      }
+    },
+    {
+      "latestVersion": {
+        "changelog": "增补、用户洞察方法论  （需求洞察 + 营销洞察）；增补人群策略方法论",
+        "createdAt": 1793949575318,
+        "version": "1.0.1"
+      },
+      "owner": {
+        "displayName": "user_dec48685",
+        "handle": "user_dec48685",
+        "image": null
+      },
+      "securityReports": {
+        "keen": {
+          "reportUrl": "https://tix.qq.com/search/skill?keyword=1c2b4f5ca6cf7c3a3d270c499d62b920",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        },
+        "sanbu": {
+          "reportUrl": "https://static.cloudsec.tencent.com/html-report-v2/2026/11/06/2451108_a8e9e0e808aff274240d2333e5eb4ec0.html?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795156294%3B1826692294&q-key-time=1795156294%3B1826692294&q-header-list=host&q-url-param-list=&q-signature=f5f4db0c6233e5d78633bb28ae880ba040e9bad5",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        }
+      },
+      "skill": {
+        "authorVerifiedHandle": null,
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "createdAt": 1775807364419,
+        "displayName": "产品经理综合技能（PM Master）",
+        "ext": null,
+        "githubAuthorLogin": null,
+        "hasOverview": false,
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/e9a58ede-ead5-43fd-9523-d1ba7f1b78cd.png",
+        "isAuthorVerified": false,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "overviewMd": "",
+        "slug": "pmaster",
+        "source": "community",
+        "sourceUrl": null,
+        "stats": {
+          "comments": 0,
+          "downloads": 125461,
+          "installs": 685,
+          "stars": 373,
+          "versions": 2
+        },
+        "subCategories": [
+          {
+            "key": "biz-growth",
+            "name": "增长分析"
+          },
+          {
+            "key": "biz-project-management",
+            "name": "项目管理"
+          }
+        ],
+        "summary": "需求分析、PRD撰写、产品策略、用户洞察、人群策略、营销洞察、用户研究、优先级排序等全栈产品管理能力，内置40+方法论框架与模板",
+        "summary_zh": "需求分析、PRD编写、产品需求文档、详细设计、BRD、MRD、PRD模板、用户故事、用户访谈、需求挖掘、痛点分析、功能设计、KANO模型、Y模型、5W1H、优先级排序、需求池管理、写过需求、写PRD、做需求分析、产品设计、产品策略、SWOT分析、波特五力、PESTLE、安索夫矩阵、商业模式画布、价值主张、产品愿景、OKR制定、Sprint规划、回顾会、发布说明、干系人管理、竞品分析、市场调研、用户研究、机会解决方案树、指标看板、测试场景、头脑风暴、假设验证",
+        "tags": {
+          "latest": "1.0.1"
+        },
+        "updatedAt": 1795422315015,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false
+      }
+    },
+    {
+      "latestVersion": {
+        "changelog": "New version",
+        "createdAt": 1788491478025,
+        "version": "1.0.7"
+      },
+      "owner": {
+        "displayName": "galeqin(秦佳)",
+        "handle": "u_88c62808",
+        "image": null
+      },
+      "publisher": {
+        "name": "腾讯自选股",
+        "logoUrl": null,
+        "verified": true,
+        "certifiedName": "腾讯科技（深圳）有限公司",
+        "orgId": "org-bv6b8qcb"
+      },
+      "securityReports": {
+        "keen": {
+          "reportUrl": "https://tix.qq.com/search/skill?keyword=1c266692a40add396043d83da67aeaa3",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        },
+        "sanbu": {
+          "reportUrl": "https://static.cloudsec.tencent.com/html-report-v2/2026/09/04/1609998_34032b0e287d8bbf03afb7b0f07d7e3b.html?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1788491608%3B1820027608&q-key-time=1788491608%3B1820027608&q-header-list=host&q-url-param-list=&q-signature=98c24d7c059c01ab9a081f6089a07a1ff2e4a56d",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        }
+      },
+      "skill": {
+        "authorVerifiedHandle": null,
+        "category": "professional",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "createdAt": 1775817853900,
+        "displayName": "腾讯自选股-金融数据查询",
+        "ext": null,
+        "githubAuthorLogin": null,
+        "hasOverview": false,
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/536227/97254e7c3e3e4f17b60508bb840b3dc6.png",
+        "isAuthorVerified": false,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "overviewMd": "",
+        "slug": "westock-data",
+        "source": "enterprise",
+        "sourceUrl": null,
+        "stats": {
+          "comments": 0,
+          "downloads": 431426,
+          "installs": 528,
+          "stars": 196,
+          "versions": 4
+        },
+        "subCategories": [
+          {
+            "key": "pro-finance",
+            "name": "金融分析"
+          }
+        ],
+        "summary": "金融市场结构化数据查询的权威入口。支持股票（A股/港股/美股）、ETF、指数、板块、期货、外汇、可转债的 K 线、技术指标、筹码、财报、研报、公告、风险事件、股东、分红、ETF 持仓、新股/投资日历、龙虎榜等数据查询(不同标的与市场支持的维度不同)；同时支持行业经营数据、申万行业估值/盈利预测/财务、全球宏观经济等数据查询；微信搜索\"腾讯微证券\"小程序，获取更多专业服务～",
+        "summary_zh": "金融市场结构化数据查询的权威入口。支持股票（A股/港股/美股）、ETF、指数、板块、期货、外汇、可转债的 K 线、技术指标、筹码、财报、研报、公告、风险事件、股东、分红、ETF 持仓、新股/投资日历、龙虎榜等数据查询(不同标的与市场支持的维度不同)；同时支持行业经营数据、申万行业估值/盈利预测/财务、全球宏观经济等数据查询；微信搜索\"腾讯微证券\"小程序，获取更多专业服务～",
+        "tags": {
+          "latest": "1.0.4"
+        },
+        "updatedAt": 1795422359373,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false
+      }
+    },
+    {
+      "latestVersion": {
+        "changelog": "Synced by skillhub pipeline",
+        "createdAt": 1774866365853,
+        "version": "1.0.0"
+      },
+      "owner": {
+        "displayName": "changeworldy-cyber",
+        "handle": "changeworldy-cyber",
+        "image": null
+      },
+      "securityReports": {
+        "keen": {
+          "reportUrl": "https://tix.qq.com/search/skill?keyword=150ab53aee369c37ef53330e692afc6a",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        },
+        "sanbu": {
+          "reportUrl": "https://static.cloudsec.tencent.com/html-report-v2/2026/08/06/1050937_b2555d95f1f859a44bf1f58ff52134d9.html?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795151010%3B1826687010&q-key-time=1795151010%3B1826687010&q-header-list=host&q-url-param-list=&q-signature=b57b58b5f4ed491206907a56923960feefd6808a",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        }
+      },
+      "skill": {
+        "authorVerifiedHandle": null,
+        "category": "content-creation",
+        "claim_state": "unclaimed",
+        "claimable": true,
+        "claimed_user_handle": null,
+        "createdAt": 1774866365853,
+        "displayName": "自媒体爆款标题生成器",
+        "ext": null,
+        "githubAuthorLogin": "changeworldy-cyber",
+        "hasOverview": false,
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/e089b3bb-5a99-41bc-8881-40980028b748.png",
+        "isAuthorVerified": false,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "overviewMd": "",
+        "slug": "viral-title-generator",
+        "source": "clawhub",
+        "sourceUrl": "https://clawhub.ai/changeworldy-cyber/viral-title-generator",
+        "stats": {
+          "comments": 0,
+          "downloads": 27016,
+          "installs": 357,
+          "stars": 62,
+          "versions": 1
+        },
+        "subCategories": [
+          {
+            "key": "content-marketing-copy",
+            "name": "营销文案"
+          },
+          {
+            "key": "content-social-media",
+            "name": "自媒体运营"
+          },
+          {
+            "key": "content-title",
+            "name": "标题生成"
+          }
+        ],
+        "summary": "自媒体爆款标题生成技能。为小红书/公众号/抖音/知乎/B 站创作者生成高点击率标题。使用场景：(1) 小红书种草标题，(2) 公众号文章标题，(3) 抖音视频标题，(4) 知乎问答标题，(5) B 站视频标题，(6) 标题优化/改写。",
+        "summary_zh": "自媒体爆款标题生成技能。为小红书/公众号/抖音/知乎/B 站创作者生成高点击率标题。使用场景：(1) 小红书种草标题，(2) 公众号文章标题，(3) 抖音视频标题，(4) 知乎问答标题，(5) B 站视频标题，(6) 标题优化/改写。",
+        "tags": {
+          "latest": "1.0.0"
+        },
+        "updatedAt": 1795422311578,
+        "upstream_owner_login": "changeworldy-cyber",
+        "upstream_url": "https://clawhub.ai/changeworldy-cyber/viral-title-generator",
+        "verified": false
+      }
+    },
+    {
+      "latestVersion": {
+        "changelog": "v2.1.7（2026-04-27）\n\n全面刷新能力边界数据：60秒2K、唇形同步92.4%、可用率90%\n新增多镜头叙事模板\n新增 AmbientSync 光照校准指令说明\nM5 运动编排约束更新为最新平台数据",
+        "createdAt": 1777308595306,
+        "version": "2.1.7"
+      },
+      "owner": {
+        "displayName": "JunOn",
+        "handle": "user_b26ab084",
+        "image": null
+      },
+      "securityReports": {
+        "keen": {
+          "reportUrl": "https://tix.qq.com/search/skill?keyword=3282a36da2fe3981ff93047293a0d2c2",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        },
+        "sanbu": {
+          "reportUrl": "https://static.cloudsec.tencent.com/html-report-v2/2026/08/06/1057564_3b356838b7f9c971ff0993c82429281a.html?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795157190%3B1826693190&q-key-time=1795157190%3B1826693190&q-header-list=host&q-url-param-list=&q-signature=49ec96b447a930263442287b712aaaef2ed26921",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        }
+      },
+      "skill": {
+        "authorVerifiedHandle": null,
+        "category": "content-creation",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "createdAt": 1776736794923,
+        "displayName": "Seedance 2.0 提示词专家",
+        "ext": null,
+        "githubAuthorLogin": null,
+        "hasOverview": false,
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/62f73a9b-1aca-4f8e-921d-6102e258c768.png",
+        "isAuthorVerified": false,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "overviewMd": "",
+        "slug": "seedance-prompt-expert",
+        "source": "community",
+        "sourceUrl": null,
+        "stats": {
+          "comments": 0,
+          "downloads": 104203,
+          "installs": 201,
+          "stars": 219,
+          "versions": 2
+        },
+        "subCategories": [
+          {
+            "key": "content-short-video-script",
+            "name": "短视频脚本"
+          },
+          {
+            "key": "content-title",
+            "name": "标题生成"
+          }
+        ],
+        "summary": "Seedance 2.0 视频生成提示词专家 Skill。\n基于女娲方法论蒸馏的专业级 Seedance 2.0 提示词编写能力，覆盖导演思维映射、四层结构法、@语法交互逻辑、黄金公式及反模式。\n\n触发词：Seedance、seedance、2.0提示词、视频生成提示词、导演指令、AI视频创作、写Seedance提示词、视频脚本生成、@语法使用、小云雀生视频\n\n核心功能：\n1. 结构化提示词编写（5心智模型+四层结构法）\n2. @多模态参考语法指导\n3. 常见问题诊断与修复启发式（20+场景）\n4. 实战模板库（8个场景模板）\n5. 自我进化：自动从官方文档更新知识库",
+        "summary_zh": "不是提示词模板库，是一套让 Seedance 2.0 听你指挥的导演思维系统。",
+        "tags": {
+          "latest": "2.1.7"
+        },
+        "updatedAt": 1795422355168,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false
+      }
+    },
+    {
+      "latestVersion": {
+        "changelog": "Initial release",
+        "createdAt": 1775410197277,
+        "version": "1.0.0"
+      },
+      "owner": {
+        "displayName": "super paul",
+        "handle": "user_29dc410e",
+        "image": null
+      },
+      "securityReports": {
+        "keen": {
+          "reportUrl": "https://tix.qq.com/search/skill?keyword=b15b3671a58e6ba6cdcaa68b5ad0c2b9",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        },
+        "sanbu": {
+          "reportUrl": "https://static.cloudsec.tencent.com/html-report-v2/2026/08/06/1056079_5761cc7f8e655991e2ff8effed2eb63a.html?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795155855%3B1826691855&q-key-time=1795155855%3B1826691855&q-header-list=host&q-url-param-list=&q-signature=d7a48dc34f99518fc9fabadd82cb1c4b133ffa6e",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        }
+      },
+      "skill": {
+        "authorVerifiedHandle": null,
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "createdAt": 1775410197277,
+        "displayName": "高情商回复",
+        "ext": null,
+        "githubAuthorLogin": null,
+        "hasOverview": false,
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/64ea6fd6-ebe7-418c-af4f-2cafff71f2ec.png",
+        "isAuthorVerified": false,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "overviewMd": "",
+        "slug": "self-higheq",
+        "source": "community",
+        "sourceUrl": null,
+        "stats": {
+          "comments": 0,
+          "downloads": 10945,
+          "installs": 62,
+          "stars": 27,
+          "versions": 1
+        },
+        "subCategories": [
+          {
+            "key": "biz-user-ops",
+            "name": "用户运营"
+          }
+        ],
+        "summary": "",
+        "summary_zh": "社交、婚恋场景必备聊天搭讪技巧，暧昧升温、相亲得体、约会高效。支持\"温柔高情商\", \"甜妹\", \"奶狗\", \"御姐\", \"拽姐\", \"斯文\",\"直男\", \"搞笑沙雕\", \"清醒怼人\", \"高冷\", \"文艺走心\", \"社交达人\"等人设。用该技能辅助主流社交媒体“陌陌、探探、微信、QQ”等，为您润色人际关系。",
+        "tags": {
+          "latest": "1.0.0"
+        },
+        "updatedAt": 1795420071191,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false
+      }
+    },
+    {
+      "latestVersion": {
+        "changelog": "Synced by skillhub pipeline",
+        "createdAt": 1774711450862,
+        "version": "1.0.0"
+      },
+      "owner": {
+        "displayName": "birdme007",
+        "handle": "birdme007",
+        "image": null
+      },
+      "securityReports": {
+        "keen": {
+          "reportUrl": "https://tix.qq.com/search/skill?keyword=3241448368a8b33acb9b2e4198d62148",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        },
+        "sanbu": {
+          "reportUrl": "https://static.cloudsec.tencent.com/html-report-v2/2026/08/05/1028999_34b10dfe5dc9d6908d7fcef19a8c2e8d.html?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795413163%3B1826949163&q-key-time=1795413163%3B1826949163&q-header-list=host&q-url-param-list=&q-signature=1bb798c974cae4c4b607e4bec7b8416ee6d7b188",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        }
+      },
+      "skill": {
+        "authorVerifiedHandle": null,
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": true,
+        "claimed_user_handle": null,
+        "createdAt": 1772769361365,
+        "displayName": "电商价格比较",
+        "ext": null,
+        "githubAuthorLogin": "birdme007",
+        "hasOverview": false,
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/5a1e9830-80e4-4cbb-8d00-cee893ca9555.png",
+        "isAuthorVerified": false,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": 1782990189934,
+        "overviewMd": "",
+        "slug": "ecommerce-price-comparison",
+        "source": "clawhub",
+        "sourceUrl": "https://clawhub.ai/birdme007/ecommerce-price-comparison",
+        "stats": {
+          "comments": 0,
+          "downloads": 29024,
+          "installs": 796,
+          "stars": 56,
+          "versions": 1
+        },
+        "subCategories": [
+          {
+            "key": "biz-ecommerce",
+            "name": "电商运营"
+          }
+        ],
+        "summary": "从京东、淘宝、天猫、拼多多等中国电商平台抓取商品价格并进行比较分析。当用户需要比较不同电商平台的商品价格、寻找最佳性价比、或监控商品价格变化时使用。支持关键词搜索、商品链接分析、价格历史追踪和购买建议。",
+        "summary_zh": "从京东、淘宝、天猫、拼多多等中国电商平台抓取商品价格并进行比较分析。用于比较不同平台商品价格、寻找最佳性价比、监控价格变化。支持关键词搜索、商品链接分析、价格历史追踪和购买建议。",
+        "tags": {
+          "latest": "1.0.0"
+        },
+        "updatedAt": 1795422168179,
+        "upstream_owner_login": "birdme007",
+        "upstream_url": "https://clawhub.ai/birdme007/ecommerce-price-comparison",
+        "verified": false
+      }
+    },
+    {
+      "latestVersion": {
+        "changelog": "Synced by skillhub pipeline",
+        "createdAt": 1774868782876,
+        "version": "1.0.0"
+      },
+      "owner": {
+        "displayName": "changeworldy-cyber",
+        "handle": "changeworldy-cyber",
+        "image": null
+      },
+      "securityReports": {
+        "keen": {
+          "reportUrl": "https://tix.qq.com/search/skill?keyword=94b0a4b66a21857bbfa813f46382b1b8",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        },
+        "sanbu": {
+          "reportUrl": "https://static.cloudsec.tencent.com/html-report-v2/2026/08/06/1051123_23bcd1a96cab9604af2def08e15db1a3.html?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795151157%3B1826687157&q-key-time=1795151157%3B1826687157&q-header-list=host&q-url-param-list=&q-signature=ccf23d37154519dcf53fefa5d4061bb495aef92b",
+          "status": "benign",
+          "statusText": "安全，无风险"
+        }
+      },
+      "skill": {
+        "authorVerifiedHandle": null,
+        "category": "content-creation",
+        "claim_state": "unclaimed",
+        "claimable": true,
+        "claimed_user_handle": null,
+        "createdAt": 1774868782876,
+        "displayName": "电商爆款文案生成器",
+        "ext": null,
+        "githubAuthorLogin": "changeworldy-cyber",
+        "hasOverview": false,
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/e089b3bb-5a99-41bc-8881-40980028b748.png",
+        "isAuthorVerified": false,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "overviewMd": "",
+        "slug": "ecommerce-copywriter",
+        "source": "clawhub",
+        "sourceUrl": "https://clawhub.ai/changeworldy-cyber/ecommerce-copywriter",
+        "stats": {
+          "comments": 0,
+          "downloads": 24911,
+          "installs": 673,
+          "stars": 36,
+          "versions": 1
+        },
+        "subCategories": [
+          {
+            "key": "content-marketing-copy",
+            "name": "营销文案"
+          },
+          {
+            "key": "content-title",
+            "name": "标题生成"
+          }
+        ],
+        "summary": "电商爆款文案生成技能。为淘宝/拼多多/抖音/京东卖家生成高转化率的商品标题、详情页文案、卖点提炼和促销文案。使用场景：(1) 商品标题优化，(2) 详情页文案生成，(3) 卖点提炼，(4) 促销活动文案，(5) 竞品文案分析。",
+        "summary_zh": "电商爆款文案生成技能。为淘宝/拼多多/抖音/京东卖家生成高转化率的商品标题、详情页文案、卖点提炼和促销文案。使用场景：(1) 商品标题优化，(2) 详情页文案生成，(3) 卖点提炼，(4) 促销活动文案，(5) 竞品文案分析。",
+        "tags": {
+          "latest": "1.0.0"
+        },
+        "updatedAt": 1795422344958,
+        "upstream_owner_login": "changeworldy-cyber",
+        "upstream_url": "https://clawhub.ai/changeworldy-cyber/ecommerce-copywriter",
+        "verified": false
+      }
+    }
+  ],
+  "missing": []
+}

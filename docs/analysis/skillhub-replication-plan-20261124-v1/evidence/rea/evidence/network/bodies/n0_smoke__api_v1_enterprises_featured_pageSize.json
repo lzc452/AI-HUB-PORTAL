@@ -1,0 +1,88 @@
+{
+  "items": [
+    {
+      "description": "腾讯是一家世界领先的互联网科技公司，用创新的产品和服务提升全球各地人们的生活品质。",
+      "enterpriseFullName": "腾讯科技（深圳）有限公司",
+      "enterpriseShortName": "腾讯",
+      "industryTags": [
+        "internet_tech",
+        "enterprise_service",
+        "media_telecom"
+      ],
+      "logoUrl": "https://oneid-private-prod-1258344699.cos.ap-guangzhou.myqcloud.com/permanent/account_logo/620458682529931144/5440-1247-513990536/1779351793704508334/1448922789524049268.png?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795420665%3B1795485465&q-key-time=1795420665%3B1795485465&q-header-list=host&q-url-param-list=&q-signature=3dba11934c12935743f38c3340aaafad4a26bc13",
+      "name": "腾讯",
+      "orgId": "org-bv6b8qcb",
+      "publishedSkillCount": 165,
+      "totalDownloads": 9190527
+    },
+    {
+      "description": "公众号:   中国银河证券星耀数智。   中国银河证券公司为个人、企业、机构、国际及资本市场客户提供财富管理、投资银行、机构业务、国际业务、投资交易等全方位、多层次、专业高效的综合金融服务。",
+      "enterpriseFullName": "中国银河证券股份有限公司",
+      "enterpriseShortName": "中国银河证券",
+      "industryTags": [
+        "finance"
+      ],
+      "logoUrl": "https://oneid-private-prod-1258344699.cos.ap-guangzhou.myqcloud.com/permanent/account_logo/626560448161931219/1760-1250-514285523/1782988729433876990/1464153651152726078.png?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795402704%3B1795467504&q-key-time=1795402704%3B1795467504&q-header-list=host&q-url-param-list=&q-signature=91f9a8d9a31e7e81b6d81e7a2feb73f33aadb9b8",
+      "name": "中国银河证券股份有限公司",
+      "orgId": "org-rwhv0nty",
+      "publishedSkillCount": 15,
+      "totalDownloads": 144871
+    },
+    {
+      "description": "由国泰君安与海通证券合并而成，是中国资本市场长期、持续、全面领先的综合金融服务商，提供一站财富管理综合服务。",
+      "enterpriseFullName": "国泰海通证券股份有限公司",
+      "enterpriseShortName": "国泰海通",
+      "industryTags": [
+        "finance"
+      ],
+      "logoUrl": "https://oneid-private-prod-1258344699.cos.ap-guangzhou.myqcloud.com/permanent/account_logo/624374466054494150/2680-1968-506304454/1781685782569212581/1458706253260802790.png?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795417089%3B1795481889&q-key-time=1795417089%3B1795481889&q-header-list=host&q-url-param-list=&q-signature=e5a8664ba6ce2b0f40015101e7d2b0fdd2463031",
+      "name": "国泰海通证券股份有限公司",
+      "orgId": "org-gaflu0dl",
+      "publishedSkillCount": 6,
+      "totalDownloads": 34191
+    },
+    {
+      "description": null,
+      "enterpriseFullName": "上海携程商务有限公司",
+      "enterpriseShortName": "携程旅行",
+      "industryTags": [
+        "internet_tech",
+        "professional_service"
+      ],
+      "logoUrl": "https://oneid-private-prod-1258344699.cos.ap-guangzhou.myqcloud.com/permanent/account_logo/622496237261732078/10060-1252-515684590/1780566270961176636/1454006525441638684.png?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795420686%3B1795485486&q-key-time=1795420686%3B1795485486&q-header-list=host&q-url-param-list=&q-signature=9a63dbdc0fb197a950dfbf5bf864a5f68b637b04",
+      "name": "上海携程商务有限公司",
+      "orgId": "org-rdj3h8zv",
+      "publishedSkillCount": 2,
+      "totalDownloads": 34004
+    },
+    {
+      "description": "爱奇艺（iQIYI）是中国领先的科技娱乐平台之一，致力于以科技创新丰富内容生态、提升创作效率，为用户与创作者提供专业服务。旗下纳逗Pro以AI助力内容创作，让梦想绽放，让快乐简单。",
+      "enterpriseFullName": "北京爱奇艺科技有限公司",
+      "enterpriseShortName": "爱奇艺",
+      "industryTags": [],
+      "logoUrl": "https://oneid-private-prod-1258344699.cos.ap-guangzhou.myqcloud.com/permanent/account_logo/633213784248291021/18240-1245-513937101/1786954426778527931/1480812047956217151.jpg?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795412546%3B1795477346&q-key-time=1795412546%3B1795477346&q-header-list=host&q-url-param-list=&q-signature=1cf4556258abc102efc66ee6df9cd0a1c28fb86c",
+      "name": "爱奇艺",
+      "orgId": "org-e0lnsth0",
+      "publishedSkillCount": 1,
+      "totalDownloads": 7942
+    },
+    {
+      "description": "美团是一家科技零售公司。美团以“零售+科技”的战略践行“帮大家吃得更好，生活更好”的公司使命。",
+      "enterpriseFullName": "北京三快在线科技有限公司",
+      "enterpriseShortName": "美团",
+      "industryTags": [
+        "internet_tech",
+        "retail_ecommerce",
+        "enterprise_service"
+      ],
+      "logoUrl": "https://oneid-private-prod-1258344699.cos.ap-guangzhou.myqcloud.com/permanent/account_logo/626532966243327955/1230-1250-514285523/1782972348937080496/1464073231471223521.png?q-sign-algorithm=sha1&q-ak=AKID_REDACTED&q-sign-time=1795417103%3B1795481903&q-key-time=1795417103%3B1795481903&q-header-list=host&q-url-param-list=&q-signature=8f0a15e59361885744155489d015cf2a9a6b35d2",
+      "name": "美团",
+      "orgId": "org-tzvk0vz3",
+      "publishedSkillCount": 3,
+      "totalDownloads": 2726
+    }
+  ],
+  "page": 1,
+  "pageSize": 6,
+  "total": 7
+}

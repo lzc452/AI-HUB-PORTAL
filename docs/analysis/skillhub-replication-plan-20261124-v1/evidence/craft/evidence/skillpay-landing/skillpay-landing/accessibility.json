@@ -1,0 +1,3230 @@
+[
+  {
+    "name": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "role": "RootWebArea"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "banner"
+  },
+  {
+    "name": "",
+    "role": "main"
+  },
+  {
+    "name": "",
+    "role": "contentinfo"
+  },
+  {
+    "name": "Notifications alt+T",
+    "role": "region"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "快捷入口",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "服务协议",
+    "role": "link"
+  },
+  {
+    "name": "隐私协议",
+    "role": "link"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "友情链接",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ClawHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方公众号关注二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方交流群入群二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "主导航",
+    "role": "navigation"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 团队开源",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "button"
+  },
+  {
+    "name": "登录",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "StaticText"
+  },
+  {
+    "name": "快捷入口",
+    "role": "StaticText"
+  },
+  {
+    "name": "服务协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "隐私协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": "友情链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "ClawHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "StaticText"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。",
+    "role": "StaticText"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "StaticText"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开发，共建 AI 技能生态。",
+    "role": "StaticText"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。",
+    "role": "StaticText"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "link"
+  },
+  {
+    "name": "，我们将在收到通知后及时核实并予以下架处理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "StaticText"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "全部技能",
+    "role": "link"
+  },
+  {
+    "name": "企业专区",
+    "role": "link"
+  },
+  {
+    "name": "SkillPay",
+    "role": "link"
+  },
+  {
+    "name": "插件",
+    "role": "link"
+  },
+  {
+    "name": "使用指南",
+    "role": "link"
+  },
+  {
+    "name": "更多",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "开源",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "登录",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "上架 Pay Skill，实现 AI 服务变现",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "立即上架 Pay Skill",
+    "role": "button"
+  },
+  {
+    "name": "查看接入流程",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "从技能上架到分发，SkillPay 提供一站式服务",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已入驻企业",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "查看更多 Pay Skill",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "向左滑动",
+    "role": "button"
+  },
+  {
+    "name": "向右滑动",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "如何接入 SkillPay",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "查看更多 Pay Skill",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "微信接入",
+    "role": "button"
+  },
+  {
+    "name": "支付宝接入",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "article"
+  },
+  {
+    "name": "",
+    "role": "article"
+  },
+  {
+    "name": "",
+    "role": "article"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "接入前你可能想确认的几件事",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "01 费用怎么算？",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "02 钱多久能到账？",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "03 用户要退款怎么办？",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "04 入驻需要什么资质？",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "05 可以开发票吗？",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看更多指南",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "现在接入 SkillPay",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "上架 Pay Skill",
+    "role": "link"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "快捷入口",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "服务协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "隐私协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "友情链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ClawHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "品更新与官方活动资讯。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发，共建 AI 技能生态。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "险，内容版权归原作者所有。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "StaticText"
+  },
+  {
+    "name": "，我们将在收到通知后及时核",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "实并予以下架处理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部技能",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "企业专区",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillPay",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "插件",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "使用指南",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "更多",
+    "role": "StaticText"
+  },
+  {
+    "name": "开源",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "登录",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "上架 Pay Skill，实现 AI 服务变现",
+    "role": "generic"
+  },
+  {
+    "name": "SkillHub 推出的 Agent 付费技能平台，个人/企业可封装专业服务为 Pay Skill，支持按次付费调用，触达海量 AI 智能体",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "立即上架 Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看接入流程",
+    "role": "StaticText"
+  },
+  {
+    "name": "从技能上架到分发，SkillPay 提供一站式服务",
+    "role": "StaticText"
+  },
+  {
+    "name": "从收款配置、技能上架到多渠道分发，SkillPay 整合标准化流程，让服务方专心打磨产品",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "已入驻企业",
+    "role": "StaticText"
+  },
+  {
+    "name": "多行业服务方正在接入 SkillPay，将专业能力发布为可调用、可支付的服务。",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看更多 Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "article"
+  },
+  {
+    "name": "",
+    "role": "article"
+  },
+  {
+    "name": "",
+    "role": "article"
+  },
+  {
+    "name": "",
+    "role": "article"
+  },
+  {
+    "name": "",
+    "role": "article"
+  },
+  {
+    "name": "",
+    "role": "article"
+  },
+  {
+    "name": "如何接入 SkillPay",
+    "role": "StaticText"
+  },
+  {
+    "name": "多行业服务方正在接入 SkillPay，将专业能力发布为可调用、可支付的服务。",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看更多 Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "微信接入",
+    "role": "StaticText"
+  },
+  {
+    "name": "支付宝接入",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "完成企业认证并入驻 SkillPay",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "准备 Skill 并升级为 Pay Skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "对外发布 Pay Skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "接入前你可能想确认的几件事",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "01",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "费用怎么算？",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Pay Skill 采用按次计费，单次价格由商家自主设定。支持微信支付与支付宝渠道，平台暂不收取技术服务费。",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "02",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "钱多久能到账？",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "03",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "用户要退款怎么办？",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "04",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "入驻需要什么资质？",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "05",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可以开发票吗？",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "查看更多指南",
+    "role": "StaticText"
+  },
+  {
+    "name": "现在接入 SkillPay",
+    "role": "StaticText"
+  },
+  {
+    "name": "完成支付通道配置后，即可把服务上架为 Pay Skill，按次调用、实时结算",
+    "role": "StaticText"
+  },
+  {
+    "name": "上架 Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业专区",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillPay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "插件",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "使用指南",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "更多",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "上架 Pay Skill，实现 AI 服务变现",
+    "role": "StaticText"
+  },
+  {
+    "name": "SkillHub 推出的 Agent 付费技能平台，个人/企业可封装专业服务为 Pay Skill，支持按次付费调用，触达海量 AI 智能体",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "能力可被调用",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "🙁",
+    "role": "StaticText"
+  },
+  {
+    "name": "源文件可下载独立运行，但容易被抄袭复用",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "🙁",
+    "role": "StaticText"
+  },
+  {
+    "name": "付费需跳出 Agent 对话，割裂体验",
+    "role": "StaticText"
+  },
+  {
+    "name": "立即上架 Pay Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查看接入流程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "从技能上架到分发，SkillPay 提供一站式服务",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "从收款配置、技能上架到多渠道分发，SkillPay 整合标准化流程，让服务方专心打磨产品",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "微信、支付宝双渠道接入",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "微信支付 AI 专属卡",
+    "role": "image"
+  },
+  {
+    "name": "支付宝 AI 付",
+    "role": "image"
+  },
+  {
+    "name": "已有 Skill 可平滑转为 Pay Skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "确认支付接入方式",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "配置支付确认链路",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "3",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "返回支付触发标识",
+    "role": "StaticText"
+  },
+  {
+    "name": "支付确认留在任务流程内完成",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "WorkBuddy",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "WorkBuddy",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "当前任务内完成支付",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "需要调用「合同审查」服务，本次费用 ¥0.08，确认后继续执行。",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "支付完成，结果已返回中...",
+    "role": "StaticText"
+  },
+  {
+    "name": "SkillHub 统一连接多个入口",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "SkillHub 统一连接多个入口",
+    "role": "image"
+  },
+  {
+    "name": "已入驻企业",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "多行业服务方正在接入 SkillPay，将专业能力发布为可调用、可支付的服务。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查看更多 Pay Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "WorkRally 官网",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "携程旅行 官网",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "瑞幸咖啡 官网",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "万得 官网",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "腾讯自选股 官网",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "通达信 官网",
+    "role": "link"
+  },
+  {
+    "name": "如何接入 SkillPay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "多行业服务方正在接入 SkillPay，将专业能力发布为可调用、可支付的服务。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查看更多 Pay Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "微信接入",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "支付宝接入",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "第一步",
+    "role": "StaticText"
+  },
+  {
+    "name": "完成企业认证并入驻 SkillPay",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "第二步",
+    "role": "StaticText"
+  },
+  {
+    "name": "准备 Skill 并升级为 Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "第三步",
+    "role": "StaticText"
+  },
+  {
+    "name": "对外发布 Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "接入前你可能想确认的几件事",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "01",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "费用怎么算？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Pay Skill 采用按次计费，单次价格由商家自主设定。支持微信支付与支付宝渠道，平台暂不收取技术服务费。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "02",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "钱多久能到账？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用户支付完成后，收益将按所选微信支付或支付宝渠道规则实时结算至绑定账户，无需手动提现。",
+    "role": "StaticText"
+  },
+  {
+    "name": "03",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用户要退款怎么办？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用户可在对应的微信支付或支付宝账单中发起咨询或退款，平台将依据所选支付渠道规则协助处理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "04",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "入驻需要什么资质？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业商家需完成企业认证并配置收款渠道；个人需完成实名认证并开通收款能力，具体要求以平台入驻页为准。",
+    "role": "StaticText"
+  },
+  {
+    "name": "05",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可以开发票吗？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "支持发票开具。微信支付与支付宝渠道均按对应规则处理，商家填写企业名称、税号与开票说明后，由平台按规则开具。",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看更多指南",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "现在接入 SkillPay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "完成支付通道配置后，即可把服务上架为 Pay Skill，按次调用、实时结算",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "上架 Pay Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "上架 Pay Skill，实现 AI 服务变现",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "对话内闭环收费",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "试试升级为 Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "🙂",
+    "role": "StaticText"
+  },
+  {
+    "name": "源文件依赖后端服务，脱离后端无法独立使用",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "🙂",
+    "role": "StaticText"
+  },
+  {
+    "name": "对话内完成支付核验，无需跳转",
+    "role": "StaticText"
+  },
+  {
+    "name": "普通 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "能力可被调用",
+    "role": "StaticText"
+  },
+  {
+    "name": "适合免费工具、内部流程或开放能力分享",
+    "role": "StaticText"
+  },
+  {
+    "name": "🙁",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "源文件可下载独立运行，但容易被抄袭复用",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "🙁",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "付费需跳出 Agent 对话，割裂体验",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "微信、支付宝双渠道接入",
+    "role": "StaticText"
+  },
+  {
+    "name": "支持微信支付与支付宝两种渠道，可根据资质选择接入方式，完成收款与实时结算。",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "个人 / 企业均可接入",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "实时结算",
+    "role": "StaticText"
+  },
+  {
+    "name": "已有 Skill 可平滑转为 Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "无论服务已具备支付能力，还是需要由平台承接支付链路，都可在保留原有能力的基础上接入 Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "复用已有服务逻辑",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已有 Skill 可直接升级",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "适配现有或新增支付链路",
+    "role": "StaticText"
+  },
+  {
+    "name": "1",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "确认支付接入方式",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "配置支付确认链路",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "3",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "返回支付触发标识",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "支付确认留在任务流程内完成",
+    "role": "StaticText"
+  },
+  {
+    "name": "用户在当前任务中确认支付后即可继续使用服务，不需要跳转到站外页面。",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "任务内确认支付",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "无需跳转页面",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "支付后继续执行",
+    "role": "StaticText"
+  },
+  {
+    "name": "WorkBuddy",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "当前任务内完成支付",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "需要调用「合同审查」服务，本次费用 ¥0.08，确认后继续执行。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "AI 专属卡",
+    "role": "image"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "支付完成，结果已返回中...",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub 统一连接多个入口",
+    "role": "StaticText"
+  },
+  {
+    "name": "服务在 SkillHub 上架后，可通过多个入口被发现和使用，不需要为每个入口重复开发与维护。",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "统一对接多个入口",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "上架后多端可见",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "减少重复开发与维护",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "WorkRally 产品截图",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "携程旅行 产品截图",
+    "role": "image"
+  },
+  {
+    "name": "携程旅行 产品截图",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "瑞幸咖啡 产品截图",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "万得 产品截图",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "腾讯自选股 产品截图",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "通达信 产品截图",
+    "role": "image"
+  },
+  {
+    "name": "第一步",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "完成企业认证并入驻 SkillPay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "注册企业账号并完成认证",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看团队注册与认证指南",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "绑定微信商户号入驻 SkillPay",
+    "role": "StaticText"
+  },
+  {
+    "name": "还没有微信商户号？",
+    "role": "link"
+  },
+  {
+    "name": "重新播放企业认证与入驻动效",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "第二步",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "准备 Skill 并升级为 Pay Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "将付费服务封装为可调用 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "通过简易改造升级为 Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看简易改造教程",
+    "role": "link"
+  },
+  {
+    "name": "重新播放",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "第三步",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对外发布 Pay Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "在 SkillHub 发布 Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "云端沙箱运行Skill，并发布完整运行案例（可选）",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看教程",
+    "role": "link"
+  },
+  {
+    "name": "重新播放",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布与案例",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "用户支付完成后，收益将按所选微信支付或支付宝渠道规则实时结算至绑定账户，无需手动提现。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用户可在对应的微信支付或支付宝账单中发起咨询或退款，平台将依据所选支付渠道规则协助处理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业商家需完成企业认证并配置收款渠道；个人需完成实名认证并开通收款能力，具体要求以平台入驻页为准。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "支持发票开具。微信支付与支付宝渠道均按对应规则处理，商家填写企业名称、税号与开票说明后，由平台按规",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "则开具。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "对话内闭环收费",
+    "role": "StaticText"
+  },
+  {
+    "name": "试试升级为 Pay Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "把专业服务包装成按次使用的产品，确认支付后再执行服务",
+    "role": "StaticText"
+  },
+  {
+    "name": "🙂",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "源文件依赖后端服务，脱离后端无法独立使用",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "🙂",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对话内完成支付核验，无需跳转",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "普通 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "能力可被调用",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "适合免费工具、内部流程或开放能力分享",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "微信、支付宝双渠道接入",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "支持微信支付与支付宝两种渠道，可根据资质选择接入",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "方式，完成收款与实时结算。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "个人 / 企业均可接入",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "实时结算",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "已有 Skill 可平滑转为 Pay Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无论服务已具备支付能力，还是需要由平台承接支付链",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "路，都可在保留原有能力的基础上接入 Pay Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "复用已有服务逻辑",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "已有 Skill 可直接升级",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "适配现有或新增支付链路",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "支付确认留在任务流程内完成",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用户在当前任务中确认支付后即可继续使用服务，不需",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "要跳转到站外页面。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "任务内确认支付",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "无需跳转页面",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "支付后继续执行",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "取消",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "授权支付",
+    "role": "StaticText"
+  },
+  {
+    "name": "SkillHub 统一连接多个入口",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "服务在 SkillHub 上架后，可通过多个入口被发现和使",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用，不需要为每个入口重复开发与维护。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "统一对接多个入口",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "上架后多端可见",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "减少重复开发与维护",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "漫剧视频制作",
+    "role": "StaticText"
+  },
+  {
+    "name": "Work Rally",
+    "role": "StaticText"
+  },
+  {
+    "name": "AIGC 漫剧视频制作平台，让漫剧制作工具链成为 Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "旅行服务",
+    "role": "StaticText"
+  },
+  {
+    "name": "携程旅行",
+    "role": "StaticText"
+  },
+  {
+    "name": "一站式旅行服务平台，把旅行预订能力发布为 Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "新零售咖啡",
+    "role": "StaticText"
+  },
+  {
+    "name": "瑞幸咖啡",
+    "role": "StaticText"
+  },
+  {
+    "name": "新零售咖啡连锁品牌，把门店点单与会员服务发布为 Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "金融数据",
+    "role": "StaticText"
+  },
+  {
+    "name": "万得",
+    "role": "StaticText"
+  },
+  {
+    "name": "专业金融数据服务商，把专业金融数据发布为可调用服务",
+    "role": "StaticText"
+  },
+  {
+    "name": "证券服务",
+    "role": "StaticText"
+  },
+  {
+    "name": "腾讯自选股",
+    "role": "StaticText"
+  },
+  {
+    "name": "腾讯旗下证券服务平台，把智能选股服务接入按次调用",
+    "role": "StaticText"
+  },
+  {
+    "name": "行情交易",
+    "role": "StaticText"
+  },
+  {
+    "name": "通达信",
+    "role": "StaticText"
+  },
+  {
+    "name": "专业行情交易工具，让专业行情工具成为可调用服务",
+    "role": "StaticText"
+  },
+  {
+    "name": "1",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "注册企业账号并完成认证",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查看团队注册与认证指南",
+    "role": "StaticText"
+  },
+  {
+    "name": "2",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "绑定微信商户号入驻 SkillPay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "还没有微信商户号？",
+    "role": "StaticText"
+  },
+  {
+    "name": "SkillHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "团队登录",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "右上角登录",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "注册新团队",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "1",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "将付费服务封装为可调用 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "通过简易改造升级为 Pay Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查看简易改造教程",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "准备 Skill 改造",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "1",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "在 SkillHub 发布 Pay Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "云端沙箱运行Skill，并发布完整运行案例（可选）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查看教程",
+    "role": "StaticText"
+  },
+  {
+    "name": "发布与案例",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "对外发布 Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "审核通过",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "服务说明",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "企业风险核验服务",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "调用价格",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "¥0.002 / 次",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可信入口",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillPay",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "Pay Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对话内闭环收费",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "把专业服务包装成按次使用的产品，确认支付后再执行服务",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "取消",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "授权支付",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "漫剧视频制作",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Work Rally",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "AIGC 漫剧视频制作平台，让",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "漫剧制作工具链成为 Pay Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "旅行服务",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "携程旅行",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "一站式旅行服务平台，把旅行",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "预订能力发布为 Pay Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新零售咖啡",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "瑞幸咖啡",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "新零售咖啡连锁品牌，把门店",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "点单与会员服务发布为 Pay ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "金融数据",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "万得",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "专业金融数据服务商，把专业",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "金融数据发布为可调用服务",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "证券服务",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "腾讯自选股",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "腾讯旗下证券服务平台，把智",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "能选股服务接入按次调用",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "行情交易",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "通达信",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "专业行情交易工具，让专业行",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "情工具成为可调用服务",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查看团队注册与认证指南",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "还没有微信商户号？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "团队登录",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "右上角登录",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "注册新团队",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "进入腾讯统一身份平台",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看简易改造教程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "准备 Skill 改造",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "将付费服务封装为可调用 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "联调通过",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "付费服务",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "企业风险核验服务",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "可调用 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "risk-check.skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "结构化结果",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "风险等级 / 核验依据",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "价格与计费说明",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "调用范围",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "结果回流",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "单次调用价格",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "¥",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "/ 次",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看教程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对外发布 Pay Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "审核通过",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "服务说明",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业风险核验服务",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "调用价格",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "¥0.002 / 次",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可信入口",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillPay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发布 Pay Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "进入腾讯统一身份平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "将付费服务封装为可调用 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "联调通过",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "付费服务",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业风险核验服务",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可调用 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "risk-check.skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "结构化结果",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "风险等级 / 核验依据",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "通过简易改造升级为 Pay Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "价格与计费说明",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "调用范围",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "结果回流",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "单次调用价格",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "¥",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "/ 次",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "通过简易改造升级为 Pay Skill",
+    "role": "InlineTextBox"
+  }
+]

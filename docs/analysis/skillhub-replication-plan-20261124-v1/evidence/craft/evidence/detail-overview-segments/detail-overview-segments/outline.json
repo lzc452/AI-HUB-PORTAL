@@ -1,0 +1,97 @@
+{
+  "requests": [
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://www.skillhub.cn/skills/zcwl/multi-search-engine"
+    },
+    {
+      "method": "OPTIONS",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/auth/me"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/skills/multi-search-engine/evaluation?namespace=zcwl"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/contest/info"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/contest/skills/multi-search-engine/joined"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/skills/multi-search-engine/files?version=3.0.4&namespace=zcwl"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/open/skills/multi-search-engine/versions/3.0.4/signature?namespace=zcwl"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/skills/multi-search-engine/token-usage?namespace=zcwl"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/skills/multi-search-engine/recommendations?pageSize=3&namespace=zcwl"
+    },
+    {
+      "method": "POST",
+      "status": 200,
+      "url": "https://www.skillhub.cn/ajax/rainbow?action=getRainbowConfig"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/auth/me"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/v1/categories"
+    },
+    {
+      "method": "GET",
+      "status": null,
+      "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24"
+    }
+  ],
+  "other_hosts": {
+    "cloudcache.tencent-cloud.com": 26,
+    "fonts.googleapis.com": 1,
+    "cloudcache.tencent-cloud.cn": 1,
+    "oth.str.beacon.qq.com": 4,
+    "otheve.beacon.qq.com": 10,
+    "tam.cdn-go.cn": 1
+  },
+  "events": [
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 0,
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    },
+    {
+      "kind": "console",
+      "level": "log",
+      "step_index": 1,
+      "text": "集群标示：others-node-prod-gz-2"
+    },
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 1,
+      "text": "[SSG Hydration Mismatch v2]"
+    }
+  ]
+}

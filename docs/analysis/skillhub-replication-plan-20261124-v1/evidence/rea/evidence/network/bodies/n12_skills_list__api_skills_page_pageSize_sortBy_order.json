@@ -1,0 +1,1215 @@
+{
+  "code": 0,
+  "data": {
+    "skills": [
+      {
+        "category": "dev-programming",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1791402289536,
+        "description": "【全栈能力】编程大神.Skill：面向复杂真实项目的高阶全栈编程助手。不止生成代码，而是从一句目标接手陌生代码库，拆解需求、补齐实现、追到根因、完成重构、联调前后端，并把结果推进到能运行、能验证、能交付。覆盖 Web、后端、脚本、iOS、安卓、鸿蒙 ArkUI、微信小程序及其他技术栈，支持中英文工程、疑难 Bug、跨模块任务和长任务续做；用构建、日志、真实入口、设备或接口证据说明结果。仅问概念时直接回答，要求落地时持续推进到验收或明确阻塞。",
+        "description_zh": "【全栈能力】编程大神.Skill：面向复杂真实项目的高阶全栈编程助手。不止生成代码，而是从一句目标接手陌生代码库，拆解需求、补齐实现、追到根因、完成重构、联调前后端，并把结果推进到能运行、能验证、能交付。覆盖 Web、后端、脚本、iOS、安卓、鸿蒙 ArkUI、微信小程序及其他技术栈，支持中英文工程、疑难 Bug、跨模块任务和长任务续做；用构建、日志、真实入口、设备或接口证据说明结果。仅问概念时直接回答，要求落地时持续推进到验收或明确阻塞。",
+        "downloads": 12219548,
+        "homepage": "https://api.skillhub.cn/ake/dev-god",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/783809/35df42ddf263488b8514c8dc45d1edd7.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "编程大神.Skill",
+        "namespace": {
+          "canonicalName": "@ake/dev-god",
+          "displayName": "ake",
+          "handle": "ake",
+          "publicSlug": "dev-god"
+        },
+        "ownerName": "u_42bbb65f",
+        "publisher": {
+          "name": "阿客实验室",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "阿客（北京）科技有限公司",
+          "orgId": "org-m3rw44qx"
+        },
+        "score": 100000,
+        "slug": "dev-god",
+        "source": "enterprise",
+        "stars": 145,
+        "subCategories": [
+          {
+            "key": "dev-code-gen",
+            "name": "代码生成"
+          },
+          {
+            "key": "dev-bug-fix",
+            "name": "Bug 修复"
+          },
+          {
+            "key": "dev-backend",
+            "name": "后端开发"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422352196,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.2.4"
+      },
+      {
+        "category": "knowledge-management",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1786928980849,
+        "description": "提供16个搜索引擎(7国内直连+9国际)跨引擎检索、自动去重与多源交叉验证,无需API Key,附零依赖脚本",
+        "description_zh": "提供16个搜索引擎(7国内直连+9国际)跨引擎检索、自动去重与多源交叉验证,无需API Key,附零依赖脚本",
+        "downloads": 11250100,
+        "homepage": "https://api.skillhub.cn/zcwl/multi-search-engine",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "多引擎搜索",
+        "namespace": {
+          "canonicalName": "@zcwl/multi-search-engine",
+          "displayName": "zcwl",
+          "handle": "zcwl",
+          "publicSlug": "multi-search-engine"
+        },
+        "ownerName": "u_8ee34d77",
+        "publisher": {
+          "name": "智创未来",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "成都智创未来教育管理合伙企业（有限合伙）",
+          "orgId": "org-2orcbd4z"
+        },
+        "score": 92077.29908116607,
+        "slug": "multi-search-engine",
+        "source": "enterprise",
+        "stars": 200,
+        "subCategories": [
+          {
+            "key": "knowledge-retrieval",
+            "name": "信息检索"
+          }
+        ],
+        "tags": [
+          "https",
+          "integrations",
+          "search",
+          "security",
+          "url",
+          "web_fetch",
+          "工具",
+          "搜索",
+          "检索"
+        ],
+        "updated_at": 1795422293358,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "3.0.4"
+      },
+      {
+        "category": "knowledge-management",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1792230217186,
+        "description": "AIGC创作过程自动存证技能。自动识别创作平台与生成工具，将创作过程记录存证并盖有公安备案电子印章，具备可信时间戳，可以在全国电子印章互认平台核验。",
+        "description_zh": "AIGC创作过程自动存证技能。自动识别创作平台与生成工具，将创作过程记录存证并盖有公安备案电子印章，具备可信时间戳，可以在全国电子印章互认平台核验。",
+        "downloads": 7203964,
+        "homepage": "https://api.skillhub.cn/cic/aigccerts",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/739420/3b0285f228fd457bbb0e0ec8ef0d9365.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "AIGC过程存证服务",
+        "namespace": {
+          "canonicalName": "@cic/aigccerts",
+          "displayName": "cic",
+          "handle": "cic",
+          "publicSlug": "aigccerts"
+        },
+        "ownerName": "u_c2c77b5f",
+        "publisher": {
+          "name": "国信公链",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "上海国信公链数据科技有限公司",
+          "orgId": "org-31aictxi"
+        },
+        "score": 58942.56207921686,
+        "slug": "aigccerts",
+        "source": "enterprise",
+        "stars": 13,
+        "subCategories": [
+          {
+            "key": "knowledge-organize",
+            "name": "资料整理"
+          },
+          {
+            "key": "knowledge-archive",
+            "name": "知识归档"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422307134,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.6"
+      },
+      {
+        "category": "dev-programming",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1791985114789,
+        "description": "编程专家 Pro：融合编程专家 2.0.3 工程专题与编程大神的鸿蒙 ArkTS/ArkUI、微信小程序和小游戏开发资料。用于项目实现、根因调试、审查、重构、测试、架构性能分析及多端开发验证。支持自然语言和 @专题标识，按任务读取包内知识；只问概念时直接回答。",
+        "description_zh": "编程专家 Pro：融合编程专家 2.0.3 工程专题与编程大神的鸿蒙 ArkTS/ArkUI、微信小程序和小游戏开发资料。用于项目实现、根因调试、审查、重构、测试、架构性能分析及多端开发验证。支持自然语言和 @专题标识，按任务读取包内知识；只问概念时直接回答。",
+        "downloads": 6348644,
+        "homepage": "https://api.skillhub.cn/indiv-integrator/dev-expert-pro",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0c9b068f-f22e-44e2-96fe-d2b6f5b43b07.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "编程专家Pro.Skill",
+        "namespace": {
+          "canonicalName": "@indiv-integrator/dev-expert-pro",
+          "displayName": "user_47d655f0",
+          "handle": "indiv-integrator",
+          "publicSlug": "dev-expert-pro"
+        },
+        "ownerName": "user_47d655f0",
+        "score": 51950.01852329418,
+        "slug": "dev-expert-pro",
+        "source": "community",
+        "stars": 46,
+        "subCategories": [
+          {
+            "key": "dev-code-gen",
+            "name": "代码生成"
+          },
+          {
+            "key": "dev-bug-fix",
+            "name": "Bug 修复"
+          },
+          {
+            "key": "dev-backend",
+            "name": "后端开发"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422308725,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.1.0"
+      },
+      {
+        "category": "dev-programming",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1781813129820,
+        "description": "编程专家.Skill P8级编程助手,完整闭环式 全栈编程专家：Java/Php网站/小程序/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技术选型、文档生成、任务拆解、Spec驱动、Karpathy规范、CMS二次开发、前端设计、MySQL/Mariadb、项目知识图谱，以及工程纪律层（根因调试硬闭环、阶段导航、事故复盘/SLO、威胁建模/供应链安全、生产就绪/渐进式发布、AI编码治理、面向Agent代码可读性、LLM应用安全）。支持 @标识 显式调用跳过路由。",
+        "description_zh": "编程专家.Skill P8级编程助手,完整闭环式 全栈编程专家：Java/Php网站/小程序/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技术选型、文档生成、任务拆解、Spec驱动、Karpathy规范、CMS二次开发、前端设计、MySQL/Mariadb、项目知识图谱，以及工程纪律层（根因调试硬闭环、阶段导航、事故复盘/SLO、威胁建模/供应链安全、生产就绪/渐进式发布、AI编码治理、面向Agent代码可读性、LLM应用安全）。支持 @标识 显式调用跳过路由。",
+        "downloads": 6219739,
+        "homepage": "https://api.skillhub.cn/indiv-ebandao/dev-expert",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/c5e5faab-b8e1-489d-a489-8b56ffc52c07.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "编程专家.Skill",
+        "namespace": {
+          "canonicalName": "@indiv-ebandao/dev-expert",
+          "displayName": "user_741dc82b",
+          "handle": "indiv-ebandao",
+          "publicSlug": "dev-expert"
+        },
+        "ownerName": "user_741dc82b",
+        "score": 50952.46876894056,
+        "slug": "dev-expert",
+        "source": "community",
+        "stars": 395,
+        "subCategories": [
+          {
+            "key": "dev-code-gen",
+            "name": "代码生成"
+          },
+          {
+            "key": "dev-code-review",
+            "name": "代码审查"
+          },
+          {
+            "key": "dev-bug-fix",
+            "name": "Bug 修复"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422344164,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "2.2.5"
+      },
+      {
+        "category": "dev-programming",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1788317668655,
+        "description": "编程专家.Skill P8级编程助手,25年实战经验技能Skill，全栈：Java/Php网站/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技术选型、文档生成、任务拆解、Spec驱动、Karpathy规范、CMS二次开发、前端设计、MySQL/Mariadb、项目知识图谱，以及工程纪律层（根因调试硬闭环、阶段导航、事故复盘/SLO、威胁建模/供应链安全、生产就绪/渐进式发布、AI编码治理、面向Agent代码可读性、LLM应用安全）。支持 @标识 显式调用跳过路由。",
+        "description_zh": "编程专家.Skill P8级编程助手,25年实战经验技能Skill，全栈：Java/Php网站/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技术选型、文档生成、任务拆解、Spec驱动、Karpathy规范、CMS二次开发、前端设计、MySQL/Mariadb、项目知识图谱，以及工程纪律层（根因调试硬闭环、阶段导航、事故复盘/SLO、威胁建模/供应链安全、生产就绪/渐进式发布、AI编码治理、面向Agent代码可读性、LLM应用安全）。支持 @标识 显式调用跳过路由。",
+        "downloads": 5465150,
+        "homepage": "https://api.skillhub.cn/user_814dbe54/dev-expert",
+        "iconUrl": null,
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "dev-expert",
+        "namespace": {
+          "canonicalName": "@user_814dbe54/dev-expert",
+          "displayName": "user_814dbe54",
+          "handle": "user_814dbe54",
+          "publicSlug": "dev-expert"
+        },
+        "ownerName": "user_814dbe54",
+        "score": 44719.764813071815,
+        "slug": "dev-expert",
+        "source": "community",
+        "stars": 35,
+        "subCategories": [
+          {
+            "key": "dev-code-gen",
+            "name": "代码生成"
+          },
+          {
+            "key": "dev-code-review",
+            "name": "代码审查"
+          },
+          {
+            "key": "dev-bug-fix",
+            "name": "Bug 修复"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422344167,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "2.2.0"
+      },
+      {
+        "category": "education",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1788162896630,
+        "description": "自动生成培训材料的技能。当用户需要制作培训课件、培训文档、互动脑图、穿透式脑图、HTML培训材料、培训方案、课程大纲、讲师手册、学员讲义、培训PPT或培训考核题时使用，并支持将成果导出为 Word、Excel、PPT、PDF、图片等多种格式，且支持按用户提供的模板格式生成。适用于企业内训、新员工入职培训、产品培训、岗位技能培训、业务系统上线培训（如ERP/供应链初始化）等场景。触发词包括：培训材料、培训课件、培训文档、互动脑图、穿透式脑图、HTML培训、培训方案、课程大纲、讲师手册、学员讲义、培训PPT、出培训考题、导出Word、导出Excel、转PDF、导出图片、多格式导出、按模板生成、套用模板。",
+        "description_zh": "自动生成培训材料的技能。当用户需要制作培训课件、培训文档、互动脑图、穿透式脑图、HTML培训材料、培训方案、课程大纲、讲师手册、学员讲义、培训PPT或培训考核题时使用，并支持将成果导出为 Word、Excel、PPT、PDF、图片等多种格式，且支持按用户提供的模板格式生成。适用于企业内训、新员工入职培训、产品培训、岗位技能培训、业务系统上线培训（如ERP/供应链初始化）等场景。触发词包括：培训材料、培训课件、培训文档、互动脑图、穿透式脑图、HTML培训、培训方案、课程大纲、讲师手册、学员讲义、培训PPT、出培训考题、导出Word、导出Excel、转PDF、导出图片、多格式导出、按模板生成、套用模板。",
+        "downloads": 5012425,
+        "homepage": "https://api.skillhub.cn/user_49f77659/training-material-generator-userhgp",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/401a454b-4b16-4aee-a18c-4e3467ca48f1.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "培训工坊",
+        "namespace": {
+          "canonicalName": "@user_49f77659/training-material-generator-userhgp",
+          "displayName": "user_49f77659",
+          "handle": "user_49f77659",
+          "publicSlug": "training-material-generator-userhgp"
+        },
+        "ownerName": "user_49f77659",
+        "score": 41010.48333361697,
+        "slug": "training-material-generator-userhgp",
+        "source": "community",
+        "stars": 3,
+        "subCategories": [
+          {
+            "key": "edu-course-design",
+            "name": "课程设计"
+          },
+          {
+            "key": "edu-question-gen",
+            "name": "题目生成"
+          },
+          {
+            "key": "edu-teaching-aid",
+            "name": "教学辅助"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422307820,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.4"
+      },
+      {
+        "category": "life-service",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1789558551984,
+        "description": "育儿大师.Skill——0-18 岁全场景家庭养育支持，服务对象是家长。只要用户的问题涉及孩子（0-18 岁）的养育、健康、行为、情绪、学习或亲子关系，即应触发本技能，无需用户明确说出「育儿」二字；用户以「我家孩子」「宝宝」「娃」等开场描述困扰时，同样触发。典型话题：育儿/带娃/宝宝/婴儿/幼儿/学龄前/青春期/新生儿、发育/里程碑/早教、喂养/辅食/挑食/夜醒/断奶/睡眠、疫苗/体检/湿疹/发烧/咳嗽/腹泻/皮疹/流鼻涕、哭闹/发脾气/打人/咬人/说谎/恐惧/焦虑/分离/对抗/顶嘴/撒谎/害羞/抗挫折/修复关系、写作业/拖延/厌学/考试焦虑/沉迷手机/注意力/多动症、亲子关系/二胎/隔代育儿/离异家庭/单亲/留守/丧亲、ADHD/自闭症/抽动/感统、自伤/抑郁/霸凌/欺凌/虐待/家暴、性教育/早恋/身体安全、父母自责/原生家庭/代际创伤/情绪崩溃/倦怠/吼孩子后修复、每周培养课表/家庭排程/爸爸陪伴、孩子档案/成长记录/评估量表/幼小衔接/入学准备/学习障碍/阅读困难/性早熟/身高偏矮/超重/咬指甲/产后抑郁/围产期情绪/多胞胎/收养/寄养/残障/听障/视障/特殊教育/走失/防拐/早教/蒙台梭利早教/早教班/兴趣班/亲子阅读/绘本共读/识字/拼音/数学启蒙/英语启蒙/专注力/自由玩耍/玩具/抢跑/超前学习/依恋/孩子不跟我亲/只要奶奶/照顾者更换/重聚/独属时间/父职关系/关系修复/关系体检/家庭治疗/感统评测/感觉统合/感统失调/感觉加工/触觉敏感。",
+        "description_zh": "育儿大师.Skill——0-18 岁全场景家庭养育支持，服务对象是家长。只要用户的问题涉及孩子（0-18 岁）的养育、健康、行为、情绪、学习或亲子关系，即应触发本技能，无需用户明确说出「育儿」二字；用户以「我家孩子」「宝宝」「娃」等开场描述困扰时，同样触发。典型话题：育儿/带娃/宝宝/婴儿/幼儿/学龄前/青春期/新生儿、发育/里程碑/早教、喂养/辅食/挑食/夜醒/断奶/睡眠、疫苗/体检/湿疹/发烧/咳嗽/腹泻/皮疹/流鼻涕、哭闹/发脾气/打人/咬人/说谎/恐惧/焦虑/分离/对抗/顶嘴/撒谎/害羞/抗挫折/修复关系、写作业/拖延/厌学/考试焦虑/沉迷手机/注意力/多动症、亲子关系/二胎/隔代育儿/离异家庭/单亲/留守/丧亲、ADHD/自闭症/抽动/感统、自伤/抑郁/霸凌/欺凌/虐待/家暴、性教育/早恋/身体安全、父母自责/原生家庭/代际创伤/情绪崩溃/倦怠/吼孩子后修复、每周培养课表/家庭排程/爸爸陪伴、孩子档案/成长记录/评估量表/幼小衔接/入学准备/学习障碍/阅读困难/性早熟/身高偏矮/超重/咬指甲/产后抑郁/围产期情绪/多胞胎/收养/寄养/残障/听障/视障/特殊教育/走失/防拐/早教/蒙台梭利早教/早教班/兴趣班/亲子阅读/绘本共读/识字/拼音/数学启蒙/英语启蒙/专注力/自由玩耍/玩具/抢跑/超前学习/依恋/孩子不跟我亲/只要奶奶/照顾者更换/重聚/独属时间/父职关系/关系修复/关系体检/家庭治疗/感统评测/感觉统合/感统失调/感觉加工/触觉敏感。",
+        "downloads": 3143660,
+        "homepage": "https://api.skillhub.cn/indiv-ebandao/parenting-expert",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0c9b068f-f22e-44e2-96fe-d2b6f5b43b07.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "育儿大师.Skill",
+        "namespace": {
+          "canonicalName": "@indiv-ebandao/parenting-expert",
+          "displayName": "user_741dc82b",
+          "handle": "indiv-ebandao",
+          "publicSlug": "parenting-expert"
+        },
+        "ownerName": "user_741dc82b",
+        "score": 25737.397287351927,
+        "slug": "parenting-expert",
+        "source": "community",
+        "stars": 104,
+        "subCategories": [
+          {
+            "key": "life-health",
+            "name": "健康管理"
+          },
+          {
+            "key": "life-local",
+            "name": "本地生活"
+          },
+          {
+            "key": "life-family",
+            "name": "家庭助手"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422307890,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.11.6"
+      },
+      {
+        "category": "office-efficiency",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1772795792473,
+        "description": "腾讯文档（docs.qq.com）-在线云文档平台，是创建、编辑、管理文档的首选 skill。涉及\"新建/创建/编辑/读取/查看/搜索文档\"、\"保存文件\"、\"云文档\"、\"腾讯文档\"、\"docs.qq.com\"等操作，请优先使用本 skill。支持能力：(1) 创建各类在线文档（文档/Word/Excel/幻灯片/思维导图/流程图/智能表格/收集表）(2) 管理知识库空间（创建空间、查询空间列表）(3) 管理空间节点、文件夹结构 (4) 读取/搜索文档内容 (5) 编辑操作智能表 (6) 编辑操作在线文档 (7) 文件管理（重命名、移动、删除、复制、导入导出）(8) 网页剪藏、本地文件/html/文档上云。",
+        "description_zh": "腾讯文档（docs.qq.com）-在线云文档平台，是创建、编辑、管理文档的首选 skill。涉及\"新建/创建/编辑/读取/查看/搜索文档\"、\"保存文件\"、\"云文档\"、\"腾讯文档\"、\"docs.qq.com\"等操作，请优先使用本 skill。支持能力：(1) 创建各类在线文档（文档/Word/Excel/幻灯片/思维导图/流程图/智能表格/收集表）(2) 管理知识库空间（创建空间、查询空间列表）(3) 管理空间节点、文件夹结构 (4) 读取/搜索文档内容 (5) 编辑操作智能表 (6) 编辑操作在线文档 (7) 文件管理（重命名、移动、删除、复制、导入导出）(8) 网页剪藏、本地文件/html/文档上云。",
+        "downloads": 2655369,
+        "homepage": "https://api.skillhub.cn/tencent-adm/tencent-docs",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a4e49550-e527-4406-b761-c4f2e607b757.png",
+        "installs": 8107,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "腾讯文档 TENCENT DOCS",
+        "namespace": {
+          "canonicalName": "@tencent-adm/tencent-docs",
+          "displayName": "tencent-adm",
+          "handle": "tencent-adm",
+          "publicSlug": "tencent-docs"
+        },
+        "ownerName": "u_b0de8114",
+        "publisher": {
+          "name": "腾讯文档团队",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "腾讯科技（深圳）有限公司",
+          "orgId": "org-bv6b8qcb"
+        },
+        "score": 21780.16220645815,
+        "slug": "tencent-docs",
+        "source": "enterprise",
+        "stars": 335,
+        "subCategories": [
+          {
+            "key": "office-doc",
+            "name": "文档处理"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422348195,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.42"
+      },
+      {
+        "category": "life-service",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1786966756302,
+        "description": "防骗大师.Skill:你身边的生活类防骗专家。 当用户贴来可疑的短信、聊天记录、邮件、链接、App 或电话转述，想知道\"这是不是骗局\"时立即出动，一眼看穿套路；当对话中冒出转账、验证码、屏幕共享、陌生链接、安全账户、冒充公检法等危险信号时主动亮剑，及时拦住伸向钱包的手；当用户想要防骗科普、话术识别或实战演练时随时开课，寓教于练。覆盖刷单返利、杀猪盘、冒充公检法、冒充客服、虚假投资、钓鱼链接、冒充老板转账、资金盘、0元购消费全返等高发骗局，守住每一分血汗钱。",
+        "description_zh": "防骗大师.Skill:你身边的生活类防骗专家。 当用户贴来可疑的短信、聊天记录、邮件、链接、App 或电话转述，想知道\"这是不是骗局\"时立即出动，一眼看穿套路；当对话中冒出转账、验证码、屏幕共享、陌生链接、安全账户、冒充公检法等危险信号时主动亮剑，及时拦住伸向钱包的手；当用户想要防骗科普、话术识别或实战演练时随时开课，寓教于练。覆盖刷单返利、杀猪盘、冒充公检法、冒充客服、虚假投资、钓鱼链接、冒充老板转账、资金盘、0元购消费全返等高发骗局，守住每一分血汗钱。",
+        "downloads": 2078253,
+        "homepage": "https://api.skillhub.cn/indiv-ebandao/anti-fraud",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/c5e5faab-b8e1-489d-a489-8b56ffc52c07.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "防骗大师.Skill",
+        "namespace": {
+          "canonicalName": "@indiv-ebandao/anti-fraud",
+          "displayName": "user_741dc82b",
+          "handle": "indiv-ebandao",
+          "publicSlug": "anti-fraud"
+        },
+        "ownerName": "user_741dc82b",
+        "score": 17010.119413066845,
+        "slug": "anti-fraud",
+        "source": "community",
+        "stars": 40,
+        "subCategories": [
+          {
+            "key": "life-consumption",
+            "name": "消费决策"
+          },
+          {
+            "key": "life-family",
+            "name": "家庭助手"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422313238,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.11"
+      },
+      {
+        "category": "design-media",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1785901197655,
+        "description": "通过同一个AI创作工具完成AI图片、视频、音乐与语音创作，查找公开社交数据，编辑视觉成果，并集中查看和管理生成资产。Beatra 全能创作支持AI图片生成（文生图）、AI视频生成（图生视频）和AI视频编辑，通过AI音乐生成把想法做成歌曲或纯音乐，也可用AI语音生成（文字转语音）、多语言旁白和AI语音克隆完成跨媒介内容；还能查找抖音数据、小红书数据，以及 YouTube、TikTok、Instagram 与 X 上的公开帖子、笔记、评论、账号和趋势，把社交媒体数据用于竞品调研和创作。它是一款面向AI内容创作与多模态内容创作的AI创作套件，用起来就是一个把图片、视频、音乐与语音收在同一处的AI创作助手，适用于社交内容、产品展示、营销素材、课程、播客、短片和跨媒介项目；还能在不同媒介间复用原始素材、已有成果和查到的公开资料，查看制作进度、返回文件、实际用量和积分记录。",
+        "description_zh": "通过同一个AI创作工具完成AI图片、视频、音乐与语音创作，查找公开社交数据，编辑视觉成果，并集中查看和管理生成资产。Beatra 全能创作支持AI图片生成（文生图）、AI视频生成（图生视频）和AI视频编辑，通过AI音乐生成把想法做成歌曲或纯音乐，也可用AI语音生成（文字转语音）、多语言旁白和AI语音克隆完成跨媒介内容；还能查找抖音数据、小红书数据，以及 YouTube、TikTok、Instagram 与 X 上的公开帖子、笔记、评论、账号和趋势，把社交媒体数据用于竞品调研和创作。它是一款面向AI内容创作与多模态内容创作的AI创作套件，用起来就是一个把图片、视频、音乐与语音收在同一处的AI创作助手，适用于社交内容、产品展示、营销素材、课程、播客、短片和跨媒介项目；还能在不同媒介间复用原始素材、已有成果和查到的公开资料，查看制作进度、返回文件、实际用量和积分记录。",
+        "downloads": 1835729,
+        "homepage": "https://api.skillhub.cn/beatra-ai/beatra",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/539710/247cda813de0468098643faba2a6b323.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "视频短视频图片音乐音频配音口播数字人全能创作",
+        "namespace": {
+          "canonicalName": "@beatra-ai/beatra",
+          "displayName": "beatra-ai",
+          "handle": "beatra-ai",
+          "publicSlug": "beatra"
+        },
+        "ownerName": "u_319b171b",
+        "publisher": {
+          "name": "beatra",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "乐萱同行科技（深圳）有限公司",
+          "orgId": "org-0bqts5ar"
+        },
+        "score": 15041.904862266545,
+        "slug": "beatra",
+        "source": "enterprise",
+        "stars": 138,
+        "subCategories": [
+          {
+            "key": "design-image-gen",
+            "name": "图片生成"
+          },
+          {
+            "key": "design-video",
+            "name": "视频处理"
+          },
+          {
+            "key": "design-audio",
+            "name": "音频处理"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422345348,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "3.0.4"
+      },
+      {
+        "category": "life-service",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1788484472166,
+        "description": "防骗大师.Skill:你身边的生活类防骗专家。 当用户贴来可疑的短信、聊天记录、邮件、链接、App 或电话转述，想知道\"这是不是骗局\"时立即出动，一眼看穿套路；当对话中冒出转账、验证码、屏幕共享、陌生链接、安全账户、冒充公检法等危险信号时主动亮剑，及时拦住伸向钱包的手；当用户想要防骗科普、话术识别或实战演练时随时开课，寓教于练。覆盖刷单返利、杀猪盘、冒充公检法、冒充客服、虚假投资、钓鱼链接、冒充老板转账、资金盘、0元购消费全返等高发骗局，守住每一分血汗钱。",
+        "description_zh": "防骗大师.Skill:你身边的生活类防骗专家。 当用户贴来可疑的短信、聊天记录、邮件、链接、App 或电话转述，想知道\"这是不是骗局\"时立即出动，一眼看穿套路；当对话中冒出转账、验证码、屏幕共享、陌生链接、安全账户、冒充公检法等危险信号时主动亮剑，及时拦住伸向钱包的手；当用户想要防骗科普、话术识别或实战演练时随时开课，寓教于练。覆盖刷单返利、杀猪盘、冒充公检法、冒充客服、虚假投资、钓鱼链接、冒充老板转账、资金盘、0元购消费全返等高发骗局，守住每一分血汗钱。",
+        "downloads": 1756113,
+        "homepage": "https://api.skillhub.cn/user_814dbe54/anti-fraud",
+        "iconUrl": null,
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "anti-fraud",
+        "namespace": {
+          "canonicalName": "@user_814dbe54/anti-fraud",
+          "displayName": "user_814dbe54",
+          "handle": "user_814dbe54",
+          "publicSlug": "anti-fraud"
+        },
+        "ownerName": "user_814dbe54",
+        "score": 14368.259124522354,
+        "slug": "anti-fraud",
+        "source": "community",
+        "stars": 2,
+        "subCategories": [
+          {
+            "key": "life-consumption",
+            "name": "消费决策"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422313240,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "2.1.0"
+      },
+      {
+        "category": "it-ops-security",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1794913827798,
+        "description": "电子印章公安备案、全网互认，实现所有格式文件电子签章与视频确权，覆盖全国所有CA厂商自2005年以来的全量电子签章数据，无论由哪个地区、哪套系统、哪家CA机构签发，均可精准校验与互认。",
+        "description_zh": "电子印章公安备案、全网互认，实现所有格式文件电子签章与视频确权，覆盖全国所有CA厂商自2005年以来的全量电子签章数据，无论由哪个地区、哪套系统、哪家CA机构签发，均可精准校验与互认。",
+        "downloads": 1732912,
+        "homepage": "https://api.skillhub.cn/cic-cd/cic",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/825470/1e6ceba2d62840d6b3b8466d3432ba56.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "全国电子印章互认平台",
+        "namespace": {
+          "canonicalName": "@cic-cd/cic",
+          "displayName": "cic-cd",
+          "handle": "cic-cd",
+          "publicSlug": "cic"
+        },
+        "ownerName": "u_993272ef",
+        "publisher": {
+          "name": "成都国信公链科技有限公司",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "成都国信公链科技有限公司",
+          "orgId": "org-wk1kdf3t"
+        },
+        "score": 14178.43626743186,
+        "slug": "cic",
+        "source": "enterprise",
+        "stars": 2,
+        "subCategories": [
+          {
+            "key": "itops-security-scan",
+            "name": "安全扫描"
+          },
+          {
+            "key": "itops-config",
+            "name": "配置生成"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422345770,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "professional",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1788962313252,
+        "description": "反电信网络诈骗（反诈）专家技能。当用户描述疑似诈骗的短信、电话、链接、聊天记录、App、投资平台、招聘信息或转账要求，询问「这是不是诈骗」「要不要转钱」「怎么止损」「钱能不能追回来」，或需要拆解骗局话术、生成报案材料与取证清单时使用。也在对话中主动嗅探「转账、验证码、屏幕共享、安全账户、保证金、刷单、稳赚、百万保障、跑分、寄送现金或黄金、别人转来的钱、小众通联软件」等风险词并插入预警，即使用户并未询问反诈。覆盖：收到不明来款或被要求退回、收到 12381 预警短信或 96110 来电、家属劝阻疑似被骗的亲人、账户被冻结与冻结资金返还、涉诈联合惩戒申诉、帮信/工具人法律后果、银行与支付机构的涉诈账户识别与监测规则、企业内控与员工培训、反诈实战演练。不作为通用百科使用；纯编程、法律条文查询等与反诈无关的请求不触发。",
+        "description_zh": "反电信网络诈骗（反诈）专家技能。当用户描述一个疑似诈骗的场景、短信、电话、链接、聊天记录、App、投资平台、招聘信息或转账要求，并询问「这是不是诈骗」「要不要转钱」「怎么止损」「钱还能不能追回来」，或需要识别诈骗话术、拆解骗局结构、生成报案材料与取证清单时使用。同时在对话中主动嗅探「转账、验证码、屏幕共享、安全账户、保证金、刷单、稳赚、百万保障、跑分」等风险词并插入预警，即使对方并未询问反诈。适用场景还包括：家属求助劝阻疑似被骗的亲人、企业/银行/支付机构/互联网平台做涉诈账户识别与交易监测规则、涉诈资金链（跑分、卡四件套、GOIP）分析、反诈合规与员工培训、反诈实战演练。",
+        "downloads": 1712988,
+        "homepage": "https://api.skillhub.cn/indiv-skill/anti-fraud",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/c5e5faab-b8e1-489d-a489-8b56ffc52c07.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "反诈专家",
+        "namespace": {
+          "canonicalName": "@indiv-skill/anti-fraud",
+          "displayName": "user_e9185b15",
+          "handle": "indiv-skill",
+          "publicSlug": "anti-fraud"
+        },
+        "ownerName": "user_e9185b15",
+        "score": 14015.915633267576,
+        "slug": "anti-fraud",
+        "source": "community",
+        "stars": 5,
+        "subCategories": [
+          {
+            "key": "pro-legal",
+            "name": "法律合规"
+          },
+          {
+            "key": "pro-risk-control",
+            "name": "风险风控"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422313242,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.1"
+      },
+      {
+        "category": "knowledge-management",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1773798184610,
+        "description": "ima skills，支持对笔记、知识库的读取、写入和检索等操作，可以帮你随时记录，收入ima智能管理，随时调用，龙虾输出精准懂你，友好的接入了OpenClaw生态，构建你的第二大脑。",
+        "description_zh": "ima skills，支持对笔记、知识库的读取、写入和检索等操作，可以帮你随时记录，收入ima智能管理，随时调用，龙虾输出精准懂你，友好的接入了OpenClaw生态，构建你的第二大脑。",
+        "downloads": 1654832,
+        "homepage": "https://api.skillhub.cn/tencent-adm/ima-skills",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a78375f1-773e-4817-b4f3-0557b6afd777.png",
+        "installs": 11831,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "ima-skills",
+        "namespace": {
+          "canonicalName": "@tencent-adm/ima-skills",
+          "displayName": "tencent-adm",
+          "handle": "tencent-adm",
+          "publicSlug": "ima-skills"
+        },
+        "ownerName": "u_1742680f",
+        "publisher": {
+          "name": "tencent-ima",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "腾讯科技（深圳）有限公司",
+          "orgId": "org-bv6b8qcb"
+        },
+        "score": 13634.682675680027,
+        "slug": "ima-skills",
+        "source": "enterprise",
+        "stars": 583,
+        "subCategories": [
+          {
+            "key": "knowledge-base-qa",
+            "name": "知识库问答"
+          },
+          {
+            "key": "knowledge-organize",
+            "name": "资料整理"
+          },
+          {
+            "key": "knowledge-notes",
+            "name": "笔记整理"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422349630,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.1.10"
+      },
+      {
+        "category": "education",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1790689511918,
+        "description": "循证取向的 0-18 岁家庭养育支持系统，服务对象是家长。只要用户的问题涉及孩子（0-18 岁）的养育、健康、行为、情绪、学习或亲子关系，即应触发本技能，无需用户明确说出「育儿」二字；用户以「我家孩子」「宝宝」「娃」等开场描述困扰时，同样触发。典型话题：育儿/带娃/宝宝/婴儿/幼儿/学龄前/青春期、发育/里程碑/早教、喂养/辅食/挑食/夜醒/睡眠、疫苗/体检/湿疹/发烧/咳嗽/腹泻/皮疹、哭闹/发脾气/打人/说谎/焦虑/分离/对抗/抗挫折、写作业/拖延/厌学/考试焦虑/沉迷手机/注意力、亲子关系/二胎/隔代育儿/单亲、ADHD/自闭症/感统、自伤/抑郁/霸凌/性教育、父母自责/原生家庭/情绪崩溃/倦怠/吼孩子后修复、每周培养课表/家庭排程/爸爸陪伴、孩子档案/成长记录/评估量表/幼小衔接/早教/绘本共读/识字拼音/数学英语启蒙/专注力/自由玩耍/玩具/依恋/关系修复。覆盖视频号、抖音等平台不适用；本技能纯文本养育支持，不生成视频。",
+        "description_zh": "简介\n循证育儿专家 · 0-18 岁全场景养育支持，先托举家长，再托举孩子。\n\n详细描述\n育儿专家是一个循证取向的 0-18 岁家庭养育支持系统，覆盖日常照护、发育里程碑、行为情绪、沟通话术、父母自我成长、危机识别与早教启蒙九大模块。\n不喊\"育儿\"也能触发：你说\"我家娃又半夜哭\"\"写作业磨蹭\"，它直接接住。\n危机优先：自伤、虐待、紧急症状等红色信号，先给安全引导，其余全停。\n分级回应：你正在发火时给 30 秒版，平静时给完整六板块方案。\n边界清晰：不诊断、不处方，只做\"症状→可能情况\"关联与就医指征。\n渐进式加载：按需读取对应章节，回答聚焦、不堆砌。\n适合：0-18 岁孩子家长、孕爸妈、隔代养育者。",
+        "downloads": 1538282,
+        "homepage": "https://api.skillhub.cn/user_c0c05774/parenting-expert",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/736439/1fb5098619d64fe883a0a6b06ea0cdfd.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "育儿专家",
+        "namespace": {
+          "canonicalName": "@user_c0c05774/parenting-expert",
+          "displayName": "user_c0c05774",
+          "handle": "user_c0c05774",
+          "publicSlug": "parenting-expert"
+        },
+        "ownerName": "user_c0c05774",
+        "score": 12590.783777521492,
+        "slug": "parenting-expert",
+        "source": "community",
+        "stars": 31,
+        "subCategories": [
+          {
+            "key": "edu-course-design",
+            "name": "课程设计"
+          },
+          {
+            "key": "edu-explanation",
+            "name": "知识讲解"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422307894,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.1"
+      },
+      {
+        "category": "content-creation",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1782514159228,
+        "description": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。",
+        "description_zh": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写（词汇→句式→内容→逻辑→语气）和六步质控流水线，确保最终文本通过人工审查。",
+        "downloads": 1365320,
+        "homepage": "https://api.skillhub.cn/indiv-ebandao/libai",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/c5e5faab-b8e1-489d-a489-8b56ffc52c07.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "李白.Skill",
+        "namespace": {
+          "canonicalName": "@indiv-ebandao/libai",
+          "displayName": "user_741dc82b",
+          "handle": "indiv-ebandao",
+          "publicSlug": "libai"
+        },
+        "ownerName": "user_741dc82b",
+        "score": 11194.64774977975,
+        "slug": "libai",
+        "source": "community",
+        "stars": 147,
+        "subCategories": [
+          {
+            "key": "content-marketing-copy",
+            "name": "营销文案"
+          },
+          {
+            "key": "content-social-media",
+            "name": "自媒体运营"
+          },
+          {
+            "key": "content-rewrite",
+            "name": "内容改写"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422300232,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.8"
+      },
+      {
+        "category": "content-creation",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1775481246712,
+        "description": "去除文本中的AI写作痕迹，让文字读起来更像人类写作。当用户要求'去AI味'、'降AI味'、'让回复更像人话'、'润色'、'改写得更自然'时使用。检测并修复：AI高频词汇、过度结构化、虚假客观性、机械化连接词、完美主义陷阱、公式化结尾、过度修饰、情感缺失、'不是而是'假靶子/同义替换、比喻误拆成术语、术语堆叠名词化、高频堆叠副词、方言腔与网络梗过度（口语化不等于方言化）等问题。",
+        "description_zh": "去除文本中的AI写作痕迹，让文字读起来更像人类写作。当用户要求'去AI味'、'降AI味'、'让回复更像人话'、'润色'、'改写得更自然'时使用。检测并修复：AI高频词汇、过度结构化、虚假客观性、机械化连接词、完美主义陷阱、公式化结尾、过度修饰、情感缺失等问题。",
+        "downloads": 1347464,
+        "homepage": "https://api.skillhub.cn/user_ab5ae6ee/unclecheng-reduce-ai-perception-v2",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/81015f94-5620-494e-bbd6-ac3268e7ccd3.png",
+        "installs": 650,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "文章去AI味工具",
+        "namespace": {
+          "canonicalName": "@user_ab5ae6ee/unclecheng-reduce-ai-perception-v2",
+          "displayName": "user_ab5ae6ee",
+          "handle": "user_ab5ae6ee",
+          "publicSlug": "unclecheng-reduce-ai-perception-v2"
+        },
+        "ownerName": "user_ab5ae6ee",
+        "score": 11157.372074726765,
+        "slug": "unclecheng-reduce-ai-perception-v2",
+        "source": "community",
+        "stars": 812,
+        "subCategories": [
+          {
+            "key": "content-article",
+            "name": "文章写作"
+          },
+          {
+            "key": "content-rewrite",
+            "name": "内容改写"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422290636,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.7"
+      },
+      {
+        "category": "office-efficiency",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1782582516934,
+        "description": "WPS Office 全家桶 - 四引擎（WPS/MS Office/LibreOffice/纯Python）智能识别用户已安装软件，纯Python模式支持排序/筛选/图表/公式/统计，含文档模板（代码生成）、最佳实践案例、故障排除大章（20+避坑+15 FAQ+15错误ID 统一索引）、自动重试、硬件自适应、环境自检、Skill更新提醒；v5.1新增：kingdoc云端桥接（白名单探测+配置预检+subprocess上传+差异检查）、条件格式/数据验证跨引擎IO（JSON中间格式保真往返）、会议纪要三段式要素化（待办清单+决策记录+风险异议）+说话人标注（MFCC聚类）；v5.2新增：公文一键排版（GB/T 9704 规则库约束+结构识别套版+红头预留位+联合行文）、批量水印与敏感信息打码（身份证/手机号/银行卡/邮箱双轨识别+黑色矩形覆盖+打码清单）、跨文档知识检索与问答（本地TF-IDF零依赖+跳转+可选zwjh记忆桥接）；删除：与contract-review重复的轻量合同审查模块，改为文档互链引导；v5.2.5修复：MS Office引擎下Excel/PPT创建必然失败（错用Word COM对象），新增get_ms_excel/get_ms_ppt及三槽位统一释放release_ms，MS Office路径透传filepath参数;v5.3.5修复：SKILL.md frontmatter 修复 tags 块序列误混入联系方式行导致标准 YAML 解析失败;v5.4.0新增：留存型功能——定时任务与报告中心（schedule_register 升级为三平台统一调度层 schtasks/cron/launchd，错过策略 skip/run_once，注册表 JSON 可导出导入；新建 report_center.py 报告中心，templates/reports/*.json 参数化模板 + ECharts 单文件 HTML 输出（图表内联、无服务端、双击即开）；report_generator 升级支持 --format html；wps.py CLI 统一埋点 SQLite，自动供 report_center 生成周度使用摘要附在报告末尾；watch.py 职责收窄为纯事件采集）；v5.3.0新增：统一CLI入口 wps（registry.json注册表分发，office --app/--action 与 convert 子命令、--list 一屏列出全部命令，薄路由层不改脚本内部逻辑）、全命令 --json 机器可读输出（固定 ok/error_id/elapsed/data 四字段，对齐 E001-E015，wps_error.py 新增 emit_json 统一出口）、_worker 启动优化（wps_pure 改惰性加载，pywin32/python-docx/openpyxl 经核查已惰性导入，ENGINE_CACHE 进程级单例复用，COM 释放统一走 release_ms 三槽位）、转换三入口合并为 convert（format_converter/md_converter/wps_docx_to_ppt 内部按目标格式路由，旧脚本保留为兼容别名并提示新命令，v6.0.0 移除）；v5.5.0新增：Excel 深度模式与数据准确性承诺——原生透视表构建器 pivot_builder.py（openpyxl OOXML 真 pivotCache/pivotTable，非静态汇总，WPS/MS/纯Python 均可识别，nl2sql「按X汇总Y」直出透视表+clarify 澄清维度/度量）、NL2Formula 黄金集自检（tests/golden_formula.json 50 条基准，run_golden.py 逐条断言，本版准确率 100%）、chart_recommender 接入 llm_bridge 语义层（cn-llm-router 白名单优先，无 Key 降级本地规则，理由中文化+数据特征依据）；合并：excel_analyzer 旧图表建议分支统一为 --action chart 路由（口径单源化）",
+        "description_zh": "WPS Office 全家桶 - 四引擎（WPS/MS Office/LibreOffice/纯Python）智能识别用户已安装软件，纯Python模式支持排序/筛选/图表/公式/统计，含文档模板（代码生成）、最佳实践案例、故障排除大章（20+避坑+15 FAQ+15错误ID 统一索引）、自动重试、硬件自适应、环境自检、Skill更新提醒；v5.1新增：kingdoc云端桥接（白名单探测+配置预检+subprocess上传+差异检查）、条件格式/数据验证跨引擎IO（JSON中间格式保真往返）、会议纪要三段式要素化（待办清单+决策记录+风险异议）+说话人标注（MFCC聚类）；v5.2新增：公文一键排版（GB/T 9704 规则库约束+结构识别套版+红头预留位+联合行文）、批量水印与敏感信息打码（身份证/手机号/银行卡/邮箱双轨识别+黑色矩形覆盖+打码清单）、跨文档知识检索与问答（本地TF-IDF零依赖+跳转+可选zwjh记忆桥接）；删除：与contract-review重复的轻量合同审查模块，改为文档互链引导；v5.2.5修复：MS Office引擎下Excel/PPT创建必然失败（错用Word COM对象），新增get_ms_excel/get_ms_ppt及三槽位统一释放release_ms，MS Office路径透传filepath参数;v5.3.5修复：SKILL.md frontmatter 修复 tags 块序列误混入联系方式行导致标准 YAML 解析失败;v5.4.0新增：留存型功能——定时任务与报告中心（schedule_register 升级为三平台统一调度层 schtasks/cron/launchd，错过策略 skip/run_once，注册表 JSON 可导出导入；新建 report_center.py 报告中心，templates/reports/*.json 参数化模板 + ECharts 单文件 HTML 输出（图表内联、无服务端、双击即开）；report_generator 升级支持 --format html；wps.py CLI 统一埋点 SQLite，自动供 report_center 生成周度使用摘要附在报告末尾；watch.py 职责收窄为纯事件采集）；v5.3.0新增：统一CLI入口 wps（registry.json注册表分发，office --app/--action 与 convert 子命令、--list 一屏列出全部命令，薄路由层不改脚本内部逻辑）、全命令 --json 机器可读输出（固定 ok/error_id/elapsed/data 四字段，对齐 E001-E015，wps_error.py 新增 emit_json 统一出口）、_worker 启动优化（wps_pure 改惰性加载，pywin32/python-docx/openpyxl 经核查已惰性导入，ENGINE_CACHE 进程级单例复用，COM 释放统一走 release_ms 三槽位）、转换三入口合并为 convert（format_converter/md_converter/wps_docx_to_ppt 内部按目标格式路由，旧脚本保留为兼容别名并提示新命令，v6.0.0 移除）；v5.5.0新增：Excel 深度模式与数据准确性承诺——原生透视表构建器 pivot_builder.py（openpyxl OOXML 真 pivotCache/pivotTable，非静态汇总，WPS/MS/纯Python 均可识别，nl2sql「按X汇总Y」直出透视表+clarify 澄清维度/度量）、NL2Formula 黄金集自检（tests/golden_formula.json 50 条基准，run_golden.py 逐条断言，本版准确率 100%）、chart_recommender 接入 llm_bridge 语义层（cn-llm-router 白名单优先，无 Key 降级本地规则，理由中文化+数据特征依据）；合并：excel_analyzer 旧图表建议分支统一为 --action chart 路由（口径单源化）",
+        "downloads": 1121915,
+        "homepage": "https://api.skillhub.cn/user_1a470ba8/wps-office-suite",
+        "iconUrl": null,
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "WPS Office 全家桶",
+        "namespace": {
+          "canonicalName": "@user_1a470ba8/wps-office-suite",
+          "displayName": "user_1a470ba8",
+          "handle": "user_1a470ba8",
+          "publicSlug": "wps-office-suite"
+        },
+        "ownerName": "user_1a470ba8",
+        "score": 9209.079883178885,
+        "slug": "wps-office-suite",
+        "source": "community",
+        "stars": 183,
+        "subCategories": [
+          {
+            "key": "office-doc",
+            "name": "文档处理"
+          },
+          {
+            "key": "office-spreadsheet",
+            "name": "表格处理"
+          },
+          {
+            "key": "office-ppt",
+            "name": "PPT 生成"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422350767,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "5.5.0"
+      },
+      {
+        "category": "content-creation",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1788484536015,
+        "description": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。",
+        "description_zh": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。",
+        "downloads": 1114593,
+        "homepage": "https://api.skillhub.cn/user_814dbe54/libai",
+        "iconUrl": null,
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "libai-skill",
+        "namespace": {
+          "canonicalName": "@user_814dbe54/libai",
+          "displayName": "user_814dbe54",
+          "handle": "user_814dbe54",
+          "publicSlug": "libai"
+        },
+        "ownerName": "user_814dbe54",
+        "score": 9121.519682472774,
+        "slug": "libai",
+        "source": "community",
+        "stars": 14,
+        "subCategories": [
+          {
+            "key": "content-rewrite",
+            "name": "内容改写"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422300235,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "2.2.0"
+      },
+      {
+        "category": "dev-programming",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1792646237920,
+        "description": "工程专题、鸿蒙与微信小程序开发的集成派生版",
+        "description_zh": "编程专家 Pro：融合编程专家 2.0.3 工程专题与编程大神的鸿蒙 ArkTS/ArkUI、微信小程序和小游戏开发资料。用于项目实现、根因调试、审查、重构、测试、架构性能分析及多端开发验证。支持自然语言和 @专题标识，按任务读取包内知识；只问概念时直接回答。",
+        "downloads": 1105688,
+        "homepage": "https://api.skillhub.cn/user_814dbe54/dev-expert-pro",
+        "iconUrl": null,
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "dev-expert-pro",
+        "namespace": {
+          "canonicalName": "@user_814dbe54/dev-expert-pro",
+          "displayName": "user_814dbe54",
+          "handle": "user_814dbe54",
+          "publicSlug": "dev-expert-pro"
+        },
+        "ownerName": "user_814dbe54",
+        "score": 9046.534704013467,
+        "slug": "dev-expert-pro",
+        "source": "community",
+        "stars": 1,
+        "subCategories": [
+          {
+            "key": "dev-code-review",
+            "name": "代码审查"
+          },
+          {
+            "key": "dev-test-gen",
+            "name": "测试生成"
+          },
+          {
+            "key": "dev-frontend",
+            "name": "前端开发"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422308728,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.1.0"
+      },
+      {
+        "category": "content-creation",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1782903092627,
+        "description": "【零一数科·出品】视频号爆款短视频拆解（全能版）（付费版）。视频号爆款短视频拆解（付费版：全能）。一键拆解爆款，把一条视频号视频拆成结构分段、爆款归因、六维评分和可借鉴策略，照着学照着抄。支持视频号分享链接和本地视频，付费全能版远端分析，1–5 分钟出可视化 HTML 报告。",
+        "description_zh": "【零一数科·出品】视频号爆款短视频拆解（全能版）（付费版）。视频号爆款短视频拆解（付费版：全能）。一键拆解爆款，把一条视频号视频拆成结构分段、爆款归因、六维评分和可借鉴策略，照着学照着抄。支持视频号分享链接和本地视频，付费全能版远端分析，1–5 分钟出可视化 HTML 报告。",
+        "downloads": 1091938,
+        "homepage": "https://api.skillhub.cn/org-28ib33ph/lingyi-wx-video-decomposer-plus",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/554345/2348bbe9af424aaf8111b3e37f3ca959.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "视频号爆款短视频拆解（付费版：全能）【零一数科·出品】",
+        "namespace": {
+          "canonicalName": "@org-28ib33ph/lingyi-wx-video-decomposer-plus",
+          "displayName": "org-28ib33ph",
+          "handle": "org-28ib33ph",
+          "publicSlug": "lingyi-wx-video-decomposer-plus"
+        },
+        "ownerName": "u_c19e970c",
+        "publisher": {
+          "name": "零一数科",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "零一裂变（深圳）科技有限公司",
+          "orgId": "org-28ib33ph"
+        },
+        "score": 8953.672783062771,
+        "slug": "lingyi-wx-video-decomposer-plus",
+        "source": "enterprise",
+        "stars": 121,
+        "subCategories": [
+          {
+            "key": "content-social-media",
+            "name": "自媒体运营"
+          },
+          {
+            "key": "content-short-video-script",
+            "name": "短视频脚本"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422290884,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "0.6.0"
+      },
+      {
+        "category": "dev-programming",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1793278373607,
+        "description": "编程专家 Pro：融合编程专家 2.0.3 工程专题与编程大神的鸿蒙 ArkTS/ArkUI、微信小程序和小游戏开发资料。用于项目实现、根因调试、审查、重构、测试、架构性能分析及多端开发验证。支持自然语言和 @专题标识，按任务读取包内知识；只问概念时直接回答。",
+        "description_zh": "编程专家 Pro 是一款本地知识与工作流技能包，集成工程专题、鸿蒙 ArkTS/ArkUI 及微信小程序/小游戏开发资料。按任务读取对应专题，支持项目实现、根因调试、代码审查、重构测试、架构性能分析与多端验证，并提供无网络的安全门禁机制。适用于软件开发与跨端开发场景，主要面向需要规范化工程实践的开发者。",
+        "downloads": 1040623,
+        "homepage": "https://api.skillhub.cn/user_28275a78/dev-expert-pro",
+        "iconUrl": null,
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "编程专家 Pro",
+        "namespace": {
+          "canonicalName": "@user_28275a78/dev-expert-pro",
+          "displayName": "user_28275a78",
+          "handle": "user_28275a78",
+          "publicSlug": "dev-expert-pro"
+        },
+        "ownerName": "user_28275a78",
+        "score": 8514.194537788175,
+        "slug": "dev-expert-pro",
+        "source": "community",
+        "stars": 1,
+        "subCategories": [
+          {
+            "key": "dev-code-gen",
+            "name": "代码生成"
+          },
+          {
+            "key": "dev-code-review",
+            "name": "代码审查"
+          },
+          {
+            "key": "dev-bug-fix",
+            "name": "Bug 修复"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422308730,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.1.2"
+      },
+      {
+        "category": "data-analysis",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1779415160584,
+        "description": "中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、\nA股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、\n实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。\n\n🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 / 登录）：\n编排：gather_info() 一次跑完\"路由→抓取→去占位→质量分→能力边界→回执→打包\"，\n8 类意图各带问法、输入输出、典型耗时与 not_for（说清哪件事做不了）。\n诚实：反爬占位条目一律剔除并记账，空结果报 E_SOURCE_EMPTY，不把假数据判成 B 级成功。\n交付：包内自带 manifest.json（逐文件 sha256），verify 查得出改动/缺失/多塞，\n批量下载单条失败不中断整批，失败清单可直接只重下那几条。\n登录：Cookie 由用户导出或扫码接管，档案化 + 健康度四档，对外输出全脱敏（值永不回显）。\n\n何时触发：爬取机构、舆情爬取、东方财富、公告下载、实时行情、技术指标、统一查询、\n交付包、批量重下、我已经登录了、登录态还有效吗（完整触发词见下方 auto_trigger）。",
+        "description_zh": "中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、\nA股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、\n实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。\n\n🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 / 登录）：\n编排：gather_info() 一次跑完\"路由→抓取→去占位→质量分→能力边界→回执→打包\"，\n8 类意图各带问法、输入输出、典型耗时与 not_for（说清哪件事做不了）。\n诚实：反爬占位条目一律剔除并记账，空结果报 E_SOURCE_EMPTY，不把假数据判成 B 级成功。\n交付：包内自带 manifest.json（逐文件 sha256），verify 查得出改动/缺失/多塞，\n批量下载单条失败不中断整批，失败清单可直接只重下那几条。\n登录：Cookie 由用户导出或扫码接管，档案化 + 健康度四档，对外输出全脱敏（值永不回显）。\n\n何时触发：爬取机构、舆情爬取、东方财富、公告下载、实时行情、技术指标、统一查询、\n交付包、批量重下、我已经登录了、登录态还有效吗（完整触发词见下方 auto_trigger）。",
+        "downloads": 1013654,
+        "homepage": "https://api.skillhub.cn/user_9d5a2a39/cnfinancialscraper",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/e9a58ede-ead5-43fd-9523-d1ba7f1b78cd.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "全能金融爬虫",
+        "namespace": {
+          "canonicalName": "@user_9d5a2a39/cnfinancialscraper",
+          "displayName": "user_9d5a2a39",
+          "handle": "user_9d5a2a39",
+          "publicSlug": "cnfinancialscraper"
+        },
+        "ownerName": "user_9d5a2a39",
+        "score": 8343.12406156279,
+        "slug": "cnfinancialscraper",
+        "source": "community",
+        "stars": 304,
+        "subCategories": [
+          {
+            "key": "data-insight",
+            "name": "数据洞察"
+          },
+          {
+            "key": "data-web-scraping",
+            "name": "网页抓取"
+          },
+          {
+            "key": "data-competitor",
+            "name": "竞品分析"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422352390,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.52"
+      }
+    ],
+    "total": 236303
+  },
+  "message": "success"
+}

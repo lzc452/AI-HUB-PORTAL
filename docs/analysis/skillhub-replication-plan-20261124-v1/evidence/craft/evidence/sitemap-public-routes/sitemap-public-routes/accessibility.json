@@ -1,0 +1,4774 @@
+[
+  {
+    "name": "",
+    "role": "RootWebArea"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "This XML file does not appear to have any style information associated with it. The document tree is shown below.",
+    "role": "StaticText"
+  },
+  {
+    "name": "\n",
+    "role": "LineBreak"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "This XML file does not appear to have any style information associated with it. The document tree is shown below.",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<urlset",
+    "role": "StaticText"
+  },
+  {
+    "name": " ",
+    "role": "StaticText"
+  },
+  {
+    "name": "xmlns",
+    "role": "StaticText"
+  },
+  {
+    "name": "=\"",
+    "role": "StaticText"
+  },
+  {
+    "name": "http://www.sitemaps.org/schemas/sitemap/0.9",
+    "role": "StaticText"
+  },
+  {
+    "name": "\"",
+    "role": "StaticText"
+  },
+  {
+    "name": " ",
+    "role": "StaticText"
+  },
+  {
+    "name": "xmlns:xsi",
+    "role": "StaticText"
+  },
+  {
+    "name": "=\"",
+    "role": "StaticText"
+  },
+  {
+    "name": "http://www.w3.org/2001/XMLSchema-instance",
+    "role": "StaticText"
+  },
+  {
+    "name": "\"",
+    "role": "StaticText"
+  },
+  {
+    "name": " ",
+    "role": "StaticText"
+  },
+  {
+    "name": "xsi:schemaLocation",
+    "role": "StaticText"
+  },
+  {
+    "name": "=\"",
+    "role": "StaticText"
+  },
+  {
+    "name": "http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd",
+    "role": "StaticText"
+  },
+  {
+    "name": "\"",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  首页 - 最高优先级  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<!--  技能列表页 - 内容更新频繁  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<!--  Skill Pay（A2A）页面  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<!--  专家包列表页  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<!--  Soul 人格广场  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<!--  MCP 广场列表  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<!--  大赛活动首页  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<!--  大赛技能列表  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<!--  大赛获奖者展示  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<!--  企业专区列表页  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<!--  教程中心  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<!--  更新日志  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<!--  关于页面  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<!--  签名验证文档  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<!--  运营专区：618 购物节  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<!--  运营专区：高考查分填报  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<!--  运营专区：微信小程序 AI 开发  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<!--  运营专区：精选榜单  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<!--  Hermes 抽卡页面  -->",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "</urlset",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<urlset",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "xmlns",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "=\"",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "http://www.sitemaps.org/schemas/sitemap/0.9",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\"",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "xmlns:xsi",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "=\"",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "http://www.w3.org/2001/XMLSchema-instance",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\"",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "xsi:schemaLocation",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "=\"",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "http://www.sitemaps.org/schemas/sitemap/0.9 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\"",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<!--  首页 - 最高优先级  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "weekly",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "1.0",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  技能列表页 - 内容更新频繁  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/skills",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "daily",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.9",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  Skill Pay（A2A）页面  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/skillpay",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "daily",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.9",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  专家包列表页  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/skillspackage",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "weekly",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.8",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  Soul 人格广场  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/soul",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "weekly",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.8",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  MCP 广场列表  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/mcp",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "weekly",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.8",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  大赛活动首页  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/contest",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "weekly",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.8",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  大赛技能列表  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/contest/skills",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "daily",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.7",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  大赛获奖者展示  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/contest/winners",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "weekly",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.6",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  企业专区列表页  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/enterprise-zone",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "weekly",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.7",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  教程中心  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/tutorials",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "monthly",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.7",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  更新日志  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/updates",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "monthly",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.6",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  关于页面  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/about",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "monthly",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.5",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  签名验证文档  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/docs/verify-signature",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "yearly",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.4",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  运营专区：618 购物节  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/areas/618",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "weekly",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.6",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  运营专区：高考查分填报  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/areas/gaokao",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "weekly",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.6",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  运营专区：微信小程序 AI 开发  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/areas/miniprogram",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "weekly",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.6",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  运营专区：精选榜单  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/areas/featured",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "weekly",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.6",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<!--  Hermes 抽卡页面  -->",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "<url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "https://skillhub.cn/hermes",
+    "role": "StaticText"
+  },
+  {
+    "name": "</loc",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "StaticText"
+  },
+  {
+    "name": "</lastmod",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "weekly",
+    "role": "StaticText"
+  },
+  {
+    "name": "</changefreq",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "<priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "0.6",
+    "role": "StaticText"
+  },
+  {
+    "name": "</priority",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</url",
+    "role": "StaticText"
+  },
+  {
+    "name": ">",
+    "role": "StaticText"
+  },
+  {
+    "name": "</urlset",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "weekly",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1.0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/skills",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "daily",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.9",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/skillpay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "daily",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.9",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/skillspackage",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "weekly",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.8",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/soul",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "weekly",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.8",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/mcp",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "weekly",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.8",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/contest",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "weekly",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.8",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/contest/skills",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "daily",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.7",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/contest/winners",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "weekly",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.6",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/enterprise-zone",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "weekly",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.7",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/tutorials",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "monthly",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.7",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/updates",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "monthly",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.6",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/about",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "monthly",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.5",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/docs/verify-signature",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "yearly",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.4",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/areas/618",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "weekly",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.6",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/areas/gaokao",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "weekly",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.6",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/areas/miniprogram",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "weekly",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.6",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/areas/featured",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "weekly",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.6",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "https://skillhub.cn/hermes",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</loc",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2026-07-17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</lastmod",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "weekly",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</changefreq",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "<priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0.6",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</priority",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "</url",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ">",
+    "role": "InlineTextBox"
+  }
+]

@@ -1,0 +1,202 @@
+{
+  "n0_smoke": {
+    "module": "首页基线",
+    "public_entry_evidence": "直开公开首页 https://www.skillhub.cn/；旧 REA s0 同址可复用对照。",
+    "status": "success",
+    "conclusion": "游客态首页 CSR 壳运行时渲染；导航 Hero、轮播、榜单、Plugin、企业、专家包横幅与页脚可见；首屏并发公开读取接口与旧基线一致。",
+    "anomalies": "showcase/trending 本轮响应体未被 Playwright 保留（旧 p1_rerun/showcase_trending.json 可复用）。",
+    "limitations": "仅观察首屏 3 秒窗口；未滚动加载更多榜单；响应体以 Playwright Response.body() 为准，不保证等于线路字节。",
+    "pending": "首页懒加载榜单后续分页、轮播自动切换时序未验证。",
+    "login_boundary": "无；游客 GET /api/v1/auth/me 返回 401 {error:unauthorized}，属正常未登录态。"
+  },
+  "n1_nav_desktop_menus": {
+    "module": "整站导航-桌面端",
+    "public_entry_evidence": "首页顶部导航真实控件：[dt-eid='nav-primary-group']（更多）、[dt-eid='nav-open-source-trigger']（开源）。",
+    "status": "success",
+    "conclusion": "桌面常驻导航：全部技能 /skills?sortBy=score、企业专区 /enterprise-zone、SkillPay /skillpay、插件 /plugins、使用指南 /tutorials；『更多』下拉公开项：专家包 /skillspackage、SOUL 广场 /soul、大赛 /contest；『开源』下拉为两个外链：GitHub Tencent/LoopForge、https://loopforge.cn/。",
+    "anomalies": "下拉为 Radix 菜单，菜单项是运行时渲染的 button/anchor，静态壳 HTML 不含这些链接。",
+    "limitations": "未点击菜单内外链跳转（避免离开目标站）；开源菜单其余条目未逐项展开。",
+    "pending": "开源下拉是否还有其他外链，需登录态或更长观察窗口确认。",
+    "login_boundary": "无；导航『发布 Skill』『登录』按钮未点击。"
+  },
+  "n2_nav_mobile_menu": {
+    "module": "整站导航-移动端",
+    "public_entry_evidence": "390×844 DP2 视口；汉堡按钮 aria-label=打开导航菜单，点击后变为『关闭导航菜单』。",
+    "status": "success",
+    "conclusion": "移动抽屉展开后可见常驻主链接：全部技能、企业专区、SkillPay、插件、使用指南；抽屉内未展开『更多』子菜单，未见 SOUL/大赛/专家包二级入口。",
+    "anomalies": "抽屉 DOM 与首页同树，菜单项与首屏卡片链接混在一起，需按导航区区分。",
+    "limitations": "未展开抽屉内的二级/更多菜单；移动端触控时序未深入。",
+    "pending": "移动端『更多』二级菜单内容、抽屉内登录/发布入口行为待确认。",
+    "login_boundary": "无。"
+  },
+  "n4_enterprise_zone": {
+    "module": "企业专区-列表",
+    "public_entry_evidence": "导航『企业专区』/enterprise-zone；sitemap 收录；旧首页企业卡片区可对照。",
+    "status": "success",
+    "conclusion": "公开企业专区落地：精选企业、最新入驻、热门技能、行业标签、企业列表四段；列表 GET /api/v1/enterprises?sort=downloads&page=1&pageSize=18，total=2205；企业详情路由 /enterprise/:orgId。",
+    "anomalies": "/api/v1/enterprises/latest?pageSize=6 在观察窗口内 request-unfinished，响应状态与正文未保留。",
+    "limitations": "未翻页、未切换行业标签或排序；企业卡片外链跳转未逐一点击。",
+    "pending": "latest 接口重跑、行业标签筛选与列表分页/排序交互待确认。",
+    "login_boundary": "无写入；followed 类字段仅在详情接口只读出现，未执行关注。"
+  },
+  "n5_enterprise_detail": {
+    "module": "企业专区-详情",
+    "public_entry_evidence": "由 n4 列表公开卡片链接 /enterprise/org-2orcbd4z（智创未来）进入。",
+    "status": "success",
+    "conclusion": "企业详情公开可读：企业资料、发布者档案、成员技能三段；详情接口返回资料字段，成员技能 GET .../skills?sort=downloads&page=1&pageSize=12；页内有排序方式与业务大类控件。",
+    "anomalies": "无。",
+    "limitations": "仅取一个企业样本；详情内排序/业务大类筛选未操作。",
+    "pending": "其他企业详情字段差异、成员技能翻页与筛选待确认。",
+    "login_boundary": "关注企业（followed 写操作）未执行；游客 auth/me 401。"
+  },
+  "n6_skillpay": {
+    "module": "SkillPay",
+    "public_entry_evidence": "导航『SkillPay』/skillpay；sitemap 收录；首页 SkillPay 特性卡。",
+    "status": "success",
+    "conclusion": "SkillPay 为公开招商/说明落地页：变现能力、双渠道接入、已入驻企业、接入步骤等说明；公开链接含 /tutorials#skillpay-overview、/skills?category=pay-skill&sortBy=score、外链合作方站、/dashboard/publish?from=skillpay_cta；页面未加载独立 SkillPay 业务列表接口。",
+    "anomalies": "页面未见支付/商户态接口；pay-skill 分类来自全局 /api/v1/categories。",
+    "limitations": "未进入支付/商户入驻流程；合作方外链未访问。",
+    "pending": "Pay Skill 列表筛选、商户号绑定与成交链路属登录/业务写范围，本轮未验证。",
+    "login_boundary": "『上架 Pay Skill』指向 /dashboard/publish?from=skillpay_cta，发布提交受登录与发布权限拦截（旧 s5 已验证发布路由拦截）。"
+  },
+  "n7_soul": {
+    "module": "SOUL 广场",
+    "public_entry_evidence": "『更多』下拉 /soul；sitemap 收录。",
+    "status": "success",
+    "conclusion": "SOUL 广场公开展示人格卡片网格（YYDS 神人、HHHH 幽默者、MIAO 喵之人、OH-NO 哦不人、WHY 疑问者、GRASS 草人、MONK 僧侣、MUM 妈妈、SOLO 独行者、GOOD 好人、MALO 吗喽、FAKE 假面人等）；公开链接 /hermes/soul-test（测试我的 SOUL）、/hermes/soul（搭配专家包安装）；本页未加载独立 SOUL 列表接口。",
+    "anomalies": "人格卡片为 button 形态，详情链接在卡片交互后才出现。",
+    "limitations": "未点开单张卡片人设解读；卡片数据来源（内联或技能接口）本轮未定位到独立 API。",
+    "pending": "单卡片详情、人设解读文案来源待确认。",
+    "login_boundary": "测试与搭配入口在子路由触发登录（见 n7b/n7c），本列表页本身公开。"
+  },
+  "n7b_soul_test": {
+    "module": "SOUL 性格测试-登录边界",
+    "public_entry_evidence": "n7 页面公开按钮链接 /hermes/soul-test。",
+    "status": "login_blocked",
+    "conclusion": "直开 /hermes/soul-test 渲染拦截文案『请先登录后再进行 Soul 性格测试』；触发 GET /api/v1/auth/wechat/qrcode 并内嵌微信扫码 iframe（个人登录/团队登录）；/api/v1/activity/20260415/combinations 返回 401；全程无测试提交写请求。",
+    "anomalies": "无。",
+    "limitations": "未扫码、未完成测试；二维码 state 等一次性参数不记录。",
+    "pending": "用户手动登录并确认后拟验证：性格测试答题提交、SOUL 匹配结果、盲盒抽取次数（0/3）与结果回写。",
+    "login_boundary": "入口 URL https://www.skillhub.cn/hermes/soul-test；被拦截功能：Soul 性格测试、盲盒抽取、匹配结果；拟验证范围见 pending。"
+  },
+  "n7c_soul_install": {
+    "module": "AI 搭子搭配-登录边界",
+    "public_entry_evidence": "n7 页面公开按钮链接 /hermes/soul。",
+    "status": "login_blocked",
+    "conclusion": "直开 /hermes/soul 停留『组装你的』搭子装配页；/api/v1/activity/20260415/combinations?page=1&pageSize=1 返回 401 {error:unauthorized}；未出现扫码弹窗；搭配/安装动作未执行。",
+    "anomalies": "无。",
+    "limitations": "未登录，组合推荐与专家包搭配不可见。",
+    "pending": "登录后拟验证：可选 Soul、可选技能包列表、组合推荐结果、安装到 Agent 的链路。",
+    "login_boundary": "入口 URL https://www.skillhub.cn/hermes/soul；被拦截功能：技能包组合推荐与搭配安装；拟验证范围见 pending。"
+  },
+  "n8_contest": {
+    "module": "大赛-落地页",
+    "public_entry_evidence": "『更多』下拉 /contest；sitemap 收录。",
+    "status": "success",
+    "conclusion": "大赛落地页公开：赛程/奖项/赞助/统计、参赛技能榜、校园热度；GET /api/v1/contest/info、/contest/school/heat?limit=1、/contest/skills?sort=trasce&page=1&pageSize=9；info 返回赛季 2026-s3『母校宝藏skill大赛』，status=result，stats entryCount=1432 totalAuthors=1052，sponsors 与 awards top10/top30。",
+    "anomalies": "排序参数字面量为 sort=trasce（前端拼写，疑似 trace 笔误），接口仍 200。",
+    "limitations": "未点击『发布参赛 Skill』『登录后查看我的参赛作品』；FAQ 折叠区未展开。",
+    "pending": "参赛报名/提交、我的参赛作品、投票与点赞属登录/写范围，待确认。",
+    "login_boundary": "『登录后查看我的参赛作品』对应 /api/v1/contest/my-entries（bundle 路径），游客未访问；『发布参赛 Skill』跳发布流程，未执行。"
+  },
+  "n9_contest_skills": {
+    "module": "大赛-参赛作品",
+    "public_entry_evidence": "n8『查看全部参赛作品』与 sitemap /contest/skills。",
+    "status": "success",
+    "conclusion": "参赛作品列表公开：GET /api/v1/contest/skills?sort=trasce&page=1&pageSize=5，data.items/page/pageSize/total=1432；条目含 category、downloads、iconUrl、joinedAt、name、namespace{canonicalName,displayName,handle,publicSlug}。",
+    "anomalies": "无。",
+    "limitations": "未翻页、未切换排序；作品点击跳转普通技能详情（保留模块）。",
+    "pending": "参赛作品翻页与排序枚举、票数/状态字段待确认。",
+    "login_boundary": "无只读边界；投票/提交未触发。"
+  },
+  "n10_contest_winners": {
+    "module": "大赛-获奖榜",
+    "public_entry_evidence": "sitemap /contest/winners；赛季切换默认 season=3。",
+    "status": "success",
+    "conclusion": "荣誉榜公开：GET /api/v1/contest/seasons（s1/s2/s3 均 result）、/contest/info、/api/v1/contest/2026-s3/final-awards?season=3；awardCounts gold/silver/bronze/sparkle，awards 条目含 awardName、awardTier、awardedAt、category、contestId、displayName、downloads、iconUrl、namespace、ownerHandle；榜单分组：校园创意大师/校园实用大师/校园人气大师。",
+    "anomalies": "seasons 接口在本页被请求两次。",
+    "limitations": "未切换历史赛季；获奖作品外链到普通技能详情。",
+    "pending": "历史赛季获奖数据、奖项图标与名次字段待确认。",
+    "login_boundary": "无。"
+  },
+  "n11_hermes": {
+    "module": "AI 搭子（/hermes）",
+    "public_entry_evidence": "sitemap /hermes；SOUL 子路由挂在 /hermes 下；页面自述适配 Hermes、OpenClaw 等智能体平台。",
+    "status": "success",
+    "conclusion": "/hermes 为『AI 搭子』装配落地页：步骤 1 选择 Soul、步骤 2 选择技能包；公开展示速查人格卡；GET /api/v1/activity/20260415/combinations?page=1&pageSize=1 返回 401（组合推荐需登录）。",
+    "anomalies": "活动路径含日期段 20260415，可能随活动轮换。",
+    "limitations": "组合推荐、盲盒抽取（0/3）未登录不可见；页面未提供独立 Soul 列表接口证据。",
+    "pending": "登录后验证组合推荐、盲盒抽取、技能包搭配；活动路径有效期待观察。",
+    "login_boundary": "入口 URL https://www.skillhub.cn/hermes；被拦截功能：combinations 组合推荐；401 {error:unauthorized}。"
+  },
+  "n12_skills_list": {
+    "module": "全部技能（保留模块缺口）",
+    "public_entry_evidence": "导航 /skills?sortBy=score；旧 REA s2 同址。",
+    "status": "success",
+    "conclusion": "默认列表 GET /api/skills?page=1&pageSize=24&sortBy=score&order=desc；页内排序 Tab（全部/近期飙升/收藏量/最近上新）、搜索框、列表/卡片切换、场景分类控件可见；卡片含分类标签与下载/配置标记。",
+    "anomalies": "无。",
+    "limitations": "本轮未重复排序/搜索点击（旧 s2/s2b/s2c/s2d 已覆盖）；首屏未见分页控件，疑似懒加载。",
+    "pending": "场景分类下拉选项与筛选请求、滚动加载下一页的请求参数待确认（见 n12b 失败记录）。",
+    "login_boundary": "无。"
+  },
+  "n12b_skills_category": {
+    "module": "全部技能-分类筛选交互（失败保留）",
+    "public_entry_evidence": "n12 页内 aria-label=场景分类 控件。",
+    "status": "failed",
+    "conclusion": "点击 [aria-label='场景分类'] 10000ms 超时，下拉选项未展开；未产生筛选请求。失败为定位/可操作性问题，不作为分类功能不存在的证据。",
+    "anomalies": "控件为自定义 Radix/Select 触发层，aria-label 节点可能非可点击目标；存在移动端/桌面双控件严格模式风险（旧 F11 同类陷阱）。",
+    "limitations": "未改用 role=combobox 或父级 trigger 重试；选项清单与 category 参数未取得。",
+    "pending": "后续需用可点击 trigger 定位重试点开分类下拉，记录选项与 /api/skills?category= 请求。",
+    "login_boundary": "无。"
+  },
+  "n13_detail_segments": {
+    "module": "技能详情公开段（保留模块缺口）",
+    "public_entry_evidence": "旧预研定位详情 /skills/zcwl/multi-search-engine；旧 s3/s3b 同址。",
+    "status": "success",
+    "conclusion": "详情公开段本轮重跑确认：evaluation、files、open signature、token-usage、recommendations 均 200；另观察到 contest/skills/{slug}/joined 参赛状态、file 正文 302 跳转；推荐接口 hasMore/items/nextCursor/slug/traceId，token-usage 含 available/found/estimated/model/requestId/queryType/usage/referenceNote，签名含 content_hash/hash_version/key_id/payload/signature/signed/signed_at。",
+    "anomalies": "file?path=SKILL.md 返回 302（跳转 COS/正文），与旧 p1 file_skill_md_followed 一致。",
+    "limitations": "未逐 Tab 切换评论/版本/评测（旧证据 p1 可复用）；雷达图数值未与接口逐项对齐。",
+    "pending": "版本历史点选联动、评论最新排序复用旧结论；详情推荐翻页待确认。",
+    "login_boundary": "收藏/评论写操作未执行；游客 auth/me 401。"
+  },
+  "n14a_about": {
+    "module": "关于（占位路由）",
+    "public_entry_evidence": "sitemap /about。",
+    "status": "not_found",
+    "conclusion": "SEO title 为『关于 SkillHub - AI Skills 社区』，但正文渲染站内『? page not found 你访问的页面已不存在或已下线～返回首页』占位；无独立业务接口（仅导航级 auth/me、categories、/api/skills）。",
+    "anomalies": "sitemap 收录但内容页下线/空壳。",
+    "limitations": "未发现其他关于页入口。",
+    "pending": "若后台上线关于内容，需重测正文与接口。",
+    "login_boundary": "无。"
+  },
+  "n14b_updates": {
+    "module": "更新动态（占位路由）",
+    "public_entry_evidence": "sitemap /updates。",
+    "status": "not_found",
+    "conclusion": "SEO title 为『更新动态 - SkillHub』，正文同样为 page not found 占位；无独立更新动态接口。",
+    "anomalies": "sitemap 收录但内容页下线/空壳。",
+    "limitations": "未发现动态列表其他入口。",
+    "pending": "更新动态列表上线后重测。",
+    "login_boundary": "无。"
+  },
+  "n14c_docs_signature": {
+    "module": "验签文档",
+    "public_entry_evidence": "详情页『使用说明』链接 /docs/verify-signature?slug=...；sitemap 收录。",
+    "status": "success",
+    "conclusion": "公开文档页：如何验证 Skill 内容、发给 Agent 验签、结果说明、验签在查什么、终端自检、开发者 API 集成四步（获取版本签名/平台公钥/Ed25519 验签/内容指纹比对）；示例 GET /api/v1/open/skills/getnote/versions/1.5.7/signature 200。",
+    "anomalies": "文档示例签名取自固定示例技能 getnote@1.5.7。",
+    "limitations": "未在终端实际执行验签命令；公钥获取入口未单独核验。",
+    "pending": "公钥接口路径与文档命令可执行性待受控环境验证。",
+    "login_boundary": "无。"
+  },
+  "n15_area_featured": {
+    "module": "精选榜单专区",
+    "public_entry_evidence": "sitemap /areas/featured。",
+    "status": "success",
+    "conclusion": "专区公开渲染精选榜单；成员技能经 POST /api/v1/skills/batch 批量公开读取（count=10），条目含 latestVersion、owner、securityReports 等；与旧专家包 batch 行为同类，非业务写入。",
+    "anomalies": "batch 为 POST 但语义为公开批量读取，本轮未扩大 POST 使用。",
+    "limitations": "其余 areas 子路由（618/gaokao/miniprogram）仅取得 CSR 壳，未在浏览器渲染验证。",
+    "pending": "其他活动专区内容与数据来源待确认。",
+    "login_boundary": "无。"
+  }
+}

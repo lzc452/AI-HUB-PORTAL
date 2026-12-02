@@ -1,0 +1,26 @@
+[
+  {
+    "name": "",
+    "role": "RootWebArea"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "upstream connect error or disconnect/reset before headers. reset reason: remote connection failure",
+    "role": "StaticText"
+  },
+  {
+    "name": "upstream connect error or disconnect/reset before headers. reset reason: remote connection failure",
+    "role": "InlineTextBox"
+  }
+]

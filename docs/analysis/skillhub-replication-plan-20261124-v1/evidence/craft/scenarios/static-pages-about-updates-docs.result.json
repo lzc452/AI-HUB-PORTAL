@@ -1,0 +1,949 @@
+{
+  "authority": "our-run",
+  "confidence": "observed",
+  "coverage": {
+    "examined": 6,
+    "status": "complete",
+    "total": 6
+  },
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "linux-x86_64"
+  },
+  "id": "ev_1c1d262197267622f9d7bfcd0f151a6434fdd95bdb581828e9dc449efc0a4afe",
+  "limitations": [
+    {
+      "code": "controlled_run",
+      "message": "This is one controlled run of scripted steps; different steps or timing would show different behaviour."
+    },
+    {
+      "code": "values_not_kept",
+      "message": "Request/response bodies are reduced to outlines, cookies and auth headers are dropped, and declared secrets are redacted in every encoding."
+    }
+  ],
+  "links": [],
+  "locations": [
+    {
+      "kind": "url",
+      "value": "about:blank"
+    }
+  ],
+  "operation": "web_walkthrough_record",
+  "params": {
+    "action_count": 6,
+    "endpoint": "http://127.0.0.1:46863",
+    "launched": true,
+    "sensitive_value_declarations": 0
+  },
+  "result": {
+    "aborted": null,
+    "action_count": 6,
+    "browser": {
+      "cleanup": "closed",
+      "product": "Chrome/146.0.7680.31",
+      "started_by": "craft-anything"
+    },
+    "environment": {
+      "requested": {
+        "bypass_service_workers": true,
+        "color_scheme": "light",
+        "device_scale_factor": 1.0,
+        "height": 900,
+        "locale": "zh-CN",
+        "reduced_motion": true,
+        "timezone": "Asia/Shanghai",
+        "width": 1440
+      },
+      "settings": {
+        "locale": "applied",
+        "media": "applied",
+        "service_workers": "applied",
+        "timezone": "applied",
+        "viewport": "applied"
+      }
+    },
+    "events": {
+      "dropped": 0,
+      "families": [
+        "console",
+        "page_errors"
+      ],
+      "items": [
+        {
+          "kind": "console",
+          "level": "error",
+          "sequence": 1,
+          "step_index": 4,
+          "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+        },
+        {
+          "kind": "console",
+          "level": "error",
+          "sequence": 2,
+          "step_index": 5,
+          "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+        },
+        {
+          "kind": "console",
+          "level": "log",
+          "sequence": 3,
+          "step_index": 5,
+          "text": "集群标示：others-node-prod-gz-1"
+        }
+      ],
+      "unavailable": []
+    },
+    "final_artifacts": {
+      "accessibility": {
+        "nodes": [
+          {
+            "name": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+            "role": "RootWebArea"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          }
+        ]
+      },
+      "dom": {
+        "bytes": 7743,
+        "sha256": "4fab12619403d0c1c0488b59e481a9be24917f49bd84958eb7ddb57c562d04f2",
+        "state": "captured",
+        "text": "<!DOCTYPE html><html><head>\n  \n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n<meta name=\"format-detection\" content=\"telephone=no\">\n\n\n<title>SkillHub - 专为中国用户优化的 AI Skills 社区</title>\n<meta name=\"keywords\" content=\"AI Skills,SkillHub,AI技能,AI Skills社区,AI技能社区,Skill安装,Agent Skills,MCP工具,AI搭子\">\n<meta name=\"description\" content=\"SkillHub 是专为中国用户优化的 AI Skills 社区，SkillHub 精选 Top 50 高质量 AI Skills，经过安全审核与多维度评估，助你发现最实用的 AI 技能。\">\n\n  \n    <meta name=\"baidu-site-verification\" content=\"codeva-0qLTLs1kUP\">\n  \n    <meta name=\"google-site-verification\" content=\"oscm6Qna3Z7yhovSvJxvVU6MD2cvbjtHF-UVMztdA-o\">\n  \n\n<script>\n    window.CDN_HOST = \"cloudcache.tencent-cloud.com\";\n    \n    window.BACKUP_CDN_HOSTS_LIST = [\"cloudcache.tencent-cloud.cn\",\"cloudcache.tencentcs.com\",\"cloudcache.tencentcs.cn\"];\n    \n\n    \n    (function(){var a=window;window.LIGHT_HERMES_CDN_HOST=a?.CDN_HOST;var b=[a?.CDN_HOST,...(a?.BACKUP_CDN_HOSTS_LIST||[])],c=[],d=1,e=!1;function f(g,h=d){if(!g||h>=b.length)return;var i;switch(g.tagName){case\"LINK\":i=g.cloneNode(),i.href=g.href.replace(b.find(j=>g.href.includes(j)),b[h]);break;case\"IMG\":i=g.cloneNode(),i.src=g.src.replace(b.find(j=>g.src.includes(j)),b[h]);break;case\"SCRIPT\":i=document.createElement(\"script\"),i.src=g.src.replace(b.find(j=>g.src.includes(j)),b[h]);break;default:return}i.setAttribute(\"data-cdn-fallback-handled\",\"true\"),i.onload=function(){d=h,window.LIGHT_HERMES_CDN_HOST=b[h],g.remove(),\"SCRIPT\"===g.tagName&&(c.length?l():e=!1)},i.onerror=function(){i.remove(),f(g,h+1)},g.parentNode?.insertBefore(i,g.nextSibling)}function k(){e||(e=!0,l())}function l(){var g=c.shift();f(g)}window.addEventListener(\"error\",function(g){if(!(g instanceof ErrorEvent)){var h=g.target,i=h?.src||h?.href;if(i&&b.some(j=>i.includes(j))&&\"true\"!==h.getAttribute(\"data-cdn-fallback-handled\"))switch(h.tagName){case\"SCRIPT\":c.push(h),k();break;case\"LINK\":h.rel.includes(\"stylesheet\")&&f(h);break;case\"IMG\":f(h)}}},!0)}());\n</script><link rel=\"icon\" href=\"//cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/2e166ec6-6f47-4c6d-9915-3f0d75192b56.png\" type=\"image/x-icon\">\n\n    \n        <link rel=\"stylesheet\" href=\"//cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/skill-hub.h4tlu3dh.css?max_age=31536000\"><link rel=\"stylesheet\" href=\"https://cloudcache.tencent-cloud.cn/qcloud/tea/app/skillhub/assets/skill-hub.h4tlu3dh.css?max_age=31536000\" data-cdn-fallback-handled=\"true\">\n    \n  \n<script>\n    window.G_isMobile = false;\n    window.G_isSupportWxOauth = false;\n    window.G_isSupportQQOauth = false;\n    window.G_isIntl = false;\n    window.G_captchaAppId = \"2021704706\";\n    window.NODE_NODE_ENV = \"production\";\n    window.G_NODE_ENV = \"production\";\n    window.G_CDN_HOST = \"cloudcache.tencent-cloud.com\";\n    window.G_language = 'zh';\n    window.G_SERVER_TIME = 1795420608290;\n    window.G_user_info = {\"uin\":\"\",\"ownerUin\":\"\"};\n\n    \n</script>\n  \n  \n</head>\n\n<body>\n  \n  \n\n  <div id=\"app\">\n    \n  </div>\n\n  \n  \n\n<div id=\"tips_container\"></div>\n\n<div id=\"tbox_container\"></div>\n\n<script>\n  try {\n    var theUA = window.navigator.userAgent.toLowerCase();\n    var isIE = theUA.indexOf('compatible') > -1 && theUA.indexOf('msie') > -1;\n    if (isIE && document.location.pathname != '/outdated-browser') {\n      window.location.href = '/outdated-browser';\n    }\n  } catch (e) {}\n</script>\n\n\n<script src=\"//cloudcache.tencent-cloud.com/qcloud/main/scripts/release/common/vendors/babel/polyfill.6.26.min.js?max_age=31536000\"></script>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<script>\n  window.addEventListener('error', function(e) {\n    if (/(chrome-extension|moz-extension):/.test((e && e.error && e.error.stack) || '' )) {\n      window.alert('检测到浏览器环境异常，请尝试关闭浏览器插件后刷新重试');\n    }\n  })\n\n  console.log('集群标示：others-node-prod-gz-1');\n  \n</script>\n\n\n  \n    <script src=\"//cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/skill-hub.mt5ocsdm.js?max_age=31536000\"></script><script src=\"https://cloudcache.tencent-cloud.cn/qcloud/tea/app/skillhub/assets/skill-hub.mt5ocsdm.js?max_age=31536000\" data-cdn-fallback-handled=\"true\"></script>\n  \n\n\n  \n  \n\n\n  \n  <script>\n    window.googleTongji = \"\";\n    window.baiduTongji = \"\";\n    \n\n    window.addEventListener(\n      'load',\n      function () {\n        if (window.googleTongji) {\n          // google\n          (function () {\n            var googletag = document.createElement('script');\n            googletag.src = `https://www.googletagmanager.com/gtag/js?id=${googleTongji}`;\n            var scriptG = document.getElementsByTagName('script')[0];\n            scriptG.parentNode.insertBefore(googletag, scriptG);\n          })();\n          window.dataLayer = window.dataLayer || [];\n          function gtag() {\n            dataLayer.push(arguments);\n          }\n          gtag('js', new Date());\n          gtag('config', googleTongji);\n        }\n\n        if (window.baiduTongji) {\n          // Baidu Tongji\n          var _hmt = _hmt || [];\n          (function () {\n            var hm = document.createElement('script');\n            hm.src = `https://hm.baidu.com/hm.js?${baiduTongji}`;\n            var s = document.getElementsByTagName('script')[0];\n            s.parentNode.insertBefore(hm, s);\n          })();\n        }\n  \n        // WeChat share\n        (function () {\n            if (!window.weChatShare) {\n                return\n            }\n            var ua = navigator.userAgent.toLowerCase();\n            // 判断是否是微信浏览器\n            if (ua.match(/MicroMessenger/i) == 'micromessenger') {\n                $.getScript(\n                '//cloudcache.tencent-cloud.com/qcloud/main/scripts/release/common/deps/wechatJsSdk.js?version=1_0_2&max_age=31536000',\n                function () {\n                    wechatJsSdk.setOption('whiteList', [/dnspod\\.(cn|com)/]);\n                    // 可以独立设置各分享渠道的内容，没设置的将会用默认选项设置填充\n                    window.wechatJsSdk &&\n                    window.wechatJsSdk.share({\n                        default: {\n                            title: window.weChatShare.title || '',\n                            desc: window.weChatShare.desc || '',\n                            imgUrl: window.weChatShare.imgUrl || ''\n                        }\n                    });\n                }\n                );\n            }\n        })();\n      },\n      false\n    );\n  </script>\n  \n  \n  <script>\n    // 微信设置字体最大，布局乱的补丁\n    function is_weixn() {\n      var ua = navigator.userAgent.toLowerCase();\n      return ua.match(/MicroMessenger/i) == \"micromessenger\";\n    }\n    if (is_weixn()) {\n      if (\n        typeof WeixinJSBridge == \"object\" &&\n        typeof WeixinJSBridge.invoke == \"function\"\n      ) {\n        handleFontSize();\n      } else {\n        if (document.addEventListener) {\n          document.addEventListener(\"WeixinJSBridgeReady\", handleFontSize, false);\n        } else if (document.attachEvent) {\n          document.attachEvent(\"WeixinJSBridgeReady\", handleFontSize);\n          document.attachEvent(\"onWeixinJSBridgeReady\", handleFontSize);\n        }\n      }\n      function handleFontSize() {\n        // 设置网页字体为默认大小\n        WeixinJSBridge.invoke(\"setFontSizeCallback\", { fontSize: 0 });\n        // 重写设置网页字体大小的事件\n        WeixinJSBridge.on(\"menu:setfont\", function () {\n          WeixinJSBridge.invoke(\"setFontSizeCallback\", { fontSize: 0 });\n        });\n      }\n    }\n  </script>\n  \n  \n  \n\n\n</body></html>",
+        "truncated": false
+      },
+      "screenshot": {
+        "base64": "iVBORw0KGgoAAAANSUhEUgAABaAAAAOECAIAAADYLwGFAAAQAElEQVR4nOzYQQ0AAAgAIR/2r6w5boMY7N0NAAAAQNkOAAAAQJzgAAAAAPIEBwAAAJAnOAAAAIA8wQEAAADkCQ4AAAAgT3AAAAAAeYIDAAAAyBMcAAAAQJ7gAAAAAPIEBwAAAJAnOAAAAIA8wQEAAADkCQ4AAAAgT3AAAAAAeYIDAAAAyBMcAAAAQJ7gAAAAAPIEBwAAAJAnOAAAAIA8wQEAAADkCQ4AAAAgT3AAAAAAeYIDAAAAyBMcAAAAQJ7gAAAAAPIEBwAAAJAnOAAAAIA8wQEAAADkCQ4AAAAgT3AAAAAAeYIDAAAAyBMcAAAAQJ7gAAAAAPIEBwAAAJAnOAAAAIA8wQEAAADkCQ4AAAAgT3AAAAAAeYIDAAAAyBMcAAAAQJ7gAAAAAPIEBwAAAJAnOAAAAIA8wQEAAADkCQ4AAAAgT3AAAAAAeYIDAAAAyBMcAAAAQJ7gAAAAAPIEBwAAAJAnOAAAAIA8wQEAAADkCQ4AAAAgT3AAAAAAeYIDAAAAyBMcAAAAQJ7gAAAAAPIEBwAAAJAnOAAAAIA8wQEAAADkCQ4AAAAgT3AAAAAAeYIDAAAAyBMcAAAAQJ7gAAAAAPIEBwAAAJAnOAAAAIA8wQEAAADkCQ4AAAAgT3AAAAAAeYIDAAAAyBMcAAAAQJ7gAAAAAPIEBwAAAJAnOAAAAIA8wQEAAADkCQ4AAAAgT3AAAAAAeYIDAAAAyBMcAAAAQJ7gAAAAAPIEBwAMAAB1ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHOb/rawAABoNJREFUAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5ggMAAADIExwAAABAnuAAAAAA8gQHAAAAkCc4AAAAgDzBAQAAAOQJDgAAACBPcAAAAAB5DwAA///xcptMAAAABklEQVQDALzzEQ7iJVnSAAAAAElFTkSuQmCC",
+        "bytes": 5850,
+        "height": 900,
+        "media_type": "image/png",
+        "sha256": "d5398960a510b55c800892e2fc1da886d043e35e2c5caeb71dc94d93d5b32a20",
+        "width": 1440
+      }
+    },
+    "keep_bodies": {
+      "header_values": false,
+      "request_body": false,
+      "response_body": false
+    },
+    "network": {
+      "request_count": 17,
+      "requests": [
+        {
+          "initiator": "other",
+          "method": "GET",
+          "mime_type": "text/html",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "content-length": "7432",
+              "content-type": "text/html; charset=utf-8",
+              "date": {
+                "value_length": 29
+              },
+              "eo-cache-status": {
+                "value_length": 4
+              },
+              "eo-log-uuid": {
+                "value_length": 20
+              },
+              "server": {
+                "value_length": 5
+              },
+              "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+              "vary": {
+                "value_length": 6
+              },
+              "x-content-type-options": "nosniff",
+              "x-dns-prefetch-control": {
+                "value_length": 2
+              },
+              "x-download-options": {
+                "value_length": 6
+              },
+              "x-frame-options": {
+                "value_length": 10
+              },
+              "x-request-id": {
+                "value_length": 32
+              },
+              "x-xss-protection": {
+                "value_length": 14
+              }
+            }
+          },
+          "status": 200,
+          "type": "Document",
+          "url": "https://www.skillhub.cn/about"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "text/css",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "access-control-expose-headers": {
+                "value_length": 55
+              },
+              "age": {
+                "value_length": 1
+              },
+              "cache-control": "max-age=86400",
+              "content-encoding": "gzip",
+              "content-length": "46129",
+              "content-type": "text/css",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 34
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "server": {
+                "value_length": 5
+              },
+              "vary": {
+                "value_length": 6
+              },
+              "x-cache-lookup": {
+                "value_length": 17
+              },
+              "x-cos-hash-crc64ecma": {
+                "value_length": 19
+              },
+              "x-cos-replication-status": {
+                "value_length": 7
+              },
+              "x-cos-request-id": {
+                "value_length": 40
+              },
+              "x-cos-storage-class": {
+                "value_length": 12
+              },
+              "x-cos-version-id": {
+                "value_length": 27
+              },
+              "x-cosindex-replication-status": {
+                "value_length": 8
+              },
+              "x-nws-log-uuid": {
+                "value_length": 16
+              }
+            }
+          },
+          "status": 200,
+          "type": "Stylesheet",
+          "url": "https://cloudcache.tencent-cloud.com/<redacted>"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "application/javascript",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "access-control-allow-origin": {
+                "value_length": 25
+              },
+              "access-control-expose-headers": {
+                "value_length": 55
+              },
+              "age": {
+                "value_length": 2
+              },
+              "cache-control": "max-age=86400",
+              "content-encoding": "gzip",
+              "content-length": "34720",
+              "content-type": "application/javascript",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 36
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "server": {
+                "value_length": 5
+              },
+              "timing-allow-origin": {
+                "value_length": 25
+              },
+              "vary": {
+                "value_length": 6
+              },
+              "x-cache-lookup": {
+                "value_length": 9
+              },
+              "x-cos-hash-crc64ecma": {
+                "value_length": 20
+              },
+              "x-cos-replication-status": {
+                "value_length": 8
+              },
+              "x-cos-request-id": {
+                "value_length": 44
+              },
+              "x-cos-storage-class": {
+                "value_length": 12
+              },
+              "x-cos-version-id": {
+                "value_length": 27
+              },
+              "x-cosindex-replication-status": {
+                "value_length": 8
+              },
+              "x-nws-log-uuid": {
+                "value_length": 19
+              }
+            }
+          },
+          "status": 200,
+          "type": "Script",
+          "url": "https://cloudcache.tencent-cloud.com/<redacted>"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "application/javascript",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "access-control-expose-headers": {
+                "value_length": 55
+              },
+              "age": {
+                "value_length": 2
+              },
+              "cache-control": "max-age=86400",
+              "content-encoding": "gzip",
+              "content-length": "1084080",
+              "content-type": "application/javascript",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 34
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "server": {
+                "value_length": 5
+              },
+              "vary": {
+                "value_length": 6
+              },
+              "x-cache-lookup": {
+                "value_length": 9
+              },
+              "x-cos-hash-crc64ecma": {
+                "value_length": 19
+              },
+              "x-cos-replication-status": {
+                "value_length": 7
+              },
+              "x-cos-request-id": {
+                "value_length": 44
+              },
+              "x-cos-storage-class": {
+                "value_length": 12
+              },
+              "x-cos-version-id": {
+                "value_length": 27
+              },
+              "x-cosindex-replication-status": {
+                "value_length": 8
+              },
+              "x-nws-log-uuid": {
+                "value_length": 19
+              }
+            }
+          },
+          "status": 200,
+          "type": "Script",
+          "url": "https://cloudcache.tencent-cloud.com/<redacted>"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "type": "Stylesheet",
+          "url": "https://fonts.googleapis.com/<redacted>"
+        },
+        {
+          "initiator": "other",
+          "method": "GET",
+          "mime_type": "text/html",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "content-length": "7429",
+              "content-type": "text/html; charset=utf-8",
+              "date": {
+                "value_length": 29
+              },
+              "eo-cache-status": {
+                "value_length": 4
+              },
+              "eo-log-uuid": {
+                "value_length": 18
+              },
+              "server": {
+                "value_length": 5
+              },
+              "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+              "vary": {
+                "value_length": 6
+              },
+              "x-content-type-options": "nosniff",
+              "x-dns-prefetch-control": {
+                "value_length": 2
+              },
+              "x-download-options": {
+                "value_length": 6
+              },
+              "x-frame-options": {
+                "value_length": 10
+              },
+              "x-request-id": {
+                "value_length": 32
+              },
+              "x-xss-protection": {
+                "value_length": 14
+              }
+            }
+          },
+          "status": 200,
+          "type": "Document",
+          "url": "https://www.skillhub.cn/updates"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "text/css",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "access-control-expose-headers": {
+                "value_length": 55
+              },
+              "age": {
+                "value_length": 2
+              },
+              "cache-control": "max-age=86400",
+              "content-type": "text/css",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 34
+              },
+              "server": {
+                "value_length": 5
+              },
+              "vary": {
+                "value_length": 6
+              },
+              "x-cache-lookup": {
+                "value_length": 9
+              },
+              "x-cos-hash-crc64ecma": {
+                "value_length": 19
+              },
+              "x-cos-replication-status": {
+                "value_length": 7
+              },
+              "x-cos-request-id": {
+                "value_length": 40
+              },
+              "x-cos-storage-class": {
+                "value_length": 12
+              },
+              "x-cos-version-id": {
+                "value_length": 27
+              },
+              "x-cosindex-replication-status": {
+                "value_length": 8
+              },
+              "x-nws-log-uuid": {
+                "value_length": 20
+              }
+            }
+          },
+          "status": 304,
+          "type": "Stylesheet",
+          "url": "https://cloudcache.tencent-cloud.com/<redacted>"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "application/javascript",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "access-control-allow-origin": {
+                "value_length": 25
+              },
+              "access-control-expose-headers": {
+                "value_length": 55
+              },
+              "age": {
+                "value_length": 2
+              },
+              "cache-control": "max-age=86400",
+              "content-encoding": "gzip",
+              "content-length": "34720",
+              "content-type": "application/javascript",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 36
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "server": {
+                "value_length": 5
+              },
+              "timing-allow-origin": {
+                "value_length": 25
+              },
+              "vary": {
+                "value_length": 6
+              },
+              "x-cache-lookup": {
+                "value_length": 9
+              },
+              "x-cos-hash-crc64ecma": {
+                "value_length": 20
+              },
+              "x-cos-replication-status": {
+                "value_length": 8
+              },
+              "x-cos-request-id": {
+                "value_length": 44
+              },
+              "x-cos-storage-class": {
+                "value_length": 12
+              },
+              "x-cos-version-id": {
+                "value_length": 27
+              },
+              "x-cosindex-replication-status": {
+                "value_length": 8
+              },
+              "x-nws-log-uuid": {
+                "value_length": 19
+              }
+            }
+          },
+          "status": 200,
+          "type": "Script",
+          "url": "https://cloudcache.tencent-cloud.com/<redacted>"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "application/javascript",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "access-control-expose-headers": {
+                "value_length": 55
+              },
+              "age": {
+                "value_length": 1
+              },
+              "cache-control": "max-age=86400",
+              "content-encoding": "gzip",
+              "content-length": "1084080",
+              "content-type": "application/javascript",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 34
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "server": {
+                "value_length": 5
+              },
+              "vary": {
+                "value_length": 6
+              },
+              "x-cache-lookup": {
+                "value_length": 17
+              },
+              "x-cos-hash-crc64ecma": {
+                "value_length": 19
+              },
+              "x-cos-replication-status": {
+                "value_length": 7
+              },
+              "x-cos-request-id": {
+                "value_length": 44
+              },
+              "x-cos-storage-class": {
+                "value_length": 12
+              },
+              "x-cos-version-id": {
+                "value_length": 27
+              },
+              "x-cosindex-replication-status": {
+                "value_length": 8
+              },
+              "x-nws-log-uuid": {
+                "value_length": 20
+              }
+            }
+          },
+          "status": 200,
+          "type": "Script",
+          "url": "https://cloudcache.tencent-cloud.com/<redacted>"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "type": "Stylesheet",
+          "url": "https://fonts.googleapis.com/<redacted>"
+        },
+        {
+          "initiator": "other",
+          "method": "GET",
+          "mime_type": "text/html",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "content-length": "7432",
+              "content-type": "text/html; charset=utf-8",
+              "date": {
+                "value_length": 29
+              },
+              "eo-cache-status": {
+                "value_length": 4
+              },
+              "eo-log-uuid": {
+                "value_length": 19
+              },
+              "server": {
+                "value_length": 5
+              },
+              "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+              "vary": {
+                "value_length": 6
+              },
+              "x-content-type-options": "nosniff",
+              "x-dns-prefetch-control": {
+                "value_length": 2
+              },
+              "x-download-options": {
+                "value_length": 6
+              },
+              "x-frame-options": {
+                "value_length": 10
+              },
+              "x-request-id": {
+                "value_length": 32
+              },
+              "x-xss-protection": {
+                "value_length": 14
+              }
+            }
+          },
+          "status": 200,
+          "type": "Document",
+          "url": "https://www.skillhub.cn/docs/verify-signature"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "text/css",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "access-control-expose-headers": {
+                "value_length": 55
+              },
+              "age": {
+                "value_length": 2
+              },
+              "cache-control": "max-age=86400",
+              "content-type": "text/css",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 34
+              },
+              "server": {
+                "value_length": 5
+              },
+              "vary": {
+                "value_length": 6
+              },
+              "x-cache-lookup": {
+                "value_length": 9
+              },
+              "x-cos-hash-crc64ecma": {
+                "value_length": 19
+              },
+              "x-cos-replication-status": {
+                "value_length": 7
+              },
+              "x-cos-request-id": {
+                "value_length": 40
+              },
+              "x-cos-storage-class": {
+                "value_length": 12
+              },
+              "x-cos-version-id": {
+                "value_length": 27
+              },
+              "x-cosindex-replication-status": {
+                "value_length": 8
+              },
+              "x-nws-log-uuid": {
+                "value_length": 19
+              }
+            }
+          },
+          "status": 304,
+          "type": "Stylesheet",
+          "url": "https://cloudcache.tencent-cloud.com/<redacted>"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "application/javascript",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "access-control-allow-origin": {
+                "value_length": 25
+              },
+              "access-control-expose-headers": {
+                "value_length": 55
+              },
+              "age": {
+                "value_length": 2
+              },
+              "cache-control": "max-age=86400",
+              "content-encoding": "gzip",
+              "content-length": "34720",
+              "content-type": "application/javascript",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 36
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "server": {
+                "value_length": 5
+              },
+              "timing-allow-origin": {
+                "value_length": 25
+              },
+              "vary": {
+                "value_length": 6
+              },
+              "x-cache-lookup": {
+                "value_length": 9
+              },
+              "x-cos-hash-crc64ecma": {
+                "value_length": 20
+              },
+              "x-cos-replication-status": {
+                "value_length": 8
+              },
+              "x-cos-request-id": {
+                "value_length": 44
+              },
+              "x-cos-storage-class": {
+                "value_length": 12
+              },
+              "x-cos-version-id": {
+                "value_length": 27
+              },
+              "x-cosindex-replication-status": {
+                "value_length": 8
+              },
+              "x-nws-log-uuid": {
+                "value_length": 19
+              }
+            }
+          },
+          "status": 200,
+          "type": "Script",
+          "url": "https://cloudcache.tencent-cloud.com/<redacted>"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "text/plain",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "content-length": "98",
+              "content-type": "text/plain",
+              "date": {
+                "value_length": 29
+              },
+              "server": {
+                "value_length": 5
+              }
+            }
+          },
+          "status": 503,
+          "type": "Script",
+          "url": "https://cloudcache.tencent-cloud.com/<redacted>"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "text/plain",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "content-length": "91",
+              "content-type": "text/plain",
+              "date": {
+                "value_length": 29
+              },
+              "server": {
+                "value_length": 5
+              }
+            }
+          },
+          "status": 503,
+          "type": "Stylesheet",
+          "url": "https://fonts.googleapis.com/<redacted>"
+        },
+        {
+          "initiator": "script",
+          "method": "GET",
+          "type": "Stylesheet",
+          "url": "https://cloudcache.tencent-cloud.cn/<redacted>"
+        },
+        {
+          "initiator": "script",
+          "method": "GET",
+          "type": "Script",
+          "url": "https://cloudcache.tencent-cloud.cn/<redacted>"
+        }
+      ]
+    },
+    "secret_redactions": 0,
+    "secrets_hidden": 0,
+    "start_url": "about:blank",
+    "starting_storage": {
+      "cookies_set": [],
+      "failed": [],
+      "storage_entries_set": 0
+    },
+    "steps": [
+      {
+        "action": "goto",
+        "index": 0,
+        "status": "ok",
+        "step_id": null,
+        "url": "https://www.skillhub.cn/about"
+      },
+      {
+        "action": "wait",
+        "index": 1,
+        "status": "ok",
+        "step_id": null,
+        "url": "https://www.skillhub.cn/about"
+      },
+      {
+        "action": "goto",
+        "index": 2,
+        "status": "ok",
+        "step_id": null,
+        "url": "https://www.skillhub.cn/updates"
+      },
+      {
+        "action": "wait",
+        "index": 3,
+        "status": "ok",
+        "step_id": null,
+        "url": "https://www.skillhub.cn/updates"
+      },
+      {
+        "action": "goto",
+        "index": 4,
+        "status": "ok",
+        "step_id": null,
+        "url": "https://www.skillhub.cn/docs/verify-signature"
+      },
+      {
+        "action": "wait",
+        "index": 5,
+        "status": "ok",
+        "step_id": null,
+        "url": "https://www.skillhub.cn/docs/verify-signature"
+      }
+    ]
+  },
+  "subject": {
+    "kind": "website",
+    "name": "about:blank"
+  },
+  "summary": "Ran 6 of 6 scripted step(s) on about:blank."
+}

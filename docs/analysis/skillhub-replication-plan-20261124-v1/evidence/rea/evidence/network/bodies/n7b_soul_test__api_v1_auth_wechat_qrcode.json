@@ -1,0 +1,4 @@
+{
+  "authUrl": "https://open.weixin.qq.com/connect/qrconnect?appid=wx15f09c62e99e2b64&redirect_uri=https%3A%2F%2Fapi.skillhub.cn%2Fapi%2Fv1%2Fauth%2Fwechat%2Flogin%2Fcallback&response_type=code&scope=snsapi_login&state=<redacted>#wechat_redirect",
+  "state": "<redacted>"
+}

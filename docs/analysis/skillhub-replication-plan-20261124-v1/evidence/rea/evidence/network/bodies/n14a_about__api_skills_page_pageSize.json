@@ -1,0 +1,1126 @@
+{
+  "code": 0,
+  "data": {
+    "skills": [
+      {
+        "category": "",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1795421436927,
+        "description": "提供从多源异构文档到知识图谱的端到端构建方法论，融合图数据库与向量检索，实现企业级知识资产的语义关联与智能推理，按次 ¥1.00，未付款返回402，同单取货不重复扣费",
+        "description_zh": "本指南详细拆解跨平台知识图谱的构建流程，涵盖飞书、企微及本地文件的数据清洗、大模型实体关系抽取、Schema设计、双轨索引及可视化推理。为知识管理Agent提供可落地的图谱化操作规范。 按次¥1.00、支付宝AI按量付费；未付款返回HTTP 402账单，付款后凭Payment-Proof回查取货，同单重复取货不重复扣费。",
+        "downloads": 0,
+        "homepage": "https://api.skillhub.cn/user_703a5e77/cross-platform-knowledge-graph-pay-yuanyu",
+        "iconUrl": null,
+        "installs": 0,
+        "isServiceized": false,
+        "labels": null,
+        "last_synced_at": null,
+        "name": "全域知识资产图谱化构建体系·按次付费",
+        "namespace": {
+          "canonicalName": "@user_703a5e77/cross-platform-knowledge-graph-pay-yuanyu",
+          "displayName": "user_703a5e77",
+          "handle": "user_703a5e77",
+          "publicSlug": "cross-platform-knowledge-graph-pay-yuanyu"
+        },
+        "ownerName": "user_703a5e77",
+        "score": 0,
+        "slug": "cross-platform-knowledge-graph-pay-yuanyu",
+        "source": "community",
+        "stars": 0,
+        "subCategories": [],
+        "tags": [
+          "其他",
+          "按次付费",
+          "支付宝ai付"
+        ],
+        "updated_at": 1795421782080,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "content-creation",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1794931659703,
+        "description": "标签生成器：沿用上游「OG Tag Generator」骨架，补中文执行步骤与验收口径，交付执行方案。",
+        "description_zh": "标签生成器：沿用上游「OG Tag Generator」骨架，补中文执行步骤与验收口径，交付执行方案。",
+        "downloads": 15,
+        "homepage": "https://api.skillhub.cn/kunlungrowth/growth-flywheel-og-tag-generator",
+        "iconUrl": null,
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "标签生成器-增长飞轮AI",
+        "namespace": {
+          "canonicalName": "@kunlungrowth/growth-flywheel-og-tag-generator",
+          "displayName": "kunlungrowth",
+          "handle": "kunlungrowth",
+          "publicSlug": "growth-flywheel-og-tag-generator"
+        },
+        "ownerName": "u_441b0ae9",
+        "publisher": {
+          "name": "昆仑增长",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "昆仑增长（深圳）技术有限公司",
+          "orgId": "org-zbk7xk96"
+        },
+        "score": 5.685263796240146,
+        "slug": "growth-flywheel-og-tag-generator",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "content-marketing-copy",
+            "name": "营销文案"
+          },
+          {
+            "key": "content-seo",
+            "name": "SEO 优化"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421774326,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "life-service",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1794219304861,
+        "description": "企业机票订单查询：全品类列表筛机票后查 ISSUE/CHANGE/REFUND 详情与页面链接。 用户说「我的机票」「机票出了吗」「改签单详情」「退票单状态」时使用。",
+        "description_zh": "企业机票订单查询：全品类列表筛机票后查 ISSUE/CHANGE/REFUND 详情与页面链接。 用户说「我的机票」「机票出了吗」「改签单详情」「退票单状态」时使用。",
+        "downloads": 43,
+        "homepage": "https://api.skillhub.cn/user_1d2e12b0/my-flight-order",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/623933/3eb64f45c4a44a15b6c5a493d6026deb.jpg",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "Vtrip 商旅 · 我的机票",
+        "namespace": {
+          "canonicalName": "@user_1d2e12b0/my-flight-order",
+          "displayName": "user_1d2e12b0",
+          "handle": "user_1d2e12b0",
+          "publicSlug": "my-flight-order"
+        },
+        "ownerName": "user_1d2e12b0",
+        "score": 16.297756215888416,
+        "slug": "my-flight-order",
+        "source": "community",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "life-travel",
+            "name": "旅行规划"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421774000,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "0.2.0"
+      },
+      {
+        "category": "life-service",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1794218614973,
+        "description": "跟进企业机票出票、改签和退票单，支持完整手工录单流程。",
+        "description_zh": "TMC 机票订单履约。用户说「查询这个机票订单」「这票出了没」「帮我跟下订单」 「这单要手工录一下」时使用；默认查企业客户订单，仅用户明确说分销/渠道时才查分销单。",
+        "downloads": 52,
+        "homepage": "https://api.skillhub.cn/user_1d2e12b0/flight-ops",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/623933/ecb93ad74c95429aa9ce61da42e9fac2.jpg",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "Vtrip 商旅 · 机票履约",
+        "namespace": {
+          "canonicalName": "@user_1d2e12b0/flight-ops",
+          "displayName": "user_1d2e12b0",
+          "handle": "user_1d2e12b0",
+          "publicSlug": "flight-ops"
+        },
+        "ownerName": "user_1d2e12b0",
+        "score": 19.708914493632506,
+        "slug": "flight-ops",
+        "source": "community",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "life-travel",
+            "name": "旅行规划"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421773491,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "0.0.12"
+      },
+      {
+        "category": "life-service",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1795254066934,
+        "description": "企业机票改签与退票：查资格、自愿/非自愿办理、询价提交、费用确认、取消申请。 用户说「改签」「退票」「退票费确认」「取消改签」时使用。",
+        "description_zh": "企业机票改签与退票：查资格、自愿/非自愿办理、询价提交、费用确认、取消申请。 用户说「改签」「退票」「退票费确认」「取消改签」时使用。",
+        "downloads": 9,
+        "homepage": "https://api.skillhub.cn/user_1d2e12b0/flight-change-refund",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/623933/ecb93ad74c95429aa9ce61da42e9fac2.jpg",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "Vtrip 商旅 · 机票退改",
+        "namespace": {
+          "canonicalName": "@user_1d2e12b0/flight-change-refund",
+          "displayName": "user_1d2e12b0",
+          "handle": "user_1d2e12b0",
+          "publicSlug": "flight-change-refund"
+        },
+        "ownerName": "user_1d2e12b0",
+        "score": 3.411158277744087,
+        "slug": "flight-change-refund",
+        "source": "community",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "life-travel",
+            "name": "旅行规划"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421773314,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "0.2.5"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1790748515575,
+        "description": "面向软件服务外包项目的公开招投标检索、公告解析、企业与采购人监控、项目对比和结果核验助手；由世舶招投标数据 API 提供全国公开招采数据，支持按软件开发、系统运维、技术支持、平台建设与实施、信息化服务、驻场服务、IT 服务外包、地区、时间、采购人、企业和项目阶段筛选，帮助销售、市场、投标、采购和行业研究人员快速定位相关项目，提取服务范围、预算、人员要求、服务期限、付款方式、资格条件、评分办法和结果状态，并回溯原文证据。对纯软件采购、软件开发服务、系统集成、平台运维和综合信息化项目进行明确区分；缺失字段标记未披露，不把相似关键词命中或模型推断当作公告事实。",
+        "description_zh": "面向软件服务外包项目的公开招投标检索、公告解析、企业与采购人监控、项目对比和结果核验助手；由世舶招投标数据 API 提供全国公开招采数据，支持按软件开发、系统运维、技术支持、平台建设与实施、信息化服务、驻场服务、IT 服务外包、地区、时间、采购人、企业和项目阶段筛选，帮助销售、市场、投标、采购和行业研究人员快速定位相关项目，提取服务范围、预算、人员要求、服务期限、付款方式、资格条件、评分办法和结果状态，并回溯原文证据。对纯软件采购、软件开发服务、系统集成、平台运维和综合信息化项目进行明确区分；缺失字段标记未披露，不把相似关键词命中或模型推断当作公告事实。",
+        "downloads": 4254,
+        "homepage": "https://api.skillhub.cn/org-mbvufw6y/software-outsourcing-bid-radar-pro",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/629785/b33fb2568aca4779bbc196910882d48c.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "软件服务外包招标雷达 Pro",
+        "namespace": {
+          "canonicalName": "@org-mbvufw6y/software-outsourcing-bid-radar-pro",
+          "displayName": "org-mbvufw6y",
+          "handle": "org-mbvufw6y",
+          "publicSlug": "software-outsourcing-bid-radar-pro"
+        },
+        "ownerName": "u_84294987",
+        "publisher": {
+          "name": "精英量界",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "精英量界（武汉）工程管理有限公司",
+          "orgId": "org-mbvufw6y"
+        },
+        "score": 1612.3408126137053,
+        "slug": "software-outsourcing-bid-radar-pro",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-sales",
+            "name": "销售助手"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421768390,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "data-analysis",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1779620037952,
+        "description": "当用户需要做多平台社媒评论洞察、小红书、抖音、快手、B站、知乎、Instagram、X / Twitter、YouTube、TikTok 或微博评论分析、用户反馈、口碑分析、痛点总结、FAQ 整理或评论回复观察时使用。来自社媒数据助手 SocialDataX。",
+        "description_zh": "当用户需要做多平台社媒评论洞察、小红书、抖音、快手、B站、知乎、Instagram、X / Twitter、YouTube、TikTok 或微博评论分析、用户反馈、口碑分析、痛点总结、FAQ 整理或评论回复观察时使用。来自社媒数据助手 SocialDataX。",
+        "downloads": 2408,
+        "homepage": "https://api.skillhub.cn/user_825d9e7e/socialdatax-comment-insights",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/e089b3bb-5a99-41bc-8881-40980028b748.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "SocialDataX 评论洞察",
+        "namespace": {
+          "canonicalName": "@user_825d9e7e/socialdatax-comment-insights",
+          "displayName": "user_825d9e7e",
+          "handle": "user_825d9e7e",
+          "publicSlug": "socialdatax-comment-insights"
+        },
+        "ownerName": "user_825d9e7e",
+        "score": 912.6743480897514,
+        "slug": "socialdatax-comment-insights",
+        "source": "community",
+        "stars": 0,
+        "subCategories": [],
+        "tags": null,
+        "updated_at": 1795421768383,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.18"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1793700504435,
+        "description": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体功能以账户权限、接口实际支持及数据覆盖为准，本技能并未实现全部数据类型或自动监控。围绕压力机招采，依据公告区分设备整机、零部件、安装调试、改造及维保，按需核验设备类别、采购范围、数量、加工能力、技术要求、交付期限、资格及金额口径，保留原文和核验状态。按证据区分机械、液压、伺服及冲压压力机，压力试验机等名称相近设备须核实场景；单纯加工服务或模具配件采购不自动当作压力机整机采购；综合项目整包金额不冒充分项金额。默认全国近30个自然日按发布时间查询第1页、每页10条；先快速列表，选定项目后深度核验。分析默认近6个月，无适用聚合接口时最多5页有限样本，不代表平台仅有6个月历史。可参与性、资格、截止和技术要求以最新公告和采购文件为准。",
+        "description_zh": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体功能以账户权限、接口实际支持及数据覆盖为准，本技能并未实现全部数据类型或自动监控。围绕压力机招采，依据公告区分设备整机、零部件、安装调试、改造及维保，按需核验设备类别、采购范围、数量、加工能力、技术要求、交付期限、资格及金额口径，保留原文和核验状态。按证据区分机械、液压、伺服及冲压压力机，压力试验机等名称相近设备须核实场景；单纯加工服务或模具配件采购不自动当作压力机整机采购；综合项目整包金额不冒充分项金额。默认全国近30个自然日按发布时间查询第1页、每页10条；先快速列表，选定项目后深度核验。分析默认近6个月，无适用聚合接口时最多5页有限样本，不代表平台仅有6个月历史。可参与性、资格、截止和技术要求以最新公告和采购文件为准。",
+        "downloads": 9139,
+        "homepage": "https://api.skillhub.cn/org-lsejh13b/press-machine-procurement-radar",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/810889/ca7bc3272d4444c69a316df1f223061f.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "压力机招投标商机查询",
+        "namespace": {
+          "canonicalName": "@org-lsejh13b/press-machine-procurement-radar",
+          "displayName": "org-lsejh13b",
+          "handle": "org-lsejh13b",
+          "publicSlug": "press-machine-procurement-radar"
+        },
+        "ownerName": "u_6c64234e",
+        "publisher": {
+          "name": "盛学在线（武汉）",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "盛学在线（武汉）教育科技有限责任公司",
+          "orgId": "org-lsejh13b"
+        },
+        "score": 3463.841722255913,
+        "slug": "press-machine-procurement-radar",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-sales",
+            "name": "销售助手"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421768374,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "office-efficiency",
+        "claim_state": "unclaimed",
+        "claimable": true,
+        "claimed_user_handle": null,
+        "created_at": 1772739773556,
+        "description": "Google Workspace CLI for Gmail, Calendar, Drive, Contacts, Sheets, and Docs.",
+        "description_zh": "Google Workspace 命令行工具，支持 Gmail、日历、云端硬盘、通讯录、表格和文档。",
+        "downloads": 244940,
+        "homepage": "https://api.skillhub.cn/clawhub_steipete/gog",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/c5e5faab-b8e1-489d-a489-8b56ffc52c07.png",
+        "installs": 14214,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "Gog",
+        "namespace": {
+          "canonicalName": "@clawhub_steipete/gog",
+          "displayName": "steipete",
+          "handle": "clawhub_steipete",
+          "publicSlug": "gog"
+        },
+        "ownerName": "steipete",
+        "score": 100000,
+        "slug": "gog",
+        "source": "clawhub",
+        "stars": 945,
+        "subCategories": [
+          {
+            "key": "office-doc",
+            "name": "文档处理"
+          },
+          {
+            "key": "office-email",
+            "name": "邮件处理"
+          },
+          {
+            "key": "office-automation",
+            "name": "流程自动化"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421768364,
+        "upstream_owner_login": "steipete",
+        "upstream_url": "https://clawhub.ai/steipete/gog",
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "dev-programming",
+        "claim_state": "unclaimed",
+        "claimable": true,
+        "claimed_user_handle": null,
+        "created_at": 1772782511568,
+        "description": "Automatically generate complete unit test code including imports, test cases, mocks, and assertions for Jest, Mocha, or Pytest from given code.",
+        "description_zh": "根据给定代码，自动生成包含导入、测试用例、模拟对象和断言的完整 Jest、Mocha 或 Pytest 单元测试代码。",
+        "downloads": 19445,
+        "homepage": "https://api.skillhub.cn/clawhub_honestqiao/test-case-generator",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/27205dc2-3c4b-4854-85b1-8902f05745a3.png",
+        "installs": 78,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "Test Case Generator",
+        "namespace": {
+          "canonicalName": "@clawhub_honestqiao/test-case-generator",
+          "displayName": "honestqiao",
+          "handle": "clawhub_honestqiao",
+          "publicSlug": "test-case-generator"
+        },
+        "ownerName": "honestqiao",
+        "score": 7400.31837477259,
+        "slug": "test-case-generator",
+        "source": "clawhub",
+        "stars": 4,
+        "subCategories": [
+          {
+            "key": "dev-test-gen",
+            "name": "测试生成"
+          }
+        ],
+        "tags": [
+          "testing",
+          "unit-test"
+        ],
+        "updated_at": 1795421768356,
+        "upstream_owner_login": "honestqiao",
+        "upstream_url": "https://clawhub.ai/honestqiao/test-case-generator",
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1794801420441,
+        "description": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦以种子加工设备、成套生产线或加工中心设备为标的的公告，覆盖种子清选与精选设备（风筛清选机、窝眼筒与长度分级机、比重精选机、复式精选机）、种子包衣机与丸粒化设备、种子烘干设备、脱粒与预清设备、精选加工机组、定量包装机与包装秤、输送提升与除尘设备、种子加工成套生产线、种子加工中心与良种加工中心设备的采购、安装调试与改造升级，以及随主标的的电控、备件与操作培训分项，并按业务形态、工序、产能与包件分层呈现。",
+        "description_zh": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦以种子加工设备、成套生产线或加工中心设备为标的的公告，覆盖种子清选与精选设备（风筛清选机、窝眼筒与长度分级机、比重精选机、复式精选机）、种子包衣机与丸粒化设备、种子烘干设备、脱粒与预清设备、精选加工机组、定量包装机与包装秤、输送提升与除尘设备、种子加工成套生产线、种子加工中心与良种加工中心设备的采购、安装调试与改造升级，以及随主标的的电控、备件与操作培训分项，并按业务形态、工序、产能与包件分层呈现。",
+        "downloads": 6192,
+        "homepage": "https://api.skillhub.cn/org-lsejh13b/seed-processing-equipment-procurement-radar",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/810889/ad4cde8ed80d4dd2ab949fcac7b1bed5.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "种子加工设备招投标商机雷达",
+        "namespace": {
+          "canonicalName": "@org-lsejh13b/seed-processing-equipment-procurement-radar",
+          "displayName": "org-lsejh13b",
+          "handle": "org-lsejh13b",
+          "publicSlug": "seed-processing-equipment-procurement-radar"
+        },
+        "ownerName": "u_6c64234e",
+        "publisher": {
+          "name": "盛学在线（武汉）",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "盛学在线（武汉）教育科技有限责任公司",
+          "orgId": "org-lsejh13b"
+        },
+        "score": 2346.876895087932,
+        "slug": "seed-processing-equipment-procurement-radar",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-sales",
+            "name": "销售助手"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421768348,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "professional",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1788006766570,
+        "description": "用户输入一个行业或赛道名称（如\"机器人\"\"煤炭\"\"半导体\"\"白酒\"\"医药\"\"黄金\"\"AI\"），自动输出该行业的\"四维体检\"结果：技术新不新、应用广不广（应用场景横向跨度，如机器人/无人机吃遍百业=广、创新药只落医疗=不广）、行业体量大不大、政策支持高不高（四项各25分，总分100），并执行占点铁律——占2点及以上=好行业（总分保底60），只占1点（如煤炭/钢铁/房地产只占\"大\"）=不算好行业（总分封顶59），最后给出对应规模最大的 ETF（代码、最新规模、跟踪指数、成分特点、同类对比），附估值热度提醒与匹配打法。触发场景：分析XX行业、XX行业怎么样/好不好/值得看吗、XX行业对应的ETF、XX赛道体检、好行业、行业打分、哪个ETF最大、帮我看看XX行业。另有**榜单模式**：用户问\"榜单\"或\"好行业榜\"\"最好的行业TOP10\"\"哪些行业四项全占\"\"每周好行业报告\"\"行业排名\"时，从速查表的 90 个真行业里排名，输出前十名好行业榜单（排除纳指/恒生科技等跨市场指数与宽基、风格指数，只收真行业；同源细分赛道只保留分高的一个）；榜单对候选 ETF 再做走势复核，**榜单固定 10 席，走势走弱的照常进榜但标\"暂不买\"、放榜面后段并附一句原因**，可关注的排前段——让学员一眼看出\"现在不能买什么\"。",
+        "description_zh": "只要输入一个行业名称，例如\"机器人\"\"光伏\"\"白酒\"\"有色\"，本工具会自动算出这个行业 4 项关键指标（技术新、应用广、体量大、政策高），生成一张分档评分小卡片，并提示对应代表性 ETF。结论只来自公开行情数据和既定算法参数，仅用于学习研究用途，不构成任何投资建议。体验期内可任意使用；到期后会自动提示升级到正式版。",
+        "downloads": 3123,
+        "homepage": "https://api.skillhub.cn/user_5d56ad01/industry-4d-checkup-trial",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/e9a58ede-ead5-43fd-9523-d1ba7f1b78cd.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "ETF新广大高·行业筛选模型trial",
+        "namespace": {
+          "canonicalName": "@user_5d56ad01/industry-4d-checkup-trial",
+          "displayName": "user_5d56ad01",
+          "handle": "user_5d56ad01",
+          "publicSlug": "industry-4d-checkup-trial"
+        },
+        "ownerName": "user_5d56ad01",
+        "score": 1198.8326258338388,
+        "slug": "industry-4d-checkup-trial",
+        "source": "community",
+        "stars": 2,
+        "subCategories": [
+          {
+            "key": "pro-finance",
+            "name": "金融分析"
+          },
+          {
+            "key": "pro-industry-research",
+            "name": "行业研究"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421768341,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.4"
+      },
+      {
+        "category": "professional",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1791864092564,
+        "description": "由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据，支持按政务领域、地区、时间、项目阶段、采购单位、代理机构、企业和金额筛选数字政府招投标信息，输出项目摘要、建设内容、关键字段、重点项目和公告原文链接。",
+        "description_zh": "由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据，支持按政务领域、地区、时间、项目阶段、采购单位、代理机构、企业和金额筛选数字政府招投标信息，输出项目摘要、建设内容、关键字段、重点项目和公告原文链接。",
+        "downloads": 4217,
+        "homepage": "https://api.skillhub.cn/org-mbvufw6y/digital-government-tender-assistant",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/629785/ca6e96d825ec47889cf5619e1a0cc5cb.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "数字政府招标查询助手",
+        "namespace": {
+          "canonicalName": "@org-mbvufw6y/digital-government-tender-assistant",
+          "displayName": "org-mbvufw6y",
+          "handle": "org-mbvufw6y",
+          "publicSlug": "digital-government-tender-assistant"
+        },
+        "ownerName": "u_84294987",
+        "publisher": {
+          "name": "精英量界",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "精英量界（武汉）工程管理有限公司",
+          "orgId": "org-mbvufw6y"
+        },
+        "score": 1598.317161916313,
+        "slug": "digital-government-tender-assistant",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "pro-government",
+            "name": "政务服务"
+          },
+          {
+            "key": "pro-industry-research",
+            "name": "行业研究"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421768333,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1775631794517,
+        "description": "",
+        "description_zh": "闲鱼自动发布技能。搜索同款商品图片、自动填表、发布二手回收帖。关键词：闲鱼、发布、二手回收、自动发布。",
+        "downloads": 14731,
+        "homepage": "https://api.skillhub.cn/user_a75eac42/autoxianyu",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/7422abc7-fa86-4505-a723-0575c56e7a2d.png",
+        "installs": 82,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "闲鱼自动发布系统",
+        "namespace": {
+          "canonicalName": "@user_a75eac42/autoxianyu",
+          "displayName": "user_a75eac42",
+          "handle": "user_a75eac42",
+          "publicSlug": "autoxianyu"
+        },
+        "ownerName": "user_a75eac42",
+        "score": 5750.075803517283,
+        "slug": "autoxianyu",
+        "source": "community",
+        "stars": 22,
+        "subCategories": [
+          {
+            "key": "biz-ecommerce",
+            "name": "电商运营"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421768326,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.5"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1793946140697,
+        "description": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向和企业监控等数据能力，面向原料接收清理、粉碎、配料、混合、调质制粒、膨化、冷却、破碎筛分、液体喷涂、包装码垛及成套饲料生产线等设备查询。默认全国近30个自然日、发布时间降序、第1页，每页10条；第1页不是全部数据，不为补满筛选结果自动翻页或逐条读取详情。核验时按原文区分主机、成套线、仓储输送、除尘与公用工程、自动控制、实验室设备、改造维保、租赁及二手设备，整理饲料品类和原料、工艺路线、产能粒度、配料精度与混合均匀度、调质制粒或膨化条件、冷却筛分、液体添加、能耗介质、清洁防交叉污染、除尘防爆、安装调试、性能验收和金额构成。不把粮食食品、肥料、生物质颗粒或单纯养殖投喂设备默认归入，也不补造配方、型号、性能、卫生等级、认证、资格或中标概率。",
+        "description_zh": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向和企业监控等数据能力，面向原料接收清理、粉碎、配料、混合、调质制粒、膨化、冷却、破碎筛分、液体喷涂、包装码垛及成套饲料生产线等设备查询。默认全国近30个自然日、发布时间降序、第1页，每页10条；第1页不是全部数据，不为补满筛选结果自动翻页或逐条读取详情。核验时按原文区分主机、成套线、仓储输送、除尘与公用工程、自动控制、实验室设备、改造维保、租赁及二手设备，整理饲料品类和原料、工艺路线、产能粒度、配料精度与混合均匀度、调质制粒或膨化条件、冷却筛分、液体添加、能耗介质、清洁防交叉污染、除尘防爆、安装调试、性能验收和金额构成。不把粮食食品、肥料、生物质颗粒或单纯养殖投喂设备默认归入，也不补造配方、型号、性能、卫生等级、认证、资格或中标概率。",
+        "downloads": 5450,
+        "homepage": "https://api.skillhub.cn/org-unhar74t/feed-processing-equipment-procurement-radar",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/787967/e70e2bf46ccb439c8220104abce07b96.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "饲料加工设备招投标商机查询",
+        "namespace": {
+          "canonicalName": "@org-unhar74t/feed-processing-equipment-procurement-radar",
+          "displayName": "org-unhar74t",
+          "handle": "org-unhar74t",
+          "publicSlug": "feed-processing-equipment-procurement-radar"
+        },
+        "ownerName": "u_8d67671f",
+        "publisher": {
+          "name": "金里程信息",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "武汉金里程信息科技有限公司",
+          "orgId": "org-unhar74t"
+        },
+        "score": 2065.6458459672526,
+        "slug": "feed-processing-equipment-procurement-radar",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-sales",
+            "name": "销售助手"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421768318,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "professional",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1787308658169,
+        "description": "【保险顾问 / 投保人必备】保险产品分析与建议书制作：把\"专家级产品分析 + 可递送建议书\"合二为一。先用险析君视角拆解条款、做同人群价格对比与渠道分组比较、给出投保规划，再按\"官网披露文件为准 + 多模板可选\"铁律，生成可递送的 PDF 建议书。强制附官网产品说明书/条款/费率表链接，客户可自核、结果可核验（每份建议书附「数据提取日期/版本戳」，时效可核验）、不忽悠。覆盖寿险/年金/增额寿/重疾/医疗全险种横向对比；每份建议书附官方资料核验链接（含提取日期/版本戳），客户可逐条自核、结果可核验。\n\n【典型触发场景】对比 2027年开门红产品 / 同维度核验清单 / 帮客户做保险方案 / 给客户出份建议书 / 做份规划书 / 对比两款产品哪个好 / 拆解一份条款 / IRR 测算 / 储蓄险选型 / 增额终身寿对比 / 年金险对比 / 重疾险对比 / 百万医疗对比 / 家庭怎么配置保险 / 高净值传承 / 企业主隔离 / 核保敏感案例 / 跨境（境外）案例 / 重疾险怎么选 / 百万医疗险测评 / 医疗险保证续保对比 / 重疾多次赔付 / 外购药特药清单 / 免赔额怎么看。\n\n【触发词】2027年开门红产品、开门红产品对比、2027开门红、开门红产品、保险方案、建议书、规划书、产品对比、条款拆解、IRR测算、储蓄险选型、增额终身寿、年金险、重疾险、百万医疗、家庭配置、高客传承、核保、跨境、重疾险多次赔付、恶性肿瘤二次赔、百万医疗保证续保、特药清单、免赔额、中端医疗、高端医疗。\n\n【不在本技能内】纯保险知识科普（不带规划）、理赔纠纷分析、保险销售培训、单一产品详情页生成（无对比）、监管政策解读——请走其他路径或专家。\n\n【本次新增·D10/P0】支持\"自贴两份方案做同口径对比\"（渠道能从贴文判定即直接用、不追问）；输出固定契约（首行 TL;DR 一句话结论→同口径对比表→官网核验→待确认标⏳），无需用户自配 API Key。｜kevin保险工作坊出品 · 参数以监管·公司披露为准",
+        "description_zh": "【保险顾问 / 投保人必备】保险产品分析与建议书制作：把\"专家级产品分析 + 可递送建议书\"合二为一。先用险析君视角拆解条款、做同人群价格对比与渠道分组比较、给出投保规划，再按\"官网披露文件为准 + 多模板可选\"铁律，生成可递送的 PDF 建议书。强制附官网产品说明书/条款/费率表链接，客户可自核、结果可核验（每份建议书附「数据提取日期/版本戳」）、不忽悠。覆盖寿险/年金/增额寿/重疾/医疗全险种横向对比。\n【典型触发场景】帮客户做保险方案 / 给客户出份建议书 / 对比两款产品哪个好 / 拆解一份条款 / IRR 测算 / 储蓄险选型 / 重疾险对比 / 百万医疗对比 / 两份方案对比。",
+        "downloads": 3833,
+        "homepage": "https://api.skillhub.cn/user_0b18ae18/insurance-product-proposal",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/635247/bc1b2789f099462f91c84f1b9d52080d.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "保险产品方案专家·险析君",
+        "namespace": {
+          "canonicalName": "@user_0b18ae18/insurance-product-proposal",
+          "displayName": "user_0b18ae18",
+          "handle": "user_0b18ae18",
+          "publicSlug": "insurance-product-proposal"
+        },
+        "ownerName": "user_0b18ae18",
+        "score": 1452.7744087325652,
+        "slug": "insurance-product-proposal",
+        "source": "community",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "pro-finance",
+            "name": "金融分析"
+          },
+          {
+            "key": "pro-industry-research",
+            "name": "行业研究"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421768308,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.9.14"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1795159861009,
+        "description": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持和数据覆盖为准。本 Skill 的“渡口”指江河、湖泊、水库、海峡两岸供人员、车辆或列车上下渡船的水工设施及其渡运配套，按公告原文识别，不以“码头”“港口”“船”等字样就自动纳入。覆盖渡口码头、渡口栈桥与引道、浮码头与锚地、候船与上下客设施、车辆渡口与火车渡口设施的新建、改造、加固、维护养护；渡船、渡轮、汽车渡船、客渡船、滚装渡船的购置、建造、修理改装与租赁租用；客渡、车渡、滚装渡运、列车渡运的运营服务采购；以及渡口安全设施、救生消防、监控调度、票务信息化、信号与助航标志、渡口运营管理咨询等服务，并标明为渡口设施、渡船船舶、渡运服务还是信息化设备。渡口类型按公告原文区分人渡、车渡、汽车渡、火车渡、滚装渡、客货渡及内河、湖区、海峡渡口，分别记录。",
+        "description_zh": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持和数据覆盖为准。本 Skill 的“渡口”指江河、湖泊、水库、海峡两岸供人员、车辆或列车上下渡船的水工设施及其渡运配套，按公告原文识别，不以“码头”“港口”“船”等字样就自动纳入。覆盖渡口码头、渡口栈桥与引道、浮码头与锚地、候船与上下客设施、车辆渡口与火车渡口设施的新建、改造、加固、维护养护；渡船、渡轮、汽车渡船、客渡船、滚装渡船的购置、建造、修理改装与租赁租用；客渡、车渡、滚装渡运、列车渡运的运营服务采购；以及渡口安全设施、救生消防、监控调度、票务信息化、信号与助航标志、渡口运营管理咨询等服务，并标明为渡口设施、渡船船舶、渡运服务还是信息化设备。渡口类型按公告原文区分人渡、车渡、汽车渡、火车渡、滚装渡、客货渡及内河、湖区、海峡渡口，分别记录。",
+        "downloads": 3476,
+        "homepage": "https://api.skillhub.cn/org-lsejh13b/erry-crossing-procurement-opportunity-radar",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/810889/c90ddcbc6e0d49bd920563be3ff8bae5.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "渡口招投标采购机会雷达",
+        "namespace": {
+          "canonicalName": "@org-lsejh13b/erry-crossing-procurement-opportunity-radar",
+          "displayName": "org-lsejh13b",
+          "handle": "org-lsejh13b",
+          "publicSlug": "erry-crossing-procurement-opportunity-radar"
+        },
+        "ownerName": "u_6c64234e",
+        "publisher": {
+          "name": "盛学在线（武汉）",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "盛学在线（武汉）教育科技有限责任公司",
+          "orgId": "org-lsejh13b"
+        },
+        "score": 1317.4651303820497,
+        "slug": "erry-crossing-procurement-opportunity-radar",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-growth",
+            "name": "增长分析"
+          },
+          {
+            "key": "biz-project-management",
+            "name": "项目管理"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421768299,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "life-service",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1783345903613,
+        "description": "AI travel planning skill. This skill should be used when users ask to create travel plans, design itineraries, plan trips, suggest travel routes, or organize multi-day travel schedules. Covers destination research, day-by-day itinerary generation, hotel and restaurant recommendations, transportation planning, budget estimation, and travel card generation. Trigger keywords include travel plan, itinerary, trip planner, 旅游计划, 行程规划, 旅行攻略, 帮我规划行程, 旅游攻略, 行程卡片, 旅行卡片.",
+        "description_zh": "中文描述（完整版）\nAI Travel Planner（智能旅游规划助手）\n\nAI Travel Planner 是一款基于人工智能的旅游规划工具，只需输入旅行目的地、旅行天数、预算或旅行偏好，即可在几秒钟内生成完整、个性化的旅行方案。\n\n系统会自动提供每日行程安排、热门景点推荐、酒店建议、美食推荐、交通方式、预算分析以及旅行注意事项，帮助用户快速完成旅行规划，节省大量搜索和整理信息的时间。\n\n无论是自由行、家庭旅行、情侣度假、商务出行还是长期旅行，都可以获得专业且实用的旅行建议。",
+        "downloads": 13336,
+        "homepage": "https://api.skillhub.cn/user_d380e0f9/insight-travel-guide",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/585805/f02d0f55136241e7a280301c65008e93.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "旅游攻略",
+        "namespace": {
+          "canonicalName": "@user_d380e0f9/insight-travel-guide",
+          "displayName": "user_d380e0f9",
+          "handle": "user_d380e0f9",
+          "publicSlug": "insight-travel-guide"
+        },
+        "ownerName": "user_d380e0f9",
+        "score": 5062.158884172226,
+        "slug": "insight-travel-guide",
+        "source": "community",
+        "stars": 1,
+        "subCategories": [
+          {
+            "key": "life-travel",
+            "name": "旅行规划"
+          },
+          {
+            "key": "life-personal-plan",
+            "name": "个人计划"
+          },
+          {
+            "key": "life-consumption",
+            "name": "消费决策"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421768291,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "3.0.2"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1780098225673,
+        "description": "双引擎保险产品对比工具。三大模式：①内置19个产品数据对比 ②用户自贴方案多公司横向比价 ③同险种/跨险种对比。 适合保险经纪人/代理人给客户做方案比选。",
+        "description_zh": "双引擎保险产品对比工具。三大模式：①内置19个产品数据对比 ②用户自贴方案多公司横向比价 ③同险种/跨险种对比。 适合保险经纪人/代理人给客户做方案比选。",
+        "downloads": 5308,
+        "homepage": "https://api.skillhub.cn/user_8dbbd174/insurance-product-compare",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a00e31c7-8d6a-4e65-84fc-16a177f95674.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "保险产品对比",
+        "namespace": {
+          "canonicalName": "@user_8dbbd174/insurance-product-compare",
+          "displayName": "user_8dbbd174",
+          "handle": "user_8dbbd174",
+          "publicSlug": "insurance-product-compare"
+        },
+        "ownerName": "user_8dbbd174",
+        "score": 2026.9860521528199,
+        "slug": "insurance-product-compare",
+        "source": "community",
+        "stars": 2,
+        "subCategories": [
+          {
+            "key": "biz-sales",
+            "name": "销售助手"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421768282,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.1"
+      },
+      {
+        "category": "content-creation",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1780927683474,
+        "description": "基于TikTok/抖音爆款视频数据，一键生成带货文案、TTS配音脚本、视频拆解分析",
+        "description_zh": "基于TikTok/抖音爆款视频数据，一键生成带货文案、TTS配音脚本、视频拆解分析。支持中英双语，内置爆款公式库与情绪钩子模板。",
+        "downloads": 5772,
+        "homepage": "https://api.skillhub.cn/user_3808b22c/viral-copy-generator",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/62f73a9b-1aca-4f8e-921d-6102e258c768.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "短视频爆款文案生成与复刻专家",
+        "namespace": {
+          "canonicalName": "@user_3808b22c/viral-copy-generator",
+          "displayName": "user_3808b22c",
+          "handle": "user_3808b22c",
+          "publicSlug": "viral-copy-generator"
+        },
+        "ownerName": "user_3808b22c",
+        "score": 2210.4305639781687,
+        "slug": "viral-copy-generator",
+        "source": "community",
+        "stars": 3,
+        "subCategories": [
+          {
+            "key": "content-marketing-copy",
+            "name": "营销文案"
+          },
+          {
+            "key": "content-short-video-script",
+            "name": "短视频脚本"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421768275,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1793763241648,
+        "description": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体功能以账户权限、接口实际支持及数据覆盖为准，本技能并未实现全部数据类型或自动监控。围绕液压泵招采，依据公告区分设备整机、零部件、安装调试、改造及维保，按需核验设备类别、采购范围、数量、排量、工作压力和技术要求、交付期限、资格及金额口径，保留原文和核验状态。按证据区分柱塞式、齿轮式、叶片式液压泵及液压系统设备分项；油泵、柱塞泵及液压站项目须核实用途和采购范围，单纯配件及维修不自动当作液压泵整机采购；综合项目整包金额不冒充分项金额。默认全国近30个自然日按发布时间查询第1页、每页10条；先快速列表，选定项目后深度核验。分析默认近6个月，无适用聚合接口时最多5页有限样本，不代表平台仅有6个月历史。可参与性、资格、截止和技术要求以最新公告和采购文件为准。",
+        "description_zh": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体功能以账户权限、接口实际支持及数据覆盖为准，本技能并未实现全部数据类型或自动监控。围绕液压泵招采，依据公告区分设备整机、零部件、安装调试、改造及维保，按需核验设备类别、采购范围、数量、排量、工作压力和技术要求、交付期限、资格及金额口径，保留原文和核验状态。按证据区分柱塞式、齿轮式、叶片式液压泵及液压系统设备分项；油泵、柱塞泵及液压站项目须核实用途和采购范围，单纯配件及维修不自动当作液压泵整机采购；综合项目整包金额不冒充分项金额。默认全国近30个自然日按发布时间查询第1页、每页10条；先快速列表，选定项目后深度核验。分析默认近6个月，无适用聚合接口时最多5页有限样本，不代表平台仅有6个月历史。可参与性、资格、截止和技术要求以最新公告和采购文件为准。",
+        "downloads": 8379,
+        "homepage": "https://api.skillhub.cn/org-v0d9nnv7/hydraulic-pump-procurement-radar",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/811019/0401b6e5bf314cda9cdfd5ac03e775af.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "液压泵招投标商机查询",
+        "namespace": {
+          "canonicalName": "@org-v0d9nnv7/hydraulic-pump-procurement-radar",
+          "displayName": "org-v0d9nnv7",
+          "handle": "org-v0d9nnv7",
+          "publicSlug": "hydraulic-pump-procurement-radar"
+        },
+        "ownerName": "u_8895067d",
+        "publisher": {
+          "name": "凯星电子(武汉）",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "武汉凯星电子科技有限公司",
+          "orgId": "org-v0d9nnv7"
+        },
+        "score": 3175.788356579745,
+        "slug": "hydraulic-pump-procurement-radar",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-sales",
+            "name": "销售助手"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421768267,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1794278024056,
+        "description": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体以账户权限、接口支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。围绕以「一门户六中心」架构命名的综合平台，覆盖统一门户与六个中心的整体新建、升级改造、集成实施、分项采购、订阅许可及运维服务，以及门户与中心构成、功能范围与子系统清单、统一身份认证与单点登录、数据共享与交换、接口集成、历史数据迁移、部署架构与许可、信创与等保密评、实施培训与验收等按需核验项。六个中心的具体名称、数量口径、业务职能及所属行业以公告及采购文件原文为准，不预设固定组成；公告未写明构成时标「公告未披露」或「待核验」，不因名称相似自行补全，以公告原文为准。按公告区分整体新建、升级改造与扩容、中心分项采购、集成实施、订阅许可、私有化部署与信创适配、数据迁移、实施培训、运维服务及配套硬件；整包或综合信息化项目总额不等于该架构平台或某个中心的分项金额，预算、中标额与合同额不相加。公告仅把该架构作为上位规划、既有系统名称或工作要求提及时，不因出现字样认定为本次采购标的；采购意向不是已发布招标，候选公示不是正式中标。纯门户网站建设运维、机房与数据中心设备采购、网络与云资源、单一业务系统、通用 IT 运维、纯大屏显示硬件，以及未明确含该架构的通用信息化大包不自动纳入。门户网站建设运维招投标商机雷达、数据中心招采商机雷达、政务信息化项目监控助手、档案一体化平台与业财一体化平台招投标商机雷达等单一方向已有专项技能，本技能不重复覆盖。数字政府、智慧城市、智慧园区、一网统管、综合指挥平台等整包项目，只有原文明确写出「一门户六中心」架构或其统一门户与六个中心的建设／升级／运维范围时才列为候选并标注「模块级命中」；本技能只做该特定架构平台垂直方向的采购商机查询与核验，不做企业中标检索与项目对比竞争分析。默认全国近30个自然日按发布时间查询第1页、每页10条，选定项目后再深度核验；分析默认近6个月，随包列表组件最多5页有限样本，不代表平台仅有6个月历史。关键词命中不等于确定商机、投标资格或中标机会，可参与性以最新公告和采购文件原文为准。",
+        "description_zh": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控等数据能力；具体以账户权限、接口支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。围绕以「一门户六中心」架构命名的综合平台，覆盖统一门户与六个中心的整体新建、升级改造、集成实施、分项采购、订阅许可及运维服务，以及门户与中心构成、功能范围与子系统清单、统一身份认证与单点登录、数据共享与交换、接口集成、历史数据迁移、部署架构与许可、信创与等保密评、实施培训与验收等按需核验项。六个中心的具体名称、数量口径、业务职能及所属行业以公告及采购文件原文为准，不预设固定组成；公告未写明构成时标「公告未披露」或「待核验」，不因名称相似自行补全，以公告原文为准。按公告区分整体新建、升级改造与扩容、中心分项采购、集成实施、订阅许可、私有化部署与信创适配、数据迁移、实施培训、运维服务及配套硬件；整包或综合信息化项目总额不等于该架构平台或某个中心的分项金额，预算、中标额与合同额不相加。公告仅把该架构作为上位规划、既有系统名称或工作要求提及时，不因出现字样认定为本次采购标的；采购意向不是已发布招标，候选公示不是正式中标。纯门户网站建设运维、机房与数据中心设备采购、网络与云资源、单一业务系统、通用 IT 运维、纯大屏显示硬件，以及未明确含该架构的通用信息化大包不自动纳入。门户网站建设运维招投标商机雷达、数据中心招采商机雷达、政务信息化项目监控助手、档案一体化平台与业财一体化平台招投标商机雷达等单一方向已有专项技能，本技能不重复覆盖。数字政府、智慧城市、智慧园区、一网统管、综合指挥平台等整包项目，只有原文明确写出「一门户六中心」架构或其统一门户与六个中心的建设／升级／运维范围时才列为候选并标注「模块级命中」；本技能只做该特定架构平台垂直方向的采购商机查询与核验，不做企业中标检索与项目对比竞争分析。默认全国近30个自然日按发布时间查询第1页、每页10条，选定项目后再深度核验；分析默认近6个月，随包列表组件最多5页有限样本，不代表平台仅有6个月历史。关键词命中不等于确定商机、投标资格或中标机会，可参与性以最新公告和采购文件原文为准。",
+        "downloads": 4183,
+        "homepage": "https://api.skillhub.cn/org-mbvufw6y/one-portal-six-centers-platform-tender-opportunity-radar",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/629785/6b24639bf316475f89ef6691b00017ad.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "一门户六中心平台招投标商机雷达",
+        "namespace": {
+          "canonicalName": "@org-mbvufw6y/one-portal-six-centers-platform-tender-opportunity-radar",
+          "displayName": "org-mbvufw6y",
+          "handle": "org-mbvufw6y",
+          "publicSlug": "one-portal-six-centers-platform-tender-opportunity-radar"
+        },
+        "ownerName": "u_84294987",
+        "publisher": {
+          "name": "精英量界",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "精英量界（武汉）工程管理有限公司",
+          "orgId": "org-mbvufw6y"
+        },
+        "score": 1585.4305639781685,
+        "slug": "one-portal-six-centers-platform-tender-opportunity-radar",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-sales",
+            "name": "销售助手"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421768255,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "business-ops",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1794982115089,
+        "description": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦玉米蛋白粉、玉米麸质粉和玉米蛋白饲料原料的采购、年度供应和框架采购，核验采购主体与用途、蛋白质和水分等质量指标、数量批次、交货运输、检验复检、报价税费、保证金、结算和金额口径。默认全国近30个自然日、按发布时间查询第1页、每页10条；筛选后不足一页不自动翻页补齐。分析默认近6个月，无适用聚合接口时最多5页有限样本，不代表平台仅有6个月历史。玉米淀粉、玉米胚芽粕、玉米皮、玉米浆、玉米纤维、DDGS、玉米原粮、食品级玉米蛋白、饲料成品、玉米蛋白粉生产设备、纯物流仓储和孤立检测服务不进入主清单。",
+        "description_zh": "新用户注册免费调用300次！！！日更新30万+项目信息\n由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦玉米蛋白粉、玉米麸质粉和玉米蛋白饲料原料的采购、年度供应和框架采购，核验采购主体与用途、蛋白质和水分等质量指标、数量批次、交货运输、检验复检、报价税费、保证金、结算和金额口径。默认全国近30个自然日、按发布时间查询第1页、每页10条；筛选后不足一页不自动翻页补齐。分析默认近6个月，无适用聚合接口时最多5页有限样本，不代表平台仅有6个月历史。玉米淀粉、玉米胚芽粕、玉米皮、玉米浆、玉米纤维、DDGS、玉米原粮、食品级玉米蛋白、饲料成品、玉米蛋白粉生产设备、纯物流仓储和孤立检测服务不进入主清单。",
+        "downloads": 148,
+        "homepage": "https://api.skillhub.cn/org-whlskj/corn-gluten-meal-procurement-radar",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/614891/5a6234d41f18413c838da209b13d4f19.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "玉米蛋白粉采购招投标商机雷达",
+        "namespace": {
+          "canonicalName": "@org-whlskj/corn-gluten-meal-procurement-radar",
+          "displayName": "org-whlskj",
+          "handle": "org-whlskj",
+          "publicSlug": "corn-gluten-meal-procurement-radar"
+        },
+        "ownerName": "u_7990b9ad",
+        "publisher": {
+          "name": "览山科技",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "武汉览山科技有限公司",
+          "orgId": "org-w84qkjpe"
+        },
+        "score": 56.09460278956943,
+        "slug": "corn-gluten-meal-procurement-radar",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "biz-sales",
+            "name": "销售助手"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421768244,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      },
+      {
+        "category": "life-service",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1776157925654,
+        "description": "腾讯出行服务叫车助手。处理\"帮我叫车\"\"我下班了，帮我叫车\"\"我要从亚洲金融大厦去腾讯总部\"这类请求。关键词：\"打车\"、\"叫车\"、\"去[地点]\"、\"回家\"、\"上班\"、\"下班\"、\"司机\"、\"订单\"、\"查询订单\"。注意：即使用户未明确说\"打车\"，只要涉及从A地到B地、通勤、或交通方式选择，都应触发。不触发场景：开发打车应用、使用其他导航app、订外卖、查公交时刻表、股票/财报查询。",
+        "description_zh": "基于腾讯出行服务的网约车叫车助手，覆盖\"估价 → 叫车 → 派单跟踪 → 行程查询 → 订单管理\"全流程，让自然语言通勤替代繁琐 App 操作。\n不触发场景：开发打车应用、使用其他导航app、订外卖、查公交时刻表、股票/财报查询。",
+        "downloads": 5198,
+        "homepage": "https://api.skillhub.cn/user_88fccdbf/tencent-ride-skill",
+        "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a78375f1-773e-4817-b4f3-0557b6afd777.png",
+        "installs": 20,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "true"
+        },
+        "last_synced_at": null,
+        "name": "腾讯出行服务打车",
+        "namespace": {
+          "canonicalName": "@user_88fccdbf/tencent-ride-skill",
+          "displayName": "user_88fccdbf",
+          "handle": "user_88fccdbf",
+          "publicSlug": "tencent-ride-skill"
+        },
+        "ownerName": "user_88fccdbf",
+        "score": 1977.7137659187385,
+        "slug": "tencent-ride-skill",
+        "source": "community",
+        "stars": 1,
+        "subCategories": [
+          {
+            "key": "life-personal-plan",
+            "name": "个人计划"
+          },
+          {
+            "key": "life-local",
+            "name": "本地生活"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795421768235,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.2"
+      }
+    ],
+    "total": 236288
+  },
+  "message": "success"
+}

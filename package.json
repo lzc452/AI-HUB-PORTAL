@@ -9,12 +9,13 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint src tests && npm run lint:styles",
     "lint:styles": "node scripts/check-style-architecture.mjs",
-    "generate:api": "openapi-typescript http://127.0.0.1:3000/openapi.json -o src/apis/generated/portal.ts",
+    "generate:api": "openapi-typescript http://127.0.0.1:3001/openapi.json -o src/apis/generated/portal.ts",
     "test": "vitest run",
     "test:e2e": "playwright test",
     "test:e2e:real": "playwright test -c playwright.real.config.ts",
     "preview": "vite preview",
-    "test:sites": "node --test tests/sites-worker.test.mjs"
+    "test:sites": "node --test tests/sites-worker.test.mjs",
+    "verify:local": "node scripts/contracts-snapshot-verify.mjs && npm run lint && npm run lint:styles && npm run typecheck && npm test && npm run build && node scripts/verify-build-artifacts.mjs && npm run test:sites"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",
@@ -24,7 +25,6 @@
     "clsx": "^2.1.1",
     "gsap": "^3.15.0",
     "lucide-react": "^0.468.0",
-    "openapi-fetch": "^0.14.0",
     "radix-ui": "^1.6.7",
     "react": "19.2.0",
     "react-arborist": "^3.4.3",

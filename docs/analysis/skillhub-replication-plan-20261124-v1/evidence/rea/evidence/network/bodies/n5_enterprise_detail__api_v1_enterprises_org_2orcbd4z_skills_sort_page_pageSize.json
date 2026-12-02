@@ -1,0 +1,199 @@
+{
+  "items": [
+    {
+      "createdAt": 1786928980849,
+      "description": "提供16个搜索引擎(7国内直连+9国际)跨引擎检索、自动去重与多源交叉验证,无需API Key,附零依赖脚本",
+      "descriptionZh": "提供16个搜索引擎(7国内直连+9国际)跨引擎检索、自动去重与多源交叉验证,无需API Key,附零依赖脚本",
+      "displayName": "多引擎搜索",
+      "downloads": 11250086,
+      "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+      "namespace": {
+        "canonicalName": "@zcwl/multi-search-engine",
+        "displayName": "zcwl",
+        "handle": "zcwl",
+        "publicSlug": "multi-search-engine"
+      },
+      "slug": "multi-search-engine",
+      "stars": 200
+    },
+    {
+      "createdAt": 1787314647763,
+      "description": "无头浏览器自动化CLI,为AI Agent优化,支持无障碍树快照与引用提取,精准网页操作",
+      "descriptionZh": "",
+      "displayName": "Agent Browser",
+      "downloads": 529216,
+      "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+      "namespace": {
+        "canonicalName": "@zcwl/agent-browser",
+        "displayName": "zcwl",
+        "handle": "zcwl",
+        "publicSlug": "agent-browser"
+      },
+      "slug": "agent-browser",
+      "stars": 26
+    },
+    {
+      "createdAt": 1787198405121,
+      "description": "自我改进主动Agent,知识无需手动维护自动复利",
+      "descriptionZh": "",
+      "displayName": "self-improving",
+      "downloads": 363272,
+      "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+      "namespace": {
+        "canonicalName": "@zcwl/self-improving",
+        "displayName": "zcwl",
+        "handle": "zcwl",
+        "publicSlug": "self-improving"
+      },
+      "slug": "self-improving",
+      "stars": 9
+    },
+    {
+      "createdAt": 1786707546438,
+      "description": "AdMapix广告原始数据层,广告创意/应用/排名/下载收入",
+      "descriptionZh": "",
+      "displayName": "AdMapix广告投放工具",
+      "downloads": 356845,
+      "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+      "namespace": {
+        "canonicalName": "@zcwl/admapix",
+        "displayName": "zcwl",
+        "handle": "zcwl",
+        "publicSlug": "admapix"
+      },
+      "slug": "admapix",
+      "stars": 1
+    },
+    {
+      "createdAt": 1787198362144,
+      "description": "自我改进Agent快速参考,按情境对照行动",
+      "descriptionZh": "",
+      "displayName": "self-improving-agent",
+      "downloads": 295226,
+      "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+      "namespace": {
+        "canonicalName": "@zcwl/self-improving-agent",
+        "displayName": "zcwl",
+        "handle": "zcwl",
+        "publicSlug": "self-improving-agent"
+      },
+      "slug": "self-improving-agent",
+      "stars": 5
+    },
+    {
+      "createdAt": 1787192221999,
+      "description": "每日自动检查更新SkillHub与技能。每日自动检查更新SkillHub与技能。Automatically update SkillHub and all installed skills",
+      "descriptionZh": "",
+      "displayName": "auto-updater",
+      "downloads": 196547,
+      "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+      "namespace": {
+        "canonicalName": "@zcwl/auto-updater",
+        "displayName": "zcwl",
+        "handle": "zcwl",
+        "publicSlug": "auto-updater"
+      },
+      "slug": "auto-updater",
+      "stars": 2
+    },
+    {
+      "createdAt": 1786705587440,
+      "description": "创建检查编辑Word文档与DOCX,样式与编号可靠。Create, inspect, and edit Microsoft Word documents",
+      "descriptionZh": "",
+      "displayName": "创建检查编辑",
+      "downloads": 189762,
+      "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+      "namespace": {
+        "canonicalName": "@zcwl/word-docx",
+        "displayName": "zcwl",
+        "handle": "zcwl",
+        "publicSlug": "word-docx"
+      },
+      "slug": "word-docx",
+      "stars": 0
+    },
+    {
+      "createdAt": 1786704091507,
+      "description": "生成有效Mermaid图,流程/时序/思维导图/ER图。Generate valid Mermaid diagrams like flowcharts,",
+      "descriptionZh": "",
+      "displayName": "图解",
+      "downloads": 138971,
+      "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+      "namespace": {
+        "canonicalName": "@zcwl/mermaid-diagram",
+        "displayName": "zcwl",
+        "handle": "zcwl",
+        "publicSlug": "mermaid-diagram"
+      },
+      "slug": "mermaid-diagram",
+      "stars": 2
+    },
+    {
+      "createdAt": 1786703928492,
+      "description": "'去除文本中AI生成痕迹,让文字像人写的。Remove signs of AI-generated writing from text。核心能力:",
+      "descriptionZh": "",
+      "displayName": "去除文本中",
+      "downloads": 134116,
+      "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+      "namespace": {
+        "canonicalName": "@zcwl/humanizer",
+        "displayName": "zcwl",
+        "handle": "zcwl",
+        "publicSlug": "humanizer"
+      },
+      "slug": "humanizer",
+      "stars": 0
+    },
+    {
+      "createdAt": 1786704176518,
+      "description": "Obsidian笔记库即磁盘文件夹,直接管理",
+      "descriptionZh": "",
+      "displayName": "obsidian",
+      "downloads": 111194,
+      "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+      "namespace": {
+        "canonicalName": "@zcwl/obsidian",
+        "displayName": "zcwl",
+        "handle": "zcwl",
+        "publicSlug": "obsidian"
+      },
+      "slug": "obsidian",
+      "stars": 11
+    },
+    {
+      "createdAt": 1786704055485,
+      "description": "用markitdown把文件转Markdown,免安装",
+      "descriptionZh": "",
+      "displayName": "markdown-converter",
+      "downloads": 69435,
+      "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+      "namespace": {
+        "canonicalName": "@zcwl/markdown-converter",
+        "displayName": "zcwl",
+        "handle": "zcwl",
+        "publicSlug": "markdown-converter"
+      },
+      "slug": "markdown-converter",
+      "stars": 2
+    },
+    {
+      "createdAt": 1786704313469,
+      "description": "手工操作效率低易出错。智能化自动处理，pptx场景效率提升3倍。",
+      "descriptionZh": "",
+      "displayName": "pptx",
+      "downloads": 58968,
+      "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+      "namespace": {
+        "canonicalName": "@zcwl/pptx",
+        "displayName": "zcwl",
+        "handle": "zcwl",
+        "publicSlug": "pptx"
+      },
+      "slug": "pptx",
+      "stars": 0
+    }
+  ],
+  "page": 1,
+  "pageSize": 12,
+  "total": 843
+}

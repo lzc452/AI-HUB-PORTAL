@@ -1,0 +1,27 @@
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "capabilities": {
+      "completions": {},
+      "logging": {},
+      "prompts": {
+        "listChanged": false
+      },
+      "resources": {
+        "listChanged": false,
+        "subscribe": false
+      },
+      "tools": {
+        "listChanged": true
+      }
+    },
+    "instructions": "Craft Anything shows how software works, with evidence. Start with core_investigation_show and core_session_show. Open a target with core_target_open (absolute path), then use focused tools; ask for summaries first and page for detail. Only the Essentials toolset is listed at first: call list_toolsets and enable_toolset to add native, Android, web and other tools. Keep the investigation memory current (core_brief_write, core_plan_update, core_hypothesis_record, core_finding_record with evidence ids, core_handoff_write at the end of each turn). Cite evidence ids, separate observations from inferences, and record open questions as unknowns. Tools that run code or change a device need the user's approval. In Clean room (Deep mode off) only the tools that work from outside are listed: nothing inside a target is read, and a refused tool says how to turn Deep mode on.",
+    "protocolVersion": "2025-06-18",
+    "serverInfo": {
+      "name": "craft-anything",
+      "title": "Craft Anything",
+      "version": "0.6.1"
+    }
+  }
+}

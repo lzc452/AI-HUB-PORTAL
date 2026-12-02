@@ -9,6 +9,12 @@ import { formatDate } from "@/utils";
 import { MySkillsOutline } from "@/components/dashboard/MySkillsOutline";
 import { WorkspaceProfileOutline } from "@/components/dashboard/WorkspaceProfileOutline";
 
+const RECENT_ROW_CLASS = [
+  "grid grid-cols-[minmax(0,1fr)_90px_100px_18px] items-center gap-3",
+  "border-b border-border px-5 py-3.5 text-xs last:border-b-0",
+  "hover:bg-muted/50 max-md:grid-cols-[1fr_auto]",
+].join(" ");
+
 export default function DashboardPage() {
   const actor = useCurrentActor();
   const query = useDashboardQuery();
@@ -55,8 +61,15 @@ export default function DashboardPage() {
         </div>
         <div>
           {data.recent.map((item) => (
-            <Link className="grid grid-cols-[minmax(0,1fr)_90px_100px_18px] items-center gap-3 border-b border-border px-5 py-3.5 text-xs last:border-b-0 hover:bg-muted/50 max-md:grid-cols-[1fr_auto]" to={item.href} key={`${item.type}-${item.id}`}>
-              <div className="flex min-w-0 items-center gap-2"><ResourceBadge type={item.type} /><strong className="truncate">{item.name}</strong></div>
+            <Link
+              className={RECENT_ROW_CLASS}
+              to={item.href}
+              key={`${item.type}-${item.id}`}
+            >
+              <div className="flex min-w-0 items-center gap-2">
+                <ResourceBadge type={item.type} />
+                <strong className="truncate">{item.name}</strong>
+              </div>
               <StatusBadge status={item.status} />
               <time className="text-muted-foreground max-md:hidden">{formatDate(item.updatedAt)}</time>
               <ArrowUpRight size={15} className="max-md:hidden" />

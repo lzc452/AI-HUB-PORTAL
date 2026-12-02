@@ -1,0 +1,108 @@
+{
+  "requests": [
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://www.skillhub.cn/contest/winners"
+    },
+    {
+      "method": "OPTIONS",
+      "status": 204,
+      "url": "https://api.skillhub.cn/api/v1/auth/me"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://api.skillhub.cn/api/v1/contest/seasons"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://api.skillhub.cn/api/v1/contest/seasons"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://api.skillhub.cn/api/v1/contest/info"
+    },
+    {
+      "method": "POST",
+      "status": 200,
+      "url": "https://www.skillhub.cn/ajax/rainbow?action=getRainbowConfig"
+    },
+    {
+      "method": "GET",
+      "status": 401,
+      "url": "https://api.skillhub.cn/api/v1/auth/me"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://api.skillhub.cn/api/v1/categories"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://api.skillhub.cn/api/v1/contest/2026-s3/final-awards?season=3"
+    }
+  ],
+  "other_hosts": {
+    "cloudcache.tencent-cloud.com": 9,
+    "cloudcache.tencent-cloud.cn": 1,
+    "cloudcache.tencentcs.com": 1,
+    "oth.str.beacon.qq.com": 4,
+    "otheve.beacon.qq.com": 11,
+    "tam.cdn-go.cn": 2,
+    "fonts.googleapis.com": 1,
+    "skillhub-1388575217.cos.accelerate.myqcloud.com": 1
+  },
+  "events": [
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 0,
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    },
+    {
+      "kind": "console",
+      "level": "log",
+      "step_index": 0,
+      "text": "集群标示：others-node-prod-gz-0"
+    },
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 0,
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    },
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 0,
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    },
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 0,
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    },
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 0,
+      "text": "aegis init error"
+    },
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 0,
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    }
+  ]
+}

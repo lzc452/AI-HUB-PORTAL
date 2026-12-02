@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- 首页 - 最高优先级 -->
+  <url>
+    <loc>https://skillhub.cn/</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- 技能列表页 - 内容更新频繁 -->
+  <url>
+    <loc>https://skillhub.cn/skills</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+
+  <!-- Skill Pay（A2A）页面 -->
+  <url>
+    <loc>https://skillhub.cn/skillpay</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+
+  <!-- 专家包列表页 -->
+  <url>
+    <loc>https://skillhub.cn/skillspackage</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Soul 人格广场 -->
+  <url>
+    <loc>https://skillhub.cn/soul</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- MCP 广场列表 -->
+  <url>
+    <loc>https://skillhub.cn/mcp</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- 大赛活动首页 -->
+  <url>
+    <loc>https://skillhub.cn/contest</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- 大赛技能列表 -->
+  <url>
+    <loc>https://skillhub.cn/contest/skills</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- 大赛获奖者展示 -->
+  <url>
+    <loc>https://skillhub.cn/contest/winners</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- 企业专区列表页 -->
+  <url>
+    <loc>https://skillhub.cn/enterprise-zone</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- 教程中心 -->
+  <url>
+    <loc>https://skillhub.cn/tutorials</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- 更新日志 -->
+  <url>
+    <loc>https://skillhub.cn/updates</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- 关于页面 -->
+  <url>
+    <loc>https://skillhub.cn/about</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- 签名验证文档 -->
+  <url>
+    <loc>https://skillhub.cn/docs/verify-signature</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <!-- 运营专区：618 购物节 -->
+  <url>
+    <loc>https://skillhub.cn/areas/618</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- 运营专区：高考查分填报 -->
+  <url>
+    <loc>https://skillhub.cn/areas/gaokao</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- 运营专区：微信小程序 AI 开发 -->
+  <url>
+    <loc>https://skillhub.cn/areas/miniprogram</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- 运营专区：精选榜单 -->
+  <url>
+    <loc>https://skillhub.cn/areas/featured</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Hermes 抽卡页面 -->
+  <url>
+    <loc>https://skillhub.cn/hermes</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+</urlset>

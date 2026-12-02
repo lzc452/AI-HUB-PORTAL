@@ -3,14 +3,11 @@ import { useSearchParams } from "react-router-dom";
 import { createResourceComment, favoriteResource, getCurrentActor, getHome, listResourceComments, listResourceVersions, logout } from "@/apis";
 import { parseListQueryParams } from "@/schemas";
 import { patchFavoriteCache } from "@/utils";
+import { commonKeys, dashboardKeys, resourceKeys } from "@/hooks/keys";
 import type { ListQuery, PortalCommentSort, ResourceType } from "@/types";
 
-export const commonKeys = {
-  actor: ["portal", "common", "actor"] as const,
-  home: ["portal", "common", "home"] as const,
-  comments: (type: ResourceType, id: string, sort?: string) => ["portal", "common", "comments", type, id, sort ?? "default"] as const,
-  versions: (type: ResourceType, id: string) => ["portal", "common", "versions", type, id] as const,
-};
+// key 定义集中在零依赖的 @/hooks/keys，这里 re-export 以保持既有深路径导入可用。
+export { commonKeys } from "@/hooks/keys";
 
 export function useCurrentActor() {
   return useQuery({ queryKey: commonKeys.actor, queryFn: getCurrentActor, retry: false });
@@ -72,7 +69,7 @@ export function useCreateComment(type: ResourceType, id: string) {
     mutationFn: ({ body, parentCommentId }: { body: string; parentCommentId: string | null }) => createResourceComment(type, id, body, parentCommentId),
     onSuccess: () => {
       client.invalidateQueries({ queryKey: commonKeys.comments(type, id) });
-      client.invalidateQueries({ queryKey: ["portal", "dashboard", "comments"] });
+      client.invalidateQueries({ queryKey: dashboardKeys.commentsRoot });
     },
   });
 }
@@ -88,11 +85,11 @@ export function useFavoriteMutation(type: ResourceType, id: string) {
     onMutate: async (active) => {
       // 取消在途读取，避免旧响应覆盖乐观值；同时快照用于回滚。
       await Promise.all([
-        client.cancelQueries({ queryKey: ["portal", type] }),
+        client.cancelQueries({ queryKey: resourceKeys.root(type) }),
         client.cancelQueries({ queryKey: commonKeys.home }),
       ]);
       const targets = [
-        ...client.getQueriesData({ queryKey: ["portal", type] }),
+        ...client.getQueriesData({ queryKey: resourceKeys.root(type) }),
         ...client.getQueriesData({ queryKey: commonKeys.home }),
       ];
       const snapshots = targets.filter(([, value]) => value !== undefined);
@@ -106,8 +103,8 @@ export function useFavoriteMutation(type: ResourceType, id: string) {
       snapshots?.forEach(([key, value]) => client.setQueryData(key, value));
     },
     onSettled: () => {
-      client.invalidateQueries({ queryKey: ["portal", type] });
-      client.invalidateQueries({ queryKey: ["portal", "dashboard"] });
+      client.invalidateQueries({ queryKey: resourceKeys.root(type) });
+      client.invalidateQueries({ queryKey: dashboardKeys.all });
       client.invalidateQueries({ queryKey: commonKeys.home });
     },
   });

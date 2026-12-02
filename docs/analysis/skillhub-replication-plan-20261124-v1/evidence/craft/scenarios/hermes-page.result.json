@@ -1,0 +1,1428 @@
+{
+  "authority": "our-run",
+  "confidence": "observed",
+  "coverage": {
+    "examined": 2,
+    "status": "complete",
+    "total": 2
+  },
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "linux-x86_64"
+  },
+  "id": "ev_85f11973d66794a5dc860a8e4c44ad731604af3bfd273cfd87511c69ae3debf8",
+  "limitations": [
+    {
+      "code": "controlled_run",
+      "message": "This is one controlled run of scripted steps; different steps or timing would show different behaviour."
+    },
+    {
+      "code": "values_not_kept",
+      "message": "Request/response bodies are reduced to outlines, cookies and auth headers are dropped, and declared secrets are redacted in every encoding."
+    }
+  ],
+  "links": [],
+  "locations": [
+    {
+      "kind": "url",
+      "value": "about:blank"
+    }
+  ],
+  "operation": "web_walkthrough_record",
+  "params": {
+    "action_count": 2,
+    "endpoint": "http://127.0.0.1:36459",
+    "launched": true,
+    "sensitive_value_declarations": 0
+  },
+  "result": {
+    "aborted": null,
+    "action_count": 2,
+    "browser": {
+      "cleanup": "closed",
+      "product": "Chrome/146.0.7680.31",
+      "started_by": "craft-anything"
+    },
+    "environment": {
+      "requested": {
+        "bypass_service_workers": true,
+        "color_scheme": "light",
+        "device_scale_factor": 1.0,
+        "height": 900,
+        "locale": "zh-CN",
+        "reduced_motion": true,
+        "timezone": "Asia/Shanghai",
+        "width": 1440
+      },
+      "settings": {
+        "locale": "applied",
+        "media": "applied",
+        "service_workers": "applied",
+        "timezone": "applied",
+        "viewport": "applied"
+      }
+    },
+    "events": {
+      "dropped": 0,
+      "families": [
+        "console",
+        "page_errors"
+      ],
+      "items": [
+        {
+          "kind": "console",
+          "level": "error",
+          "sequence": 1,
+          "step_index": 1,
+          "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+        },
+        {
+          "kind": "console",
+          "level": "log",
+          "sequence": 2,
+          "step_index": 1,
+          "text": "集群标示：others-node-prod-1"
+        },
+        {
+          "kind": "console",
+          "level": "error",
+          "sequence": 3,
+          "step_index": 1,
+          "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+        }
+      ],
+      "unavailable": []
+    },
+    "final_artifacts": {
+      "accessibility": {
+        "nodes": [
+          {
+            "name": "AI 搭子 - SkillHub",
+            "role": "RootWebArea"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "banner"
+          },
+          {
+            "name": "",
+            "role": "main"
+          },
+          {
+            "name": "",
+            "role": "contentinfo"
+          },
+          {
+            "name": "Notifications alt+T",
+            "role": "region"
+          },
+          {
+            "name": "建议反馈",
+            "role": "link"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "SkillHub 首页",
+            "role": "link"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "快捷入口",
+            "role": "heading"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "服务协议",
+            "role": "link"
+          },
+          {
+            "name": "隐私协议",
+            "role": "link"
+          },
+          {
+            "name": "建议反馈",
+            "role": "link"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "友情链接",
+            "role": "heading"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "ClawHub",
+            "role": "link"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "SkillHub 官方公众号关注二维码",
+            "role": "image"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "SkillHub 官方交流群入群二维码",
+            "role": "image"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "建议反馈",
+            "role": "StaticText"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "SkillHub 首页",
+            "role": "link"
+          },
+          {
+            "name": "主导航",
+            "role": "navigation"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "SkillHub 团队开源",
+            "role": "button"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "发布 Skill",
+            "role": "button"
+          },
+          {
+            "name": "登录",
+            "role": "button"
+          },
+          {
+            "name": "SkillHub",
+            "role": "image"
+          },
+          {
+            "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+            "role": "StaticText"
+          },
+          {
+            "name": "快捷入口",
+            "role": "StaticText"
+          },
+          {
+            "name": "服务协议",
+            "role": "StaticText"
+          },
+          {
+            "name": "隐私协议",
+            "role": "StaticText"
+          },
+          {
+            "name": "建议反馈",
+            "role": "StaticText"
+          },
+          {
+            "name": "友情链接",
+            "role": "StaticText"
+          },
+          {
+            "name": "ClawHub",
+            "role": "StaticText"
+          },
+          {
+            "name": "关注官方公众号",
+            "role": "StaticText"
+          },
+          {
+            "name": "抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。",
+            "role": "StaticText"
+          },
+          {
+            "name": "加入官方交流群",
+            "role": "StaticText"
+          },
+          {
+            "name": "对接创作者与同好，交流技能开发，共建 AI 技能生态。",
+            "role": "StaticText"
+          },
+          {
+            "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。",
+            "role": "StaticText"
+          },
+          {
+            "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+            "role": "StaticText"
+          },
+          {
+            "name": "skillhub_ipr@tencent.com",
+            "role": "link"
+          },
+          {
+            "name": "，我们将在收到通知后及时核实并予以下架处理。",
+            "role": "StaticText"
+          },
+          {
+            "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+            "role": "StaticText"
+          },
+          {
+            "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+            "role": "StaticText"
+          },
+          {
+            "name": "建议反馈",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "SkillHub",
+            "role": "image"
+          },
+          {
+            "name": "全部技能",
+            "role": "link"
+          },
+          {
+            "name": "企业专区",
+            "role": "link"
+          },
+          {
+            "name": "SkillPay",
+            "role": "link"
+          },
+          {
+            "name": "插件",
+            "role": "link"
+          },
+          {
+            "name": "使用指南",
+            "role": "link"
+          },
+          {
+            "name": "更多",
+            "role": "button"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "开源",
+            "role": "StaticText"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "发布 Skill",
+            "role": "StaticText"
+          },
+          {
+            "name": "登录",
+            "role": "StaticText"
+          },
+          {
+            "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "快捷入口",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "服务协议",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "隐私协议",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "建议反馈",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "友情链接",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "ClawHub",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "关注官方公众号",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "抢先获取热门 Skill 实操干货、产",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "品更新与官方活动资讯。",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "加入官方交流群",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "对接创作者与同好，交流技能开",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "发，共建 AI 技能生态。",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "险，内容版权归原作者所有。",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "skillhub_ipr@tencent.com",
+            "role": "StaticText"
+          },
+          {
+            "name": "，我们将在收到通知后及时核",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "实并予以下架处理。",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "全部技能",
+            "role": "StaticText"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "企业专区",
+            "role": "StaticText"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "SkillPay",
+            "role": "StaticText"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "插件",
+            "role": "StaticText"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "使用指南",
+            "role": "StaticText"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "更多",
+            "role": "StaticText"
+          },
+          {
+            "name": "开源",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "发布 Skill",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "登录",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "skillhub_ipr@tencent.com",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "全部技能",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "企业专区",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "SkillPay",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "插件",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "使用指南",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "更多",
+            "role": "InlineTextBox"
+          }
+        ]
+      },
+      "dom": {
+        "bytes": 37663,
+        "sha256": "b489315737fd621b0c24c5aa87c574201381789122343055a1993e050e6b1077",
+        "state": "captured",
+        "text": "<!DOCTYPE html><html><head>\n  \n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n<meta name=\"format-detection\" content=\"telephone=no\">\n\n\n<title>AI 搭子 - SkillHub</title>\n<meta name=\"keywords\" content=\"AI Skills,SkillHub,AI技能,AI Skills社区,AI技能社区,Skill安装,Agent Skills,MCP工具,AI搭子\">\n<meta name=\"description\" content=\"SkillHub 是专为中国用户优化的 AI Skills 社区，SkillHub 精选 Top 50 高质量 AI Skills，经过安全审核与多维度评估，助你发现最实用的 AI 技能。\">\n\n  \n    <meta name=\"baidu-site-verification\" content=\"codeva-0qLTLs1kUP\">\n  \n    <meta name=\"google-site-verification\" content=\"oscm6Qna3Z7yhovSvJxvVU6MD2cvbjtHF-UVMztdA-o\">\n  \n\n<script>\n    window.CDN_HOST = \"cloudcache.tencent-cloud.com\";\n    \n    window.BACKUP_CDN_HOSTS_LIST = [\"cloudcache.tencent-cloud.cn\",\"cloudcache.tencentcs.com\",\"cloudcache.tencentcs.cn\"];\n    \n\n    \n    (function(){var a=window;window.LIGHT_HERMES_CDN_HOST=a?.CDN_HOST;var b=[a?.CDN_HOST,...(a?.BACKUP_CDN_HOSTS_LIST||[])],c=[],d=1,e=!1;function f(g,h=d){if(!g||h>=b.length)return;var i;switch(g.tagName){case\"LINK\":i=g.cloneNode(),i.href=g.href.replace(b.find(j=>g.href.includes(j)),b[h]);break;case\"IMG\":i=g.cloneNode(),i.src=g.src.replace(b.find(j=>g.src.includes(j)),b[h]);break;case\"SCRIPT\":i=document.createElement(\"script\"),i.src=g.src.replace(b.find(j=>g.src.includes(j)),b[h]);break;default:return}i.setAttribute(\"data-cdn-fallback-handled\",\"true\"),i.onload=function(){d=h,window.LIGHT_HERMES_CDN_HOST=b[h],g.remove(),\"SCRIPT\"===g.tagName&&(c.length?l():e=!1)},i.onerror=function(){i.remove(),f(g,h+1)},g.parentNode?.insertBefore(i,g.nextSibling)}function k(){e||(e=!0,l())}function l(){var g=c.shift();f(g)}window.addEventListener(\"error\",function(g){if(!(g instanceof ErrorEvent)){var h=g.target,i=h?.src||h?.href;if(i&&b.some(j=>i.includes(j))&&\"true\"!==h.getAttribute(\"data-cdn-fallback-handled\"))switch(h.tagName){case\"SCRIPT\":c.push(h),k();break;case\"LINK\":h.rel.includes(\"stylesheet\")&&f(h);break;case\"IMG\":f(h)}}},!0)}());\n</script><link rel=\"icon\" href=\"//cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/2e166ec6-6f47-4c6d-9915-3f0d75192b56.png\" type=\"image/x-icon\">\n\n    \n        <link rel=\"stylesheet\" href=\"//cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/skill-hub.h4tlu3dh.css?max_age=31536000\"><link rel=\"stylesheet\" href=\"https://cloudcache.tencentcs.com/qcloud/tea/app/skillhub/assets/skill-hub.h4tlu3dh.css?max_age=31536000\" data-cdn-fallback-handled=\"true\">\n    \n  \n<script>\n    window.G_isMobile = false;\n    window.G_isSupportWxOauth = false;\n    window.G_isSupportQQOauth = false;\n    window.G_isIntl = false;\n    window.G_captchaAppId = \"2021704706\";\n    window.NODE_NODE_ENV = \"production\";\n    window.G_NODE_ENV = \"production\";\n    window.G_CDN_HOST = \"cloudcache.tencent-cloud.com\";\n    window.G_language = 'zh';\n    window.G_SERVER_TIME = 1795420593873;\n    window.G_user_info = {\"uin\":\"\",\"ownerUin\":\"\"};\n\n    \n</script>\n  \n  \n<style type=\"text/css\">[data-sonner-toaster][dir=ltr],html[dir=ltr]{--toast-icon-margin-start:-3px;--toast-icon-margin-end:4px;--toast-svg-margin-start:-1px;--toast-svg-margin-end:0px;--toast-button-margin-start:auto;--toast-button-margin-end:0;--toast-close-button-start:0;--toast-close-button-end:unset;--toast-close-button-transform:translate(-35%, -35%)}[data-sonner-toaster][dir=rtl],html[dir=rtl]{--toast-icon-margin-start:4px;--toast-icon-margin-end:-3px;--toast-svg-margin-start:0px;--toast-svg-margin-end:-1px;--toast-button-margin-start:0;--toast-button-margin-end:auto;--toast-close-button-start:unset;--toast-close-button-end:0;--toast-close-button-transform:translate(35%, -35%)}[data-sonner-toaster]{position:fixed;width:var(--width);font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;--gray1:hsl(0, 0%, 99%);--gray2:hsl(0, 0%, 97.3%);--gray3:hsl(0, 0%, 95.1%);--gray4:hsl(0, 0%, 93%);--gray5:hsl(0, 0%, 90.9%);--gray6:hsl(0, 0%, 88.7%);--gray7:hsl(0, 0%, 85.8%);--gray8:hsl(0, 0%, 78%);--gray9:hsl(0, 0%, 56.1%);--gray10:hsl(0, 0%, 52.3%);--gray11:hsl(0, 0%, 43.5%);--gray12:hsl(0, 0%, 9%);--border-radius:8px;box-sizing:border-box;padding:0;margin:0;list-style:none;outline:0;z-index:999999999;transition:transform .4s ease}@media (hover:none) and (pointer:coarse){[data-sonner-toaster][data-lifted=true]{transform:none}}[data-sonner-toaster][data-x-position=right]{right:var(--offset-right)}[data-sonner-toaster][data-x-position=left]{left:var(--offset-left)}[data-sonner-toaster][data-x-position=center]{left:50%;transform:translateX(-50%)}[data-sonner-toaster][data-y-position=top]{top:var(--offset-top)}[data-sonner-toaster][data-y-position=bottom]{bottom:var(--offset-bottom)}[data-sonner-toast]{--y:translateY(100%);--lift-amount:calc(var(--lift) * var(--gap));z-index:var(--z-index);position:absolute;opacity:0;transform:var(--y);touch-action:none;transition:transform .4s,opacity .4s,height .4s,box-shadow .2s;box-sizing:border-box;outline:0;overflow-wrap:anywhere}[data-sonner-toast][data-styled=true]{padding:16px;background:var(--normal-bg);border:1px solid var(--normal-border);color:var(--normal-text);border-radius:var(--border-radius);box-shadow:0 4px 12px rgba(0,0,0,.1);width:var(--width);font-size:13px;display:flex;align-items:center;gap:6px}[data-sonner-toast]:focus-visible{box-shadow:0 4px 12px rgba(0,0,0,.1),0 0 0 2px rgba(0,0,0,.2)}[data-sonner-toast][data-y-position=top]{top:0;--y:translateY(-100%);--lift:1;--lift-amount:calc(1 * var(--gap))}[data-sonner-toast][data-y-position=bottom]{bottom:0;--y:translateY(100%);--lift:-1;--lift-amount:calc(var(--lift) * var(--gap))}[data-sonner-toast][data-styled=true] [data-description]{font-weight:400;line-height:1.4;color:#3f3f3f}[data-rich-colors=true][data-sonner-toast][data-styled=true] [data-description]{color:inherit}[data-sonner-toaster][data-sonner-theme=dark] [data-description]{color:#e8e8e8}[data-sonner-toast][data-styled=true] [data-title]{font-weight:500;line-height:1.5;color:inherit}[data-sonner-toast][data-styled=true] [data-icon]{display:flex;height:16px;width:16px;position:relative;justify-content:flex-start;align-items:center;flex-shrink:0;margin-left:var(--toast-icon-margin-start);margin-right:var(--toast-icon-margin-end)}[data-sonner-toast][data-promise=true] [data-icon]>svg{opacity:0;transform:scale(.8);transform-origin:center;animation:sonner-fade-in .3s ease forwards}[data-sonner-toast][data-styled=true] [data-icon]>*{flex-shrink:0}[data-sonner-toast][data-styled=true] [data-icon] svg{margin-left:var(--toast-svg-margin-start);margin-right:var(--toast-svg-margin-end)}[data-sonner-toast][data-styled=true] [data-content]{display:flex;flex-direction:column;gap:2px}[data-sonner-toast][data-styled=true] [data-button]{border-radius:4px;padding-left:8px;padding-right:8px;height:24px;font-size:12px;color:var(--normal-bg);background:var(--normal-text);margin-left:var(--toast-button-margin-start);margin-right:var(--toast-button-margin-end);border:none;font-weight:500;cursor:pointer;outline:0;display:flex;align-items:center;flex-shrink:0;transition:opacity .4s,box-shadow .2s}[data-sonner-toast][data-styled=true] [data-button]:focus-visible{box-shadow:0 0 0 2px rgba(0,0,0,.4)}[data-sonner-toast][data-styled=true] [data-button]:first-of-type{margin-left:var(--toast-button-margin-start);margin-right:var(--toast-button-margin-end)}[data-sonner-toast][data-styled=true] [data-cancel]{color:var(--normal-text);background:rgba(0,0,0,.08)}[data-sonner-toaster][data-sonner-theme=dark] [data-sonner-toast][data-styled=true] [data-cancel]{background:rgba(255,255,255,.3)}[data-sonner-toast][data-styled=true] [data-close-button]{position:absolute;left:var(--toast-close-button-start);right:var(--toast-close-button-end);top:0;height:20px;width:20px;display:flex;justify-content:center;align-items:center;padding:0;color:var(--gray12);background:var(--normal-bg);border:1px solid var(--gray4);transform:var(--toast-close-button-transform);border-radius:50%;cursor:pointer;z-index:1;transition:opacity .1s,background .2s,border-color .2s}[data-sonner-toast][data-styled=true] [data-close-button]:focus-visible{box-shadow:0 4px 12px rgba(0,0,0,.1),0 0 0 2px rgba(0,0,0,.2)}[data-sonner-toast][data-styled=true] [data-disabled=true]{cursor:not-allowed}[data-sonner-toast][data-styled=true]:hover [data-close-button]:hover{background:var(--gray2);border-color:var(--gray5)}[data-sonner-toast][data-swiping=true]::before{content:'';position:absolute;left:-100%;right:-100%;height:100%;z-index:-1}[data-sonner-toast][data-y-position=top][data-swiping=true]::before{bottom:50%;transform:scaleY(3) translateY(50%)}[data-sonner-toast][data-y-position=bottom][data-swiping=true]::before{top:50%;transform:scaleY(3) translateY(-50%)}[data-sonner-toast][data-swiping=false][data-removed=true]::before{content:'';position:absolute;inset:0;transform:scaleY(2)}[data-sonner-toast][data-expanded=true]::after{content:'';position:absolute;left:0;height:calc(var(--gap) + 1px);bottom:100%;width:100%}[data-sonner-toast][data-mounted=true]{--y:translateY(0);opacity:1}[data-sonner-toast][data-expanded=false][data-front=false]{--scale:var(--toasts-before) * 0.05 + 1;--y:translateY(calc(var(--lift-amount) * var(--toasts-before))) scale(calc(-1 * var(--scale)));height:var(--front-toast-height)}[data-sonner-toast]>*{transition:opacity .4s}[data-sonner-toast][data-x-position=right]{right:0}[data-sonner-toast][data-x-position=left]{left:0}[data-sonner-toast][data-expanded=false][data-front=false][data-styled=true]>*{opacity:0}[data-sonner-toast][data-visible=false]{opacity:0;pointer-events:none}[data-sonner-toast][data-mounted=true][data-expanded=true]{--y:translateY(calc(var(--lift) * var(--offset)));height:var(--initial-height)}[data-sonner-toast][data-removed=true][data-front=true][data-swipe-out=false]{--y:translateY(calc(var(--lift) * -100%));opacity:0}[data-sonner-toast][data-removed=true][data-front=false][data-swipe-out=false][data-expanded=true]{--y:translateY(calc(var(--lift) * var(--offset) + var(--lift) * -100%));opacity:0}[data-sonner-toast][data-removed=true][data-front=false][data-swipe-out=false][data-expanded=false]{--y:translateY(40%);opacity:0;transition:transform .5s,opacity .2s}[data-sonner-toast][data-removed=true][data-front=false]::before{height:calc(var(--initial-height) + 20%)}[data-sonner-toast][data-swiping=true]{transform:var(--y) translateY(var(--swipe-amount-y,0)) translateX(var(--swipe-amount-x,0));transition:none}[data-sonner-toast][data-swiped=true]{user-select:none}[data-sonner-toast][data-swipe-out=true][data-y-position=bottom],[data-sonner-toast][data-swipe-out=true][data-y-position=top]{animation-duration:.2s;animation-timing-function:ease-out;animation-fill-mode:forwards}[data-sonner-toast][data-swipe-out=true][data-swipe-direction=left]{animation-name:swipe-out-left}[data-sonner-toast][data-swipe-out=true][data-swipe-direction=right]{animation-name:swipe-out-right}[data-sonner-toast][data-swipe-out=true][data-swipe-direction=up]{animation-name:swipe-out-up}[data-sonner-toast][data-swipe-out=true][data-swipe-direction=down]{animation-name:swipe-out-down}@keyframes swipe-out-left{from{transform:var(--y) translateX(var(--swipe-amount-x));opacity:1}to{transform:var(--y) translateX(calc(var(--swipe-amount-x) - 100%));opacity:0}}@keyframes swipe-out-right{from{transform:var(--y) translateX(var(--swipe-amount-x));opacity:1}to{transform:var(--y) translateX(calc(var(--swipe-amount-x) + 100%));opacity:0}}@keyframes swipe-out-up{from{transform:var(--y) translateY(var(--swipe-amount-y));opacity:1}to{transform:var(--y) translateY(calc(var(--swipe-amount-y) - 100%));opacity:0}}@keyframes swipe-out-down{from{transform:var(--y) translateY(var(--swipe-amount-y));opacity:1}to{transform:var(--y) translateY(calc(var(--swipe-amount-y) + 100%));opacity:0}}@media (max-width:600px){[data-sonner-toaster]{position:fixed;right:var(--mobile-offset-right);left:var(--mobile-offset-left);width:100%}[data-sonner-toaster][dir=rtl]{left:calc(var(--mobile-offset-left) * -1)}[data-sonner-toaster] [data-sonner-toast]{left:0;right:0;width:calc(100% - var(--mobile-offset-left) * 2)}[data-sonner-toaster][data-x-position=left]{left:var(--mobile-offset-left)}[data-sonner-toaster][data-y-position=bottom]{bottom:var(--mobile-offset-bottom)}[data-sonner-toaster][data-y-position=top]{top:var(--mobile-offset-top)}[data-sonner-toaster][data-x-position=center]{left:var(--mobile-offset-left);right:var(--mobile-offset-right);transform:none}}[data-sonner-toaster][data-sonner-theme=light]{--normal-bg:#fff;--normal-border:var(--gray4);--normal-text:var(--gray12);--success-bg:hsl(143, 85%, 96%);--success-border:hsl(145, 92%, 87%);--success-text:hsl(140, 100%, 27%);--info-bg:hsl(208, 100%, 97%);--info-border:hsl(221, 91%, 93%);--info-text:hsl(210, 92%, 45%);--warning-bg:hsl(49, 100%, 97%);--warning-border:hsl(49, 91%, 84%);--warning-text:hsl(31, 92%, 45%);--error-bg:hsl(359, 100%, 97%);--error-border:hsl(359, 100%, 94%);--error-text:hsl(360, 100%, 45%)}[data-sonner-toaster][data-sonner-theme=light] [data-sonner-toast][data-invert=true]{--normal-bg:#000;--normal-border:hsl(0, 0%, 20%);--normal-text:var(--gray1)}[data-sonner-toaster][data-sonner-theme=dark] [data-sonner-toast][data-invert=true]{--normal-bg:#fff;--normal-border:var(--gray3);--normal-text:var(--gray12)}[data-sonner-toaster][data-sonner-theme=dark]{--normal-bg:#000;--normal-bg-hover:hsl(0, 0%, 12%);--normal-border:hsl(0, 0%, 20%);--normal-border-hover:hsl(0, 0%, 25%);--normal-text:var(--gray1);--success-bg:hsl(150, 100%, 6%);--success-border:hsl(147, 100%, 12%);--success-text:hsl(150, 86%, 65%);--info-bg:hsl(215, 100%, 6%);--info-border:hsl(223, 43%, 17%);--info-text:hsl(216, 87%, 65%);--warning-bg:hsl(64, 100%, 6%);--warning-border:hsl(60, 100%, 9%);--warning-text:hsl(46, 87%, 65%);--error-bg:hsl(358, 76%, 10%);--error-border:hsl(357, 89%, 16%);--error-text:hsl(358, 100%, 81%)}[data-sonner-toaster][data-sonner-theme=dark] [data-sonner-toast] [data-close-button]{background:var(--normal-bg);border-color:var(--normal-border);color:var(--normal-text)}[data-sonner-toaster][data-sonner-theme=dark] [data-sonner-toast] [data-close-button]:hover{background:var(--normal-bg-hover);border-color:var(--normal-border-hover)}[data-rich-colors=true][data-sonner-toast][data-type=success]{background:var(--success-bg);border-color:var(--success-border);color:var(--success-text)}[data-rich-colors=true][data-sonner-toast][data-type=success] [data-close-button]{background:var(--success-bg);border-color:var(--success-border);color:var(--success-text)}[data-rich-colors=true][data-sonner-toast][data-type=info]{background:var(--info-bg);border-color:var(--info-border);color:var(--info-text)}[data-rich-colors=true][data-sonner-toast][data-type=info] [data-close-button]{background:var(--info-bg);border-color:var(--info-border);color:var(--info-text)}[data-rich-colors=true][data-sonner-toast][data-type=warning]{background:var(--warning-bg);border-color:var(--warning-border);color:var(--warning-text)}[data-rich-colors=true][data-sonner-toast][data-type=warning] [data-close-button]{background:var(--warning-bg);border-color:var(--warning-border);color:var(--warning-text)}[data-rich-colors=true][data-sonner-toast][data-type=error]{background:var(--error-bg);border-color:var(--error-border);color:var(--error-text)}[data-rich-colors=true][data-sonner-toast][data-type=error] [data-close-button]{background:var(--error-bg);border-color:var(--error-border);color:var(--error-text)}.sonner-loading-wrapper{--size:16px;height:var(--size);width:var(--size);position:absolute;inset:0;z-index:10}.sonner-loading-wrapper[data-visible=false]{transform-origin:center;animation:sonner-fade-out .2s ease forwards}.sonner-spinner{position:relative;top:50%;left:50%;height:var(--size);width:var(--size)}.sonner-loading-bar{animation:sonner-spin 1.2s linear infinite;background:var(--gray11);border-radius:6px;height:8%;left:-10%;position:absolute;top:-3.9%;width:24%}.sonner-loading-bar:first-child{animation-delay:-1.2s;transform:rotate(.0001deg) translate(146%)}.sonner-loading-bar:nth-child(2){animation-delay:-1.1s;transform:rotate(30deg) translate(146%)}.sonner-loading-bar:nth-child(3){animation-delay:-1s;transform:rotate(60deg) translate(146%)}.sonner-loading-bar:nth-child(4){animation-delay:-.9s;transform:rotate(90deg) translate(146%)}.sonner-loading-bar:nth-child(5){animation-delay:-.8s;transform:rotate(120deg) translate(146%)}.sonner-loading-bar:nth-child(6){animation-delay:-.7s;transform:rotate(150deg) translate(146%)}.sonner-loading-bar:nth-child(7){animation-delay:-.6s;transform:rotate(180deg) translate(146%)}.sonner-loading-bar:nth-child(8){animation-delay:-.5s;transform:rotate(210deg) translate(146%)}.sonner-loading-bar:nth-child(9){animation-delay:-.4s;transform:rotate(240deg) translate(146%)}.sonner-loading-bar:nth-child(10){animation-delay:-.3s;transform:rotate(270deg) translate(146%)}.sonner-loading-bar:nth-child(11){animation-delay:-.2s;transform:rotate(300deg) translate(146%)}.sonner-loading-bar:nth-child(12){animation-delay:-.1s;transform:rotate(330deg) translate(146%)}@keyframes sonner-fade-in{0%{opacity:0;transform:scale(.8)}100%{opacity:1;transform:scale(1)}}@keyframes sonner-fade-out{0%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.8)}}@keyframes sonner-spin{0%{opacity:1}100%{opacity:.15}}@media (prefers-reduced-motion){.sonner-loading-bar,[data-sonner-toast],[data-sonner-toast]>*{transition:none!important;animation:none!important}}.sonner-loader{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);transform-origin:center;transition:opacity .2s,transform .2s}.sonner-loader[data-visible=false]{opacity:0;transform:scale(.8) translate(-50%,-50%)}</style><script src=\"https://tam.cdn-go.cn/aegis-sdk/1.43.7/aegis.min.js\" async=\"\"></script></head>\n\n<body>\n  \n  \n\n  <div id=\"app\"><div class=\"app-root min-h-screen flex flex-col transition-[padding-top] duration-300 ease-[cubic-bezier(0.25,1,0.5,1)]\"><header class=\"fixed left-0 right-0 z-50 nav-header nav-header-default\"><div class=\"nav-container relative\"><div class=\"nav-brand-group\"><div class=\"min-[1100px]:hidden\"><button type=\"button\" class=\"inline-flex shrink-0 items-center justify-center select-none cursor-pointer transition-colors duration-200 ease-out disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0052D9]/40 focus-visible:ring-offset-1 size-10 rounded-full bg-transparent disabled:bg-transparent disabled:text-[rgba(0,0,0,0.25)] -ml-2 text-foreground hover:bg-black/[0.04] hover:text-foreground\" aria-label=\"打开导航菜单\" aria-expanded=\"false\"><span class=\"inline-flex items-center justify-center\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu h-5 w-5\" aria-hidden=\"true\"><path d=\"M4 12h16\"></path><path d=\"M4 18h16\"></path><path d=\"M4 6h16\"></path></svg></span></button></div><a aria-label=\"SkillHub 首页\" href=\"/\" class=\"group flex items-center gap-2\"><img alt=\"SkillHub\" width=\"256\" height=\"64\" class=\"h-7 w-auto min-[1280px]:h-8 object-contain\" src=\"https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png\"></a></div><nav class=\"nav-primary\" aria-label=\"主导航\"><a dt-eid=\"nav-primary-link\" dt-remark=\"target=/skills?sortBy=score&amp;from=desktop\" href=\"/skills?sortBy=score\" class=\"nav-link\"><span class=\"nav-label\">全部技能</span></a><a dt-eid=\"nav-primary-link\" dt-remark=\"target=/enterprise-zone&amp;from=desktop\" href=\"/enterprise-zone\" class=\"nav-link\"><span class=\"nav-label\">企业专区</span></a><a dt-eid=\"nav-primary-link\" dt-remark=\"target=/skillpay&amp;from=desktop\" href=\"/skillpay\" class=\"nav-link\"><span class=\"nav-label\">SkillPay</span></a><a dt-eid=\"nav-primary-link\" dt-remark=\"target=/plugins&amp;from=desktop\" href=\"/plugins\" class=\"nav-link\"><span class=\"nav-label\">插件</span></a><a dt-eid=\"nav-primary-link\" dt-remark=\"target=/tutorials&amp;from=desktop\" href=\"/tutorials\" class=\"nav-link\"><span class=\"nav-label\">使用指南</span></a><button type=\"button\" dt-eid=\"nav-primary-group\" dt-remark=\"group=more&amp;from=desktop\" class=\"nav-link group\" id=\"radix-_r_0_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><span class=\"nav-label\">更多</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down h-4 w-4 transition-transform duration-200 motion-reduce:transition-none group-data-[state=open]:rotate-180\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></nav><div class=\"nav-actions\"><button type=\"button\" dt-eid=\"nav-open-source-trigger\" aria-label=\"SkillHub 团队开源\" class=\"nav-open-source-trigger group\" id=\"radix-_r_2_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-github size-4\" aria-hidden=\"true\"><path d=\"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4\"></path><path d=\"M9 18c-4.51 2-5-2-7-2\"></path></svg><span>开源</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-4 transition-transform duration-200 motion-reduce:transition-none group-data-[state=open]:rotate-180\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button><div class=\"flex items-center gap-2 md:gap-3\"><button type=\"button\" class=\"inline-flex items-center justify-center whitespace-nowrap select-none rounded-full font-medium font-[PingFang_SC,_-apple-system,_BlinkMacSystemFont,_sans-serif] transition-colors duration-200 ease-out disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0052D9]/40 focus-visible:ring-offset-1 h-9 text-[14px] leading-[22px] bg-[#202020] text-white border border-transparent hover:bg-[#383838] disabled:bg-[#B2B2B2] disabled:text-white disabled:cursor-not-allowed gap-1 w-9 px-0 md:w-auto md:px-4 shadow-[0_2px_0_0_rgba(187,187,187,0.05)] active:scale-[0.97]\" aria-label=\"发布 Skill\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-plus w-5 h-5\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"M12 5v14\"></path></svg><span class=\"hidden md:inline\">发布 Skill</span></button><button class=\"nav-login-btn\" aria-label=\"登录\">登录</button></div></div></div></header><main class=\"flex-1 flex flex-col\"><div class=\"min-h-screen pt-20 md:pt-24 pb-10 md:pb-16\"><div class=\"max-w-[1280px] mx-auto px-4 md:px-20\"><div data-slot=\"skeleton\" class=\"animate-pulse w-full h-[140px] md:h-[200px] rounded-xl mb-6 md:mb-8 bg-[#EBEBEB]\"></div><div class=\"flex items-start gap-3 md:gap-6 mb-6 md:mb-8\"><div data-slot=\"skeleton\" class=\"animate-pulse w-16 h-16 md:w-[112px] md:h-[112px] rounded-full shrink-0 bg-[#EBEBEB]\"></div><div class=\"flex-1 flex flex-col gap-2 md:gap-3\"><div data-slot=\"skeleton\" class=\"animate-pulse rounded-md h-6 md:h-8 w-32 md:w-48 bg-[#EBEBEB]\"></div><div data-slot=\"skeleton\" class=\"animate-pulse rounded-md h-4 md:h-5 w-48 md:w-96 bg-[#EBEBEB]\"></div><div data-slot=\"skeleton\" class=\"animate-pulse h-9 md:h-10 w-28 md:w-32 rounded-full bg-[#EBEBEB]\"></div></div></div><div class=\"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4\"><div data-slot=\"skeleton\" class=\"animate-pulse h-[100px] md:h-[120px] rounded-xl bg-[#EBEBEB]\"></div><div data-slot=\"skeleton\" class=\"animate-pulse h-[100px] md:h-[120px] rounded-xl bg-[#EBEBEB]\"></div><div data-slot=\"skeleton\" class=\"animate-pulse h-[100px] md:h-[120px] rounded-xl bg-[#EBEBEB]\"></div><div data-slot=\"skeleton\" class=\"animate-pulse h-[100px] md:h-[120px] rounded-xl bg-[#EBEBEB]\"></div><div data-slot=\"skeleton\" class=\"animate-pulse h-[100px] md:h-[120px] rounded-xl bg-[#EBEBEB]\"></div><div data-slot=\"skeleton\" class=\"animate-pulse h-[100px] md:h-[120px] rounded-xl bg-[#EBEBEB]\"></div></div></div></div></main><footer class=\"footer-glass\"><div class=\"mx-auto max-w-[1280px] px-6 md:px-0\"><div class=\"py-8 md:py-10\"><div class=\"gap-8 grid md:grid-cols-[minmax(0,1fr)_auto] xl:grid-cols-[minmax(0,1fr)_minmax(0,52%)]\"><div class=\"flex-shrink-0 max-w-[321px] md:max-w-none\"><a aria-label=\"SkillHub 首页\" href=\"/\" class=\"mb-3 flex w-fit items-center\"><img alt=\"SkillHub\" class=\"h-auto w-[80px] object-contain\" src=\"https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/skillhub-logo-wordmark-cropped.83ead68b.png\"></a><p class=\"text-sm text-black/50 leading-relaxed\">专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。</p></div><div class=\"flex flex-wrap gap-8 md:gap-16\"><div><h3 class=\"text-sm font-medium text-black/90 mb-4 tracking-[-0.01em]\">快捷入口</h3><div class=\"footer-quick-links flex flex-wrap items-center gap-x-6 gap-y-3\"><a href=\"https://privacy.qq.com/document/preview/5bd4610b10f043d98df5dd69233cc3b3\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"inline-flex items-center gap-1 text-sm text-black/50 hover:text-foreground transition-colors duration-250 cursor-pointer\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-file-text footer-quick-links-icon w-4 h-4\" aria-hidden=\"true\"><path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"></path><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"></path><path d=\"M10 9H8\"></path><path d=\"M16 13H8\"></path><path d=\"M16 17H8\"></path></svg>服务协议</a><a href=\"https://privacy.qq.com/document/preview/af7cf7a60e444f93a3fbff81c929cca8\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"inline-flex items-center gap-1 text-sm text-black/50 hover:text-foreground transition-colors duration-250 cursor-pointer\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-shield-check footer-quick-links-icon w-4 h-4\" aria-hidden=\"true\"><path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"></path><path d=\"m9 12 2 2 4-4\"></path></svg>隐私协议</a><a href=\"https://wj.qq.com/s2/26026989/0c20\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"inline-flex items-center gap-1 text-sm text-black/50 hover:text-foreground transition-colors duration-250 cursor-pointer\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-square-pen footer-quick-links-icon w-4 h-4\" aria-hidden=\"true\"><path d=\"M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7\"></path><path d=\"M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z\"></path></svg>建议反馈</a></div></div><div><h3 class=\"text-sm font-medium text-black/90 mb-4 tracking-[-0.01em]\">友情链接</h3><div class=\"flex flex-wrap items-center gap-x-6 gap-y-3\"><a href=\"https://clawhub.ai\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"inline-flex items-center gap-1 text-sm text-black/50 hover:text-foreground transition-colors duration-250 cursor-pointer\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-link2 lucide-link-2 w-4 h-4\" aria-hidden=\"true\"><path d=\"M9 17H7A5 5 0 0 1 7 7h2\"></path><path d=\"M15 7h2a5 5 0 1 1 0 10h-2\"></path><line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\"></line></svg>ClawHub</a></div></div></div><div class=\"grid self-center gap-[var(--footer-card-spacing)] lg:grid-cols-2 md:max-xl:col-span-2 xl:col-start-2 xl:row-start-1 xl:row-span-2\" style=\"--footer-card-radius: 12px; --footer-card-shadow: 0 4px 16px rgba(0, 0, 0, 0.06); --footer-secondary-text: rgba(0,0,0,0.5); --footer-card-spacing: 20px;\"><div class=\"flex bg-white border-[rgba(0,0,0,0.08)] transition-colors duration-200 p-6 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0052D9]/40 focus-visible:ring-offset-1 flex-row items-center gap-4 border-0 py-[var(--footer-card-spacing)] rounded-[var(--footer-card-radius)] shadow-[var(--footer-card-shadow)]\"><img alt=\"SkillHub 官方公众号关注二维码\" width=\"80\" height=\"80\" loading=\"lazy\" class=\"shrink-0\" src=\"https://cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/official-account-qr.80128f9e.png\"><div><p class=\"m-0 text-[rgba(0,0,0,0.9)] mb-2\" style=\"font-family: &quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; font-size: 12px; line-height: 20px; font-weight: 500;\">关注官方公众号</p><p class=\"m-0\" style=\"font-family: &quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; font-size: 12px; line-height: 20px; font-weight: 400; color: var(--footer-secondary-text);\">抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。</p></div></div><div class=\"flex bg-white border-[rgba(0,0,0,0.08)] transition-colors duration-200 p-6 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0052D9]/40 focus-visible:ring-offset-1 flex-row items-center gap-4 border-0 py-[var(--footer-card-spacing)] rounded-[var(--footer-card-radius)] shadow-[var(--footer-card-shadow)]\"><img alt=\"SkillHub 官方交流群入群二维码\" width=\"80\" height=\"80\" loading=\"lazy\" class=\"shrink-0\" src=\"https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/75df8e21-0608-4127-b16b-2b980000ae0c.png\"><div><p class=\"m-0 text-[rgba(0,0,0,0.9)] mb-2\" style=\"font-family: &quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; font-size: 12px; line-height: 20px; font-weight: 500;\">加入官方交流群</p><p class=\"m-0\" style=\"font-family: &quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; font-size: 12px; line-height: 20px; font-weight: 400; color: var(--footer-secondary-text);\">对接创作者与同好，交流技能开发，共建 AI 技能生态。</p></div></div></div></div></div><div class=\"border-t border-black/8 py-5\"><div class=\"flex flex-col md:flex-row md:items-start md:justify-between gap-4\"><div class=\"flex flex-col gap-1 md:max-w-[559px]\"><p class=\"text-xs text-black/50 leading-[1.5]\">来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。</p><p class=\"text-xs text-black/50 leading-[1.67]\">侵权处理：如 Skill 涉及版权问题，请发送邮件至 <a href=\"mailto:skillhub_ipr@tencent.com\" class=\"text-black/50 hover:text-foreground transition-colors duration-250 cursor-pointer\">skillhub_ipr@tencent.com</a>，我们将在收到通知后及时核实并予以下架处理。</p></div><div class=\"flex flex-col gap-1 md:text-right\"><p class=\"text-xs text-black/50 leading-[1.67]\">Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台</p><p class=\"text-xs text-[#71717B] leading-[1.67]\">技能数据来源于公开渠道、认证企业及用户自主发布。</p></div></div></div></div></footer></div><section aria-label=\"Notifications alt+T\" tabindex=\"-1\" aria-live=\"polite\" aria-relevant=\"additions text\" aria-atomic=\"false\"></section><a href=\"https://wj.qq.com/s2/26026989/0c20\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"建议反馈\" class=\"fixed right-6 bottom-[20%] z-50 flex items-center justify-center w-[42px] py-5 px-2 rounded-xl glass-strong cursor-pointer hover:shadow-lg hover:-translate-x-0.5 transition-all duration-300 ease-out group feedback-widget\" style=\"opacity: 0; transform: translateX(30px);\"><span class=\"font-body text-[16px] font-semibold leading-snug tracking-wide text-primary group-hover:text-primary/80 transition-colors duration-250 [writing-mode:vertical-rl]\">建议反馈</span></a></div>\n\n  \n  \n\n<div id=\"tips_container\"></div>\n\n<div id=\"tbox_container\"></div>\n\n<script>\n  try {\n    var theUA = window.navigator.userAgent.toLowerCase();\n    var isIE = theUA.indexOf('compatible') > -1 && theUA.indexOf('msie') > -1;\n    if (isIE && document.location.pathname != '/outdated-browser') {\n      window.location.href = '/outdated-browser';\n    }\n  } catch (e) {}\n</script>\n\n\n<script src=\"//cloudcache.tencent-cloud.com/qcloud/main/scripts/release/common/vendors/babel/polyfill.6.26.min.js?max_age=31536000\"></script>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<script>\n  window.addEventListener('error', function(e) {\n    if (/(chrome-extension|moz-extension):/.test((e && e.error && e.error.stack) || '' )) {\n      window.alert('检测到浏览器环境异常，请尝试关闭浏览器插件后刷新重试');\n    }\n  })\n\n  console.log('集群标示：others-node-prod-1');\n  \n</script>\n\n\n  \n    <script src=\"//cloudcache.tencent-cloud.com/qcloud/tea/app/skillhub/assets/skill-hub.mt5ocsdm.js?max_age=31536000\"></script>\n  \n\n\n  \n  \n\n\n  \n  <script>\n    window.googleTongji = \"\";\n    window.baiduTongji = \"\";\n    \n\n    window.addEventListener(\n      'load',\n      function () {\n        if (window.googleTongji) {\n          // google\n          (function () {\n            var googletag = document.createElement('script');\n            googletag.src = `https://www.googletagmanager.com/gtag/js?id=${googleTongji}`;\n            var scriptG = document.getElementsByTagName('script')[0];\n            scriptG.parentNode.insertBefore(googletag, scriptG);\n          })();\n          window.dataLayer = window.dataLayer || [];\n          function gtag() {\n            dataLayer.push(arguments);\n          }\n          gtag('js', new Date());\n          gtag('config', googleTongji);\n        }\n\n        if (window.baiduTongji) {\n          // Baidu Tongji\n          var _hmt = _hmt || [];\n          (function () {\n            var hm = document.createElement('script');\n            hm.src = `https://hm.baidu.com/hm.js?${baiduTongji}`;\n            var s = document.getElementsByTagName('script')[0];\n            s.parentNode.insertBefore(hm, s);\n          })();\n        }\n  \n        // WeChat share\n        (function () {\n            if (!window.weChatShare) {\n                return\n            }\n            var ua = navigator.userAgent.toLowerCase();\n            // 判断是否是微信浏览器\n            if (ua.match(/MicroMessenger/i) == 'micromessenger') {\n                $.getScript(\n                '//cloudcache.tencent-cloud.com/qcloud/main/scripts/release/common/deps/wechatJsSdk.js?version=1_0_2&max_age=31536000',\n                function () {\n                    wechatJsSdk.setOption('whiteList', [/dnspod\\.(cn|com)/]);\n                    // 可以独立设置各分享渠道的内容，没设置的将会用默认选项设置填充\n                    window.wechatJsSdk &&\n                    window.wechatJsSdk.share({\n                        default: {\n                            title: window.weChatShare.title || '',\n                            desc: window.weChatShare.desc || '',\n                            imgUrl: window.weChatShare.imgUrl || ''\n                        }\n                    });\n                }\n                );\n            }\n        })();\n      },\n      false\n    );\n  </script>\n  \n  \n  <script>\n    // 微信设置字体最大，布局乱的补丁\n    function is_weixn() {\n      var ua = navigator.userAgent.toLowerCase();\n      return ua.match(/MicroMessenger/i) == \"micromessenger\";\n    }\n    if (is_weixn()) {\n      if (\n        typeof WeixinJSBridge == \"object\" &&\n        typeof WeixinJSBridge.invoke == \"function\"\n      ) {\n        handleFontSize();\n      } else {\n        if (document.addEventListener) {\n          document.addEventListener(\"WeixinJSBridgeReady\", handleFontSize, false);\n        } else if (document.attachEvent) {\n          document.attachEvent(\"WeixinJSBridgeReady\", handleFontSize);\n          document.attachEvent(\"onWeixinJSBridgeReady\", handleFontSize);\n        }\n      }\n      function handleFontSize() {\n        // 设置网页字体为默认大小\n        WeixinJSBridge.invoke(\"setFontSizeCallback\", { fontSize: 0 });\n        // 重写设置网页字体大小的事件\n        WeixinJSBridge.on(\"menu:setfont\", function () {\n          WeixinJSBridge.invoke(\"setFontSizeCallback\", { fontSize: 0 });\n        });\n      }\n    }\n  </script>\n  \n  \n  \n\n\n</body></html>",
+        "truncated": false
+      },
+      "screenshot": {
+        "base64": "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t7/bsvvu6x7ygDu85T/PXT/Qu8fu6+LO6/4wvHVo7Ogn/O1nz77097/fMs+Pv+vk80/5yA/necAjH37n173yAXHj69/8xWmn/+jU9z/x5nusv8+D3nvAfjcrHrBl6/jg+j9fHeO4lx6x7212TSspGieaqH0BCUDsoX784x+nZfKsZz0r/v/oRz+68B+54x3vGHu92Pc97GEPi55q9AxvdatbPe1pTzvxxBPnmRp8y1veEh3g5z3vealRMX8WnfN3vetd273z61//+uc+97m48eY3vzl64PF80mJEk0a3f88999zpI6vV6tj45C6Di7su7Nvf/vb//d//jRvRLbz97W//jne8I57hW9/61he+8IX3uc99nvnMZ9Yf+YMf/OD//b//N+vH402/973vHTvftHg93V3X3zg8ONC3hvOlFSTggD+77LLLLrjggo0bN375y19+yEMeMvNbMVP93ve+t7gdBfQ973nPb3/721122SWqfPxI5BqDg4PxgHve857FY+bG1dsNsGPi94tf/OK//uu/fuITn4hfEiOHiEWKMdjU1NS555773e9+95WvfGXcmVZJpBWxP4uhbJTmeL07eliMY4sXGDeK5z+PGF7e4Q532NF373vf+x5++OFz79+yZUs0clolMZ6PnWjkVpG43/rWt47oKkawO3pfYng/tYOlw2JricCo/mWkAHe6051iKxoYGEhrWLynxYuN1/WnP/0pEqhvf/vbL3vZy+a+IxEEREQVaUh0PqJPEzfiZ1d99iY24Pis1bfMeD4RXsx9WHRf4uNfzzcjs/vDH/7w2Mc+NtUijP/+7/+e+eD2mvrtaJkITaKDEq86tuHo9v3kJz/5xje+MfNHYhuOShKlY+ad8cE/7LDDUrNESjUrwI1AKtLG6KrO81ORbkTRi831SzXxGrdu3frSl760yHcAdmSx1+Ls6+saGZ580fPuE//mfvfjp/+4t3e+HtHznn1Y/IsbL3rFFx7wD/s95IHbOhuveO2X7363vR/98DvPfORTjz7kd7/fevwbv/6+dzymq7P9A+/eNotzwY+uOfkD33//ux6bmiiaqGcBqzpEJyQtn5iXil3eon4kJmmiCxQBR3SBfv3rX6dalyA6PDGBccwxx8Tebe6PxITB3e9+9xe84AU7/eXRs4rOcPSio48de8noSEQWMM/5ODHfUD+IcomiuxJ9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PBQcoDmWt9qQEQFHWQwODra3e7uBm4iyEMUhLSvVBtguBQdojpWoNuSirVqtJkpjaGhobGwsAaTU29u7ciexqzbATAoO0BwrWm1Y+wQcpRM9gOgHJKDcYt8fPYC0klQboKDgAM3RhGrDGifgKKPp6enR0VFzHVBOsePv6+vr6OhIK0+1gZJTcIDmaGa1YS0TcJRXpVIZGRnRD4Dy6Ktp/vnqqg2UkIIDNMdqVRvWJgEHaWpqanx8fHJyMjaG6BbYJKA1tLW1xc4+/u/q6urp6ens7EyrTbWBVqXgAM2xBqsNa4qAAwAAAMiexAsAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyJ6AAwAAAMiegAMAAADInoADAAAAyN7/BwAA//8lmRsDAAAABklEQVQDABinFtvyYeFwAAAAAElFTkSuQmCC",
+        "bytes": 22143,
+        "height": 900,
+        "media_type": "image/png",
+        "sha256": "5bded58f02262be5a780f29eaee8ae10abe896ae36a7394f7798a31ad07e9139",
+        "width": 1440
+      }
+    },
+    "keep_bodies": {
+      "header_values": false,
+      "request_body": false,
+      "response_body": false
+    },
+    "network": {
+      "request_count": 33,
+      "requests": [
+        {
+          "initiator": "other",
+          "method": "GET",
+          "mime_type": "text/html",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "content-length": "7429",
+              "content-type": "text/html; charset=utf-8",
+              "date": {
+                "value_length": 29
+              },
+              "eo-cache-status": {
+                "value_length": 4
+              },
+              "eo-log-uuid": {
+                "value_length": 20
+              },
+              "server": {
+                "value_length": 5
+              },
+              "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+              "vary": {
+                "value_length": 6
+              },
+              "x-content-type-options": "nosniff",
+              "x-dns-prefetch-control": {
+                "value_length": 2
+              },
+              "x-download-options": {
+                "value_length": 6
+              },
+              "x-frame-options": {
+                "value_length": 10
+              },
+              "x-request-id": {
+                "value_length": 32
+              },
+              "x-xss-protection": {
+                "value_length": 14
+              }
+            }
+          },
+          "status": 200,
+          "type": "Document",
+          "url": "https://www.skillhub.cn/hermes"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "text/css",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "access-control-expose-headers": {
+                "value_length": 55
+              },
+              "age": {
+                "value_length": 1
+              },
+              "cache-control": "max-age=86400",
+              "content-encoding": "gzip",
+              "content-length": "46129",
+              "content-type": "text/css",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 34
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "server": {
+                "value_length": 5
+              },
+              "vary": {
+                "value_length": 6
+              },
+              "x-cache-lookup": {
+                "value_length": 9
+              },
+              "x-cos-hash-crc64ecma": {
+                "value_length": 19
+              },
+              "x-cos-replication-status": {
+                "value_length": 7
+              },
+              "x-cos-request-id": {
+                "value_length": 40
+              },
+              "x-cos-storage-class": {
+                "value_length": 12
+              },
+              "x-cos-version-id": {
+                "value_length": 27
+              },
+              "x-cosindex-replication-status": {
+                "value_length": 8
+              },
+              "x-nws-log-uuid": {
+                "value_length": 19
+              }
+            }
+          },
+          "status": 200,
+          "type": "Stylesheet",
+          "url": "https://cloudcache.tencent-cloud.com/<redacted>"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "application/javascript",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "access-control-allow-origin": {
+                "value_length": 25
+              },
+              "access-control-expose-headers": {
+                "value_length": 55
+              },
+              "age": {
+                "value_length": 1
+              },
+              "cache-control": "max-age=86400",
+              "content-encoding": "gzip",
+              "content-length": "34720",
+              "content-type": "application/javascript",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 36
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "server": {
+                "value_length": 5
+              },
+              "timing-allow-origin": {
+                "value_length": 25
+              },
+              "vary": {
+                "value_length": 6
+              },
+              "x-cache-lookup": {
+                "value_length": 9
+              },
+              "x-cos-hash-crc64ecma": {
+                "value_length": 20
+              },
+              "x-cos-replication-status": {
+                "value_length": 8
+              },
+              "x-cos-request-id": {
+                "value_length": 44
+              },
+              "x-cos-storage-class": {
+                "value_length": 12
+              },
+              "x-cos-version-id": {
+                "value_length": 27
+              },
+              "x-cosindex-replication-status": {
+                "value_length": 8
+              },
+              "x-nws-log-uuid": {
+                "value_length": 20
+              }
+            }
+          },
+          "status": 200,
+          "type": "Script",
+          "url": "https://cloudcache.tencent-cloud.com/<redacted>"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "application/javascript",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "access-control-expose-headers": {
+                "value_length": 55
+              },
+              "cache-control": "max-age=86400",
+              "content-encoding": "gzip",
+              "content-length": "1084080",
+              "content-type": "application/javascript",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 34
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "server": {
+                "value_length": 5
+              },
+              "vary": {
+                "value_length": 6
+              },
+              "x-cache-lookup": {
+                "value_length": 9
+              },
+              "x-cos-hash-crc64ecma": {
+                "value_length": 19
+              },
+              "x-cos-replication-status": {
+                "value_length": 7
+              },
+              "x-cos-request-id": {
+                "value_length": 44
+              },
+              "x-cos-storage-class": {
+                "value_length": 12
+              },
+              "x-cos-version-id": {
+                "value_length": 27
+              },
+              "x-cosindex-replication-status": {
+                "value_length": 8
+              },
+              "x-nws-log-uuid": {
+                "value_length": 19
+              }
+            }
+          },
+          "status": 200,
+          "type": "Script",
+          "url": "https://cloudcache.tencent-cloud.com/<redacted>"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "text/plain",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "content-length": "91",
+              "content-type": "text/plain",
+              "date": {
+                "value_length": 29
+              },
+              "server": {
+                "value_length": 5
+              }
+            }
+          },
+          "status": 503,
+          "type": "Stylesheet",
+          "url": "https://fonts.googleapis.com/<redacted>"
+        },
+        {
+          "initiator": "script",
+          "method": "GET",
+          "mime_type": "text/plain",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "content-length": "98",
+              "content-type": "text/plain",
+              "date": {
+                "value_length": 29
+              },
+              "server": {
+                "value_length": 5
+              }
+            }
+          },
+          "status": 503,
+          "type": "Stylesheet",
+          "url": "https://cloudcache.tencent-cloud.cn/<redacted>"
+        },
+        {
+          "initiator": "preflight",
+          "method": "OPTIONS",
+          "type": "Other",
+          "url": "https://oth.str.beacon.qq.com/<redacted>"
+        },
+        {
+          "initiator": "preflight",
+          "method": "OPTIONS",
+          "type": "Other",
+          "url": "https://otheve.beacon.qq.com/<redacted>"
+        },
+        {
+          "initiator": "preflight",
+          "method": "OPTIONS",
+          "type": "Other",
+          "url": "https://otheve.beacon.qq.com/<redacted>"
+        },
+        {
+          "initiator": "preflight",
+          "method": "OPTIONS",
+          "type": "Other",
+          "url": "https://otheve.beacon.qq.com/<redacted>"
+        },
+        {
+          "initiator": "preflight",
+          "method": "OPTIONS",
+          "type": "Other",
+          "url": "https://oth.str.beacon.qq.com/<redacted>"
+        },
+        {
+          "initiator": "script",
+          "method": "GET",
+          "type": "Script",
+          "url": "https://tam.cdn-go.cn/<redacted>"
+        },
+        {
+          "initiator": "script",
+          "method": "POST",
+          "type": "Fetch",
+          "url": "https://oth.str.beacon.qq.com/<redacted>"
+        },
+        {
+          "initiator": "script",
+          "method": "POST",
+          "type": "Fetch",
+          "url": "https://otheve.beacon.qq.com/<redacted>"
+        },
+        {
+          "initiator": "script",
+          "method": "POST",
+          "type": "Fetch",
+          "url": "https://otheve.beacon.qq.com/<redacted>"
+        },
+        {
+          "initiator": "script",
+          "method": "POST",
+          "type": "Fetch",
+          "url": "https://otheve.beacon.qq.com/<redacted>"
+        },
+        {
+          "initiator": "script",
+          "method": "POST",
+          "type": "Fetch",
+          "url": "https://oth.str.beacon.qq.com/<redacted>"
+        },
+        {
+          "initiator": "script",
+          "method": "POST",
+          "type": "Fetch",
+          "url": "https://otheve.beacon.qq.com/<redacted>"
+        },
+        {
+          "initiator": "script",
+          "method": "POST",
+          "type": "Fetch",
+          "url": "https://otheve.beacon.qq.com/<redacted>"
+        },
+        {
+          "initiator": "preflight",
+          "method": "OPTIONS",
+          "type": "Other",
+          "url": "https://otheve.beacon.qq.com/<redacted>"
+        },
+        {
+          "initiator": "preflight",
+          "method": "OPTIONS",
+          "type": "Other",
+          "url": "https://otheve.beacon.qq.com/<redacted>"
+        },
+        {
+          "initiator": "preflight",
+          "method": "OPTIONS",
+          "type": "Other",
+          "url": "https://api.skillhub.cn/api/v1/activity/20260415/combinations?page=1&pageSize=1"
+        },
+        {
+          "initiator": "preflight",
+          "method": "OPTIONS",
+          "type": "Other",
+          "url": "https://api.skillhub.cn/api/v1/auth/me"
+        },
+        {
+          "initiator": "script",
+          "method": "GET",
+          "type": "Fetch",
+          "url": "https://api.skillhub.cn/api/v1/activity/20260415/combinations?page=1&pageSize=1"
+        },
+        {
+          "initiator": "script",
+          "method": "POST",
+          "mime_type": "application/json",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "content-length": "7906",
+              "content-type": "application/json; charset=utf-8",
+              "date": {
+                "value_length": 29
+              },
+              "eo-cache-status": {
+                "value_length": 4
+              },
+              "eo-log-uuid": {
+                "value_length": 19
+              },
+              "server": {
+                "value_length": 5
+              },
+              "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+              "vary": {
+                "value_length": 6
+              },
+              "x-content-type-options": "nosniff",
+              "x-dns-prefetch-control": {
+                "value_length": 2
+              },
+              "x-download-options": {
+                "value_length": 6
+              },
+              "x-frame-options": {
+                "value_length": 10
+              },
+              "x-request-id": {
+                "value_length": 32
+              },
+              "x-xss-protection": {
+                "value_length": 14
+              }
+            }
+          },
+          "status": 200,
+          "type": "Fetch",
+          "url": "https://www.skillhub.cn/ajax/rainbow?action=getRainbowConfig"
+        },
+        {
+          "initiator": "script",
+          "method": "GET",
+          "type": "Fetch",
+          "url": "https://api.skillhub.cn/api/v1/auth/me"
+        },
+        {
+          "initiator": "script",
+          "method": "GET",
+          "type": "Fetch",
+          "url": "https://api.skillhub.cn/api/v1/categories"
+        },
+        {
+          "initiator": "script",
+          "method": "GET",
+          "type": "Fetch",
+          "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "image/png",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "access-control-expose-headers": {
+                "value_length": 55
+              },
+              "age": {
+                "value_length": 2
+              },
+              "cache-control": "max-age=86400",
+              "content-length": "3828",
+              "content-type": "image/png",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 34
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "server": {
+                "value_length": 5
+              },
+              "vary": {
+                "value_length": 6
+              },
+              "x-cache-lookup": {
+                "value_length": 9
+              },
+              "x-cos-hash-crc64ecma": {
+                "value_length": 19
+              },
+              "x-cos-replication-status": {
+                "value_length": 7
+              },
+              "x-cos-request-id": {
+                "value_length": 44
+              },
+              "x-cos-storage-class": {
+                "value_length": 12
+              },
+              "x-cos-version-id": {
+                "value_length": 27
+              },
+              "x-cosindex-replication-status": {
+                "value_length": 8
+              },
+              "x-nws-log-uuid": {
+                "value_length": 19
+              }
+            }
+          },
+          "status": 200,
+          "type": "Image",
+          "url": "https://cloudcache.tencent-cloud.com/<redacted>"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "image/png",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "access-control-allow-origin": {
+                "value_length": 34
+              },
+              "access-control-expose-headers": {
+                "value_length": 55
+              },
+              "age": {
+                "value_length": 1
+              },
+              "cache-control": "max-age=86400",
+              "content-length": "17276",
+              "content-type": "image/png",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 34
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "server": {
+                "value_length": 5
+              },
+              "timing-allow-origin": {
+                "value_length": 34
+              },
+              "vary": {
+                "value_length": 6
+              },
+              "x-cache-lookup": {
+                "value_length": 9
+              },
+              "x-cos-hash-crc64ecma": {
+                "value_length": 20
+              },
+              "x-cos-replication-status": {
+                "value_length": 7
+              },
+              "x-cos-request-id": {
+                "value_length": 44
+              },
+              "x-cos-storage-class": {
+                "value_length": 12
+              },
+              "x-cos-version-id": {
+                "value_length": 27
+              },
+              "x-cosindex-replication-status": {
+                "value_length": 8
+              },
+              "x-nws-log-uuid": {
+                "value_length": 20
+              }
+            }
+          },
+          "status": 200,
+          "type": "Image",
+          "url": "https://cloudcache.tencent-cloud.com/<redacted>"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "type": "Image",
+          "url": "https://cloudcache.tencent-cloud.com/<redacted>"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "image/png",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "access-control-expose-headers": {
+                "value_length": 55
+              },
+              "age": {
+                "value_length": 2
+              },
+              "cache-control": "max-age=86400",
+              "content-length": "4728",
+              "content-type": "image/png",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 34
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "server": {
+                "value_length": 5
+              },
+              "vary": {
+                "value_length": 6
+              },
+              "x-cache-lookup": {
+                "value_length": 9
+              },
+              "x-cos-hash-crc64ecma": {
+                "value_length": 19
+              },
+              "x-cos-replication-status": {
+                "value_length": 7
+              },
+              "x-cos-request-id": {
+                "value_length": 40
+              },
+              "x-cos-storage-class": {
+                "value_length": 12
+              },
+              "x-cos-version-id": {
+                "value_length": 27
+              },
+              "x-cosindex-replication-status": {
+                "value_length": 8
+              },
+              "x-nws-log-uuid": {
+                "value_length": 19
+              }
+            }
+          },
+          "status": 200,
+          "type": "Image",
+          "url": "https://cloudcache.tencent-cloud.com/<redacted>"
+        },
+        {
+          "initiator": "script",
+          "method": "GET",
+          "type": "Stylesheet",
+          "url": "https://cloudcache.tencentcs.com/<redacted>"
+        }
+      ]
+    },
+    "secret_redactions": 0,
+    "secrets_hidden": 0,
+    "start_url": "about:blank",
+    "starting_storage": {
+      "cookies_set": [],
+      "failed": [],
+      "storage_entries_set": 0
+    },
+    "steps": [
+      {
+        "action": "goto",
+        "index": 0,
+        "status": "ok",
+        "step_id": null,
+        "url": "https://www.skillhub.cn/hermes"
+      },
+      {
+        "action": "wait",
+        "index": 1,
+        "status": "ok",
+        "step_id": null,
+        "url": "https://www.skillhub.cn/hermes"
+      }
+    ]
+  },
+  "subject": {
+    "kind": "website",
+    "name": "about:blank"
+  },
+  "summary": "Ran 2 of 2 scripted step(s) on about:blank."
+}

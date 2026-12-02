@@ -1,0 +1,69 @@
+{
+  "requests": [
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://www.skillhub.cn/skills"
+    },
+    {
+      "method": "OPTIONS",
+      "status": 204,
+      "url": "https://api.skillhub.cn/api/v1/auth/me"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24&sortBy=score&order=desc"
+    },
+    {
+      "method": "POST",
+      "status": 200,
+      "url": "https://www.skillhub.cn/ajax/rainbow?action=getRainbowConfig"
+    },
+    {
+      "method": "GET",
+      "status": 401,
+      "url": "https://api.skillhub.cn/api/v1/auth/me"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://api.skillhub.cn/api/v1/categories"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24"
+    }
+  ],
+  "other_hosts": {
+    "cloudcache.tencent-cloud.com": 16,
+    "fonts.googleapis.com": 2,
+    "cloudcache.tencent-cloud.cn": 1,
+    "oth.str.beacon.qq.com": 4,
+    "otheve.beacon.qq.com": 11,
+    "tam.cdn-go.cn": 1,
+    "rumt-zh.com": 2,
+    "skillhub-1388575217.cos.accelerate.myqcloud.com": 6
+  },
+  "events": [
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 2,
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    },
+    {
+      "kind": "console",
+      "level": "log",
+      "step_index": 2,
+      "text": "集群标示：others-node-prod-0"
+    },
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 2,
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    }
+  ]
+}

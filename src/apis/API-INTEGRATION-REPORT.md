@@ -52,7 +52,7 @@
 | `GET /internal/identity/login/options` | `getLoginOptions`（auth.ts） | ✅ 已适配（按服务端 methods 条件渲染） |
 | `GET /internal/identity/login/challenge` | `getLoginChallenge`（auth.ts） | ✅ 已适配（仅用于密码登录加密） |
 | `POST /internal/identity/login/password` | `loginWithPassword`（auth.ts） | ✅ 已适配（RSA-OAEP-256/AES-GCM 信封，不发送明文密码） |
-| `GET /internal/identity/login/dingtalk/start` | `startDingTalkLogin`（auth.ts） | ✅ 条件适配（options 未声明时不展示；回调固定回 Portal `/login?dingtalk=complete`） |
+| `GET /internal/identity/login/dingtalk/start` | `startDingTalkLogin`（auth.ts） | ✅ 条件适配（options 未声明时不展示；回调固定回 Portal `/?dingtalk=complete&returnTo=…`，与 Console 的 `/console/login?sso=complete` 分端） |
 | `POST /internal/identity/login/dingtalk/complete` | `completeDingTalkLogin`（auth.ts） | ✅ 已适配（消费 HttpOnly handoff cookie 后建立正式会话并跳转 `returnTo`） |
 
 ### 错误处理

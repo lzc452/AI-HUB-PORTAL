@@ -1,0 +1,26 @@
+generated: 2026-11-23T16:11:30+08:00
+cli: craft-anything-cli 0.6.1
+cli_path: /home/user/Doubao/chats/38455844138396418/craft-verification/craft-anything-0.6.1-linux-x86_64/bin/craft-anything-cli
+binary: ok - craft-anything-cli is at /home/user/Doubao/chats/38455844138396418/craft-verification/craft-anything-0.6.1-linux-x86_64/bin/craft-anything-cli
+engine:ghidra: info - Ghidra not found (optional; Deep mode: richer decompiled code).
+engine:adb: info - Android platform tools (adb) not found (optional; Android devices: apps, logs, screenshots).
+engine:jadx: info - JADX not found (optional; Decompiling Android apps to Java (needs Java)).
+engine:apktool: info - Apktool not found (optional; Decoding Android resources (needs Java)).
+engine:chromium: ok - a Chromium-based browser: /usr/local/bin/chromium
+engine:frida: info - Frida not found (optional; Tracing apps while they run).
+engine:gdb: info - GDB not found (optional; Debugging native programs).
+engine:lldb: info - LLDB not found (optional; Debugging Apple apps).
+engine:mitmdump: info - mitmproxy (mitmdump) not found (optional; Recording an app's network traffic).
+engine:binwalk: info - Binwalk not found (optional; Firmware carving (a second opinion)).
+engine:unblob: info - Unblob not found (optional; Firmware unpacking (a second opinion)).
+engine:ilspy: info - ILSpy command line (ilspycmd) not found (optional; .NET decompiling (a second opinion)).
+engine:java: ok - Java runtime: /usr/bin/java
+engine:tshark: info - Wireshark (tshark) not found (optional; Reading packet captures (a second opinion)).
+engine:objdump: ok - objdump (GNU binutils or LLVM): /usr/bin/objdump
+engine:rizin: info - Rizin not found (optional; Disassembly (a second opinion)).
+engine:rtl433: info - rtl_433 not found (optional; Decoding radio recordings).
+engine:vineflower: info - Vineflower not found (optional; Decompiling Java classes and JARs (needs Java)).
+mcp:self-test: ok - MCP server answered (protocol 2025-06-18, 30 tools listed).
+ai: info - No AI backend is set up (optional).
+chromium: Chromium 146.0.7680.31 
+hostname: vefaas-s1hw14bh-aqigee8tkv-dc1urng2bogp149fok60-sandbox

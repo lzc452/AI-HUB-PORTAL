@@ -1,0 +1,355 @@
+{
+  "reviewMeta": {
+    "reviewAgent": "独立复核代理（s_0007mGnUQ1x），未参与计划撰写、未修改计划产物",
+    "reviewedAt": "2026-11-24 (Asia/Shanghai)",
+    "method": "openpyxl/csv/json 真实解析 plan-data.json、XLSX、CSV、MD、plan-build-validation.json；不采信构建摘要结论，逐项对照规范、目标基线、三份工作树审计与代码快照",
+    "inputs": {
+      "planArtifacts": {
+        "md": "/home/user/.doubao/agent_mode/workspace/.sessions/38455844138396418/agents/s_0007B7QLZvg/artifacts/SkillHub复刻总体计划与八类台账.md",
+        "xlsx": "/home/user/.doubao/agent_mode/workspace/.sessions/38455844138396418/agents/s_0007B7QLZvg/artifacts/SkillHub复刻计划与台账.xlsx",
+        "csv": "/home/user/.doubao/agent_mode/workspace/.sessions/38455844138396418/agents/s_0007B7QLZvg/artifacts/SkillHub复刻总任务表.csv",
+        "planData": "/home/user/.doubao/agent_mode/workspace/.sessions/38455844138396418/agents/s_0007B7QLZvg/artifacts/plan-data.json",
+        "buildValidation": "/home/user/.doubao/agent_mode/workspace/.sessions/38455844138396418/agents/s_0007B7QLZvg/artifacts/plan-build-validation.json"
+      },
+      "spec": "https://ucn8uzyc4neg.feishu.cn/file/L5cPbO1BAo3SJXx8ebrc3Vwqnnh （plan-schema.md，6805 字节，经 lark-drive 下载）",
+      "baseline": "agents/s_0007xx0jBab/artifacts/target-evidence-baseline.json（M01–M23、W01–W09、non_fact_catalog 8 条）",
+      "audits": [
+        "agents/s_0007xVcXNtb/artifacts/frontend-code-audit.json（22 模块）",
+        "agents/s_0007xVc9II7/artifacts/backend-code-audit.json（§9 矩阵 21 条）",
+        "agents/s_0007xVc9Zq7/artifacts/data-contract-deploy-audit.json"
+      ]
+    },
+    "snapshots": {
+      "frontend": {
+        "url": "https://aka.doubaocdn.com/s/XgGV4PYPtI",
+        "expectedSha256": "0a36ced912f0d0af8365b93717d154e8300e9f577f567a800d03227e657dbc81",
+        "actualSha256": "0a36ced912f0d0af8365b93717d154e8300e9f577f567a800d03227e657dbc81",
+        "files": 157
+      },
+      "platform": {
+        "url": "https://aka.doubaocdn.com/s/MJqQ7fekgX",
+        "expectedSha256": "7ecc21e6c75ad01c2769f56bbf01dc7ccb3a9c0f9fb8305fbf2ea15c472040a2",
+        "files": 552,
+        "actualSha256": "7ecc21e6c75ad01c2769f56bbf01dc7ccb3a9c0f9fb8305fbf2ea15c472040a2"
+      }
+    }
+  },
+  "summary": {
+    "verdict": "NO_BLOCKING_FAIL",
+    "headline": "12 项清单中 12 项 PASS（含附带 WARN）；无关键 FAIL，计划整体可交付；建议交付前修正 1 项中severity 事实错误（W-01）与 1 项闭环缺口（W-02），其余 4 项为低severity 改进项。",
+    "counts": {
+      "PASS": 12,
+      "WARN": 6,
+      "FAIL": 0,
+      "criticalFail": 0
+    },
+    "statistics": {
+      "tasks": 55,
+      "routes": 9,
+      "phasePlans": 9,
+      "mapping": 23,
+      "diffs": 28,
+      "troubles": 18,
+      "acceptance": 35,
+      "pending": 28,
+      "byStatus": {
+        "未开始": 46,
+        "待确认": 8,
+        "阻塞": 1
+      },
+      "byPhase": {
+        "P0 基线与保护": 4,
+        "P1 契约与数据": 4,
+        "P2 认证权限": 6,
+        "P3 公共目录与详情": 15,
+        "P4 发布审核": 4,
+        "P5 协作与密钥": 7,
+        "P6 企业扩展与大赛": 5,
+        "P7 SOUL/Hermes": 6,
+        "P8 测试部署回归": 4
+      }
+    },
+    "artifactChecksumsMatchBuildValidation": true
+  },
+  "checks": [
+    {
+      "id": "C-01",
+      "item": "主文档开头『复刻目标基线与证据优先级』及 revision 40 最高优先级",
+      "status": "PASS",
+      "severity": "info",
+      "evidence": [
+        "MD §0 标题『0 复刻目标基线与证据优先级』位于正文开头；§0.1 标注『主基线（最高优先级）：最新整站报告 revision 40 口径（160,370 字节；矩阵 schema 2.2）』",
+        "§0.2 登记 observed/partial/inferred/unverified 四档处理原则；§0.3 登记 X01/X02 排除；§0.4 登记 M/S/P/W/BL-IF-DE-SD-EX-UK 编号约定",
+        "plan-data.json meta.baseline 同为『主报告 revision 40 口径；矩阵 schema 2.2；目标证据基线 M01–M23』",
+        "符合规范 §『复刻目标基线与证据优先级（最高优先级输入）』第 1/5 条"
+      ],
+      "findings": []
+    },
+    {
+      "id": "C-02",
+      "item": "八部分（规范固定章节与八类台账）完整",
+      "status": "PASS",
+      "severity": "info",
+      "evidence": [
+        "MD 章节：§0 基线与证据优先级、§1 目标与资料范围、§2 本机代码架构现状、§3 差异概览、§4 总体路线、§5 阶段计划、§6 完整任务明细、§7 台账索引（7.1 模块文件映射 / 7.2 问题排障 / 7.3 验收回归）、§8 待补充资料、附：口径与限制",
+        "XLSX 9 Sheet 名称与顺序与规范固定清单完全一致：00总任务表/01总体路线/02阶段计划/03详细任务/04模块文件映射/05差异改造/06问题排障/07验收回归/08待补充资料",
+        "各台账行数：路线 9、阶段 9、映射 23、差异 28、排障 18、验收 35、待补 28，与 plan-data.json 一致"
+      ],
+      "findings": []
+    },
+    {
+      "id": "C-03",
+      "item": "总任务 28 字段与九 Sheet 结构",
+      "status": "PASS",
+      "severity": "high",
+      "evidence": [
+        "plan-data.json fields 28 项，顺序与规范字段清单逐字一致",
+        "55 条任务均含全部 28 字段，无缺键/多键",
+        "9 Sheet 表头与各自台账字段一致；行列数与 plan-data.json 全部匹配（00/03 各 55×28，01 9×10，02 9×13，04 23×13，05 28×11，06 18×12，07 35×18，08 28×11）"
+      ],
+      "findings": []
+    },
+    {
+      "id": "C-04",
+      "item": "编号唯一、依赖与跨表引用闭环、工作量区间求和正确",
+      "status": "PASS",
+      "severity": "high",
+      "evidence": [
+        "任务编号 55/55 唯一，格式 T-P<阶段号>-<三位序号> 全部合法，无重复",
+        "前置依赖引用均可解析到既有任务（『无本阶段前置任务』除外），无断链",
+        "路线/阶段计划/映射/差异/排障/验收/待补七表的关联任务编号全部解析到 55 个任务之一，无悬空引用",
+        "工作量区间均为可解析的 下限–上限 人日；9 个阶段计划的区间下限/上限与阶段内任务工作量逐项求和一致；阶段任务集合与任务表一致"
+      ],
+      "findings": []
+    },
+    {
+      "id": "C-05",
+      "item": "每任务可执行；目标/输入/输出/步骤/验收/风险/回退/排障完整；状态/负责人受控",
+      "status": "PASS",
+      "severity": "high",
+      "evidence": [
+        "必填字段（操作目标/输入/输出/执行步骤/验收标准/风险异常/排障方法/回退方式）55 条无空值；执行步骤均带编号序号",
+        "接口/配置/数据的不适用项均写明原因（『不适用（…）』），无裸『—』无解释",
+        "状态仅出现 未开始 46 / 待确认 8 / 阻塞 1；负责人全部『待分配』；优先级仅 P0–P3",
+        "8 条待确认任务均为轮廓登记类，目标/验收/备注明确『不实现、不补未验证字段、缺口入 08』；1 条阻塞任务（T-P8-053）原因与 skip 纪律已登记"
+      ],
+      "findings": []
+    },
+    {
+      "id": "C-06",
+      "item": "目标证据→本机代码→差异→任务→文件/接口/配置/数据→验收 追踪链真实具体",
+      "status": "PASS",
+      "severity": "medium",
+      "evidence": [
+        "23 行映射均含目标证据编号（基线 M##/REA n##/craft 场景/S##/W##）、本机现状证据（FE §5.x / BE §9#n / 契约审计）、当前状态、前后端/契约/库表/配置/测试文件、关联任务编号与缺口说明",
+        "28 条差异均含目标证据与本机现状证据双侧引用；35 条验收均含目标证据、页面/交互、接口/字段、权限/状态、关联任务与通过标准",
+        "抽查审计锚点：FE §5.1–5.22 与前端审计 MD 章节一一对应；BE §9#1–#21 与后端审计 §9 矩阵序号/状态一致（#20 技能文件树 missing、#19 TRACE missing、#16/#17 SOUL/Hermes missing 等均吻合）",
+        "M##/W## 引用在基线 23 模块与 9 写测试范围内，无越界编号"
+      ],
+      "findings": [
+        {
+          "id": "W-02",
+          "severity": "medium",
+          "type": "闭环缺口",
+          "affected": "T-P5-040（账号设置只读轮廓登记，待确认）；08待补充资料 G 表",
+          "detail": "该待确认任务在 08 待补资料表中无『解除阻塞任务』挂接；资料保存/换绑/命名空间变更/注销/解绑等未验证写回写缺口在 08 无对应条目（G-06 仅覆盖邮件通知渠道）。",
+          "fix": "新增一条 G 条目（影响 M22，最小内容：设置资料保存/换绑/命名空间/注销接口契约与权限边界，授权会话后复核），解除阻塞任务挂 T-P5-040；或在既有相关 G 条目备注中补充覆盖关系。"
+        },
+        {
+          "id": "W-03",
+          "severity": "low",
+          "type": "验收覆盖间接",
+          "affected": "T-P2-011/012/013/014、T-P5-039、T-P5-040、T-P7-047、T-P7-051；07验收回归",
+          "detail": "上述登记/轮廓类待确认任务在 07 表无直接对应验收行，仅由边界类验收（A-017/A-018/A-032 等）间接覆盖；P0/P1/P8 元任务（基线、契约、迁移、测试、部署、归档）不入模块映射属合理，不算缺口。",
+          "fix": "评估为每条轮廓登记任务补一条『轮廓/空态/边界』验收行，或在任务备注中显式注明由哪条验收行覆盖。"
+        },
+        {
+          "id": "W-04",
+          "severity": "low",
+          "type": "跨表引用不一致",
+          "affected": "A-034（07验收回归）关联 T-P8-055；MAP-M23（04映射）关联 T-P8-054",
+          "detail": "两条任务均存在且职责不同：T-P8-054 部署/回滚门禁与健康检查核对，T-P8-055 证据闭环复核与待确认归档；同一模块 M23 在映射与验收两表挂接的任务编号未对齐。",
+          "fix": "A-034 关联任务编号补并列 T-P8-054,T-P8-055，或在 MAP-M23 备注说明 054/055 分工。"
+        }
+      ]
+    },
+    {
+      "id": "C-07",
+      "item": "23 个目标模块全部映射或标注无需改造/无法确认；W01–W09 限制未补全",
+      "status": "PASS",
+      "severity": "high",
+      "evidence": [
+        "MAP-M01…MAP-M23 与基线 23 模块一一对应，无遗漏",
+        "M20 团队技能标注『无法确认（待确认）』，未假设有团队模型/表/端点/权限；其余模块状态分布：已实现 3、部分实现 15、缺失 4、部分实现（企业域/活动等）按行注明",
+        "W01–W09 全部在计划中保留并带状态口径：W01 EXECUTED_PERSISTENT、W02/W03 EXECUTED_AND_RESTORED、W04 SKIPPED_UNVERIFIED、W05 READ_ONLY_NOT_APPLICABLE、W06 PERSISTENCE_UNVERIFIED、W07 BLOCKED_NOT_EXECUTED、W08 STOPPED_AT_PROHIBITED_BOUNDARY、W09 READ_ONLY_UNVERIFIED",
+        "未验证写链路（评论发表/回复/点赞/图片上传、盲盒抽取、组合保存/安装、密钥创建/吊销、用户关注、资料保存换绑注销）均保持轮廓登记，未写成已实现闭环"
+      ],
+      "findings": []
+    },
+    {
+      "id": "C-08",
+      "item": "文件映射在当前快照真实存在；缺失/运行时限制不误写已实现",
+      "status": "PASS",
+      "severity": "medium",
+      "evidence": [
+        "前端快照 157 文件、平台快照 552 文件，SHA256 与给定值一致",
+        "映射表中可解析的前端源码、后端源码、contracts、测试文件逐一在快照中命中：PortalLayout/index/redirects、HomePage/SkillsPage/SkillDetailPage/ResourceListView/ResourceDetailView/ResourceCodeViewer/DetailTabs、PluginsPage/McpsPage/SkillPackagesPage/DepartmentZonePage/AppsHuntPage/Docs 系列、auth/dashboard/skills/source/apps/docs/notifications apis 等；后端 portal/identity/interaction/notification/llm-gateway/application 各 controller/service/repository 均存在；contracts 下 catalog/application/pagination/login/identity/interaction/notification 均存在",
+        "可解析库表在迁移中核对：portal_skills/portal_skill_versions/portal_skill_files/portal_plugins/portal_mcps/portal_skill_packages/portal_skill_package_items/portal_resource_comments/portal_favorites/llm_api_keys 均在 0053/0056 等迁移中出现；迁移共 56 个、编号至 0058、0046/0047 缺号，与数据审计『83 表/56 迁移』一致；新域迁移约定从 0059 起",
+        "缺失域（SOUL/Hermes/评测/企业域/团队技能/实名/GitHub 绑定/关注/密钥 UI）在映射中明确标注『缺失/草案待建/无端点』，未误写为已实现；构建/测试/运行时结论统一标注 runtime 未验证，G-24/G-25/G-26 登记快照与环境限制"
+      ],
+      "findings": [
+        {
+          "id": "W-01",
+          "severity": "medium",
+          "type": "事实性表名错误",
+          "affected": "MAP-M13 数据库/迁移 单元格；XLSX 04模块文件映射 第 13 行；MD §7.1 同行",
+          "detail": "单元格写『platform_users；session 哈希（0057）』。快照与后端审计中不存在 platform_users 表：本机身份主体表为 employees，会话表为 user_sessions，0057 迁移为 user_sessions 增加 session_token_hash 列；后端审计 platformTables 列示 employees/departments/.../user_sessions，无 platform_users。",
+          "fix": "将表名更正为『employees；user_sessions.session_token_hash（0057）』，同步修改 plan-data.json mapping、XLSX 04 表与 MD §7.1 三处，保持三产物一致。"
+        },
+        {
+          "id": "W-06",
+          "severity": "low",
+          "type": "路径精度",
+          "affected": "MAP-M06『comments 组件』、MAP-M23『站点打包脚本』『api-data/input-validation 脚本』",
+          "detail": "个别单元格为描述性定位而非精确文件锚点；快照可对应：src/pages/dashboard/CommentsPage.tsx（评论视图）、scripts/prepare-sites-build.mjs、scripts/api-data-config.test.mjs 与 apps/api/test/input-validation.e2e-spec.ts、packages/server/src/system/http/input-validation.spec.ts。",
+          "fix": "补全精确文件路径或符号名，保持与其他映射行同一精度。"
+        }
+      ]
+    },
+    {
+      "id": "C-09",
+      "item": "正常/权限/状态/异常/迁移/环境/测试/部署回滚 覆盖",
+      "status": "PASS",
+      "severity": "medium",
+      "evidence": [
+        "任务验证维度与验收类型覆盖：正常路径、权限边界/权限状态、状态核对/状态变化、异常路径（401/400/404/空态/失败回滚）均有专条",
+        "迁移回退：T-P1-006 迁移基线与新域约定、T-18 迁移编号冲突与 down() 纪律、0059 起号与前向兼容修复；环境：各任务环境字段登记快照来源与 runtime 未验证，G-24/G-25/G-26 覆盖快照排除项、secret 配置、生产部署前置",
+        "测试：T-P8-052 单元/契约/集成补齐、T-P8-053 阻塞的真实 E2E 冒烟；部署回滚：T-P3-016 静态产物回退、T-P8-054 部署/回滚门禁与探针核对、T-17 探针缺口；每条任务均有回退方式"
+      ],
+      "findings": []
+    },
+    {
+      "id": "C-10",
+      "item": "SkillPay / LoopForge 未进入任何任务或台账",
+      "status": "PASS",
+      "severity": "high",
+      "evidence": [
+        "全量扫描 tasks/diffs/troubles/acceptance/pending/mapping：除排除登记任务 T-P0-001 与 §0.3 排除声明外，SkillPay/LoopForge 及支付/订单/商户/结算/绑卡语义在差异、排障、验收、待补、映射台账零命中",
+        "MD 中 SkillPay 3 处、LoopForge 4 处均为排除范围声明或 T-P0-001 登记文案；未生成对应任务编号、差距条目、排障条目或待补资料"
+      ],
+      "findings": []
+    },
+    {
+      "id": "C-11",
+      "item": "XLSX/CSV 可导入；无单元格换行/合并/公式/图片；00/03/CSV 与 MD 任务一致",
+      "status": "PASS",
+      "severity": "high",
+      "evidence": [
+        "openpyxl 可正常打开；9 Sheet 无合并单元格、无嵌入图片、无公式单元格、无单元格内换行；全部单元格为文本类型，无数值/日期强转",
+        "CSV：UTF-8 BOM 存在；标准逗号分隔；解析 56 行（表头+55）、统一 28 列；无字段内嵌入式换行",
+        "00总任务表与 03详细任务逐格一致；CSV 与 plan-data.json 55 任务逐字段一致；MD 出现的任务编号集合与 JSON 55/55 一致，无缺失/多余",
+        "plan-build-validation.json 记录的四个 SHA256 与实际文件重算一致，产物未被改动"
+      ],
+      "findings": [
+        {
+          "id": "W-05",
+          "severity": "low",
+          "type": "格式规范未完全落地",
+          "affected": "全部 9 个 Sheet（autoFilter.ref = None）",
+          "detail": "规范要求『冻结首行、启用筛选』；首行冻结（A2）已落地，但 9 个 Sheet 均未设置自动筛选范围。",
+          "fix": "为每个 Sheet 设置 ws.auto_filter.ref 为表头数据范围；表头底色/加粗/列宽等样式项本轮未逐项核验，建议交付前一并按规范核对。"
+        }
+      ]
+    },
+    {
+      "id": "C-12",
+      "item": "不含完整实现代码、虚构人员或目标站后端事实",
+      "status": "PASS",
+      "severity": "high",
+      "evidence": [
+        "MD 无 fenced code block（``` 计数 0）；任务正文未检出函数/SQL/常量赋值/import 等代码片段，操作步骤为编号步骤与文件锚点级描述",
+        "负责人全部『待分配』；待补资料提供方为角色标签（项目授权方/测试账号/项目设备侧/项目运维方），无虚构人名；PII 以 <REDACTED>/掩码口径登记",
+        "目标站后端语言/框架/数据库/缓存/队列/部署/鉴权/存储/密钥/审核流程在 M23 与 G-02/G-05/G-07 中均标黑盒未验证，未写成既定事实；两套 wire 风格标注为观察事实非实现约束；未把 bundle 线索/401 DOM 轮廓当作已留存响应正文"
+      ],
+      "findings": []
+    }
+  ],
+  "warnings": [
+    {
+      "id": "W-01",
+      "check": "C-08",
+      "severity": "medium",
+      "status": "WARN",
+      "title": "MAP-M13 库表名 platform_users 与快照不符",
+      "affected": "MAP-M13 / 04模块文件映射 / MD §7.1",
+      "fix": "更正为 employees；user_sessions.session_token_hash（0057），三处产物同步"
+    },
+    {
+      "id": "W-02",
+      "check": "C-06",
+      "severity": "medium",
+      "status": "WARN",
+      "title": "T-P5-040 待确认任务未挂接 08 待补资料",
+      "affected": "T-P5-040 / G 表",
+      "fix": "增设设置轮廓相关 G 条目并挂接 T-P5-040"
+    },
+    {
+      "id": "W-03",
+      "check": "C-06",
+      "severity": "low",
+      "status": "WARN",
+      "title": "部分登记类任务验收覆盖间接",
+      "affected": "8 条轮廓登记任务 / 07表",
+      "fix": "补边界验收行或注明覆盖关系"
+    },
+    {
+      "id": "W-04",
+      "check": "C-06",
+      "severity": "low",
+      "status": "WARN",
+      "title": "M23 映射与验收挂接任务编号未对齐",
+      "affected": "MAP-M23 vs A-034",
+      "fix": "并列引用 T-P8-054,T-P8-055 或备注分工"
+    },
+    {
+      "id": "W-05",
+      "check": "C-11",
+      "severity": "low",
+      "status": "WARN",
+      "title": "Sheet 未启用自动筛选",
+      "affected": "9 Sheet",
+      "fix": "设置 auto_filter.ref"
+    },
+    {
+      "id": "W-06",
+      "check": "C-08",
+      "severity": "low",
+      "status": "WARN",
+      "title": "个别映射单元格为描述性定位，缺精确文件锚点",
+      "affected": "MAP-M06/M23",
+      "fix": "补全精确路径"
+    }
+  ],
+  "failures": [],
+  "sampleScope": {
+    "fullyParsed": [
+      "plan-data.json 全部 55 任务 + 8 类台账 + meta/fields/phases",
+      "XLSX 9 Sheet 全部单元格（值/类型/合并/公式/图片/换行/冻结/筛选）",
+      "CSV 全量 55 行 28 列",
+      "MD 全文标题、章节、任务编号集合、排除项上下文"
+    ],
+    "snapshotCrossChecked": [
+      "前端 157 文件清单与映射引用逐文件比对",
+      "平台 552 文件清单、56 个迁移、contracts 17 个源文件、workflows 比对",
+      "BE §9#1–#21 矩阵状态与计划引用逐条核对",
+      "FE §5.1–5.22 章节标题与计划引用核对"
+    ],
+    "notDeeplyVerified": [
+      "未逐一打开 REA/craft 原始响应正文与截图，目标字段口径以基线 JSON/MD 转述为准",
+      "未运行 typecheck/测试/构建/迁移（快照不含 node_modules/dist，与计划 runtime 未验证边界一致）",
+      "docs/research、docs/runbooks、apps/web 未进快照，未打包部分的代码存在性本轮不可复核",
+      "XLSX 表头底色/加粗/列宽/斑马纹等视觉样式未逐项测量"
+    ]
+  },
+  "remainingLimits": "本复核为静态产物与快照比对复核，不构成运行验证；计划中标注的阻塞/待确认项仍需受控登录会话、可重置测试库、设备侧完整工作树与授权后证据才能解除。"
+}

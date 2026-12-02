@@ -1,0 +1,16 @@
+{
+  "available": true,
+  "found": true,
+  "estimated": true,
+  "model": "DeepSeek V4 Flash",
+  "requestId": "9155b9b5bd46244497537a551fe90c41",
+  "queryType": "md5",
+  "updatedAt": 1795422375412,
+  "usage": {
+    "inputTokens": 129183,
+    "outputTokens": 1835,
+    "cachedInputTokens": 113664,
+    "totalTokens": 131018
+  },
+  "referenceNote": "该数据为参考值，基于 DeepSeek V4 Flash 在沙箱中加载 Skill，并尝试覆盖完整执行流程的测试结果。实际消耗会因模型、Agent、运行环境和运行状态而变化。"
+}

@@ -1,0 +1,95 @@
+{
+  "browser": {
+    "mode": "launch",
+    "executable_path": "/usr/local/bin/browser",
+    "headless": true
+  },
+  "start_url": {
+    "url": "https://www.skillhub.cn/"
+  },
+  "environment": {
+    "viewport": {
+      "width": 1280,
+      "height": 720,
+      "device_scale_factor": 1
+    },
+    "locale": "zh-CN",
+    "timezone": "Asia/Shanghai",
+    "color_scheme": "light",
+    "reduced_motion": "reduce",
+    "service_workers": "block"
+  },
+  "actions": [
+    {
+      "step_id": "waitApp",
+      "action": "wait_for",
+      "locator": {
+        "kind": "css",
+        "selector": "#app"
+      },
+      "state": "visible",
+      "timeout_ms": 25000
+    },
+    {
+      "step_id": "open_more_menu",
+      "action": "click",
+      "locator": {
+        "kind": "css",
+        "selector": "[dt-eid='nav-primary-group']"
+      },
+      "timeout_ms": 10000
+    },
+    {
+      "step_id": "wait_more_menu",
+      "action": "wait_for",
+      "locator": {
+        "kind": "css",
+        "selector": "[role='menu']"
+      },
+      "state": "visible",
+      "timeout_ms": 10000
+    },
+    {
+      "step_id": "settle_more",
+      "action": "wait_for_timeout",
+      "duration_ms": 1500
+    },
+    {
+      "step_id": "open_source_menu",
+      "action": "click",
+      "locator": {
+        "kind": "css",
+        "selector": "[dt-eid='nav-open-source-trigger']"
+      },
+      "timeout_ms": 10000
+    },
+    {
+      "step_id": "settle_source",
+      "action": "wait_for_timeout",
+      "duration_ms": 1500
+    }
+  ],
+  "capture": {
+    "after_each_step": [
+      "url",
+      "dom"
+    ],
+    "at_end": [
+      "url",
+      "dom",
+      "accessibility",
+      "screenshot"
+    ],
+    "events": [
+      "network",
+      "console",
+      "page-errors"
+    ],
+    "network": {
+      "request_body": false,
+      "response_body": true,
+      "header_values": false
+    }
+  },
+  "command_timeout_ms": 90000
+}

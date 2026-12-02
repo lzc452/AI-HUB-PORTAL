@@ -1,0 +1,1702 @@
+[
+  {
+    "name": "MCP 工具广场 - SkillHub",
+    "role": "RootWebArea"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "banner"
+  },
+  {
+    "name": "",
+    "role": "main"
+  },
+  {
+    "name": "",
+    "role": "contentinfo"
+  },
+  {
+    "name": "Notifications alt+T",
+    "role": "region"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "MCP 广场",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "快捷入口",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "服务协议",
+    "role": "link"
+  },
+  {
+    "name": "隐私协议",
+    "role": "link"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "友情链接",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ClawHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方公众号关注二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方交流群入群二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "button"
+  },
+  {
+    "name": "登录",
+    "role": "button"
+  },
+  {
+    "name": "MCP 广场",
+    "role": "StaticText"
+  },
+  {
+    "name": "发现优质 MCP Server，扩展 AI 的能力边界",
+    "role": "StaticText"
+  },
+  {
+    "name": " · 共 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "27",
+    "role": "StaticText"
+  },
+  {
+    "name": " 个 MCP",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部",
+    "role": "button"
+  },
+  {
+    "name": "腾讯产品MCP",
+    "role": "button"
+  },
+  {
+    "name": "搜索与信息检索",
+    "role": "button"
+  },
+  {
+    "name": "开发者工具",
+    "role": "button"
+  },
+  {
+    "name": "文档工具",
+    "role": "button"
+  },
+  {
+    "name": "支付与交易",
+    "role": "button"
+  },
+  {
+    "name": "数据库与文件",
+    "role": "button"
+  },
+  {
+    "name": "位置服务",
+    "role": "button"
+  },
+  {
+    "name": "内容抓取",
+    "role": "button"
+  },
+  {
+    "name": "浏览器自动化",
+    "role": "button"
+  },
+  {
+    "name": "社交媒体",
+    "role": "button"
+  },
+  {
+    "name": "设计与创意",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "StaticText"
+  },
+  {
+    "name": "快捷入口",
+    "role": "StaticText"
+  },
+  {
+    "name": "服务协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "隐私协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": "友情链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "ClawHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "StaticText"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。",
+    "role": "StaticText"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "StaticText"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开发，共建 AI 技能生态。",
+    "role": "StaticText"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。",
+    "role": "StaticText"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "link"
+  },
+  {
+    "name": "，我们将在收到通知后及时核实并予以下架处理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "StaticText"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "StaticText"
+  },
+  {
+    "name": "打开导航菜单",
+    "role": "button"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "登录",
+    "role": "StaticText"
+  },
+  {
+    "name": "MCP 广场",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发现优质 MCP Server，扩展 AI 的能力边界",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " · 共 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "27",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " 个 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "MCP",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部",
+    "role": "StaticText"
+  },
+  {
+    "name": "腾讯产品MCP",
+    "role": "StaticText"
+  },
+  {
+    "name": "搜索与信息检索",
+    "role": "StaticText"
+  },
+  {
+    "name": "开发者工具",
+    "role": "StaticText"
+  },
+  {
+    "name": "文档工具",
+    "role": "StaticText"
+  },
+  {
+    "name": "支付与交易",
+    "role": "StaticText"
+  },
+  {
+    "name": "数据库与文件",
+    "role": "StaticText"
+  },
+  {
+    "name": "位置服务",
+    "role": "StaticText"
+  },
+  {
+    "name": "内容抓取",
+    "role": "StaticText"
+  },
+  {
+    "name": "浏览器自动化",
+    "role": "StaticText"
+  },
+  {
+    "name": "社交媒体",
+    "role": "StaticText"
+  },
+  {
+    "name": "设计与创意",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "破能力边界、持续进化。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "快捷入口",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "服务协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "隐私协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "友情链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ClawHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产品",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "更新与官方活动资讯。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开发，",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "共建 AI 技能生态。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用户自主发布，使用前请注意识别相关风险，内容版权归原作者",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "所有。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "StaticText"
+  },
+  {
+    "name": "，我们将在收到通知后及时核实并予",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "以下架处理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "登录",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "腾讯产品MCP",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "搜索与信息检索",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "开发者工具",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "文档工具",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "支付与交易",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "数据库与文件",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "位置服务",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "内容抓取",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "浏览器自动化",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "社交媒体",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "设计与创意",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "搜索 MCP 名称、描述...",
+    "role": "textbox"
+  },
+  {
+    "name": "腾讯云日志服务CLS 图标 腾讯云日志服务CLS 通过 MCP Server 查询日志服务 CLS 中存储的日志数据，以实现大模型平台/工具与日志数据的结合。例如使用自然语言查询日志，降低日志查询复杂度；整合至运维排障流程中，智能分析系统异常。",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "腾讯云TAPD MCP Server 图标 腾讯云TAPD MCP Server 与 TAPD API 无缝集成，提升开发效率。TAPD 是腾讯敏捷研发管理平台，覆盖需求、计划、研发、测试、发布研发全生命周期。支持用自然语言与 TAPD 对话，实现需求、缺陷、任务、迭代等管理。",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Edraw AI MCP 服务 图标 Edraw AI MCP 服务 Edraw AI MCP服务万兴科技开源的图表可视化解决方案。",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "图灵知识桥 图标 图灵知识桥 模型上下文协议（MCP）服务器实现了 MCP 客户端与 Graphlit 服务之间的集成。",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "DNSPod MCP 图标 DNSPod MCP 基于DNSPod解析的MCP服务器，支持快速添加域名、查看解析记录、查看解析用量",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "腾讯云自动化助手TAT MCP Server 图标 腾讯云自动化助手TAT MCP Server 腾讯云 TAT（TencentCloud Automation Tools）MCP Server，用于在支持 MCP 的客户端中直接在腾讯云实例上执行命令。",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Cloudflare智能助手 图标 Cloudflare智能助手 借助 Claude Desktop 或其他 MCP 客户端，凭借自然语言就能轻松完成 Cloudflare 账户内的各项操作，无需复杂指令，简化流程，让账户管理更便捷高效 。",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "MCP Server 苹果快捷指令集成 图标 MCP Server 苹果快捷指令集成 与Apple Shortcuts集成的MCP服务器",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "企查查-企业信息 MCP 图标 企查查-企业信息 MCP 让AI更懂企业，为 LLM 工具提供精准的企业数据支持，提供企业工商维度精准数据。",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Serper多语言搜索 图标 Serper多语言搜索 通过Serper API，将Google搜索功能集成到启用MCP的应用程序中，提供丰富的搜索结果、可配置的参数和高效的响应处理。",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "微信读书 图标 微信读书 微信读书MCP服务器是一个桥接微信读书数据和Claude Desktop的轻量级服务器，使您可以在Claude中无缝访问微信读书的笔记和阅读数据。",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "腾讯云对象存储COS 图标 腾讯云对象存储COS 基于 MCP 协议的腾讯云 COS MCP Server，无需编码即可让大模型快速接入腾讯云存储 (COS) 和数据万象 (CI) 能力。",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "MCP股票数据服务器 图标 MCP股票数据服务器 这是一个 模型上下文协议（Model Context Protocol, MCP）服务器 ，提供对金融数据集（Financial Datasets）中股票市场数据的访问接口 。 它允许 Claude 和其他 AI 助手通过 MCP 接口直接检索财务报表、股票价格、市场新闻。",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "MySQL MCP 服务器 图标 MySQL MCP 服务器 MySQL MCP 服务器是一个基于模型上下文协议（MCP）的实现，旨在安全地促进 AI 应用程序与 MySQL 数据库之间的通信。它通过受控接口提供结构化访问，支持列出可用表、读取表内容、执行 SQL 查询及错误处理等功能。服务器通过环境变量配置数据库连接，确保安全性，并支持与 Claude Desktop 和 Visual Studio Code 等工具的集成。其设计注重安全性，建议使用最小权限原则和日志记录来监控数据库操作。安装可通过 pip 或 Smithery 完成，开发者和贡献者可遵循标准流程进行扩展和优化。",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "MCP交易分析平台 图标 MCP交易分析平台 MCP Trader Server 对股票进行综合技术分析，提供趋势、动量指标、波动率指标和成交量分析的见解，以支持股票交易决策。",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "滴滴出行MCP 图标 滴滴出行MCP 为开发者提供稳定可靠的MCP服务，支持涉及出行场景的模型应用、智能体开发。",
+    "role": "link"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "腾讯云日志服务CLS 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "腾讯云日志服务CLS",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "腾讯云TAPD MCP Server 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "腾讯云TAPD MCP Server",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "Edraw AI MCP 服务 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Edraw AI MCP 服务",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "图灵知识桥 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "图灵知识桥",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "DNSPod MCP 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "DNSPod MCP",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "腾讯云自动化助手TAT MCP Server 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "腾讯云自动化助手TAT MCP Server",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "Cloudflare智能助手 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Cloudflare智能助手",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "MCP Server 苹果快捷指令集成 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "MCP Server 苹果快捷指令集成",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "企查查-企业信息 MCP 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "企查查-企业信息 MCP",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "Serper多语言搜索 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Serper多语言搜索",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "微信读书 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "微信读书",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "腾讯云对象存储COS 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "腾讯云对象存储COS",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "MCP股票数据服务器 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "MCP股票数据服务器",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "MySQL MCP 服务器 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "MySQL MCP 服务器",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "MCP交易分析平台 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "MCP交易分析平台",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "滴滴出行MCP 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "滴滴出行MCP",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "腾讯云日志服务CLS",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "通过 MCP Server 查询日志服务 CLS 中存储的日志数据，以实现大模型平台/工具与日志数据的结合。例如使用自然语言查询日志，降低日志查询复杂度；整合至运维排障流程中，智能分析系统异常。",
+    "role": "StaticText"
+  },
+  {
+    "name": "腾讯云TAPD MCP Server",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "与 TAPD API 无缝集成，提升开发效率。TAPD 是腾讯敏捷研发管理平台，覆盖需求、计划、研发、测试、发布研发全生命周期。支持用自然语言与 TAPD 对话，实现需求、缺陷、任务、迭代等管理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Edraw AI MCP 服务",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Edraw AI MCP服务万兴科技开源的图表可视化解决方案。",
+    "role": "StaticText"
+  },
+  {
+    "name": "图灵知识桥",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "模型上下文协议（MCP）服务器实现了 MCP 客户端与 Graphlit 服务之间的集成。",
+    "role": "StaticText"
+  },
+  {
+    "name": "DNSPod MCP",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "基于DNSPod解析的MCP服务器，支持快速添加域名、查看解析记录、查看解析用量",
+    "role": "StaticText"
+  },
+  {
+    "name": "腾讯云自动化助手TAT MCP Server",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "腾讯云 TAT（TencentCloud Automation Tools）MCP Server，用于在支持 MCP 的客户端中直接在腾讯云实例上执行命令。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Cloudflare智能助手",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "借助 Claude Desktop 或其他 MCP 客户端，凭借自然语言就能轻松完成 Cloudflare 账户内的各项操作，无需复杂指令，简化流程，让账户管理更便捷高效 。",
+    "role": "StaticText"
+  },
+  {
+    "name": "MCP Server 苹果快捷指令集成",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "与Apple Shortcuts集成的MCP服务器",
+    "role": "StaticText"
+  },
+  {
+    "name": "企查查-企业信息 MCP",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "让AI更懂企业，为 LLM 工具提供精准的企业数据支持，提供企业工商维度精准数据。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Serper多语言搜索",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "通过Serper API，将Google搜索功能集成到启用MCP的应用程序中，提供丰富的搜索结果、可配置的参数和高效的响应处理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "微信读书",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "微信读书MCP服务器是一个桥接微信读书数据和Claude Desktop的轻量级服务器，使您可以在Claude中无缝访问微信读书的笔记和阅读数据。",
+    "role": "StaticText"
+  },
+  {
+    "name": "腾讯云对象存储COS",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "基于 MCP 协议的腾讯云 COS MCP Server，无需编码即可让大模型快速接入腾讯云存储 (COS) 和数据万象 (CI) 能力。",
+    "role": "StaticText"
+  },
+  {
+    "name": "MCP股票数据服务器",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "这是一个 模型上下文协议（Model Context Protocol, MCP）服务器 ，提供对金融数据集（Financial Datasets）中股票市场数据的访问接口 。 它允许 Claude 和其他 AI 助手通过 MCP 接口直接检索财务报表、股票价格、市场新闻。",
+    "role": "StaticText"
+  },
+  {
+    "name": "MySQL MCP 服务器",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "MySQL MCP 服务器是一个基于模型上下文协议（MCP）的实现，旨在安全地促进 AI 应用程序与 MySQL 数据库之间的通信。它通过受控接口提供结构化访问，支持列出可用表、读取表内容、执行 SQL 查询及错误处理等功能。服务器通过环境变量配置数据库连接，确保安全性，并支持与 Claude Desktop 和 Visual Studio Code 等工具的集成。其设计注重安全性，建议使用最小权限原则和日志记录来监控数据库操作。安装可通过 pip 或 Smithery 完成，开发者和贡献者可遵循标准流程进行扩展和优化。",
+    "role": "StaticText"
+  },
+  {
+    "name": "MCP交易分析平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "MCP Trader Server 对股票进行综合技术分析，提供趋势、动量指标、波动率指标和成交量分析的见解，以支持股票交易决策。",
+    "role": "StaticText"
+  },
+  {
+    "name": "滴滴出行MCP",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "为开发者提供稳定可靠的MCP服务，支持涉及出行场景的模型应用、智能体开发。",
+    "role": "StaticText"
+  },
+  {
+    "name": "通过 MCP Server 查询日志服务 CLS 中存",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "通过 MCP Server 查询日志服务 CLS 中",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "储的日志数据，以实现大模型平台/工具与",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "日志数据的结合。例如使用自然语言查询日",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "志，降低日志查询复杂度；整合至运维排障",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "流程中，智能分析系统异常。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "与 TAPD API 无缝集成，提升开发效率。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "TAPD 是腾讯敏捷研发管理平台，覆盖需",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "求、计划、研发、测试、发布研发全生命周",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "期。支持用自然语言与 TAPD 对话，实现需",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "求、缺陷、任务、迭代等管理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Edraw AI MCP服务万兴科技开源的图表可",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Edraw AI MCP服务万兴科技开源的图表",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "视化解决方案。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "模型上下文协议（MCP）服务器实现了 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "MCP 客户端与 Graphlit 服务之间的集成。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "基于DNSPod解析的MCP服务器，支持快速",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "基于DNSPod解析的MCP服务器，支持快",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "添加域名、查看解析记录、查看解析用量",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "腾讯云 TAT（TencentCloud Automation ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Tools）MCP Server，用于在支持 MCP 的",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "客户端中直接在腾讯云实例上执行命令。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "借助 Claude Desktop 或其他 MCP 客户",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "端，凭借自然语言就能轻松完成 Cloudflare ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "账户内的各项操作，无需复杂指令，简化流",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "程，让账户管理更便捷高效 。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "与Apple Shortcuts集成的MCP服务器",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "让AI更懂企业，为 LLM 工具提供精准的企",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "让AI更懂企业，为 LLM 工具提供精准的",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "业数据支持，提供企业工商维度精准数据。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "通过Serper API，将Google搜索功能集成到",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "通过Serper API，将Google搜索功能集成",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "启用MCP的应用程序中，提供丰富的搜索结",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "果、可配置的参数和高效的响应处理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "微信读书MCP服务器是一个桥接微信读书数",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "微信读书MCP服务器是一个桥接微信读书",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "据和Claude Desktop的轻量级服务器，使您",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可以在Claude中无缝访问微信读书的笔记和",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "阅读数据。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "基于 MCP 协议的腾讯云 COS MCP ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Server，无需编码即可让大模型快速接入腾",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "讯云存储 (COS) 和数据万象 (CI) 能力。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "这是一个 模型上下文协议（Model Context ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "这是一个 模型上下文协议（Model Conte",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Protocol, MCP）服务器 ，提供对金融数据",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "集（Financial Datasets）中股票市场数据的",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "访问接口 。 它允许 Claude 和其他 AI 助手",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "通过 MCP 接口直接检索财务报表、股票价",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "格、市场新闻。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "MySQL MCP 服务器是一个基于模型上下文",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "MySQL MCP 服务器是一个基于模型上下",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "协议（MCP）的实现，旨在安全地促进 AI ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "应用程序与 MySQL 数据库之间的通信。它",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "通过受控接口提供结构化访问，支持列出可",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用表、读取表内容、执行 SQL 查询及错误",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "处理等功能。服务器通过环境变量配置数据",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "库连接，确保安全性，并支持与 Claude ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Desktop 和 Visual Studio Code 等工具的集",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "成。其设计注重安全性，建议使用最小权限",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "原则和日志记录来监控数据库操作。安装可",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "通过 pip 或 Smithery 完成，开发者和贡献",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "者可遵循标准流程进行扩展和优化。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "MCP Trader Server 对股票进行综合技术分",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "MCP Trader Server 对股票进行综合技术",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "析，提供趋势、动量指标、波动率指标和成",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "交量分析的见解，以支持股票交易决策。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "为开发者提供稳定可靠的MCP服务，支持涉",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "为开发者提供稳定可靠的MCP服务，支持",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "及出行场景的模型应用、智能体开发。",
+    "role": "InlineTextBox"
+  }
+]

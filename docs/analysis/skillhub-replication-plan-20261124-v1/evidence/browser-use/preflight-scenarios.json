@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "kind": "supplement scenario index for preflight round",
+    "captured_at": "2026-11-24",
+    "device": "1500-IT-101203",
+    "env_id": "client:1044603:1703556185091284",
+    "parent_index": "scenario-index.json",
+    "source_root": "E:\\Workspace\\skills\\dev-expert-pro-test",
+    "excluded_modules": ["SkillPay", "LoopForge"],
+    "note": "Excluded modules remain out of scope and are not counted here; no second account requested."
+  },
+  "scenarios": [
+    {
+      "id": "P01",
+      "module": "本地 Skill 目录只读核查",
+      "source": "E:\\Workspace\\skills\\dev-expert-pro-test",
+      "action": "recursively list files/dirs, sizes, SHA256; no modification, no archive, no external follow",
+      "observation": "155 files, 11 dirs, 1,305,028 bytes (~1.24 MB), no symlinks/junctions; tree and hash list captured to preflight-hashes.txt",
+      "evidence": ["test-skill-preflight.json", "preflight-hashes.txt"],
+      "anomaly": "none",
+      "limitation": "file contents not copied into evidence; only metadata, structure and hashes retained",
+      "pending": []
+    },
+    {
+      "id": "P02",
+      "module": "元数据提取与发布约束核对",
+      "source": "SKILL.md, _meta.json, _skillhub_meta.json, agents/openai.yaml",
+      "action": "read metadata fields and cross-check slug/name/version/description against publish constraints",
+      "observation": "slug dev-expert-pro consistent across three files; version 1.1.0 consistent; display name has three spellings (编程专家 Pro / 编程专家Pro.Skill); SKILL.md present; file count and size within limits; slug and semver formats valid",
+      "evidence": ["test-skill-preflight.md", "test-skill-preflight.json"],
+      "anomaly": "display-name spelling mismatch across metadata files",
+      "limitation": "description length vs form limits and category mapping not verified",
+      "pending": ["confirm final display name", "choose category tags"]
+    },
+    {
+      "id": "P03",
+      "module": "敏感信息与风险标记扫描",
+      "source": "all text files in source root",
+      "action": "regex scan for cloud keys, private keys, bearer tokens, passwords, API keys, emails, phone numbers; mark risk files without copying values",
+      "observation": "no real secret/PII match; phone-regex hits are epoch timestamps; email-like hit is ssh.github.com host; flags: local install metadata files, 33 bundled Python scripts/hooks, secret_scan.py helper, upstream attribution files",
+      "evidence": ["test-skill-preflight.json#risk_flags"],
+      "anomaly": "none",
+      "limitation": "regex scan is not a substitute for server-side secret scanning",
+      "pending": ["decide whether to exclude _meta.json/_skillhub_meta.json before packaging", "review Python script side effects"]
+    },
+    {
+      "id": "P04",
+      "module": "发布表单只读复核",
+      "url": "/dashboard/publish?from=home",
+      "action": "reuse logged-in session; observe type selection and ordinary Skill form; no file chosen, no field filled, no submit",
+      "observation": "two type cards; ordinary form fields: file*(folder/zip), Slug*, display name*, icon, overview optional, category tags optional, description, version* default 1.0.0, changelog, submit review; all inputs empty except default version; no upload request fired",
+      "evidence": ["dom/S08-publish-preflight.md"],
+      "anomaly": "active tab once reported about:blank; recovered by switching back to existing SkillHub tab",
+      "limitation": "server-side validation behavior not exercised; GitHub-import branch not opened",
+      "pending": []
+    },
+    {
+      "id": "P05",
+      "module": "发布资格与会话状态复核",
+      "url": "/dashboard/verify",
+      "action": "read realname and binding status rendered in page; no PII value recorded",
+      "observation": "realname verified (实名认证已通过, eligible to publish); GitHub bound (name masked); account has 0 published skills; auth/me, realname/status, github/status return ok",
+      "evidence": ["dom/S08-publish-preflight.md"],
+      "anomaly": "none",
+      "limitation": "reviewer-side and cross-user perspectives not observable from this account",
+      "pending": []
+    },
+    {
+      "id": "P06",
+      "module": "拟执行写操作确认卡（未执行）",
+      "url": "/dashboard/publish?from=home",
+      "action": "draft the would-be publish steps, external state changes, visible results and rollback/stop points for Main to obtain user confirmation",
+      "observation": "card lists: select/upload only the designated folder, fill metadata from preflight, click submit review; no action taken this round",
+      "evidence": ["write-action-confirmation-card.md"],
+      "anomaly": "none",
+      "limitation": "every listed write step requires separate user confirmation before execution",
+      "pending": ["user/Main confirmation for upload and submission"]
+    }
+  ]
+}

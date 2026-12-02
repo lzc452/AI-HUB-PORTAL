@@ -1,0 +1,15 @@
+{
+  "base_token": "AHx2bSKCvawwlos0X5IcKLVBn4b",
+  "tables": {
+    "详细任务台账": "tblQdf8fIgzCU4pi",
+    "总体复刻路线": "tblPLXa5e7bMLKda",
+    "阶段计划": "tblCyVUKWV1vo4I3",
+    "模块文件映射": "tbl9dLx0L6AyNxyj",
+    "差异改造": "tblvB3NXWon4xgGY",
+    "问题排障": "tbly2uCEKANMbW3h",
+    "验收回归": "tblhSYaXRkSg0tWx",
+    "待补充资料": "tblV6n1FroQUGXYX"
+  },
+  "kanban_view": "vewsdqfOJD",
+  "dashboard": "blkN9VFMJVmHLat8"
+}

@@ -1,8 +1,9 @@
 import type { QueryClient } from "@tanstack/react-query";
+import { commonKeys } from "@/hooks/keys";
 import { useLoginDialogStore } from "@/store/auth";
 import { currentReturnTo } from "@/utils/routes";
 
-/** apiFetch 收到 401 时在 window 上派发的事件名；main.tsx 监听后恢复登录态。 */
+/** apiFetch 收到 401 时在window 上派发的事件名；main.tsx 监听后恢复登录态。 */
 export const UNAUTHORIZED_EVENT = "portal:unauthorized";
 
 /**
@@ -10,9 +11,6 @@ export const UNAUTHORIZED_EVENT = "portal:unauthorized";
  * main.tsx 监听后仅清除本地登录态缓存，不弹登录弹窗。
  */
 export const SESSION_INVALID_EVENT = "portal:session-invalid";
-
-/** 与 hooks/common.ts 的 commonKeys.actor 保持一致：失效登录态后各页面立即回到未登录视图。 */
-const ACTOR_QUERY_KEY = ["portal", "common", "actor"] as const;
 
 /**
  * 会话失效恢复：使 actor 查询失效并弹出登录弹窗，登录成功后回到原页面。
@@ -23,7 +21,7 @@ const ACTOR_QUERY_KEY = ["portal", "common", "actor"] as const;
  * 独立为纯函数以便在 jsdom 测试中注入 stub（jsdom 的 location 不可 spy）。
  */
 export function handleUnauthorized(client: Pick<QueryClient, "invalidateQueries">): void {
-  void client.invalidateQueries({ queryKey: ACTOR_QUERY_KEY });
+  void client.invalidateQueries({ queryKey: commonKeys.actor });
   const state = useLoginDialogStore.getState();
   // 弹窗已由主动动作或守卫打开：保留原 onSuccess 与 returnTo，不二次覆盖、不重复弹窗。
   if (state.request) return;
@@ -39,5 +37,5 @@ export function handleUnauthorized(client: Pick<QueryClient, "invalidateQueries"
  * 独立为纯函数以便在 jsdom 测试中注入 stub。
  */
 export function handleSessionInvalid(client: Pick<QueryClient, "invalidateQueries">): void {
-  void client.invalidateQueries({ queryKey: ACTOR_QUERY_KEY });
+  void client.invalidateQueries({ queryKey: commonKeys.actor });
 }

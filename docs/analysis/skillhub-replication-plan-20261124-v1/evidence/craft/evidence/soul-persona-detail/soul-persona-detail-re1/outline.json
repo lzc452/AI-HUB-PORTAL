@@ -1,0 +1,57 @@
+{
+  "requests": [
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://www.skillhub.cn/soul"
+    },
+    {
+      "method": "OPTIONS",
+      "status": 204,
+      "url": "https://api.skillhub.cn/api/v1/auth/me"
+    },
+    {
+      "method": "POST",
+      "status": 200,
+      "url": "https://www.skillhub.cn/ajax/rainbow?action=getRainbowConfig"
+    },
+    {
+      "method": "GET",
+      "status": 401,
+      "url": "https://api.skillhub.cn/api/v1/auth/me"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://api.skillhub.cn/api/v1/categories"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://api.skillhub.cn/api/skills?page=1&pageSize=24"
+    }
+  ],
+  "other_hosts": {
+    "cloudcache.tencent-cloud.com": 43,
+    "fonts.googleapis.com": 1,
+    "oth.str.beacon.qq.com": 4,
+    "otheve.beacon.qq.com": 14,
+    "tam.cdn-go.cn": 1,
+    "cloudcache.tencentcs.com": 1,
+    "rumt-zh.com": 4
+  },
+  "events": [
+    {
+      "kind": "console",
+      "level": "log",
+      "step_index": 0,
+      "text": "集群标示：others-node-prod-gz-0"
+    },
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 0,
+      "text": "Failed to load resource: the server responded with a status of 401 (Authorization Required)"
+    }
+  ]
+}

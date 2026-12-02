@@ -1,13 +1,10 @@
 import { useQuery } from "@tanstack/react-query";
 import { getMcp, getPlugin, listMcps, listPlugins } from "@/apis";
+import { sourceKeys } from "@/hooks/keys";
 import type { ListQuery } from "@/types";
 
-export const sourceKeys = {
-  plugins: (query: ListQuery) => ["portal", "source", "plugins", query] as const,
-  plugin: (userId: string, slug: string) => ["portal", "plugin", "detail", userId, slug] as const,
-  mcps: (query: ListQuery) => ["portal", "source", "mcps", query] as const,
-  mcp: (slug: string) => ["portal", "mcp", "detail", slug] as const,
-};
+// key 定义集中在零依赖的 @/hooks/keys，这里 re-export 以保持既有导入路径可用。
+export { sourceKeys } from "@/hooks/keys";
 
 // 公开读端点：401 匿名重试已由 apiFetch 完成，retry:false 避免 React Query 重试叠加（匿名限流敏感）。
 export const usePluginsQuery = (query: ListQuery) => useQuery({ queryKey: sourceKeys.plugins(query), queryFn: () => listPlugins(query), retry: false });

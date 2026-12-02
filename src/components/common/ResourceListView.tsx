@@ -59,7 +59,7 @@ export function ResourceListView<T extends ResourceSummary>({
             <h1 className="mt-2 text-[clamp(32px,4vw,42px)] font-semibold leading-tight tracking-[-0.04em]">
               {title}
             </h1>
-            <p className="mt-2 text-l leading-relaxed text-muted-foreground">
+            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
               {description}
             </p>
           </div>
@@ -175,7 +175,7 @@ export function ResourceListView<T extends ResourceSummary>({
             className={
               display === "grid"
                 ? "grid grid-cols-3 gap-4 max-[1020px]:grid-cols-2 max-md:grid-cols-1"
-                : "divide-y divide-border"
+                : "rounded-[12px] border border-border/80 bg-card px-5"
             }
           >
             {data.items.map((resource) => (

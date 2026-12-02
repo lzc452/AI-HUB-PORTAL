@@ -1,0 +1,58 @@
+{
+  "code": 0,
+  "data": {
+    "skills": [
+      {
+        "category": "content-creation",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1794033733614,
+        "description": "NextJSSEO搜索优化索引：沿用上游「Next.js SEO Indexing &」骨架，补中文执行步骤与验收口径，交付执行方案。",
+        "description_zh": "NextJSSEO搜索优化索引：沿用上游「Next.js SEO Indexing &」骨架，补中文执行步骤与验收口径，交付执行方案。",
+        "downloads": 35,
+        "homepage": "https://api.skillhub.cn/kunlungrowth/growth-flywheel-nextjs-seo-indexing",
+        "iconUrl": null,
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "增长飞轮AI-NextJSSEO搜索优化索引",
+        "namespace": {
+          "canonicalName": "@kunlungrowth/growth-flywheel-nextjs-seo-indexing",
+          "displayName": "kunlungrowth",
+          "handle": "kunlungrowth",
+          "publicSlug": "growth-flywheel-nextjs-seo-indexing"
+        },
+        "ownerName": "u_441b0ae9",
+        "publisher": {
+          "name": "昆仑增长",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "昆仑增长（深圳）技术有限公司",
+          "orgId": "org-zbk7xk96"
+        },
+        "score": 100000,
+        "slug": "growth-flywheel-nextjs-seo-indexing",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "content-seo",
+            "name": "SEO 优化"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795420742971,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      }
+    ],
+    "total": 90098
+  },
+  "message": "success"
+}

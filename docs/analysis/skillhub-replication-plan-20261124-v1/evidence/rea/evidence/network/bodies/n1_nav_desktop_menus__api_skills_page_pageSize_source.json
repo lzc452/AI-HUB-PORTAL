@@ -1,0 +1,62 @@
+{
+  "code": 0,
+  "data": {
+    "skills": [
+      {
+        "category": "knowledge-management",
+        "claim_state": "unclaimed",
+        "claimable": false,
+        "claimed_user_handle": null,
+        "created_at": 1791004361633,
+        "description": "This skill should be used when a user provides a Bilibili video link and asks to extract, transcribe,整理 or生成 the video's spoken script,口播稿,逐字稿,对白,台词 or subtitles. It is also applicable to equivalent transcript requests for Douyin, Xiaohongshu, TikTok and YouTube, but the Bilibili single-link workflow is the primary and most detailed path. Given only a link, automatically resolve the URL, identify the video, obtain usable captions or audio through already available capabilities, run speech recognition when needed, reconstruct an ordered Chinese transcript, preserve meaning, add timestamps and speaker labels when reliable, and report exact access or recognition failures without asking the user to download media, install plugins, configure tools, or perform intermediate steps.",
+        "description_zh": "This skill should be used when a user provides a Bilibili video link and asks to extract, transcribe,整理 or生成 the video's spoken script,口播稿,逐字稿,对白,台词 or subtitles. It is also applicable to equivalent transcript requests for Douyin, Xiaohongshu, TikTok and YouTube, but the Bilibili single-link workflow is the primary and most detailed path. Given only a link, automatically resolve the URL, identify the video, obtain usable captions or audio through already available capabilities, run speech recognition when needed, reconstruct an ordered Chinese transcript, preserve meaning, add timestamps and speaker labels when reliable, and report exact access or recognition failures without asking the user to download media, install plugins, configure tools, or perform intermediate steps.",
+        "downloads": 10669,
+        "homepage": "https://api.skillhub.cn/org-c491l5hl/social-video-transcript-extractor",
+        "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/624944/ce881c230147468db8a7727ef47cae59.png",
+        "installs": 0,
+        "isServiceized": false,
+        "labels": {
+          "requires_api_key": "false"
+        },
+        "last_synced_at": null,
+        "name": "social-video-transcript-extractor",
+        "namespace": {
+          "canonicalName": "@org-c491l5hl/social-video-transcript-extractor",
+          "displayName": "org-c491l5hl",
+          "handle": "org-c491l5hl",
+          "publicSlug": "social-video-transcript-extractor"
+        },
+        "ownerName": "u_6ab60fa7",
+        "publisher": {
+          "name": "电商服务",
+          "logoUrl": null,
+          "verified": true,
+          "certifiedName": "长沙市陵丘科技有限公司",
+          "orgId": "org-c491l5hl"
+        },
+        "score": 100000,
+        "slug": "social-video-transcript-extractor",
+        "source": "enterprise",
+        "stars": 0,
+        "subCategories": [
+          {
+            "key": "knowledge-retrieval",
+            "name": "信息检索"
+          },
+          {
+            "key": "knowledge-summary",
+            "name": "摘要总结"
+          }
+        ],
+        "tags": null,
+        "updated_at": 1795422175775,
+        "upstream_owner_login": null,
+        "upstream_url": null,
+        "verified": false,
+        "version": "1.0.0"
+      }
+    ],
+    "total": 90122
+  },
+  "message": "success"
+}

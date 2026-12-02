@@ -1,4 +1,4 @@
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -11,9 +11,39 @@ import { Button } from "@/components/ui/button";
 import { ErrorState, LoadingState, ResourceBadge } from "@/components/common";
 import { useHomeQuery } from "@/hooks";
 import type { HomePayload, ResourceSummary } from "@/types";
-import { cn, formatCompactNumber, initials } from "@/utils";
+import { SECTION_CONTAINER, cn, formatCompactNumber, initials } from "@/utils";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
+
+const HERO_GRID_CLASS = [
+  "absolute inset-0",
+  "bg-[linear-gradient(rgba(17,17,17,0.045)_1px,transparent_1px),linear-gradient(90deg,rgba(17,17,17,0.045)_1px,transparent_1px)]",
+  "bg-[size:56px_56px]",
+  "[mask-image:radial-gradient(ellipse_at_center,black_25%,transparent_78%)]",
+].join(" ");
+
+const EYE_MARK_CLASS = [
+  "eye-mark relative mx-1 -top-2 -mr-[30px] inline-block h-[26px] w-[40px] shrink-0",
+  "origin-center animate-[eye-blink_5.5s_ease-in-out_infinite]",
+  "sm:h-[32px] sm:w-[48px] sm:-top-3",
+  "md:-mr-[46px] md:h-[38px] md:w-[58px] md:-top-4",
+].join(" ");
+
+const BENTO_CELL_CLASS = [
+  "bento-cell group flex min-h-[220px] flex-col justify-between rounded-[22px]",
+  "border border-zinc-900/10 bg-white p-6",
+  "transition-[transform,box-shadow,border-color] duration-500",
+  "hover:-translate-y-1 hover:border-zinc-900/20",
+  "hover:shadow-[0_24px_50px_-24px_rgba(28,28,30,0.22)]",
+].join(" ");
+
+const STACK_CARD_CLASS = [
+  "stack-card group relative block min-h-[210px] rounded-3xl",
+  "border border-zinc-900/10 bg-white p-6",
+  "shadow-[0_24px_60px_-28px_rgba(28,28,30,0.28)] transition-shadow duration-500",
+  "hover:shadow-[0_28px_70px_-26px_rgba(28,28,30,0.38)]",
+  "md:sticky md:top-[84px] md:z-10 md:-mt-12 md:min-h-[240px] md:p-7 md:first:mt-0",
+].join(" ");
 
 export default function HomePage() {
   const query = useHomeQuery();
@@ -81,13 +111,22 @@ function HomeScene({ data }: { data: HomePayload }) {
 
         // Card stacking: the deck piles from the bottom, each card easing
         // into full scale as it reaches the pin point.
-        gsap.utils.toArray<HTMLElement>(".stack-card").forEach((el) => {
-          gsap.fromTo(el, { y: 76, scale: 0.94, opacity: 0.8 }, {
-            y: 0,
-            scale: 1,
-            opacity: 1,
-            ease: "none",
-            scrollTrigger: { trigger: el, start: "top 92%", end: "top 60%", scrub: true },
+        //
+        // 仅桌面端生效：`sticky` + `-mt-12` 的堆叠层次需要足够垂直空间才能读出"牌堆"，
+        // 窄屏上负边距会让相邻卡片压住正文。移动端已由 StackCard / StackCta 的
+        // md: 变体改为常规流式列表（容器用 gap 提供间距），因此这里也跳过动画，
+        // 避免对已是静态布局的元素做 transform 却留下残余 inline style。
+        // 嵌套 mm.add 会与父条件取 AND（父: no-preferred-motion × 子: ≥768px），
+        // 且跨断点 resize 时由 GSAP 自动创建 / 清理。
+        mm.add("(min-width: 768px)", () => {
+          gsap.utils.toArray<HTMLElement>(".stack-card").forEach((el) => {
+            gsap.fromTo(el, { y: 76, scale: 0.94, opacity: 0.8 }, {
+              y: 0,
+              scale: 1,
+              opacity: 1,
+              ease: "none",
+              scrollTrigger: { trigger: el, start: "top 92%", end: "top 60%", scrub: true },
+            });
           });
         });
 
@@ -112,6 +151,15 @@ function HomeScene({ data }: { data: HomePayload }) {
       }
     },
     { scope: mainRef }
+  );
+
+  // 手风琴卡片的 hover:flex-grow 会改变布局，进而影响 ScrollTrigger 的触发点，
+  // 因此悬停后延迟重算。用 ref 存句柄以便卸载时清理，避免对已销毁的上下文调用 refresh。
+  useEffect(
+    () => () => {
+      if (hoverTimer.current) window.clearTimeout(hoverTimer.current);
+    },
+    [],
   );
 
   const onAccordionHover = () => {
@@ -140,7 +188,7 @@ function HeroSection() {
       <div className="hero-bg absolute inset-0 bg-gradient-to-br from-indigo-100/60 via-sky-50/40 to-white/0" aria-hidden="true" />
       <div className="hero-wash absolute -top-48 left-1/2 size-[880px] -translate-x-1/2 rounded-full bg-indigo-200/25 blur-[150px]" />
       <div className="hero-wash absolute top-1/3 -left-44 size-[560px] rounded-full bg-sky-200/30 blur-[130px]" />
-      <div className="absolute inset-0 bg-[linear-gradient(rgba(17,17,17,0.045)_1px,transparent_1px),linear-gradient(90deg,rgba(17,17,17,0.045)_1px,transparent_1px)] bg-[size:56px_56px] [mask-image:radial-gradient(ellipse_at_center,black_25%,transparent_78%)]" />
+      <div className={HERO_GRID_CLASS} />
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_28%,transparent_38%,rgba(28,28,30,0.09)_100%)]" />
 
       <div className="relative mx-auto flex max-w-6xl flex-col items-center text-center">
@@ -157,7 +205,7 @@ function HeroSection() {
           </span>
           <span
             aria-hidden="true"
-            className="eye-mark relative mx-1 -top-2 -mr-[30px] inline-block h-[26px] w-[40px] shrink-0 origin-center animate-[eye-blink_5.5s_ease-in-out_infinite] sm:h-[32px] sm:w-[48px] sm:-top-3 md:-mr-[46px] md:h-[38px] md:w-[58px] md:-top-4"
+            className={EYE_MARK_CLASS}
           >
             <svg viewBox="0 0 50 32" fill="none" xmlns="http://www.w3.org/2000/svg" className="h-full w-full overflow-visible">
               <rect width="18.67" height="23.44" rx="10.72" fill="#fff" stroke="#111111" strokeWidth="1.5" />
@@ -249,7 +297,7 @@ function BentoGrid({ data }: { data: HomePayload }) {
   const cardCounts = [data.skills.length, data.skillPackages.length, data.plugins.length + data.mcps.length, data.departments.length];
 
   return (
-    <section className="mx-auto w-[min(1180px,calc(100%-48px))] py-20 md:py-28 max-md:w-[calc(100%-28px)]">
+    <section className={cn(SECTION_CONTAINER, "py-20 md:py-28")}>
       <SectionHeading
         title={homeCopy.ecosystemTitle}
         description={homeCopy.ecosystemDescription}
@@ -315,7 +363,7 @@ function BentoGrid({ data }: { data: HomePayload }) {
           <Link
             key={title}
             to={href}
-            className="bento-cell group flex min-h-[220px] flex-col justify-between rounded-[22px] border border-zinc-900/10 bg-white p-6 transition-[transform,box-shadow,border-color] duration-500 hover:-translate-y-1 hover:border-zinc-900/20 hover:shadow-[0_24px_50px_-24px_rgba(28,28,30,0.22)]"
+            className={BENTO_CELL_CLASS}
           >
             <div>
               <div className={cn("grid size-12 place-items-center rounded-2xl transition-transform duration-500 group-hover:scale-105", tint)}>
@@ -337,7 +385,7 @@ function BentoGrid({ data }: { data: HomePayload }) {
 
 function AccordionSection({ onHover }: { onHover: () => void }) {
   return (
-    <section className="mx-auto w-[min(1180px,calc(100%-48px))] py-20 md:py-28 max-md:w-[calc(100%-28px)]">
+    <section className={cn(SECTION_CONTAINER, "py-20 md:py-28")}>
       <SectionHeading
         title={homeCopy.discoverTitle}
         description={homeCopy.discoverDescription}
@@ -353,7 +401,7 @@ function AccordionSection({ onHover }: { onHover: () => void }) {
             className="group fx-frame relative flex-1 snap-start overflow-hidden rounded-[26px] transition-[flex-grow] duration-700 ease-out hover:flex-[2.2] max-md:min-w-[82%] max-md:flex-none"
           >
             <div className="fx-zoom absolute inset-0 bg-gradient-to-br from-zinc-800 via-zinc-900 to-zinc-950" aria-hidden="true">
-              <div className="absolute inset-0 opacity-40" style={{ background: "radial-gradient(circle at 30% 20%, rgba(99,102,241,0.35), transparent 55%), radial-gradient(circle at 70% 80%, rgba(14,165,233,0.25), transparent 55%)" }} />
+              <div className="absolute inset-0 opacity-40 bg-[radial-gradient(circle_at_30%_20%,rgba(99,102,241,0.35),transparent_55%),radial-gradient(circle_at_70%_80%,rgba(14,165,233,0.25),transparent_55%)]" />
             </div>
             <div className="absolute inset-0 bg-gradient-to-t from-zinc-950/90 via-zinc-950/25 to-zinc-950/10 transition-opacity duration-500 group-hover:via-zinc-950/45" />
             <div className="absolute inset-x-0 bottom-0 p-7">
@@ -379,13 +427,14 @@ function AccordionSection({ onHover }: { onHover: () => void }) {
 
 function AppStack({ apps }: { apps: ResourceSummary[] }) {
   return (
-    <section className="mx-auto w-[min(1180px,calc(100%-48px))] py-20 md:py-32 max-md:w-[calc(100%-28px)]">
+    <section className={cn(SECTION_CONTAINER, "py-20 md:py-32")}>
       <SectionHeading
         title={homeCopy.appsInUse}
         description={homeCopy.appsInUseDescription}
         href="/apps?sortBy=score"
       />
-      <div className="mt-12">
+      {/* 桌面端靠 -mt-12 做牌堆叠层；移动端无负边距，改用 gap 提供卡片间距。 */}
+      <div className="mt-12 flex flex-col gap-4 md:mt-12 md:block">
         {apps.slice(0, 4).map((resource, index) => (
           <StackCard key={resource.id} rank={index + 1} resource={resource} />
         ))}
@@ -399,7 +448,7 @@ function StackCard({ rank, resource }: { rank: number; resource: ResourceSummary
   return (
     <Link
       to={resource.href}
-      className="stack-card group relative sticky top-[84px] z-10 -mt-12 block min-h-[210px] rounded-3xl border border-zinc-900/10 bg-white p-6 shadow-[0_24px_60px_-28px_rgba(28,28,30,0.28)] transition-shadow duration-500 hover:shadow-[0_28px_70px_-26px_rgba(28,28,30,0.38)] first:mt-0 md:min-h-[240px] md:p-7"
+      className={STACK_CARD_CLASS}
     >
       <span className="absolute -top-5 left-8 z-10 grid size-10 place-items-center rounded-full bg-zinc-950 text-sm font-bold tracking-tight text-white">
         {String(rank).padStart(2, "0")}
@@ -436,7 +485,7 @@ function StackCta() {
   return (
     <Link
       to="/apps?sortBy=score"
-      className="stack-card group relative sticky top-[84px] z-10 -mt-12 block min-h-[210px] rounded-3xl bg-zinc-950 p-8 text-white md:min-h-[240px] md:p-10"
+      className="stack-card group relative block min-h-[210px] rounded-3xl bg-zinc-950 p-8 text-white md:sticky md:top-[84px] md:z-10 md:-mt-12 md:min-h-[240px] md:p-10"
     >
       <span className="absolute -top-5 left-8 z-10 grid size-10 place-items-center rounded-full bg-white text-sm font-bold tracking-tight text-zinc-950">
         <ArrowUpRight size={17} />
@@ -463,7 +512,7 @@ function StackCta() {
 
 function CtaBand({ updates }: { updates: HomePayload["updates"] }) {
   return (
-    <section className="mx-auto w-[min(1180px,calc(100%-48px))] py-20 md:py-36 max-md:w-[calc(100%-28px)]">
+    <section className={cn(SECTION_CONTAINER, "py-20 md:py-36")}>
       <div className="relative overflow-hidden rounded-[32px] bg-zinc-950 px-8 py-16 text-white md:px-16 md:py-24 max-md:px-6">
         <div className="absolute -top-40 right-0 size-[560px] rounded-full bg-indigo-500/20 blur-[150px]" />
         <div className="absolute bottom-0 left-0 size-[420px] rounded-full bg-sky-500/10 blur-[140px]" />

@@ -1,0 +1,44 @@
+{
+  "requests": [
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://www.skillhub.cn/about"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://www.skillhub.cn/updates"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https://www.skillhub.cn/docs/verify-signature"
+    }
+  ],
+  "other_hosts": {
+    "cloudcache.tencent-cloud.com": 9,
+    "fonts.googleapis.com": 3,
+    "cloudcache.tencent-cloud.cn": 2
+  },
+  "events": [
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 4,
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    },
+    {
+      "kind": "console",
+      "level": "error",
+      "step_index": 5,
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    },
+    {
+      "kind": "console",
+      "level": "log",
+      "step_index": 5,
+      "text": "集群标示：others-node-prod-gz-1"
+    }
+  ]
+}

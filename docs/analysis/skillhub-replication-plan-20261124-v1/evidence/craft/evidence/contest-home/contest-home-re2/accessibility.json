@@ -1,0 +1,4762 @@
+[
+  {
+    "name": "SkillHub 线上挑战赛",
+    "role": "RootWebArea"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "banner"
+  },
+  {
+    "name": "",
+    "role": "main"
+  },
+  {
+    "name": "",
+    "role": "contentinfo"
+  },
+  {
+    "name": "Notifications alt+T",
+    "role": "region"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "main"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "快捷入口",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "服务协议",
+    "role": "link"
+  },
+  {
+    "name": "隐私协议",
+    "role": "link"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "友情链接",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ClawHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方公众号关注二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方交流群入群二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "主导航",
+    "role": "navigation"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 团队开源",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "button"
+  },
+  {
+    "name": "登录",
+    "role": "button"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "大赛数据",
+    "role": "region"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "StaticText"
+  },
+  {
+    "name": "快捷入口",
+    "role": "StaticText"
+  },
+  {
+    "name": "服务协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "隐私协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": "友情链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "ClawHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "StaticText"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。",
+    "role": "StaticText"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "StaticText"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开发，共建 AI 技能生态。",
+    "role": "StaticText"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。",
+    "role": "StaticText"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "link"
+  },
+  {
+    "name": "，我们将在收到通知后及时核实并予以下架处理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "StaticText"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "全部技能",
+    "role": "link"
+  },
+  {
+    "name": "企业专区",
+    "role": "link"
+  },
+  {
+    "name": "SkillPay",
+    "role": "link"
+  },
+  {
+    "name": "插件",
+    "role": "link"
+  },
+  {
+    "name": "使用指南",
+    "role": "link"
+  },
+  {
+    "name": "更多",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "开源",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "登录",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已投稿 Skill 作品",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "543",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "个",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "参与创作者",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "399",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "人",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "参与学校",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "所",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "征集倒计时",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "09.09",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "00",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "天",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "00",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "时",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "00",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "分",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "WorkBuddy 官方小程序二维码（学生通道）",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "学生通道",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "WorkBuddy 官方小程序二维码（教师通道）",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "教师通道",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "参赛须知（Q&A）",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "01 谁可以参加？是否需要费用？",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "02 所有提交的 Skill 都会获得展示吗？",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "03 每个账号最多可以提交几个作品？",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "04 作品有哪些基本要求？如何命名？",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "05 有现金奖金吗？",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "06 奖品什么时候能拿到？",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "快捷入口",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "服务协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "隐私协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "友情链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ClawHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "品更新与官方活动资讯。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发，共建 AI 技能生态。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "险，内容版权归原作者所有。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "StaticText"
+  },
+  {
+    "name": "，我们将在收到通知后及时核",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "实并予以下架处理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部技能",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "企业专区",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillPay",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "插件",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "使用指南",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "更多",
+    "role": "StaticText"
+  },
+  {
+    "name": "开源",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "登录",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "本期主题： 宝藏母校 Skill 大赛",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布参赛 Skill",
+    "role": "button"
+  },
+  {
+    "name": "查看获奖作品",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "已投稿 Skill 作品",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "543",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "个",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "参与创作者",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "399",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "人",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "参与学校",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "所",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "征集倒计时",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "09.09",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "00",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "天",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "00",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "时",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "00",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "分",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "赛事介绍",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "面向全国高校大学生和教职工",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "参赛主题相关性",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "鼓励社媒传播",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "两大赛道",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "article"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "article"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "学生通道",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "即日起至2026年10月31日，全国普通高等学校（除港澳台）在读大学生可扫码进入 WorkBuddy 官方小程序活动页，经过学生认证后免费领取1000积分。",
+    "role": "StaticText"
+  },
+  {
+    "name": "教师通道",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "即日起至2026年9月30日，通过教育部\"中国教师\"小程序完成认证的各级各类学校在职教师，扫码进入 WorkBuddy 官方小程序活动页，即可免费领取1000积分。",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "参赛流程",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "01",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "创作",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "02",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "提交",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "03",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "完成",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "作品合规提示",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "参赛作品",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "我的参赛 Skills",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "登录后查看我的参赛作品",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部参赛作品",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "参赛作品排序",
+    "role": "tablist"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "湖北美术学院—湖美宝藏指南Skill 湖北美术学院—湖美宝藏指南Skill user_0a3ee5e5 湖北美术学院（湖美）母校宝藏指南。当用户提到母校湖美、询问新生报到/军训/选课/校园生活、宿舍条件/入住避坑、校园散步路线/拍照出片机位、画材采购/看展地图/写生地点/设计竞赛、返校参观、校友服务、校园周边攻略（昙华林/粮道街/藏龙岛）、校史校情、工业设计学院专业情况、招生咨询或给学弟学妹提建议时使用本技能。 knowledge-management 下载数 收藏数",
+    "role": "link"
+  },
+  {
+    "name": "湖北美术学院藏龙岛校区-生活娱乐指南 湖北美术学院藏龙岛校区-生活娱乐指南 十七支蜡笔 湖美藏龙岛校区（湖北美术学院藏龙岛校区）周边「店铺推荐 / 避雷 / 生活指南」知识库与决策 Skill。当用户提到湖美、藏龙岛、湖北美术学院、美院村、栗庙新村、小吃街、南二门、湖经、育贤斋、周边吃饭/探店/外卖/避雷/住宿/理发美甲/自习去处/运动健身，或任何关于\"湖美附近哪里好吃/别踩坑/去哪玩/怎么生活\"的问题时，使用本 Skill。内置双线评级（P/E/S 三维评分 + U 不可替代性）与需求画像匹配，能针对不同人给出不同推荐，以及店铺精准位置与门头实拍素材，方便直接使用。 life-service 下载数 收藏数",
+    "role": "link"
+  },
+  {
+    "name": "武汉大学周边美食（有图版）skill 武汉大学周边美食（有图版）skill 😀ོ 宝子们，武大周边美食地图（带图版）--就是专门给你们推荐武大周边美食的，不管是新生老生还是游客，本skill都会按美食聚集地把店名招牌菜人均价位和具体位置整理好带图发你，让你一眼锁定、快速决策、远离美食荒漠，全是学长亲自吃出来的经验，放心跟着干就对了！ life-service 下载数 收藏数",
+    "role": "link"
+  },
+  {
+    "name": "佛山大学-新生入学指南skill 佛山大学-新生入学指南skill (｢･ω･)｢嘿 佛山大学（佛大 / FOSU / 佛山科学技术学院）新生入学一站式指南。当用户提问涉及「佛山大学入学」「佛大新生」「新生报到」「报到流程」「报到需要带什么」「佛大宿舍」「佛大食堂」「佛大选课」「查课表」「课表查询」「一百网」「教务系统」「校园卡」「校园网」「VPN」「学费」「助学贷款」「绿色通道」「转专业」「军训」「佛山大学怎么去」「仙溪校区」「江湾校区」「河滨校区」「新生攻略」等关键词，或任何佛山大学新生从录取到入学后适应期的问题时，使用本技能。覆盖三大校区（仙溪 / 江湾 / 河滨）、报到前准备、报到当日流程与交通、宿舍食堂图书馆、选课与教务（含一百网查课表 / 选课 / 查成绩）、校园卡与校园网区别、学费资助、军训社团与校园生活。**不回答**：录取分数线 / 投档位次 / 专业排名、考研保研具体名额、课程难度与老师评价、校外租房与非官方中介代办、实时动态（当天食堂 / 校巴状态）、医疗法律等专业判断——此类问题请引导至官网 / 招生办 / 教务处。 knowledge-management 下载数 收藏数",
+    "role": "link"
+  },
+  {
+    "name": "江西财经大学—新生通关 江西财经大学—新生通关 解放思想 江西财经大学校园生活问答指南——报到认证、选课上课、宿舍生活、南昌出行、食堂快递、空调电费、校园卡、教材、考证、四大就业、就业信息网全量爬虫、辅修、保研、助学贷款、转专业、缴费、奖学金、始业教育、组织申请、学生会与大自委组织架构、青年组织、三校区校园地图、校园脉搏聚合播报、入学必知（入学扫盲/专业学习/商赛实习考证/新生规划），1,700+ 条结构化问答 + 492 条官方文档链接 + IMA 知识库双源互补 + 官网实时爬取兜底（30 站点官网群+招生就业处招生API）+ 毒舌风聚合播报生成，全部标注可信度分级。不触发：其他高校、非江财政策、政治敏感话题、实时动态信息。 knowledge-management 下载数 收藏数",
+    "role": "link"
+  },
+  {
+    "name": "上海海洋大学—横沙岛海岛骑行规划Skill 上海海洋大学—横沙岛海岛骑行规划Skill Lvan 万 上海还有座岛：没有网约车、没有红绿灯，只有30公里江堤等你骑完。横沙岛骑行规划Skill，输入需求直接出方案——上海海洋大学校友写给所有想上岛的人。 life-service 下载数 收藏数",
+    "role": "link"
+  },
+  {
+    "name": "上海海洋大学—候鸟湿地观察Skill 上海海洋大学—候鸟湿地观察Skill Lvan 万 面向横沙岛及长江口湿地的候鸟观察助手。当用户提到观鸟、候鸟、湿地观察、鸟类识别、物候记录、自然笔记、生态研学、写生采风、崇明三岛观鸟、横沙东滩等需求时使用。支持季节观鸟日历生成、鸟种识别辅助、物候打卡与观鸟笔记自动产出，贯穿生态保护伦理与观鸟行为规范，服务校内外实践、科普教育与生态旅游场景。 education 下载数 收藏数",
+    "role": "link"
+  },
+  {
+    "name": "中北大学—校园猫咪档案Skill 中北大学—校园猫咪档案Skill 天问 把校园流浪猫实地普查数据做成可交互的猫咪星系网页星图：每只猫是一颗星（星色取毛色、星等取实拍数、星位为真实出没区），含军衔编制档案卡、十二星宿星座连线、星尘变身开卡动画、喵星导览自动剧场与纪录片录屏、本命猫测试、表情包工坊、喵星护照集章、猫星主题曲、今日喵签朗读、实地寻猫分区目录与寻猫海报导出、喵图鉴收集、星轨长曝光、极光首页与分享卡。「宝藏母校」参赛作品——开学季新生把它当藏宝图逛校园，军训断网也能离线双击使用。当用户想看中北校园猫档案、漫游喵星图、看导览、按区寻猫、抽喵签、测本命猫、做表情包、集喵星护照，或想为其他学校复刻同类猫咪可视化档案时调用。触发短语：中北喵星图、看看中北的猫、打开喵星图、校园猫档案、中北猫咪档案、喵星导览、实地寻猫、寻猫海报、抽个喵签、喵图鉴、十二星宿、本命猫测试、表情包工坊、喵星护照。 content-creation 下载数 收藏数",
+    "role": "link"
+  },
+  {
+    "name": "清华大学—校园全攻略Skill 清华大学—校园全攻略Skill 洋洋 「清华大学—校园全攻略Skill」是一款覆盖清华园入学、生活、游览全场景的一站式AI攻略：通关时间线帮你搞定报到、军训、选课、社团等关键节点，生活图鉴收录食堂、自习、交通、快递等实用信息，4条校园Walk路线串联百年建筑与摄影出片机位，另附清华黑话速查、应急电话、食堂招牌菜和四季摄影指南。7大模块、300+条信息，加载即用，新生、在校生、访客、校友都能找到需要的内容。 knowledge-management 下载数 收藏数",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看全部参赛作品",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "赛事奖励",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "校园创意大师",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "5 名",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "校园实用大师",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "5 名",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "校园人气大师",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "5 名",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "list"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "赛程安排",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "参赛须知（Q&A）",
+    "role": "StaticText"
+  },
+  {
+    "name": "这里有你关心的常见问题，如需更多帮助，可联系赛事组委会。",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "01",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "谁可以参加？是否需要费用？",
+    "role": "StaticText"
+  },
+  {
+    "name": "面向全国高校大学生（专科、本科、研究生、博士、毕业生均可）和教职工，仅支持个人参赛，不收取任何报名费或参赛费用。",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "02",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "所有提交的 Skill 都会获得展示吗？",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "03",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "每个账号最多可以提交几个作品？",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "04",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "作品有哪些基本要求？如何命名？",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "05",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "有现金奖金吗？",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "06",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "奖品什么时候能拿到？",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业专区",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillPay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "插件",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "使用指南",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "更多",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 线上挑战赛",
+    "role": "StaticText"
+  },
+  {
+    "name": " / ",
+    "role": "StaticText"
+  },
+  {
+    "name": "第 3 期 · 赛果已揭晓",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "本期主题",
+    "role": "StaticText"
+  },
+  {
+    "name": "：",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "宝藏母校",
+    "role": "StaticText"
+  },
+  {
+    "name": " ",
+    "role": "StaticText"
+  },
+  {
+    "name": "Skill 大赛",
+    "role": "StaticText"
+  },
+  {
+    "name": "SkillHub · WorkBuddy 联合主办 · 参与即有机会赢取丰厚奖励与官方渠道曝光！",
+    "role": "StaticText"
+  },
+  {
+    "name": "发布参赛 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看获奖作品",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "赛事介绍",
+    "role": "StaticText"
+  },
+  {
+    "name": "「宝藏母校 Skill 大赛」",
+    "role": "StaticText"
+  },
+  {
+    "name": " 面向全国高校学生和教职工发起，鼓励大家用 WorkBuddy 将好玩、有用的母校信息装进 Skill，打造属于每所学校的",
+    "role": "StaticText"
+  },
+  {
+    "name": "「校园宝藏」",
+    "role": "StaticText"
+  },
+  {
+    "name": "，帮助刚进入大学、对校园还不熟悉的新生快速了解学校、融入校园生活。",
+    "role": "StaticText"
+  },
+  {
+    "name": "比赛设置 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "「创意脑洞 × 实用刚需」",
+    "role": "StaticText"
+  },
+  {
+    "name": " 双赛道，将评选 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "「校园创意大师」「校园实用大师」「校园人气大师」",
+    "role": "StaticText"
+  },
+  {
+    "name": " 三大奖项，共 15 个获奖名额。获奖选手将获得 WorkBuddy 专属 Credits 奖励、腾讯视频 SVIP 年卡、以及专属获奖证书。",
+    "role": "StaticText"
+  },
+  {
+    "name": "面向全国高校大学生和教职工",
+    "role": "StaticText"
+  },
+  {
+    "name": "有开发兴趣的高校大学生（专科 / 本科 / 研究生 / 博士 / 毕业生均可）",
+    "role": "StaticText"
+  },
+  {
+    "name": "参赛主题相关性",
+    "role": "StaticText"
+  },
+  {
+    "name": "作品需围绕「宝藏母校 Skill 大赛」主题，仅创作和自己母校相关的 Skill，参赛 Skill 的命名规则为「XXX 学校—XXXX Skill」。",
+    "role": "StaticText"
+  },
+  {
+    "name": "鼓励社媒传播",
+    "role": "StaticText"
+  },
+  {
+    "name": "鼓励参赛者在小红书对自己的参赛 Skill 和赛事信息进行传播。",
+    "role": "StaticText"
+  },
+  {
+    "name": "两大赛道",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "还不会用 WorkBuddy 制作 Skill？打开《开学 Buddy 手册》，教你用 WorkBuddy 写出满意的校园 Skill ～",
+    "role": "link"
+  },
+  {
+    "name": "即日起至2026年10月31日，全国普通高等学校（除港澳台）在读大学生可扫码进入 WorkBuddy 官方小程序活动页，经过学",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "生认证后免费领取1000积分。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "即日起至2026年9月30日，通过教育部\"中国教师\"小程序完成认证的各级各类学校在职教师，扫码进入 WorkBuddy 官方小程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "序活动页，即可免费领取1000积分。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "参赛流程",
+    "role": "StaticText"
+  },
+  {
+    "name": "01",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "创作",
+    "role": "StaticText"
+  },
+  {
+    "name": "下载并登录 WorkBuddy，创作 Skill（提示：提交的 Skill 需符合大赛主题，若不符合将不予收录）",
+    "role": "StaticText"
+  },
+  {
+    "name": "02",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "提交",
+    "role": "StaticText"
+  },
+  {
+    "name": "进入参赛页，详细阅读赛事规则，打包上传你的 Skill 作品（Skill 作品需要按照「XXX 学校—XXXX Skill」的格式命名），并填写你的参赛信息",
+    "role": "StaticText"
+  },
+  {
+    "name": "03",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "完成",
+    "role": "StaticText"
+  },
+  {
+    "name": "完成报名，等待审核",
+    "role": "StaticText"
+  },
+  {
+    "name": "作品合规提示",
+    "role": "StaticText"
+  },
+  {
+    "name": "参赛作品需避免出现如下内容（违反将取消参赛资格，参赛 Skill 不予展示）：",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "参赛作品",
+    "role": "StaticText"
+  },
+  {
+    "name": "我的参赛 Skills",
+    "role": "StaticText"
+  },
+  {
+    "name": "每期每账号最多上传 5 个 Skill，不可重复提交相同作品",
+    "role": "StaticText"
+  },
+  {
+    "name": "登录后查看我的参赛作品",
+    "role": "StaticText"
+  },
+  {
+    "name": "去虾友会社区发帖拉票，让更多人看到你的 Skill",
+    "role": "link"
+  },
+  {
+    "name": "全部参赛作品",
+    "role": "StaticText"
+  },
+  {
+    "name": "综合",
+    "role": "tab"
+  },
+  {
+    "name": "下载",
+    "role": "tab"
+  },
+  {
+    "name": "收藏",
+    "role": "tab"
+  },
+  {
+    "name": "最新",
+    "role": "tab"
+  },
+  {
+    "name": "综合分排名仅供参考，不代表最终结果 —— 专家评审阶段将依据主题契合度对入围 Skill 进行复筛，切题作品才能进入最终终审，请务必围绕本期主题创作。",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "湖北美术学院—湖美宝藏指南Skill",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "湖北美术学院—湖美宝藏指南Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "user_0a3ee5e5",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "knowledge-management",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "下载数",
+    "role": "generic"
+  },
+  {
+    "name": "收藏数",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "湖北美术学院藏龙岛校区-生活娱乐指南",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "湖北美术学院藏龙岛校区-生活娱乐指南",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "十七支蜡笔",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "life-service",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "下载数",
+    "role": "generic"
+  },
+  {
+    "name": "收藏数",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "武汉大学周边美食（有图版）skill",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "武汉大学周边美食（有图版）skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "😀ོ",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "life-service",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "下载数",
+    "role": "generic"
+  },
+  {
+    "name": "收藏数",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "佛山大学-新生入学指南skill",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "佛山大学-新生入学指南skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "(｢･ω･)｢嘿",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "knowledge-management",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "下载数",
+    "role": "generic"
+  },
+  {
+    "name": "收藏数",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "江西财经大学—新生通关",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "江西财经大学—新生通关",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "解放思想",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "knowledge-management",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "下载数",
+    "role": "generic"
+  },
+  {
+    "name": "收藏数",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "上海海洋大学—横沙岛海岛骑行规划Skill",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "上海海洋大学—横沙岛海岛骑行规划Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Lvan 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "life-service",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "下载数",
+    "role": "generic"
+  },
+  {
+    "name": "收藏数",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "上海海洋大学—候鸟湿地观察Skill",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "上海海洋大学—候鸟湿地观察Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Lvan 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "education",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "下载数",
+    "role": "generic"
+  },
+  {
+    "name": "收藏数",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "中北大学—校园猫咪档案Skill",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "中北大学—校园猫咪档案Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "天问",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "content-creation",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "下载数",
+    "role": "generic"
+  },
+  {
+    "name": "收藏数",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "清华大学—校园全攻略Skill",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "清华大学—校园全攻略Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "洋洋",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "knowledge-management",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "下载数",
+    "role": "generic"
+  },
+  {
+    "name": "收藏数",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "查看全部参赛作品",
+    "role": "StaticText"
+  },
+  {
+    "name": "赛事奖励",
+    "role": "StaticText"
+  },
+  {
+    "name": "校园创意大师",
+    "role": "StaticText"
+  },
+  {
+    "name": "5 名",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "综合本季大赛主题，评审团将从参赛作品中选出 5 个最具创意、最有脑洞的校园 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "校园实用大师",
+    "role": "StaticText"
+  },
+  {
+    "name": "5 名",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "综合本季大赛主题，评审团将从参赛作品中选出 5 个最贴近校园生活、最能解决真实需求的实用 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "校园人气大师",
+    "role": "StaticText"
+  },
+  {
+    "name": "5 名",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "在 SkillHub 比赛专区下载量排名前 5 的作品，将获得「校园人气大师」称号",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "listitem"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "限个人参赛，奖品礼包所有奖品不可折现、不可转让。奖品礼包将于比赛结果公布后 15 个工作日内发放；其中「WorkBuddy 6 万 Credits 积分」的兑换截止日期与积分有效期以兑换页说明为准。",
+    "role": "StaticText"
+  },
+  {
+    "name": "赛程安排",
+    "role": "StaticText"
+  },
+  {
+    "name": "海选 → 专家评审 → 获奖公布，请提前规划好你的提交时间。",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "奖品发放：公布后 15 个工作日内，逾期领奖视为自动放弃。",
+    "role": "StaticText"
+  },
+  {
+    "name": "参赛须知（Q&A）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "这里有你关心的常见问题，如需更多帮助，可联系赛事组委会。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "01",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "谁可以参加？是否需要费用？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "面向全国高校大学生（专科、本科、研究生、博士、毕业生均可）和教职工，仅支持个人参赛，不收取任何报名费或参赛费用。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "02",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "所有提交的 Skill 都会获得展示吗？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作品提交后进入审核，只有通过审核的作品才会获得展示。",
+    "role": "StaticText"
+  },
+  {
+    "name": "03",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "每个账号最多可以提交几个作品？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "每个参赛账号最多可上传 5 个 Skill，不可重复提交相同作品。",
+    "role": "StaticText"
+  },
+  {
+    "name": "04",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作品有哪些基本要求？如何命名？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "原创：作品须为参赛者本人创作，不得抄袭、搬运或剽窃他人成果；\n可独立运行：Skill 需能在 WorkBuddy 中正常加载和使用，并提供可复现的 Demo；\n文档完整：README 说明清晰完整，确保评审与社区用户能快速理解 Skill 功能与使用方式；\n主题契合：作品须围绕「宝藏母校 Skill 大赛」主题，内容与校园生活、校园文化有合理关联，与主题无关的作品不予收录。\n作品命名：Skill 作品需要按照「xxx 学校—xxxx Skill」的格式命名。",
+    "role": "StaticText"
+  },
+  {
+    "name": "05",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "有现金奖金吗？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本次大赛不设现金奖金。每位获奖者将获得奖品礼包：WorkBuddy 6 万 Credits + 腾讯视频 SVIP 会员年卡一张 + 专属获奖证书。所有奖品不可折现、不可转让。",
+    "role": "StaticText"
+  },
+  {
+    "name": "06",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "奖品什么时候能拿到？",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "9 月 15 日—9 月 18 日为获奖公布期。公布结束后 15 个工作日内，组委会将统一联系获奖者并完成奖品发放，逾期未确认视为自动放弃，奖品不予补发。",
+    "role": "StaticText"
+  },
+  {
+    "name": "你的每一份 Skill 创作，都值得被全国看见",
+    "role": "heading"
+  },
+  {
+    "name": "发布参赛 Skill",
+    "role": "button"
+  },
+  {
+    "name": "SkillHub 线上挑战赛",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " / ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "第 3 期 · 赛果已揭晓",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本期主题",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "宝藏母校",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Skill 大赛",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub · WorkBuddy 联合主办 · 参与即有机会赢取丰厚奖励与官方渠道曝光！",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发布参赛 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "查看获奖作品",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "在 WorkBuddy 中创作校园 Skill",
+    "role": "image"
+  },
+  {
+    "name": "校园三维城市隧道视觉",
+    "role": "image"
+  },
+  {
+    "name": "创意粉末爆炸视觉",
+    "role": "image"
+  },
+  {
+    "name": "赛事介绍",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "「宝藏母校 Skill 大赛」",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " 面向全国高校学生和教职工发起，鼓励大家用 WorkBuddy 将好",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "玩、有用的母校信息装进 Skill，打造属于每所学校的",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "「校园宝藏」",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "，帮助刚进入大学、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对校园还不熟悉的新生快速了解学校、融入校园生活。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "比赛设置 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "「创意脑洞 × 实用刚需」",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " 双赛道，将评选 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "「校园创意大师」「校园实用大",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "师」「校园人气大师」",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": " 三大奖项，共 15 个获奖名额。获奖选手将获得 WorkBuddy 专属 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Credits 奖励、腾讯视频 SVIP 年卡、以及专属获奖证书。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "面向全国高校大学生和教职工",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "有开发兴趣的高校大学生（专科 / 本科 / 研究生 / 博士 / 毕业生均可）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "参赛主题相关性",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作品需围绕「宝藏母校 Skill 大赛」主题，仅创作和自己母校相关的 Skill，参赛 Skill 的命名规",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "则为「XXX 学校—XXXX Skill」。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "鼓励社媒传播",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "鼓励参赛者在小红书对自己的参赛 Skill 和赛事信息进行传播。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "两大赛道",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "创意脑洞赛道",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "实用刚需赛道",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "还不会用 WorkBuddy 制作 Skill？打开《开学 Buddy 手册》，教你用 WorkBuddy 写出满意的校园 Skill ～",
+    "role": "StaticText"
+  },
+  {
+    "name": "参赛流程",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "创作",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "下载并登录 WorkBuddy，创作 Skill（提示：提交的 Skill 需符合大赛主题，若不符",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "合将不予收录）",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "提交",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "进入参赛页，详细阅读赛事规则，打包上传你的 Skill 作品（Skill 作品需要按照",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "「XXX 学校—XXXX Skill」的格式命名），并填写你的参赛信息",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "完成",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "完成报名，等待审核",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作品合规提示",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "参赛作品需避免出现如下内容（违反将取消参赛资格，参赛 Skill 不予展示）：",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1",
+    "role": "StaticText"
+  },
+  {
+    "name": ".",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2",
+    "role": "StaticText"
+  },
+  {
+    "name": ".",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "3",
+    "role": "StaticText"
+  },
+  {
+    "name": ".",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "4",
+    "role": "StaticText"
+  },
+  {
+    "name": ".",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "5",
+    "role": "StaticText"
+  },
+  {
+    "name": ".",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "6",
+    "role": "StaticText"
+  },
+  {
+    "name": ".",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "7",
+    "role": "StaticText"
+  },
+  {
+    "name": ".",
+    "role": "StaticText"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "参赛作品",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "我的参赛 Skills",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "每期每账号最多上传 5 个 Skill，不可重复提交相同作品",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "登录后查看我的参赛作品",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "去虾友会社区发帖拉票，让更多人看到你的 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "全部参赛作品",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "综合",
+    "role": "StaticText"
+  },
+  {
+    "name": "下载",
+    "role": "StaticText"
+  },
+  {
+    "name": "收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": "最新",
+    "role": "StaticText"
+  },
+  {
+    "name": "综合分排名仅供参考，不代表最终结果 —— 专家评审阶段将依据主题契合度对入围 Skill 进行复筛，切题作品才能进入最终终审，请务必围绕本期主题创作。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "湖北美术学院—湖美宝藏指南Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "user_0a3ee5e5",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "湖北美术学院（湖美）母校宝藏指南。当用户提到母校湖美、询问新生报到/军训/选课/校园生活、宿舍条件/入住避坑、校园散步路线/拍照出片机位、画材采购/看展地图/写生地点/设计竞赛、返校参观、校友服务、校园周边攻略（昙华林/粮道街/藏龙岛）、校史校情、工业设计学院专业情况、招生咨询或给学弟学妹提建议时使用本技能。",
+    "role": "StaticText"
+  },
+  {
+    "name": "knowledge-management",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "↓ ",
+    "role": "StaticText"
+  },
+  {
+    "name": "430",
+    "role": "StaticText"
+  },
+  {
+    "name": "★ ",
+    "role": "StaticText"
+  },
+  {
+    "name": "32",
+    "role": "StaticText"
+  },
+  {
+    "name": "湖北美术学院藏龙岛校区-生活娱乐指南",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "十七支蜡笔",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "湖美藏龙岛校区（湖北美术学院藏龙岛校区）周边「店铺推荐 / 避雷 / 生活指南」知识库与决策 Skill。当用户提到湖美、藏龙岛、湖北美术学院、美院村、栗庙新村、小吃街、南二门、湖经、育贤斋、周边吃饭/探店/外卖/避雷/住宿/理发美甲/自习去处/运动健身，或任何关于\"湖美附近哪里好吃/别踩坑/去哪玩/怎么生活\"的问题时，使用本 Skill。内置双线评级（P/E/S 三维评分 + U 不可替代性）与需求画像匹配，能针对不同人给出不同推荐，以及店铺精准位置与门头实拍素材，方便直接使用。",
+    "role": "StaticText"
+  },
+  {
+    "name": "life-service",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "↓ ",
+    "role": "StaticText"
+  },
+  {
+    "name": "444",
+    "role": "StaticText"
+  },
+  {
+    "name": "★ ",
+    "role": "StaticText"
+  },
+  {
+    "name": "23",
+    "role": "StaticText"
+  },
+  {
+    "name": "武汉大学周边美食（有图版）skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "😀ོ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "宝子们，武大周边美食地图（带图版）--就是专门给你们推荐武大周边美食的，不管是新生老生还是游客，本skill都会按美食聚集地把店名招牌菜人均价位和具体位置整理好带图发你，让你一眼锁定、快速决策、远离美食荒漠，全是学长亲自吃出来的经验，放心跟着干就对了！",
+    "role": "StaticText"
+  },
+  {
+    "name": "life-service",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "↓ ",
+    "role": "StaticText"
+  },
+  {
+    "name": "2878",
+    "role": "StaticText"
+  },
+  {
+    "name": "★ ",
+    "role": "StaticText"
+  },
+  {
+    "name": "20",
+    "role": "StaticText"
+  },
+  {
+    "name": "佛山大学-新生入学指南skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "(｢･ω･)｢嘿",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "佛山大学（佛大 / FOSU / 佛山科学技术学院）新生入学一站式指南。当用户提问涉及「佛山大学入学」「佛大新生」「新生报到」「报到流程」「报到需要带什么」「佛大宿舍」「佛大食堂」「佛大选课」「查课表」「课表查询」「一百网」「教务系统」「校园卡」「校园网」「VPN」「学费」「助学贷款」「绿色通道」「转专业」「军训」「佛山大学怎么去」「仙溪校区」「江湾校区」「河滨校区」「新生攻略」等关键词，或任何佛山大学新生从录取到入学后适应期的问题时，使用本技能。覆盖三大校区（仙溪 / 江湾 / 河滨）、报到前准备、报到当日流程与交通、宿舍食堂图书馆、选课与教务（含一百网查课表 / 选课 / 查成绩）、校园卡与校园网区别、学费资助、军训社团与校园生活。**不回答**：录取分数线 / 投档位次 / 专业排名、考研保研具体名额、课程难度与老师评价、校外租房与非官方中介代办、实时动态（当天食堂 / 校巴状态）、医疗法律等专业判断——此类问题请引导至官网 / 招生办 / 教务处。",
+    "role": "StaticText"
+  },
+  {
+    "name": "knowledge-management",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "↓ ",
+    "role": "StaticText"
+  },
+  {
+    "name": "24797",
+    "role": "StaticText"
+  },
+  {
+    "name": "★ ",
+    "role": "StaticText"
+  },
+  {
+    "name": "4",
+    "role": "StaticText"
+  },
+  {
+    "name": "江西财经大学—新生通关",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "解放思想",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "江西财经大学校园生活问答指南——报到认证、选课上课、宿舍生活、南昌出行、食堂快递、空调电费、校园卡、教材、考证、四大就业、就业信息网全量爬虫、辅修、保研、助学贷款、转专业、缴费、奖学金、始业教育、组织申请、学生会与大自委组织架构、青年组织、三校区校园地图、校园脉搏聚合播报、入学必知（入学扫盲/专业学习/商赛实习考证/新生规划），1,700+ 条结构化问答 + 492 条官方文档链接 + IMA 知识库双源互补 + 官网实时爬取兜底（30 站点官网群+招生就业处招生API）+ 毒舌风聚合播报生成，全部标注可信度分级。不触发：其他高校、非江财政策、政治敏感话题、实时动态信息。",
+    "role": "StaticText"
+  },
+  {
+    "name": "knowledge-management",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "↓ ",
+    "role": "StaticText"
+  },
+  {
+    "name": "11457",
+    "role": "StaticText"
+  },
+  {
+    "name": "★ ",
+    "role": "StaticText"
+  },
+  {
+    "name": "6",
+    "role": "StaticText"
+  },
+  {
+    "name": "上海海洋大学—横沙岛海岛骑行规划Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Lvan 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "上海还有座岛：没有网约车、没有红绿灯，只有30公里江堤等你骑完。横沙岛骑行规划Skill，输入需求直接出方案——上海海洋大学校友写给所有想上岛的人。",
+    "role": "StaticText"
+  },
+  {
+    "name": "life-service",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "↓ ",
+    "role": "StaticText"
+  },
+  {
+    "name": "40269",
+    "role": "StaticText"
+  },
+  {
+    "name": "★ ",
+    "role": "StaticText"
+  },
+  {
+    "name": "9",
+    "role": "StaticText"
+  },
+  {
+    "name": "上海海洋大学—候鸟湿地观察Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Lvan 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "面向横沙岛及长江口湿地的候鸟观察助手。当用户提到观鸟、候鸟、湿地观察、鸟类识别、物候记录、自然笔记、生态研学、写生采风、崇明三岛观鸟、横沙东滩等需求时使用。支持季节观鸟日历生成、鸟种识别辅助、物候打卡与观鸟笔记自动产出，贯穿生态保护伦理与观鸟行为规范，服务校内外实践、科普教育与生态旅游场景。",
+    "role": "StaticText"
+  },
+  {
+    "name": "education",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "↓ ",
+    "role": "StaticText"
+  },
+  {
+    "name": "48348",
+    "role": "StaticText"
+  },
+  {
+    "name": "★ ",
+    "role": "StaticText"
+  },
+  {
+    "name": "11",
+    "role": "StaticText"
+  },
+  {
+    "name": "中北大学—校园猫咪档案Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "天问",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "把校园流浪猫实地普查数据做成可交互的猫咪星系网页星图：每只猫是一颗星（星色取毛色、星等取实拍数、星位为真实出没区），含军衔编制档案卡、十二星宿星座连线、星尘变身开卡动画、喵星导览自动剧场与纪录片录屏、本命猫测试、表情包工坊、喵星护照集章、猫星主题曲、今日喵签朗读、实地寻猫分区目录与寻猫海报导出、喵图鉴收集、星轨长曝光、极光首页与分享卡。「宝藏母校」参赛作品——开学季新生把它当藏宝图逛校园，军训断网也能离线双击使用。当用户想看中北校园猫档案、漫游喵星图、看导览、按区寻猫、抽喵签、测本命猫、做表情包、集喵星护照，或想为其他学校复刻同类猫咪可视化档案时调用。触发短语：中北喵星图、看看中北的猫、打开喵星图、校园猫档案、中北猫咪档案、喵星导览、实地寻猫、寻猫海报、抽个喵签、喵图鉴、十二星宿、本命猫测试、表情包工坊、喵星护照。",
+    "role": "StaticText"
+  },
+  {
+    "name": "content-creation",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "↓ ",
+    "role": "StaticText"
+  },
+  {
+    "name": "401",
+    "role": "StaticText"
+  },
+  {
+    "name": "★ ",
+    "role": "StaticText"
+  },
+  {
+    "name": "7",
+    "role": "StaticText"
+  },
+  {
+    "name": "清华大学—校园全攻略Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "洋洋",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "「清华大学—校园全攻略Skill」是一款覆盖清华园入学、生活、游览全场景的一站式AI攻略：通关时间线帮你搞定报到、军训、选课、社团等关键节点，生活图鉴收录食堂、自习、交通、快递等实用信息，4条校园Walk路线串联百年建筑与摄影出片机位，另附清华黑话速查、应急电话、食堂招牌菜和四季摄影指南。7大模块、300+条信息，加载即用，新生、在校生、访客、校友都能找到需要的内容。",
+    "role": "StaticText"
+  },
+  {
+    "name": "knowledge-management",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "↓ ",
+    "role": "StaticText"
+  },
+  {
+    "name": "424",
+    "role": "StaticText"
+  },
+  {
+    "name": "★ ",
+    "role": "StaticText"
+  },
+  {
+    "name": "8",
+    "role": "StaticText"
+  },
+  {
+    "name": "查看全部参赛作品",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "赛事奖励",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "校园创意大师",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "综合本季大赛主题，评审团将从参赛作品中选出 5 个最具创意、最有脑洞的校园 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "WorkBuddy 6 万 Credits",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "腾讯视频 SVIP 会员年卡",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "专属获奖证书",
+    "role": "StaticText"
+  },
+  {
+    "name": "校园实用大师",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "综合本季大赛主题，评审团将从参赛作品中选出 5 个最贴近校园生活、最能解决真实需求的实用 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "WorkBuddy 6 万 Credits",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "腾讯视频 SVIP 会员年卡",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "专属获奖证书",
+    "role": "StaticText"
+  },
+  {
+    "name": "校园人气大师",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "在 SkillHub 比赛专区下载量排名前 5 的作品，将获得「校园人气大师」称号",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "WorkBuddy 6 万 Credits",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "腾讯视频 SVIP 会员年卡",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "专属获奖证书",
+    "role": "StaticText"
+  },
+  {
+    "name": "金色光斑视觉",
+    "role": "image"
+  },
+  {
+    "name": "限个人参赛，奖品礼包所有奖品不可折现、不可转让。奖品礼包将于比赛结果公布后 15 个工作日内发放；其中「WorkBuddy 6 万 Credits 积分」的兑换截止日期与积分有效期以兑换页说明为准。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "赛程安排",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "海选 → 专家评审 → 获奖公布，请提前规划好你的提交时间。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "8月12日 - 9月9日",
+    "role": "StaticText"
+  },
+  {
+    "name": "作品征集",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已结束",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "9月9日 - 9月15日",
+    "role": "StaticText"
+  },
+  {
+    "name": "专家评审",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "已结束",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "9月15日 - 9月18日",
+    "role": "StaticText"
+  },
+  {
+    "name": "获奖公布",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "进行中",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "数字代码球视觉",
+    "role": "image"
+  },
+  {
+    "name": "奖品发放：公布后 15 个工作日内，逾期领奖视为自动放弃。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作品提交后进入审核，只有通过审核的作品才会获得展示。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "每个参赛账号最多可上传 5 个 Skill，不可重复提交相同作品。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "原创：作品须为参赛者本人创作，不得抄袭、搬运或剽窃他人成果；",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "可独立运行：Skill 需能在 WorkBuddy 中正常加载和使用，并提供可复现的 Demo；",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "文档完整：README 说明清晰完整，确保评审与社区用户能快速理解 Skill 功能与使用方式；",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "主题契合：作品须围绕「宝藏母校 Skill 大赛」主题，内容与校园生活、校园文化有合理关联，与主题无关的作品不予收录。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "\n",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作品命名：Skill 作品需要按照「xxx 学校—xxxx Skill」的格式命名。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "本次大赛不设现金奖金。每位获奖者将获得奖品礼包：WorkBuddy 6 万 Credits + 腾讯视频 SVIP 会员年卡一张 + 专属获奖证书。所有奖品不可折现、不可转让。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "9 月 15 日—9 月 18 日为获奖公布期。公布结束后 15 个工作日内，组委会将统一联系获奖者并完成奖品发放，逾期未确认视为自动放弃，奖品不予补发。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "你的每一份 Skill 创作，都值得被全国看见",
+    "role": "StaticText"
+  },
+  {
+    "name": "发布参赛 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "创意脑洞赛道",
+    "role": "StaticText"
+  },
+  {
+    "name": "让校园生活更出圈：脑洞越大，效果越炸。好玩有趣，奇怪的校园知识又增加了。",
+    "role": "StaticText"
+  },
+  {
+    "name": "灵感举例：学校猫咪档案 Skill · 校园拍照出片 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "实用刚需赛道",
+    "role": "StaticText"
+  },
+  {
+    "name": "让校园生活更轻松：答疑解惑，方便好用。填平信息差，让学弟学妹少走弯路。",
+    "role": "StaticText"
+  },
+  {
+    "name": "灵感举例：新生选课指南 Skill · 不同专业简历攻略 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "还不会用 WorkBuddy 制作 Skill？打开《开学 Buddy 手册》，教你用 WorkBuddy 写出满意的校园 Skill ～",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ".",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "不符合社会主义核心价值观和国家法律法规的要求。",
+    "role": "StaticText"
+  },
+  {
+    "name": "2",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ".",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "涉及违背公序良俗及不良导向等敏感信息。",
+    "role": "StaticText"
+  },
+  {
+    "name": "3",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ".",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "植入恶意代码诱导外链等。",
+    "role": "StaticText"
+  },
+  {
+    "name": "4",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ".",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "禁止未经授权收集、提及人名或他人隐私信息。",
+    "role": "StaticText"
+  },
+  {
+    "name": "5",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ".",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "含煽动，传播校内不实或敏感信息。",
+    "role": "StaticText"
+  },
+  {
+    "name": "6",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ".",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "涉嫌抄袭剽窃的内容。",
+    "role": "StaticText"
+  },
+  {
+    "name": "7",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": ".",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "参赛信息造假，数据造假等弄虚作假行为。",
+    "role": "StaticText"
+  },
+  {
+    "name": "去虾友会社区发帖拉票，让更多人看到你的 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "综合",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "最新",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "湖北美术学院（湖美）母校宝藏指南。当用户提到母校湖美、询",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "问新生报到/军训/选课/校园生活、宿舍条件/入住避坑、校园散步",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "问新生报到/军训/选课/校园生活、宿舍条件/入住避坑、校园散",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "路线/拍照出片机位、画材采购/看展地图/写生地点/设计竞赛、返",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "校参观、校友服务、校园周边攻略（昙华林/粮道街/藏龙岛）、校",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "史校情、工业设计学院专业情况、招生咨询或给学弟学妹提建议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "时使用本技能。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "↓ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "430",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "★ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "32",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "湖美藏龙岛校区（湖北美术学院藏龙岛校区）周边「店铺推荐 / ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "避雷 / 生活指南」知识库与决策 Skill。当用户提到湖美、藏龙",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "岛、湖北美术学院、美院村、栗庙新村、小吃街、南二门、湖",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "经、育贤斋、周边吃饭/探店/外卖/避雷/住宿/理发美甲/自习去处/",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "运动健身，或任何关于\"湖美附近哪里好吃/别踩坑/去哪玩/怎么生",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "活\"的问题时，使用本 Skill。内置双线评级（P/E/S 三维评分 + U ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "不可替代性）与需求画像匹配，能针对不同人给出不同推荐，以",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "及店铺精准位置与门头实拍素材，方便直接使用。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "↓ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "444",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "★ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "23",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "宝子们，武大周边美食地图（带图版）--就是专门给你们推荐武大",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "周边美食的，不管是新生老生还是游客，本skill都会按美食聚集地",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "周边美食的，不管是新生老生还是游客，本skill都会按美食聚集",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "把店名招牌菜人均价位和具体位置整理好带图发你，让你一眼锁",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "定、快速决策、远离美食荒漠，全是学长亲自吃出来的经验，放",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "心跟着干就对了！",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "↓ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2878",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "★ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "20",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "佛山大学（佛大 / FOSU / 佛山科学技术学院）新生入学一站式指",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "南。当用户提问涉及「佛山大学入学」「佛大新生」「新生报",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "到」「报到流程」「报到需要带什么」「佛大宿舍」「佛大食",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "堂」「佛大选课」「查课表」「课表查询」「一百网」「教务系",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "统」「校园卡」「校园网」「VPN」「学费」「助学贷款」「绿",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "色通道」「转专业」「军训」「佛山大学怎么去」「仙溪校区」",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "「江湾校区」「河滨校区」「新生攻略」等关键词，或任何佛山",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "大学新生从录取到入学后适应期的问题时，使用本技能。覆盖三",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "大校区（仙溪 / 江湾 / 河滨）、报到前准备、报到当日流程与交",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "通、宿舍食堂图书馆、选课与教务（含一百网查课表 / 选课 / 查成",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "绩）、校园卡与校园网区别、学费资助、军训社团与校园生活。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "**不回答**：录取分数线 / 投档位次 / 专业排名、考研保研具体名",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "额、课程难度与老师评价、校外租房与非官方中介代办、实时动",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "态（当天食堂 / 校巴状态）、医疗法律等专业判断——此类问题",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "请引导至官网 / 招生办 / 教务处。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "↓ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "24797",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "★ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "4",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "江西财经大学校园生活问答指南——报到认证、选课上课、宿舍",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "生活、南昌出行、食堂快递、空调电费、校园卡、教材、考证、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "生活、南昌出行、食堂快递、空调电费、校园卡、教材、考证",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "四大就业、就业信息网全量爬虫、辅修、保研、助学贷款、转专",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "业、缴费、奖学金、始业教育、组织申请、学生会与大自委组织",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "架构、青年组织、三校区校园地图、校园脉搏聚合播报、入学必",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "知（入学扫盲/专业学习/商赛实习考证/新生规划），1,700+ 条结",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "构化问答 + 492 条官方文档链接 + IMA 知识库双源互补 + 官网实",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "时爬取兜底（30 站点官网群+招生就业处招生API）+ 毒舌风聚合",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "播报生成，全部标注可信度分级。不触发：其他高校、非江财政",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "策、政治敏感话题、实时动态信息。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "↓ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "11457",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "★ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "6",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "上海还有座岛：没有网约车、没有红绿灯，只有30公里江堤等你",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "骑完。横沙岛骑行规划Skill，输入需求直接出方案——上海海洋",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "骑完。横沙岛骑行规划Skill，输入需求直接出方案——上海海",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "大学校友写给所有想上岛的人。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "↓ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "40269",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "★ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "9",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "面向横沙岛及长江口湿地的候鸟观察助手。当用户提到观鸟、候",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "鸟、湿地观察、鸟类识别、物候记录、自然笔记、生态研学、写",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "鸟、湿地观察、鸟类识别、物候记录、自然笔记、生态研学、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "生采风、崇明三岛观鸟、横沙东滩等需求时使用。支持季节观鸟",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "日历生成、鸟种识别辅助、物候打卡与观鸟笔记自动产出，贯穿",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "生态保护伦理与观鸟行为规范，服务校内外实践、科普教育与生",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "态旅游场景。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "↓ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "48348",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "★ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "11",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "把校园流浪猫实地普查数据做成可交互的猫咪星系网页星图：每",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "只猫是一颗星（星色取毛色、星等取实拍数、星位为真实出没",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "区），含军衔编制档案卡、十二星宿星座连线、星尘变身开卡动",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "画、喵星导览自动剧场与纪录片录屏、本命猫测试、表情包工",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "坊、喵星护照集章、猫星主题曲、今日喵签朗读、实地寻猫分区",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "目录与寻猫海报导出、喵图鉴收集、星轨长曝光、极光首页与分",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "享卡。「宝藏母校」参赛作品——开学季新生把它当藏宝图逛校",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "园，军训断网也能离线双击使用。当用户想看中北校园猫档案、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "漫游喵星图、看导览、按区寻猫、抽喵签、测本命猫、做表情",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "包、集喵星护照，或想为其他学校复刻同类猫咪可视化档案时调",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "用。触发短语：中北喵星图、看看中北的猫、打开喵星图、校园",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "猫档案、中北猫咪档案、喵星导览、实地寻猫、寻猫海报、抽个",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "喵签、喵图鉴、十二星宿、本命猫测试、表情包工坊、喵星护",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "照。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "↓ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "401",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "★ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "7",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "「清华大学—校园全攻略Skill」是一款覆盖清华园入学、生活、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "游览全场景的一站式AI攻略：通关时间线帮你搞定报到、军训、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "游览全场景的一站式AI攻略：通关时间线帮你搞定报到、军训",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "选课、社团等关键节点，生活图鉴收录食堂、自习、交通、快递",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "等实用信息，4条校园Walk路线串联百年建筑与摄影出片机位，另",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "附清华黑话速查、应急电话、食堂招牌菜和四季摄影指南。7大模",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "块、300+条信息，加载即用，新生、在校生、访客、校友都能找",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "到需要的内容。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "↓ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "424",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "★ ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "8",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "WorkBuddy 6 万 Credits",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "腾讯视频 SVIP 会员年卡",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "专属获奖证书",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "WorkBuddy 6 万 Credits",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "腾讯视频 SVIP 会员年卡",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "专属获奖证书",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "WorkBuddy 6 万 Credits",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "腾讯视频 SVIP 会员年卡",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "专属获奖证书",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "8月12日 - 9月9日",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作品征集",
+    "role": "StaticText"
+  },
+  {
+    "name": "已结束",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发布作品，开启你的校园 Skill 创作之旅。",
+    "role": "StaticText"
+  },
+  {
+    "name": "选手在 SkillHub 发布作品并勾选参赛，按「XXX 学校—XXXX Skill」格式命名，积累社区下载与收藏人气。",
+    "role": "StaticText"
+  },
+  {
+    "name": "9月9日 - 9月15日",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "专家评审",
+    "role": "StaticText"
+  },
+  {
+    "name": "已结束",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "投稿截止后，由主办方遴选各奖项优秀作品。",
+    "role": "StaticText"
+  },
+  {
+    "name": "评审围绕本期主题「宝藏母校 Skill 大赛」，从主题契合度、实用性、创新性与完成度四个维度进行。",
+    "role": "StaticText"
+  },
+  {
+    "name": "9月15日 - 9月18日",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "获奖公布",
+    "role": "StaticText"
+  },
+  {
+    "name": "进行中",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "获奖名单将在 WorkBuddy 公众号揭晓。",
+    "role": "StaticText"
+  },
+  {
+    "name": "你的每一份 Skill 创作，都值得被全国看见",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发布参赛 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "创意脑洞赛道",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "让校园生活更出圈：脑洞越大，效果越炸。好玩有趣，奇怪的校园知",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "识又增加了。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "灵感举例：学校猫咪档案 Skill · 校园拍照出片 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "实用刚需赛道",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "让校园生活更轻松：答疑解惑，方便好用。填平信息差，让学弟学妹",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "少走弯路。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "灵感举例：新生选课指南 Skill · 不同专业简历攻略 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "不符合社会主义核心价值观和国家法律法规的要求。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "涉及违背公序良俗及不良导向等敏感信息。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "植入恶意代码诱导外链等。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "禁止未经授权收集、提及人名或他人隐私信息。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "含煽动，传播校内不实或敏感信息。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "涉嫌抄袭剽窃的内容。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "参赛信息造假，数据造假等弄虚作假行为。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "作品征集",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发布作品，开启你的校园 Skill 创作之旅。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "选手在 SkillHub 发布作品并勾选参赛，按「XXX 学校—XXXX Skill」格式命名，积累社区下载与收藏人气。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "专家评审",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "投稿截止后，由主办方遴选各奖项优秀作品。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "评审围绕本期主题「宝藏母校 Skill 大赛」，从主题契合度、实用性、创新性与完成度四个维度进行。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "获奖公布",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "获奖名单将在 WorkBuddy 公众号揭晓。",
+    "role": "InlineTextBox"
+  }
+]

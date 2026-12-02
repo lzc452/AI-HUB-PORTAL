@@ -1,0 +1,68 @@
+{
+  "hasMore": true,
+  "items": [
+    {
+      "category": "ai-agent",
+      "displayName": "Agent Browser",
+      "downloads": 529229,
+      "homepage": "https://api.skillhub.cn/zcwl/agent-browser",
+      "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0860fda4-ff95-4bbc-b3ad-f6b7ad8e0774.png",
+      "namespace": {
+        "canonicalName": "@zcwl/agent-browser",
+        "displayName": "zcwl",
+        "handle": "zcwl",
+        "publicSlug": "agent-browser"
+      },
+      "ownerHandle": "u_8ee34d77",
+      "slug": "agent-browser",
+      "stars": 26,
+      "summary": "无头浏览器自动化CLI,为AI Agent优化,支持无障碍树快照与引用提取,精准网页操作",
+      "summaryZh": null
+    },
+    {
+      "category": "knowledge-management",
+      "displayName": "AIGC过程存证服务",
+      "downloads": 7204050,
+      "homepage": "https://api.skillhub.cn/cic/aigccerts",
+      "iconUrl": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/739420/3b0285f228fd457bbb0e0ec8ef0d9365.png",
+      "namespace": {
+        "canonicalName": "@cic/aigccerts",
+        "displayName": "cic",
+        "handle": "cic",
+        "publicSlug": "aigccerts"
+      },
+      "ownerHandle": "u_c2c77b5f",
+      "slug": "aigccerts",
+      "stars": 13,
+      "summary": "AIGC创作过程自动存证技能。自动识别创作平台与生成工具，将创作过程记录存证并盖有公安备案电子印章，具备可信时间戳，可以在全国电子印章互认平台核验。",
+      "summaryZh": "AIGC创作过程自动存证技能。自动识别创作平台与生成工具，将创作过程记录存证并盖有公安备案电子印章，具备可信时间戳，可以在全国电子印章互认平台核验。"
+    },
+    {
+      "category": "knowledge-management",
+      "displayName": "ima-skills",
+      "downloads": 1654832,
+      "homepage": "https://api.skillhub.cn/tencent-adm/ima-skills",
+      "iconUrl": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/a78375f1-773e-4817-b4f3-0557b6afd777.png",
+      "namespace": {
+        "canonicalName": "@tencent-adm/ima-skills",
+        "displayName": "tencent-adm",
+        "handle": "tencent-adm",
+        "publicSlug": "ima-skills"
+      },
+      "ownerHandle": "u_1742680f",
+      "slug": "ima-skills",
+      "stars": 583,
+      "summary": "ima skills，支持对笔记、知识库的读取、写入和检索等操作，可以帮你随时记录，收入ima智能管理，随时调用，龙虾输出精准懂你，友好的接入了OpenClaw生态，构建你的第二大脑。",
+      "summaryZh": "ima skills，支持对笔记、知识库的读取、写入和检索等操作，可以帮你随时记录，收入ima智能管理，随时调用，龙虾输出精准懂你，友好的接入了OpenClaw生态，构建你的第二大脑。"
+    }
+  ],
+  "namespace": {
+    "canonicalName": "@zcwl/multi-search-engine",
+    "displayName": "zcwl",
+    "handle": "zcwl",
+    "publicSlug": "multi-search-engine"
+  },
+  "nextCursor": "eyJvZmZzZXQiOjMsInNlZWQiOjE3OTU0MjIzNzU0MjcxOTAzNzh9",
+  "slug": "multi-search-engine",
+  "traceId": "46e29eac7c183d8227c76bc48fe53f2f"
+}

@@ -5,18 +5,19 @@ import {
   markAllPortalNotificationsRead,
   markPortalNotificationRead,
 } from "@/apis";
+import { notificationKeys } from "@/hooks/keys";
 import { useCurrentActor } from "@/hooks/common";
 
-export const notificationKeys = {
-  list: ["portal", "notifications", "list"] as const,
-  summary: ["portal", "notifications", "summary"] as const,
-};
+// key 定义集中在零依赖的 @/hooks/keys，这里 re-export 以保持既有导入路径可用。
+export { notificationKeys } from "@/hooks/keys";
 
 const POLL_INTERVAL_MS = 30_000;
 
 /**
  * 通知列表：仅登录后启用，且由调用方按需开启（铃铛下拉展开时）。
- * 全量列表不常驻轮询；未读数由独立 summary 查询保持刷新。
+ *
+ * 过去这里与未读数一样常驻 30s 轮询：头部只需要未读数，却为 5 条未读提示
+ * 每 30 秒拉一次全量列表。改为按需拉取后，未读数仍保持实时，列表只在需要时请求。
  */
 export function usePortalNotificationsList(enabled = true) {
   const actor = useCurrentActor();

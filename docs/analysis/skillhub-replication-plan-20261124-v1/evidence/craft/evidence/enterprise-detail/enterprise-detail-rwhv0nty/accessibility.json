@@ -1,0 +1,1874 @@
+[
+  {
+    "name": "SkillHub - 专为中国用户优化的 AI Skills 社区",
+    "role": "RootWebArea"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "banner"
+  },
+  {
+    "name": "",
+    "role": "main"
+  },
+  {
+    "name": "",
+    "role": "contentinfo"
+  },
+  {
+    "name": "Notifications alt+T",
+    "role": "region"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "返回",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "中国银河证券股份有限公司",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "中国银河证券",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "+ 关注",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "Skills",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "15",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "粉丝",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "25",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "下载",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "14.5 万",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "收藏",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "17",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "complementary"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "搜索技能名称",
+    "role": "textbox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "列表",
+    "role": "button"
+  },
+  {
+    "name": "卡片",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "星耀数智金融数据skill 图标 星耀数智金融数据skill 中国银河证券星耀数智金融数据API技能。当用户需要获取中国证券市场数据（股票、债券、基金、期货、期权、港股通等）、查询财务报表、分析历史行情时使用此技能。支持历史数据查询、财务数据分析、股东数据查询等场景。只要涉及中国A股、港股通、期货期权等金融数据查询和分析，都应该使用此技能。 6 3.6 万",
+    "role": "link"
+  },
+  {
+    "name": "星耀数智技术面指标skill 图标 星耀数智技术面指标skill 中国银河证券星耀数智A股技术指标计算工具。当用户需要计算A股股票的技术指标时使用此技能。支持56个技术指标的计算，涵盖超买超卖、趋势、能量、成交量、均线、路径、其他共7大类。包括MACD、KDJ、RSI、布林线、均线系统、DMI、TRIX、SAR等。本技能仅提供技术指标的数值计算结果，不包含任何买卖信号或投资建议。即使用户没有明确提到\"技术指标\"，只要涉及A股技术指标计算、KDJ、RSI、MACD、布林带等技术分析场景，都应该使用此技能。 2 2.5 万",
+    "role": "link"
+  },
+  {
+    "name": "星耀数智因子分析skill 图标 星耀数智因子分析skill 中国银河证券星耀数智的因子分析框架。支持单因子分析（预处理+IC/回归/分层三大方法+拥挤度）和多因子合成（共线性检测+正交化+8种加权+打分），自动生成可视化HTML报告。涉及因子检验、因子有效性、因子合成、因子加权、因子正交化、因子打分、IC分析、分层回测、因子拥挤度、多因子选股、因子组合、因子共线性、因子降维等场景时使用。 6 2.3 万",
+    "role": "link"
+  },
+  {
+    "name": "星耀数智基本面指标skill 图标 星耀数智基本面指标skill 中国银河证券星耀数智A股基本面指标分析技能。当用户需要进行A股基本面分析、财务指标计算、盈利能力/成长性/估值/安全性等指标分析时使用此技能。支持90个基本面指标的计算，涵盖盈利能力、成长指标、营运效率、盈余质量、安全性、公司治理、估值、股东、规模共9大类。即使用户没有明确提到\"基本面指标\"，只要涉及A股财务分析、指标计算、ROE/PE/PB等指标分析，都应该使用此技能。 2 2.2 万",
+    "role": "link"
+  },
+  {
+    "name": "星耀数智自选股管理skill 图标 星耀数智自选股管理skill 中国银河证券星耀数智自选股管理技能。可本地存储自选股及分组信息，支持多分组管理、自定义分组名称，支持单只 / 批量增减、个股检索，自动生成包含行情、基本面数据的展示页面。 0 1.2 万",
+    "role": "link"
+  },
+  {
+    "name": "星耀数智公告搜索skill 图标 星耀数智公告搜索skill 中国银河证券星耀数智公告搜索技能。按分类筛选公告列表，下载PDF原文，转换为Markdown供AI阅读分析。支持股票/ETF/可转债三种标的类型。用户提出公告分析需求时，使用此skill。 0 1.2 万",
+    "role": "link"
+  },
+  {
+    "name": "星耀数智ETF定投计算器skill 图标 星耀数智ETF定投计算器skill 中国银河证券星耀数智ETF定投计算器。支持正向测算、历史回测、目标反推（自定义每期投入金额、年化收益、投资期限）等多类 ETF 定投测算场景。 1 1.0 万",
+    "role": "link"
+  },
+  {
+    "name": "星耀数智模拟交易 图标 星耀数智模拟交易 中国银河证券星耀数智模拟交易技能。提供组合管理（新建/查询/收益数据/净值曲线）与交易（下单/撤单/查持仓/委托/成交/资金/最大可买），支持生成可视化HTML报告（净值曲线/持仓/委托/成交明细）。仅供模拟交易，不构成投资建议。 0 813",
+    "role": "link"
+  },
+  {
+    "name": "星耀数智指标验证 图标 星耀数智指标验证 中国银河证券星耀数智指标验证技能。用历史回测验证指标的真实有效性——从单股信号到组合模型的完整验证链路。单股层——每个指标独立生成买卖信号,支持位置型(值正持有)、穿越型(上穿零轴买入)、阈值型(超买超卖区间触发)三种规则,事件信号沿时间轴补全为持仓状态;组合层——多指标信号经投票(过半)、并集(全部持有才持有,任一空仓立即卖出)或均值合成,也可在调仓日做截面排名选股,按目标持仓数或份数口径、等权/波动率倒数/市值加权构建组合;撮合层——逐日执行卖出、重算持仓、买入三步,处理涨跌停、停牌、退市约束,计入佣金、印花税、过户费与滑点,输出含成本与不含成本双净值,直接判断单个指标或多指标组合能否带来超额收益。指标值由技术面/基本面指标 skill 联动提供(HDF5 或 CSV 指标面板),双净值可对接策略业绩分析生成完整绩效报告。涉及指标有效性验证、单股信号回测、多指标合成、组合回测、排名选股、交易成本测算等场景时使用。 0 590",
+    "role": "link"
+  },
+  {
+    "name": "星耀数智策略业绩分析 图标 星耀数智策略业绩分析 中国银河证券星耀数智的策略业绩分析技能。对策略净值序列做完整业绩评估（收益/风险/相对基准/风险调整/收益分布五类共20余项指标，含最大回撤起止日期），支持对比基准指数（默认沪深300，经星耀数智AmazingData在线拉取），自动生成可视化HTML报告（净值曲线/最大回撤分析/月度收益热力图/日收益分布）。涉及策略业绩分析、绩效分析、净值分析、策略评估、回测评估、夏普比率、最大回撤、年化收益、信息比率、卡玛比率、索提诺比率、日胜率等场景时使用。 0 578",
+    "role": "link"
+  },
+  {
+    "name": "星耀数智形态猎手 图标 星耀数智形态猎手 中国银河证券星耀数智形态猎手技能。内置34类K线形态识别引擎，分四大族：趋势延续（强趋势延续、趋势回踩、上升通道、上升旗形、三角旗形、阴跌通道、下降旗形）、底部反转（底部反转、V形底、圆弧底、W底、三重底、头肩底、杯柄形、塔形底、岛形底、喇叭形底）、顶部反转（顶部反转、V形顶、圆弧顶、M头、三重顶、头肩顶、塔形顶、岛形顶、喇叭形顶）、整理突破（箱体、上升三角形、下降三角形、对称三角形、上升楔形、下降楔形、平台突破）；规则命中与形状相似度双层评分，支持沪深300/500/1000成分股及全A形态雷达扫描，自动生成可视化HTML报告（K线叠加模板轮廓与评分明细）；支持13个K线周期（分钟至年线），阈值按周期缩放；支持手绘图/K线截图轮廓点列与自定义描述轮廓全池匹配，及单票形态诊断。适用于K线形态、形态选股、形态雷达、双底、双顶、头肩底、头肩顶、三重底、三重顶、圆弧底、圆弧顶、V形反转、三角形、箱体、旗形、楔形、喇叭形、岛形反转、杯柄形、平台突破、形态匹配等场景。仅供形态相似度研究，不构成投资建议。 0 578",
+    "role": "link"
+  },
+  {
+    "name": "星耀数智研报摘要 图标 星耀数智研报摘要 中国银河证券星耀数智研报摘要技能。查询指定股票的研报摘要（标题/机构/评级/目标价），输出机构观点客观统计，可逐条保存为Markdown供AI精读。仅转述与计数，不做倾向性判断。用户提出研报摘要、机构观点、评级统计、分析师观点等需求时，使用此skill。 0 549",
+    "role": "link"
+  },
+  {
+    "name": "分页",
+    "role": "navigation"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "快捷入口",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "服务协议",
+    "role": "link"
+  },
+  {
+    "name": "隐私协议",
+    "role": "link"
+  },
+  {
+    "name": "建议反馈",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "友情链接",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "ClawHub",
+    "role": "link"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方公众号关注二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 官方交流群入群二维码",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 首页",
+    "role": "link"
+  },
+  {
+    "name": "主导航",
+    "role": "navigation"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillHub 团队开源",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "button"
+  },
+  {
+    "name": "登录",
+    "role": "button"
+  },
+  {
+    "name": "返回",
+    "role": "StaticText"
+  },
+  {
+    "name": "中国银河证券",
+    "role": "StaticText"
+  },
+  {
+    "name": "已认证",
+    "role": "image"
+  },
+  {
+    "name": "公众号: 中国银河证券星耀数智。 中国银河证券公司为个人、企业、机构、国际及资本市场客户提供财富管理、投资银行、机构业务、国际业务、投资交易等全方位、多层次、专业高效的综合金融服务。",
+    "role": "StaticText"
+  },
+  {
+    "name": "+ 关注",
+    "role": "StaticText"
+  },
+  {
+    "name": "Skills",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "15",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "粉丝",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "25",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "下载",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "14.5 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "收藏",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "17",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "排序方式",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "下载量",
+    "role": "button"
+  },
+  {
+    "name": "收藏量",
+    "role": "button"
+  },
+  {
+    "name": "最近上新",
+    "role": "button"
+  },
+  {
+    "name": "业务大类",
+    "role": "heading"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "搜索大类",
+    "role": "textbox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部 15",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "列表",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "卡片",
+    "role": "StaticText"
+  },
+  {
+    "name": "星耀数智金融数据skill 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "星耀数智金融数据skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "6",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "3.6 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "星耀数智技术面指标skill 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "星耀数智技术面指标skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2.5 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "星耀数智因子分析skill 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "星耀数智因子分析skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "6",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2.3 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "星耀数智基本面指标skill 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "星耀数智基本面指标skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "2.2 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "星耀数智自选股管理skill 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "星耀数智自选股管理skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1.2 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "星耀数智公告搜索skill 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "星耀数智公告搜索skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1.2 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "星耀数智ETF定投计算器skill 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "星耀数智ETF定投计算器skill",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "1.0 万",
+    "role": "StaticText"
+  },
+  {
+    "name": "星耀数智模拟交易 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "星耀数智模拟交易",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "813",
+    "role": "StaticText"
+  },
+  {
+    "name": "星耀数智指标验证 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "星耀数智指标验证",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "590",
+    "role": "StaticText"
+  },
+  {
+    "name": "星耀数智策略业绩分析 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "星耀数智策略业绩分析",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "578",
+    "role": "StaticText"
+  },
+  {
+    "name": "星耀数智形态猎手 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "星耀数智形态猎手",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "578",
+    "role": "StaticText"
+  },
+  {
+    "name": "星耀数智研报摘要 图标",
+    "role": "image"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "星耀数智研报摘要",
+    "role": "heading"
+  },
+  {
+    "name": "",
+    "role": "paragraph"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "0",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "549",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "共 15 条",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "上一页",
+    "role": "button"
+  },
+  {
+    "name": "第 1 页，当前页",
+    "role": "button"
+  },
+  {
+    "name": "第 2 页",
+    "role": "button"
+  },
+  {
+    "name": "下一页",
+    "role": "button"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "StaticText"
+  },
+  {
+    "name": "快捷入口",
+    "role": "StaticText"
+  },
+  {
+    "name": "服务协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "隐私协议",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "StaticText"
+  },
+  {
+    "name": "友情链接",
+    "role": "StaticText"
+  },
+  {
+    "name": "ClawHub",
+    "role": "StaticText"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "StaticText"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产品更新与官方活动资讯。",
+    "role": "StaticText"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "StaticText"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开发，共建 AI 技能生态。",
+    "role": "StaticText"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风险，内容版权归原作者所有。",
+    "role": "StaticText"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "StaticText"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "link"
+  },
+  {
+    "name": "，我们将在收到通知后及时核实并予以下架处理。",
+    "role": "StaticText"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "StaticText"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "StaticText"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillHub",
+    "role": "image"
+  },
+  {
+    "name": "全部技能",
+    "role": "link"
+  },
+  {
+    "name": "企业专区",
+    "role": "link"
+  },
+  {
+    "name": "SkillPay",
+    "role": "link"
+  },
+  {
+    "name": "插件",
+    "role": "link"
+  },
+  {
+    "name": "使用指南",
+    "role": "link"
+  },
+  {
+    "name": "更多",
+    "role": "button"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "开源",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "登录",
+    "role": "StaticText"
+  },
+  {
+    "name": "返回",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "公众号: 中国银河证券星耀数智。 中国银河证券公司为个人、企业、机构、国际及资本市场客户提供财富管理、投资银行、机构业务、国际业务、投资交易等全方位、多层次、专业高效的",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "综合金融服务。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "+ 关注",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "排序方式",
+    "role": "StaticText"
+  },
+  {
+    "name": "下载量",
+    "role": "StaticText"
+  },
+  {
+    "name": "收藏量",
+    "role": "StaticText"
+  },
+  {
+    "name": "最近上新",
+    "role": "StaticText"
+  },
+  {
+    "name": "业务大类",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "",
+    "role": "generic"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "15",
+    "role": "StaticText"
+  },
+  {
+    "name": "列表",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "卡片",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智金融数据skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "中国银河证券星耀数智金融数据API技能。当用户需要获取中国证券市场数据（股票、债券、基金、期货、期权、港股通等）、查询财务报表、分析历史行情时使用此技能。支持历史数据查询、财务数据分析、股东数据查询等场景。只要涉及中国A股、港股通、期货期权等金融数据查询和分析，都应该使用此技能。",
+    "role": "StaticText"
+  },
+  {
+    "name": "6",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "3.6 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智技术面指标skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "中国银河证券星耀数智A股技术指标计算工具。当用户需要计算A股股票的技术指标时使用此技能。支持56个技术指标的计算，涵盖超买超卖、趋势、能量、成交量、均线、路径、其他共7大类。包括MACD、KDJ、RSI、布林线、均线系统、DMI、TRIX、SAR等。本技能仅提供技术指标的数值计算结果，不包含任何买卖信号或投资建议。即使用户没有明确提到\"技术指标\"，只要涉及A股技术指标计算、KDJ、RSI、MACD、布林带等技术分析场景，都应该使用此技能。",
+    "role": "StaticText"
+  },
+  {
+    "name": "2",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2.5 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智因子分析skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "中国银河证券星耀数智的因子分析框架。支持单因子分析（预处理+IC/回归/分层三大方法+拥挤度）和多因子合成（共线性检测+正交化+8种加权+打分），自动生成可视化HTML报告。涉及因子检验、因子有效性、因子合成、因子加权、因子正交化、因子打分、IC分析、分层回测、因子拥挤度、多因子选股、因子组合、因子共线性、因子降维等场景时使用。",
+    "role": "StaticText"
+  },
+  {
+    "name": "6",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2.3 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智基本面指标skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "中国银河证券星耀数智A股基本面指标分析技能。当用户需要进行A股基本面分析、财务指标计算、盈利能力/成长性/估值/安全性等指标分析时使用此技能。支持90个基本面指标的计算，涵盖盈利能力、成长指标、营运效率、盈余质量、安全性、公司治理、估值、股东、规模共9大类。即使用户没有明确提到\"基本面指标\"，只要涉及A股财务分析、指标计算、ROE/PE/PB等指标分析，都应该使用此技能。",
+    "role": "StaticText"
+  },
+  {
+    "name": "2",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2.2 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智自选股管理skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "中国银河证券星耀数智自选股管理技能。可本地存储自选股及分组信息，支持多分组管理、自定义分组名称，支持单只 / 批量增减、个股检索，自动生成包含行情、基本面数据的展示页面。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1.2 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智公告搜索skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "中国银河证券星耀数智公告搜索技能。按分类筛选公告列表，下载PDF原文，转换为Markdown供AI阅读分析。支持股票/ETF/可转债三种标的类型。用户提出公告分析需求时，使用此skill。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1.2 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智ETF定投计算器skill",
+    "role": "StaticText"
+  },
+  {
+    "name": "中国银河证券星耀数智ETF定投计算器。支持正向测算、历史回测、目标反推（自定义每期投入金额、年化收益、投资期限）等多类 ETF 定投测算场景。",
+    "role": "StaticText"
+  },
+  {
+    "name": "1",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1.0 万",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智模拟交易",
+    "role": "StaticText"
+  },
+  {
+    "name": "中国银河证券星耀数智模拟交易技能。提供组合管理（新建/查询/收益数据/净值曲线）与交易（下单/撤单/查持仓/委托/成交/资金/最大可买），支持生成可视化HTML报告（净值曲线/持仓/委托/成交明细）。仅供模拟交易，不构成投资建议。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "813",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智指标验证",
+    "role": "StaticText"
+  },
+  {
+    "name": "中国银河证券星耀数智指标验证技能。用历史回测验证指标的真实有效性——从单股信号到组合模型的完整验证链路。单股层——每个指标独立生成买卖信号,支持位置型(值正持有)、穿越型(上穿零轴买入)、阈值型(超买超卖区间触发)三种规则,事件信号沿时间轴补全为持仓状态;组合层——多指标信号经投票(过半)、并集(全部持有才持有,任一空仓立即卖出)或均值合成,也可在调仓日做截面排名选股,按目标持仓数或份数口径、等权/波动率倒数/市值加权构建组合;撮合层——逐日执行卖出、重算持仓、买入三步,处理涨跌停、停牌、退市约束,计入佣金、印花税、过户费与滑点,输出含成本与不含成本双净值,直接判断单个指标或多指标组合能否带来超额收益。指标值由技术面/基本面指标 skill 联动提供(HDF5 或 CSV 指标面板),双净值可对接策略业绩分析生成完整绩效报告。涉及指标有效性验证、单股信号回测、多指标合成、组合回测、排名选股、交易成本测算等场景时使用。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "590",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智策略业绩分析",
+    "role": "StaticText"
+  },
+  {
+    "name": "中国银河证券星耀数智的策略业绩分析技能。对策略净值序列做完整业绩评估（收益/风险/相对基准/风险调整/收益分布五类共20余项指标，含最大回撤起止日期），支持对比基准指数（默认沪深300，经星耀数智AmazingData在线拉取），自动生成可视化HTML报告（净值曲线/最大回撤分析/月度收益热力图/日收益分布）。涉及策略业绩分析、绩效分析、净值分析、策略评估、回测评估、夏普比率、最大回撤、年化收益、信息比率、卡玛比率、索提诺比率、日胜率等场景时使用。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "578",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智形态猎手",
+    "role": "StaticText"
+  },
+  {
+    "name": "中国银河证券星耀数智形态猎手技能。内置34类K线形态识别引擎，分四大族：趋势延续（强趋势延续、趋势回踩、上升通道、上升旗形、三角旗形、阴跌通道、下降旗形）、底部反转（底部反转、V形底、圆弧底、W底、三重底、头肩底、杯柄形、塔形底、岛形底、喇叭形底）、顶部反转（顶部反转、V形顶、圆弧顶、M头、三重顶、头肩顶、塔形顶、岛形顶、喇叭形顶）、整理突破（箱体、上升三角形、下降三角形、对称三角形、上升楔形、下降楔形、平台突破）；规则命中与形状相似度双层评分，支持沪深300/500/1000成分股及全A形态雷达扫描，自动生成可视化HTML报告（K线叠加模板轮廓与评分明细）；支持13个K线周期（分钟至年线），阈值按周期缩放；支持手绘图/K线截图轮廓点列与自定义描述轮廓全池匹配，及单票形态诊断。适用于K线形态、形态选股、形态雷达、双底、双顶、头肩底、头肩顶、三重底、三重顶、圆弧底、圆弧顶、V形反转、三角形、箱体、旗形、楔形、喇叭形、岛形反转、杯柄形、平台突破、形态匹配等场景。仅供形态相似度研究，不构成投资建议。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "578",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智研报摘要",
+    "role": "StaticText"
+  },
+  {
+    "name": "中国银河证券星耀数智研报摘要技能。查询指定股票的研报摘要（标题/机构/评级/目标价），输出机构观点客观统计，可逐条保存为Markdown供AI精读。仅转述与计数，不做倾向性判断。用户提出研报摘要、机构观点、评级统计、分析师观点等需求时，使用此skill。",
+    "role": "StaticText"
+  },
+  {
+    "name": "0",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "549",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "共 15 条",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1",
+    "role": "StaticText"
+  },
+  {
+    "name": "2",
+    "role": "StaticText"
+  },
+  {
+    "name": "专为中国用户优化的 AI Skills 社区，让 AI Agent 突破能力边界、持续进化。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "快捷入口",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "服务协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "隐私协议",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "建议反馈",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "友情链接",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "ClawHub",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "关注官方公众号",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "抢先获取热门 Skill 实操干货、产",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "品更新与官方活动资讯。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "加入官方交流群",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "对接创作者与同好，交流技能开",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发，共建 AI 技能生态。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "来源声明：本站部分 Skill 内容来源于公开渠道、认证企业或由用户自主发布，使用前请注意识别相关风",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "险，内容版权归原作者所有。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "侵权处理：如 Skill 涉及版权问题，请发送邮件至 ",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "StaticText"
+  },
+  {
+    "name": "，我们将在收到通知后及时核",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "实并予以下架处理。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "Copyright © 2026 SkillHub. 精选 AI Skills 推荐平台",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "技能数据来源于公开渠道、认证企业及用户自主发布。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "全部技能",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "企业专区",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "SkillPay",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "插件",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "使用指南",
+    "role": "StaticText"
+  },
+  {
+    "name": null,
+    "role": "none"
+  },
+  {
+    "name": "更多",
+    "role": "StaticText"
+  },
+  {
+    "name": "开源",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "发布 Skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "登录",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "排序方式",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "下载量",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "收藏量",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "最近上新",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "业务大类",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "15",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智金融数据skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智金融数据API技能。当用户需要获取中国证券市场数据（股票、债券、基金、期货、期权、港股通等）、查询财务报表、分析历史行情时使用此技能。支持历史数据查询、财务数据分析、股东数据查询等场景。只要涉及中国A股、港股通、期货期权等金融数据查询和分析，都应该使用此技能。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智金融数据API技能。当用户需要获取中国证券市场数据（股票、债券、基金、期货、期权、港股通等）、查询财务报表、分析历史行情时使用此",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智技术面指标skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智A股技术指标计算工具。当用户需要计算A股股票的技术指标时使用此技能。支持56个技术指标的计算，涵盖超买超卖、趋势、能量、成交量、均线、路径、其他共7大类。包括MACD、KDJ、RSI、布林线、均线系统、DMI、TRIX、SAR等。本技能仅提供技术指标的数值计算结果，不包含任何买卖信号或投资建议。即使用户没有明确提到\"技术指标\"，只要涉及A股技术指标计算、KDJ、RSI、MACD、布林带等技术分析场景，都应该使用此技能。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智A股技术指标计算工具。当用户需要计算A股股票的技术指标时使用此技能。支持56个技术指标的计算，涵盖超买超卖、趋势、能量、成交量、",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智因子分析skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智的因子分析框架。支持单因子分析（预处理+IC/回归/分层三大方法+拥挤度）和多因子合成（共线性检测+正交化+8种加权+打分），自动生成可视化HTML报告。涉及因子检验、因子有效性、因子合成、因子加权、因子正交化、因子打分、IC分析、分层回测、因子拥挤度、多因子选股、因子组合、因子共线性、因子降维等场景时使用。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智的因子分析框架。支持单因子分析（预处理+IC/回归/分层三大方法+拥挤度）和多因子合成（共线性检测+正交化+8种加权+打分），自动生成可",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智基本面指标skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智A股基本面指标分析技能。当用户需要进行A股基本面分析、财务指标计算、盈利能力/成长性/估值/安全性等指标分析时使用此技能。支持90个基本面指标的计算，涵盖盈利能力、成长指标、营运效率、盈余质量、安全性、公司治理、估值、股东、规模共9大类。即使用户没有明确提到\"基本面指标\"，只要涉及A股财务分析、指标计算、ROE/PE/PB等指标分析，都应该使用此技能。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智A股基本面指标分析技能。当用户需要进行A股基本面分析、财务指标计算、盈利能力/成长性/估值/安全性等指标分析时使用此技能。支持90个",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智自选股管理skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智自选股管理技能。可本地存储自选股及分组信息，支持多分组管理、自定义分组名称，支持单只 / 批量增减、个股检索，自动生成包含行情、基本面数据的展示页面。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智自选股管理技能。可本地存储自选股及分组信息，支持多分组管理、自定义分组名称，支持单只 / 批量增减、个股检索，自动生成包含行情、基",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智公告搜索skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智公告搜索技能。按分类筛选公告列表，下载PDF原文，转换为Markdown供AI阅读分析。支持股票/ETF/可转债三种标的类型。用户提出公告分析需求时，使用此skill。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智公告搜索技能。按分类筛选公告列表，下载PDF原文，转换为Markdown供AI阅读分析。支持股票/ETF/可转债三种标的类型。用户提出公告分析",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智ETF定投计算器skill",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智ETF定投计算器。支持正向测算、历史回测、目标反推（自定义每期投入金额、年化收益、投资期限）等多类 ETF 定投测算场景。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智模拟交易",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智模拟交易技能。提供组合管理（新建/查询/收益数据/净值曲线）与交易（下单/撤单/查持仓/委托/成交/资金/最大可买），支持生成可视化HTML报告（净值曲线/持仓/委托/成交明细）。仅供模拟交易，不构成投资建议。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智模拟交易技能。提供组合管理（新建/查询/收益数据/净值曲线）与交易（下单/撤单/查持仓/委托/成交/资金/最大可买），支持生成可视化HTML报告",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智指标验证",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智指标验证技能。用历史回测验证指标的真实有效性——从单股信号到组合模型的完整验证链路。单股层——每个指标独立生成买卖信号,支持位置型(值正持有)、穿越型(上穿零轴买入)、阈值型(超买超卖区间触发)三种规则,事件信号沿时间轴补全为持仓状态;组合层——多指标信号经投票(过半)、并集(全部持有才持有,任一空仓立即卖出)或均值合成,也可在调仓日做截面排名选股,按目标持仓数或份数口径、等权/波动率倒数/市值加权构建组合;撮合层——逐日执行卖出、重算持仓、买入三步,处理涨跌停、停牌、退市约束,计入佣金、印花税、过户费与滑点,输出含成本与不含成本双净值,直接判断单个指标或多指标组合能否带来超额收益。指标值由技术面/基本面指标 skill 联动提供(HDF5 或 CSV 指标面板),双净值可对接策略业绩分析生成完整绩效报告。涉及指标有效性验证、单股信号回测、多指标合成、组合回测、排名选股、交易成本测算等场景时使用。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智指标验证技能。用历史回测验证指标的真实有效性——从单股信号到组合模型的完整验证链路。单股层——每个指标独立生成买卖信号,支持位置",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智策略业绩分析",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智的策略业绩分析技能。对策略净值序列做完整业绩评估（收益/风险/相对基准/风险调整/收益分布五类共20余项指标，含最大回撤起止日期），支持对比基准指数（默认沪深300，经星耀数智AmazingData在线拉取），自动生成可视化HTML报告（净值曲线/最大回撤分析/月度收益热力图/日收益分布）。涉及策略业绩分析、绩效分析、净值分析、策略评估、回测评估、夏普比率、最大回撤、年化收益、信息比率、卡玛比率、索提诺比率、日胜率等场景时使用。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智的策略业绩分析技能。对策略净值序列做完整业绩评估（收益/风险/相对基准/风险调整/收益分布五类共20余项指标，含最大回撤起止日期），支持",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智形态猎手",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智形态猎手技能。内置34类K线形态识别引擎，分四大族：趋势延续（强趋势延续、趋势回踩、上升通道、上升旗形、三角旗形、阴跌通道、下降旗形）、底部反转（底部反转、V形底、圆弧底、W底、三重底、头肩底、杯柄形、塔形底、岛形底、喇叭形底）、顶部反转（顶部反转、V形顶、圆弧顶、M头、三重顶、头肩顶、塔形顶、岛形顶、喇叭形顶）、整理突破（箱体、上升三角形、下降三角形、对称三角形、上升楔形、下降楔形、平台突破）；规则命中与形状相似度双层评分，支持沪深300/500/1000成分股及全A形态雷达扫描，自动生成可视化HTML报告（K线叠加模板轮廓与评分明细）；支持13个K线周期（分钟至年线），阈值按周期缩放；支持手绘图/K线截图轮廓点列与自定义描述轮廓全池匹配，及单票形态诊断。适用于K线形态、形态选股、形态雷达、双底、双顶、头肩底、头肩顶、三重底、三重顶、圆弧底、圆弧顶、V形反转、三角形、箱体、旗形、楔形、喇叭形、岛形反转、杯柄形、平台突破、形态匹配等场景。仅供形态相似度研究，不构成投资建议。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智形态猎手技能。内置34类K线形态识别引擎，分四大族：趋势延续（强趋势延续、趋势回踩、上升通道、上升旗形、三角旗形、阴跌通道、下降旗",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "星耀数智研报摘要",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智研报摘要技能。查询指定股票的研报摘要（标题/机构/评级/目标价），输出机构观点客观统计，可逐条保存为Markdown供AI精读。仅转述与计数，不做倾向性判断。用户提出研报摘要、机构观点、评级统计、分析师观点等需求时，使用此skill。",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "中国银河证券星耀数智研报摘要技能。查询指定股票的研报摘要（标题/机构/评级/目标价），输出机构观点客观统计，可逐条保存为Markdown供AI精读。仅转述与计数",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "…",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "1",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "2",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "skillhub_ipr@tencent.com",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "全部技能",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "企业专区",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "SkillPay",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "插件",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "使用指南",
+    "role": "InlineTextBox"
+  },
+  {
+    "name": "更多",
+    "role": "InlineTextBox"
+  }
+]

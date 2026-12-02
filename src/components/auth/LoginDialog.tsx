@@ -1,5 +1,5 @@
 import { ArrowRight, LoaderCircle, ShieldCheck } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import { useNavigate } from "react-router-dom";
 import logoUrl from "@/assets/ai-hub-logo.png";
 import { ApiError, completeDingTalkLogin, createDingTalkCallbackPath, startDingTalkLogin } from "@/apis";
@@ -17,6 +17,166 @@ import { Input } from "@/components/ui/input";
 import { useLoginMutation, useLoginOptionsQuery } from "@/hooks";
 import { useLoginDialogStore } from "@/store";
 import { currentReturnTo, isSafeReturnTo } from "@/utils";
+
+/** 弹窗中部等待态：钉钉跳转中 / 登录方式拉取中，两者视觉一致只换文案。 */
+function AuthNotice({ children }: { children: React.ReactNode }) {
+  return (
+    <div className="mt-2 flex items-center justify-center gap-2 py-6 text-sm text-muted-foreground">
+      <LoaderCircle className="animate-spin" size={16} />
+      {children}
+    </div>
+  );
+}
+
+/** 登录方式拉取失败：带重试入口的错误提示。 */
+function AuthError({
+  message,
+  onRetry,
+}: {
+  message: string;
+  onRetry: () => void;
+}) {
+  return (
+    <div
+      role="alert"
+      className="mt-2 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-800"
+    >
+      {message}
+      <Button
+        type="button"
+        variant="outline"
+        size="sm"
+        className="mt-3"
+        onClick={onRetry}
+      >
+        {copy.common.retry}
+      </Button>
+    </div>
+  );
+}
+
+/** 账号密码表单：仅当服务端声明支持 password 方式时渲染。 */
+function PasswordForm({
+  employeeId,
+  password,
+  formError,
+  busy,
+  submitting,
+  onCredentialChange,
+  onSubmit,
+}: {
+  employeeId: string;
+  password: string;
+  formError: string | null;
+  /** 整个登录区是否不可交互（含钉钉跳转中）。 */
+  busy: boolean;
+  /** 仅密码登录进行中，用于提交按钮的转圈指示。 */
+  submitting: boolean;
+  onCredentialChange: (field: "employeeId" | "password", value: string) => void;
+  onSubmit: (event: FormEvent<HTMLFormElement>) => void;
+}) {
+  return (
+    <form className="space-y-4" onSubmit={onSubmit}>
+      <Field>
+        <FieldLabel htmlFor="login-employee-id">
+          {copy.login.employeeIdLabel}
+        </FieldLabel>
+        <Input
+          id="login-employee-id"
+          value={employeeId}
+          onChange={(event) =>
+            onCredentialChange("employeeId", event.target.value)
+          }
+          placeholder={copy.login.employeeIdPlaceholder}
+          autoComplete="username"
+          disabled={busy}
+        />
+      </Field>
+      <Field>
+        <FieldLabel htmlFor="login-password">
+          {copy.login.passwordLabel}
+        </FieldLabel>
+        <Input
+          id="login-password"
+          type="password"
+          value={password}
+          onChange={(event) => onCredentialChange("password", event.target.value)}
+          placeholder={copy.login.passwordPlaceholder}
+          autoComplete="current-password"
+          disabled={busy}
+        />
+        <FieldError>{formError}</FieldError>
+      </Field>
+      <Button type="submit" className="w-full" disabled={busy}>
+        {submitting && <LoaderCircle className="animate-spin" size={15} />}
+        {copy.login.button}
+        <ArrowRight size={15} />
+      </Button>
+    </form>
+  );
+}
+
+/** 登录方式区：按服务端返回的 methods 决定展示哪些入口。 */
+function AuthMethods({
+  methods,
+  employeeId,
+  password,
+  formError,
+  busy,
+  dingTalkPending,
+  submitting,
+  onCredentialChange,
+  onSubmit,
+  onBeginDingTalk,
+}: {
+  methods: readonly string[];
+  employeeId: string;
+  password: string;
+  formError: string | null;
+  busy: boolean;
+  dingTalkPending: boolean;
+  /** 仅密码登录进行中。 */
+  submitting: boolean;
+  onCredentialChange: (field: "employeeId" | "password", value: string) => void;
+  onSubmit: (event: FormEvent<HTMLFormElement>) => void;
+  onBeginDingTalk: () => void;
+}) {
+  return (
+    <div className="mt-2 space-y-3">
+      {methods.includes("password") && (
+        <PasswordForm
+          employeeId={employeeId}
+          password={password}
+          formError={formError}
+          busy={busy}
+          submitting={submitting}
+          onCredentialChange={onCredentialChange}
+          onSubmit={onSubmit}
+        />
+      )}
+      {methods.includes("dingtalk_sso") && (
+        <Button
+          type="button"
+          variant="outline"
+          className="w-full"
+          disabled={busy}
+          onClick={onBeginDingTalk}
+        >
+          {dingTalkPending ? (
+            <LoaderCircle className="animate-spin" size={15} />
+          ) : (
+            <ShieldCheck size={15} />
+          )}
+          {copy.login.dingtalkMethod}
+        </Button>
+      )}
+      <p className="pt-1 text-center text-xs text-muted-foreground">
+        {copy.login.note}
+      </p>
+    </div>
+  );
+}
+
 
 /**
  * 全局登录弹窗：浏览门户无需登录；下载/点赞/评论/收藏/个人中心等操作
@@ -38,6 +198,12 @@ export function LoginDialog() {
   const requestRef = useRef(request);
   requestRef.current = request;
   const methods = options.data?.methods ?? [];
+
+  // 两个输入框共用一个更新入口，避免为每个字段各写一个 setter 透传。
+  const setCredential = (field: "employeeId" | "password", value: string) => {
+    if (field === "employeeId") setEmployeeId(value);
+    else setPassword(value);
+  };
 
   // 钉钉 OAuth 回调入口：应用启动时 URL 携带 dingtalk=complete，自动打开弹窗完成会话。
   useEffect(() => {
@@ -138,7 +304,29 @@ export function LoginDialog() {
           <DialogTitle className="mt-5 text-2xl font-semibold tracking-[-0.03em]">{copy.login.title}</DialogTitle>
           <DialogDescription className="mt-1 text-sm leading-relaxed">{copy.login.description}</DialogDescription>
         </DialogHeader>
-        {dingTalkPending ? <div className="mt-2 flex items-center justify-center gap-2 py-6 text-sm text-muted-foreground"><LoaderCircle className="animate-spin" size={16} />正在完成钉钉登录…</div> : options.isPending ? <div className="mt-2 flex items-center justify-center gap-2 py-6 text-sm text-muted-foreground"><LoaderCircle className="animate-spin" size={16} />正在获取登录方式</div> : options.isError ? <div className="mt-2 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-800" role="alert">{copy.login.unavailable}<Button type="button" variant="outline" size="sm" className="mt-3" onClick={() => options.refetch()}>重试</Button></div> : <div className="mt-2 space-y-3">{methods.includes("password") && <form className="space-y-4" onSubmit={submit}><Field><FieldLabel htmlFor="login-employee-id">{copy.login.employeeIdLabel}</FieldLabel><Input id="login-employee-id" value={employeeId} onChange={(event) => setEmployeeId(event.target.value)} placeholder={copy.login.employeeIdPlaceholder} autoComplete="username" disabled={login.isPending || dingTalkPending} /></Field><Field><FieldLabel htmlFor="login-password">{copy.login.passwordLabel}</FieldLabel><Input id="login-password" type="password" value={password} onChange={(event) => setPassword(event.target.value)} placeholder={copy.login.passwordPlaceholder} autoComplete="current-password" disabled={login.isPending || dingTalkPending} /><FieldError>{formError}</FieldError></Field><Button type="submit" className="w-full" disabled={login.isPending || dingTalkPending}>{login.isPending && <LoaderCircle className="animate-spin" size={15} />}{copy.login.button}<ArrowRight size={15} /></Button></form>}{methods.includes("dingtalk_sso") && <Button type="button" variant="outline" className="w-full" disabled={dingTalkPending || login.isPending} onClick={beginDingTalk}>{dingTalkPending ? <LoaderCircle className="animate-spin" size={15} /> : <ShieldCheck size={15} />}{copy.login.dingtalkMethod}</Button>}<p className="pt-1 text-center text-xs text-muted-foreground">{copy.login.note}</p></div>}
+        {dingTalkPending ? (
+          <AuthNotice>正在完成钉钉登录…</AuthNotice>
+        ) : options.isPending ? (
+          <AuthNotice>正在获取登录方式</AuthNotice>
+        ) : options.isError ? (
+          <AuthError
+            message={copy.login.unavailable}
+            onRetry={() => options.refetch()}
+          />
+        ) : (
+          <AuthMethods
+            methods={methods}
+            employeeId={employeeId}
+            password={password}
+            formError={formError}
+            busy={login.isPending || dingTalkPending}
+            dingTalkPending={dingTalkPending}
+            submitting={login.isPending}
+            onCredentialChange={setCredential}
+            onSubmit={submit}
+            onBeginDingTalk={beginDingTalk}
+          />
+        )}
       </DialogContent>
     </Dialog>
   );
