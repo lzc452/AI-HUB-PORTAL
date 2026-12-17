@@ -48,6 +48,93 @@
   }
 }
 
+/* 品牌眼睛图标：左右眼白与瞳孔分别做 4s 环视动画（左右眼高度不对称，瞳孔跟随眼白位移） */
+.eye-left-white {
+  transform: translate(6.59px, 4.94px);
+  animation: eye-left-white 4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+.eye-right-white {
+  transform: translate(27.22px, 1px);
+  animation: eye-right-white 4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+.eye-left-pupil {
+  transform: translate(18.16px, 17.11px);
+  animation: eye-left-pupil 4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+.eye-right-pupil {
+  transform: translate(38.745px, 12.895px);
+  animation: eye-right-pupil 4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes eye-left-white {
+  0%,
+  25%,
+  100% {
+    transform: translate(6.59px, 4.94px);
+  }
+  58.75%,
+  74.5% {
+    transform: translate(3.59px, 6.94px);
+  }
+  85% {
+    transform: translate(3.59px, 4.94px);
+  }
+}
+
+@keyframes eye-right-white {
+  0%,
+  25%,
+  100% {
+    transform: translate(27.22px, 1px);
+  }
+  58.75%,
+  74.5% {
+    transform: translate(24.22px, 3px);
+  }
+  85% {
+    transform: translate(24.22px, 1px);
+  }
+}
+
+@keyframes eye-left-pupil {
+  0%,
+  25%,
+  100% {
+    transform: translate(18.16px, 17.11px);
+  }
+  58.75%,
+  74.5% {
+    transform: translate(11.16px, 21.11px);
+  }
+  85% {
+    transform: translate(11.16px, 15.11px);
+  }
+}
+
+@keyframes eye-right-pupil {
+  0%,
+  25%,
+  100% {
+    transform: translate(38.745px, 12.895px);
+  }
+  58.75%,
+  74.5% {
+    transform: translate(31.745px, 16.895px);
+  }
+  85% {
+    transform: translate(31.745px, 10.895px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eye-left-white,
+  .eye-right-white,
+  .eye-left-pupil,
+  .eye-right-pupil {
+    animation: none;
+  }
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);

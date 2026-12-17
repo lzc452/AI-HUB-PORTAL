@@ -23,10 +23,9 @@ const HERO_GRID_CLASS = [
 ].join(" ");
 
 const EYE_MARK_CLASS = [
-  "eye-mark relative mx-1 -top-2 -mr-[30px] inline-block h-[26px] w-[40px] shrink-0",
-  "origin-center animate-[eye-blink_5.5s_ease-in-out_infinite]",
-  "sm:h-[32px] sm:w-[48px] sm:-top-3",
-  "md:-mr-[46px] md:h-[38px] md:w-[58px] md:-top-4",
+  "eye-mark relative ml-2 -top-2 inline-block h-[26px] w-[40px] shrink-0",
+  "sm:h-[32px] sm:w-[48px] sm:ml-2.5 sm:-top-3",
+  "md:h-[38px] md:w-[58px] md:ml-3 md:-top-4",
 ].join(" ");
 
 const BENTO_CELL_CLASS = [
@@ -78,16 +77,7 @@ function HomeScene({ data }: { data: HomePayload }) {
           .from(".eye-mark", { opacity: 0, scale: 0.4, rotate: -10, duration: 0.7, ease: "back.out(2)" }, 0.85)
           .from(".hero-meta", { opacity: 0, y: 26, duration: 0.8, stagger: 0.1 }, 1.0);
 
-        // The brand eye keeps watching: pupils roam gently, blink handled by CSS.
-        gsap.to(".eye-pupil", {
-          x: 1.8,
-          y: -1.4,
-          duration: 2.1,
-          yoyo: true,
-          repeat: -1,
-          ease: "sine.inOut",
-          delay: 2.4,
-        });
+        // 品牌眼睛的环视动作由 index.css 里的 4s keyframes 驱动，这里不再叠加位移。
 
         // Hero parallax: wash drifts apart from the photograph.
         gsap.to(".hero-bg", { yPercent: 14, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
@@ -196,30 +186,27 @@ function HeroSection() {
           aria-label={homeHeroTitle.first + homeHeroTitle.second}
           className="m-0 flex w-full flex-wrap items-center justify-center text-[clamp(2.15rem,6vw,3.6rem)] leading-[1.12] tracking-[-0.045em] text-zinc-950 max-lg:flex-col"
         >
-          <span aria-hidden="true" className="inline-flex flex-wrap justify-center">
+          <span aria-hidden="true" className="inline-flex flex-wrap items-center justify-center">
             {homeHeroTitle.first.split("").map((str, index) => (
               <span key={index} className="char inline-block">
                 {str}
               </span>
             ))}
           </span>
-          <span
-            aria-hidden="true"
-            className={EYE_MARK_CLASS}
-          >
-            <svg viewBox="0 0 50 32" fill="none" xmlns="http://www.w3.org/2000/svg" className="h-full w-full overflow-visible">
-              <rect width="18.67" height="23.44" rx="10.72" fill="#fff" stroke="#111111" strokeWidth="1.5" />
-              <rect x="31.33" width="18.67" height="23.44" rx="10.72" fill="#fff" stroke="#111111" strokeWidth="1.5" />
-              <circle className="eye-pupil" cx="9.34" cy="11.72" r="5.39" fill="#111111" />
-              <circle className="eye-pupil" cx="40.67" cy="11.72" r="5.39" fill="#111111" />
-            </svg>
-          </span>
-          <span aria-hidden="true" className="inline-flex flex-wrap justify-center">
+          <span aria-hidden="true" className="inline-flex flex-wrap items-center justify-center">
             {homeHeroTitle.second.split("").map((str, index) => (
               <span key={index} className="char inline-block">
                 {str}
               </span>
             ))}
+            <span aria-hidden="true" className={EYE_MARK_CLASS}>
+              <svg viewBox="0 0 50 32" fill="none" xmlns="http://www.w3.org/2000/svg" className="h-full w-full overflow-visible">
+                <rect className="eye-left-white" width="18.67" height="23.44" rx="10.72" fill="#fff" stroke="#111111" strokeWidth="1.5" />
+                <rect className="eye-right-white" width="18.67" height="23.44" rx="10.72" fill="#fff" stroke="#111111" strokeWidth="1.5" />
+                <circle className="eye-right-pupil" r="5.395" fill="#111111" />
+                <circle className="eye-left-pupil" r="5.49" fill="#111111" />
+              </svg>
+            </span>
           </span>
         </h1>
 
