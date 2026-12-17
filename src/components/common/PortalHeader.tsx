@@ -205,8 +205,8 @@ export function PortalHeader() {
           to="/"
           aria-label="AI Hub Portal 首页"
         >
-          <span className="size-7 overflow-hidden rounded-lg bg-white">
-            <img className="size-full object-cover" src={logoUrl} alt="" />
+          <span className="grid size-7 place-items-center overflow-hidden rounded-lg bg-white p-0.5">
+            <img className="size-full object-contain" src={logoUrl} alt="" />
           </span>
           <img
             className="h-6 w-auto object-contain"
